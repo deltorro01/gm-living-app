@@ -1,6 +1,10 @@
-# Where Should I Live? (Greater Manchester and Liverpool City Region)
+# Where Should I Live? (Greater Manchester, Liverpool City Region and West Yorkshire)
 
-A React web app that helps people find the best area to live in, based on their life stage, budget, commute and lifestyle priorities. It ranks 86 Greater Manchester areas (at `/manchester`) and 55 Liverpool City Region areas (at `/liverpool`) by match score.
+A React web app that helps people find the best area to live in, based on their life stage, budget, commute and lifestyle priorities. It ranks areas by match score in three city regions:
+
+- **Greater Manchester:** 86 areas, at `/manchester`.
+- **Liverpool City Region:** 55 areas, at `/liverpool`.
+- **West Yorkshire:** 65 areas, at `/leeds`, with commute times to five work locations (Leeds, Bradford, Wakefield, Huddersfield and Halifax).
 
 ## Running the app locally
 
@@ -13,6 +17,8 @@ You need Node.js installed.
 
 To create the production build, run `npm run build`. The output goes to the `dist` folder.
 
+To look at the finished build, including the area guide pages, run `npm run preview` after building and open http://localhost:4173. The preview server is set up (in `vite.config.js`) to open addresses such as `/leeds/shipley` and `/privacy` the same way Vercel does.
+
 ## Where things live
 
 - `src/App.jsx`: the app, including the preference form, scoring, filters and results.
@@ -22,12 +28,14 @@ To create the production build, run `npm run build`. The output goes to the `dis
 - `src/urlState.js`: keeps the settings, filters and compared areas in the web address so results can be shared.
 - `src/AreaMap.jsx`: the results map (Leaflet with OpenStreetMap tiles). It only downloads when someone opens the map.
 - `src/styles.css`: all styling. Headings use Montserrat and all other text uses Hind. Both fonts are self-hosted through the `@fontsource-variable/montserrat` and `@fontsource/hind` packages and imported at the top of this file, so visitors' browsers never contact Google Fonts. Keep it that way: loading them from Google would send visitors' details to Google before they accept cookies, and would need the Content-Security-Policy and privacy notice changed.
-- `src/cities.js`: settings for each city (name, region, web address, city-centre point, transport operator, map centre). Adding a city starts here.
+- `src/cities.js`: settings for each city (name, region, web address, city-centre point, transport operator, map centre, home page photo, and `workLocations` where a city has several). Adding a city starts here (see "Adding a city" below).
+- `src/workLocation.js`: "Where do you work?" for cities with several work locations (West Yorkshire). It swaps the chosen place's journey time in before scoring; cities without work locations are unaffected. See `SCORING.md`.
+- `src/cityData.js` and `src/ssr-entry.jsx`: load each city's data, in the browser and at build time.
 - `src/data/<city>/areas.json`: each city's area dataset, for example `src/data/manchester/areas.json`. Edit this to change area data.
 - `index.html` and `src/HomePage.jsx`: the home page, where visitors choose a city. It is built as a plain page with no app JavaScript. Each city card's photo and credit are set in `src/cities.js` (`homePhoto`). `public/home-redirect.js` sends old shared links such as `/?rent=1200` on to `/manchester`, because the home page used to be the Manchester finder.
-- `manchester.html` and `liverpool.html`: the city pages served at `/manchester` and `/liverpool`, with the same fallback text.
+- `manchester.html`, `liverpool.html` and `leeds.html`: the city pages served at `/manchester`, `/liverpool` and `/leeds`. Each has its own title, description and share image, and fallback text listing every area by borough (the build turns these names into links). Each one is listed in `vite.config.js`.
 - `vercel.json`: routing for the city pages, and the security headers sent with every page. The Content-Security-Policy lists the only outside places the site may load from (Google Analytics and OpenStreetMap map tiles). If you add another outside service, such as a font, video or new analytics tool, add it there too or the browser will block it.
-- `public/`: files served as they are, such as the favicon, robots file and the city share images (`images/manchester.jpg`, `images/liverpool.jpg`).
+- `public/`: files served as they are, such as the favicon, robots file and the city share images (`images/manchester.jpg`, `images/liverpool.jpg`; Leeds reuses its city-centre area photo).
 - `SCORING.md`: how the match score is calculated.
 - `src/AreaPage.jsx`: the guide page for each area (for example `/manchester/ancoats`). These are plain pages built at build time and load no JavaScript.
 - `src/data/<city>/areaPhotos.json` and `public/images/areas/` (Manchester) or `public/images/areas/<city>/` (other cities): the photo shown on each area guide, with its photographer and licence for the credit line. The photos are from Wikimedia Commons under Creative Commons or public domain licences, so the credit must stay with each photo.
@@ -79,6 +87,49 @@ Unlike Manchester, every Liverpool figure is calculated; none are hand-set:
 
 To refresh: run `house-prices.mjs`, `safety.mjs`, `rents.mjs` and `schools.mjs` as above with `--city=liverpool`, then `cif-to-gtfs.mjs <unzipped rail timetable> <output folder> --city=liverpool`, `commute.mjs <bus GTFS folder> <rail GTFS folder> --city=liverpool`, `osm-ratings.mjs <extract folders> --city=liverpool`, and finally `build-city.mjs --city=liverpool`, which writes `src/data/liverpool/areas.json`.
 
+### West Yorkshire (Leeds)
+
+Built the same way as Liverpool, with `--city=leeds`. Every figure is calculated. The area list is `scripts/data/leeds/area-list.json`, checked by `check-area-list.mjs`. Settings are in `scripts/data/city.mjs`. The differences from Liverpool:
+
+- **Work locations:** commute times are worked out to five centres: Leeds (Briggate), Bradford (Centenary Square), Wakefield (the Bull Ring), Huddersfield (St George's Square) and Halifax (the Piece Hall). They are stored per area in `commuteMinutes`, and the visitor picks one under "Where do you work?". `commuteCityMinutes` is the Leeds time.
+- **Commute data:** trains from the national rail timetable (Rail Delivery Group). Buses from the Yorkshire "Bus, Metro & Tram" GTFS from TravelWhiz (https://github.com/travelwhiz-ltd/GB-Bus-Train-Metro-GTFS, file `uk-busmetro-Y.gtfs.zip`), which is built daily from Bus Open Data and Traveline TNDS. It was used because the Bus Open Data download site was down. Its README says the data is CC BY 4.0 (its LICENSE file says CC0), so it is credited here: bus timetable data from TravelWhiz GB Bus/Metro GTFS, CC BY 4.0, derived from Bus Open Data and Traveline TNDS (Open Government Licence v3.0). Bus Open Data's own Yorkshire GTFS would work too.
+- **Value for money** counts the commute to the nearest of the five centres, so towns such as Halifax aren't marked down for being far from Leeds.
+- **Schools:** Ofsted lists West Yorkshire under "North East, Yorkshire and the Humber", so `ofstedRegions` is set in `city.mjs` (North West is also read for schools near Todmorden and Marsden).
+- **OpenStreetMap:** the Geofabrik extracts for West Yorkshire, North Yorkshire and Greater Manchester, because several areas (Wetherby, Ilkley, Todmorden, Marsden) are near a county boundary.
+- **House prices** read sales in West Yorkshire and the neighbouring counties, for the same reason.
+- **Map points:** the five town and city centres, Saltaire, Roundhay and Sowerby Bridge are set from a postcode (see `area-list.json`). Ordnance Survey has no point for Saltaire, and its points for Roundhay and Sowerby Bridge are 1.4 km and 1.9 km from their centres.
+
+To refresh: `house-prices.mjs`, `safety.mjs`, `rents.mjs` and `schools.mjs` with `--city=leeds`; then `cif-to-gtfs.mjs <unzipped rail timetable> <rail output folder> --city=leeds`; `commute.mjs <Yorkshire bus GTFS folder> <rail output folder> --city=leeds`; `osm-ratings.mjs <west-yorkshire> <north-yorkshire> <greater-manchester extract folders> --city=leeds`; and `build-city.mjs --city=leeds`. Check that 15 December 2026 (`travelDate`) still has a normal number of bus trips in a newer timetable, or pick a new date.
+
+## Adding a city
+
+These are the steps that worked for Liverpool and Leeds. Each city takes a few sessions, mostly waiting for downloads and reviewing lists. Work on a branch, and commit after each step.
+
+1. **Area list.** Write `scripts/data/<city>/area-list.json`: `[{ "area": "...", "borough": "..." }]`, about 50 to 70 areas covering every price range. For town and city centres, add a `postcode` at the spot that should count as the centre (with a `note`). Run `node scripts/data/check-area-list.mjs --city=<city>`. It finds each map point (Ordnance Survey Open Names via postcodes.io, inside the right borough only), lists places with the same name elsewhere, and writes `out/<city>/locations.json`. Get the list approved before going further.
+2. **Settings.** Add the city to `SETTINGS` in `scripts/data/city.mjs`:
+   - `priceCounties`: the county, plus neighbouring counties for areas near a boundary.
+   - `cityCentre`.
+   - `travelDate`: a normal weekday covered by the timetables.
+   - `wikiCounties`: for finding Wikipedia photos.
+   - `ofstedRegions`: if the city isn't in the North West.
+   - `rightmoveOutcodes`: hand-set postcode districts, filled in later.
+   - `commuteSource`, `commuteSourceShort` and `commuteModes`: wording for the data sources.
+   - `workLocations`: if commuters go to several centres.
+3. **Official data** (England-wide files, so one download serves every city): `house-prices.mjs` (run first: it builds the postcode cache the others use), `safety.mjs`, `rents.mjs` and `schools.mjs`, each with `--city=<city>`. Check the results for anything odd.
+4. **Commute:** convert the national rail timetable with `cif-to-gtfs.mjs`, get the region's bus GTFS, check the travel date has a normal number of trips, then run `commute.mjs <bus folder> <rail folder> --city=<city>`.
+5. **OpenStreetMap:** download the Geofabrik "free" shapefile extracts for the county and any neighbours, unzip each into its own folder, and run `osm-ratings.mjs`.
+6. **Check the map points:** compare each point with OpenStreetMap's marker for the same place. A point far from where people would call the centre will skew the pub, café and station counts. Move such points to a postcode in `area-list.json` and re-run steps 1, 3, 4 and 5.
+7. **Build the dataset:** `node scripts/data/build-city.mjs --city=<city>` writes `src/data/<city>/areas.json`. Check the Rightmove postcode districts, especially for city centres.
+8. **Photos:** follow "Area photos" below with `--city=<city>` (this works before `areas.json` exists). Tidy any odd photo descriptions in `areaPhotos.json`, but never remove a credit.
+9. **Pages:**
+   - Add the city to `src/cities.js`, with `homePhoto` for its home page card and `hasTram: false` if it has no trams.
+   - Add it to `src/cityData.js` and `src/ssr-entry.jsx`.
+   - Copy a city page to `<city>.html`, change its title, description, address and share image, and list its areas by borough in the fallback text.
+   - Add `<city>.html` to `vite.config.js`.
+   - Add a `/<city>` rewrite to `vercel.json`. Leave the headers alone unless a new outside service is added.
+   - The home page card, header menu, area guides and sitemap all follow from `src/cities.js`.
+10. **Check:** run `npm run build`, then `npm run preview`. Check the new finder, several area guides and a phone-sized window. Check that the other cities' results haven't changed. Push the branch, review the Vercel preview, then merge to `main`.
+
 ## Hosting
 
 The site is hosted on Vercel and deploys automatically when changes are pushed to the `main` branch on GitHub.
@@ -96,6 +147,6 @@ Each area guide shows one photo chosen by hand from Wikimedia Commons. To change
 2. `npx vite scripts/data --port 4173`, then open `http://localhost:4173/photo-review.html` to pick one photo (or none) per area. Use "Download choices" and save the file as `scripts/data/out/photo-choices.json`.
 3. `node scripts/data/apply-photos.mjs` downloads the chosen photos (960 pixels wide) to `public/images/areas/` and writes the credits to `src/data/manchester/areaPhotos.json`. It goes slowly and can be run again to resume if Wikimedia is busy.
 
-For another city, add `--city=liverpool` to both scripts and open `photo-review.html?city=liverpool`. The review page remembers each city's choices separately.
+For another city, add `--city=liverpool` (or `--city=leeds`) to both scripts and open `photo-review.html?city=liverpool`. The review page remembers each city's choices separately. Your browser saves "Download choices" to your Downloads folder, so move the file into `scripts/data/out/<city>/`. For a new city, `fetch-photos.mjs` works from the checked map points, so photos can be chosen before `areas.json` is built.
 
 The scripts identify themselves to Wikimedia with the site's address, as Wikimedia asks of automated tools.
