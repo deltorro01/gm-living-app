@@ -70,12 +70,15 @@ const SETTINGS = {
     // Trains: national rail timetable via cif-to-gtfs.mjs.
     commuteSource:
       "TravelWhiz GB Bus/Metro GTFS for Yorkshire (from Bus Open Data and Traveline TNDS; CC BY 4.0) and the national rail timetable (Rail Delivery Group)",
+    // Wording for each area's data sources (build-city.mjs).
+    commuteSourceShort: "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables",
+    commuteModes: "bus or train",
     wikiCounties: ["West Yorkshire"],
     // Ofsted lists West Yorkshire under "North East, Yorkshire and the Humber".
     // North West is included for schools just over the border from Todmorden and Marsden.
     ofstedRegions: ["Yorkshire and the Humber", "North West"],
     // Hand-set Rightmove postcode districts, added at step 7 where needed.
-    rightmoveOutcodes: {},
+    rightmoveOutcodes: { "Leeds City Centre": "LS1" }, // nearby sales are mostly LS10 (South Bank); Briggate is LS1
   },
 };
 

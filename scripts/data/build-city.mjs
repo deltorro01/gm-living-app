@@ -41,6 +41,24 @@ const osm = byArea(await readOut("osm-ratings.json"));
 
 const names = locations.map((l) => l.area);
 
+// Cities with several work locations (city.mjs `workLocations`): every area
+// must have a time to each one, or the finder would fall back to the main
+// centre's time but label it with the chosen place (see src/workLocation.js).
+const WORK = SETTINGS_FOR_CITY.workLocations ?? [];
+for (const n of names) {
+  for (const w of WORK) {
+    if (commute[n].byWorkLocation?.[w.id] == null) throw new Error(`${n}: no commute time to ${w.name}; re-run commute.mjs`);
+  }
+}
+// The commute that counts towards "value for money": to the main city centre,
+// or for a several-centre city, to the nearest of its work locations (so towns
+// like Halifax aren't marked down for being far from Leeds).
+const valueCommute = (n) =>
+  WORK.length ? Math.min(...WORK.map((w) => commute[n].byWorkLocation[w.id].doorToDoorMinutes)) : commute[n].doorToDoorMinutes;
+// How the data sources describe the commute (Liverpool's wording by default).
+const commuteFrom = SETTINGS_FOR_CITY.commuteSourceShort ?? "Bus Open Data and national rail timetables";
+const commuteModes = SETTINGS_FOR_CITY.commuteModes ?? "bus, train or ferry";
+
 // Same spread of 1-5 values as Manchester's `field`, assigned in order of
 // `measure` (higher = better rating). Ties broken by area name.
 function ratings(field, measure) {
@@ -66,7 +84,7 @@ const r = {
   safety: rankShare((n) => safety[n].crimeDecile),
   schools: rankShare((n) => schools[n].score),
   green: rankShare((n) => osm[n].greenShare),
-  commute: rankShare((n) => -commute[n].doorToDoorMinutes),
+  commute: rankShare((n) => -valueCommute(n)),
   price: rankShare((n) => price[n].medianPrice),
 };
 const valueMeasure = (n) => (r.safety(n) + r.schools(n) + r.green(n) + r.commute(n)) / 4 - r.price(n);
@@ -127,6 +145,8 @@ const areas = locations.map((l) => {
     cycling: R.cycling[n],
     driving: R.driving[n],
     commuteCityMinutes: c.onBoardMinutes,
+    // Time on board to each work location, for "Where do you work?".
+    ...(WORK.length ? { commuteMinutes: Object.fromEntries(WORK.map((w) => [w.id, c.byWorkLocation[w.id].onBoardMinutes])) } : {}),
     apartments: R.apartments[n],
     terraces: R.terraces[n],
     semis: R.semis[n],
@@ -141,7 +161,7 @@ const areas = locations.map((l) => {
       safety: `English Indices of Deprivation 2025 crime domain, average national decile ${safety[n].crimeDecile} (ranked against the other areas)`,
       averageRent: `Estimated from local house prices (like for like) so the ${l.borough} areas average the ONS borough rent of £${rent[n].boroughOfficial} (${rent[n].month}); differences between areas are estimates`,
       schools: `Ofsted grades of ${s.primarySchools} primary schools within ${s.primaryKm} km and ${s.secondarySchools} secondary schools within ${s.secondaryKm} km, average score ${s.score} of 5 (ranked against the other areas)`,
-      commuteCityMinutes: `Bus Open Data and national rail timetables, weekday 07:30-08:30, average time on board bus, train or ferry ${c.onBoardMinutes} min (door to door ${c.doorToDoorMinutes} min)`,
+      commuteCityMinutes: `${commuteFrom}, weekday 07:30-08:30, average time on board ${commuteModes} ${c.onBoardMinutes} min (door to door ${c.doorToDoorMinutes} min)`,
       greenSpace: `OpenStreetMap: ${osm[n].greenShare}% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)`,
       lifestyle: `OpenStreetMap within 1 km: ${osm[n].nightlife} bars and pubs, ${osm[n].cafes} cafés, ${osm[n].culture} cultural venues${osm[n].station ? `; station: ${osm[n].stationNames.join(", ")}` : ""}`,
     },
