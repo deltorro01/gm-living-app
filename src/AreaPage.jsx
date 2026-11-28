@@ -4,6 +4,7 @@
 
 import { areaPath } from "./slug.js";
 import SiteHeader from "./SiteHeader.jsx";
+import { workLocationsFor } from "./workLocation.js";
 import SiteFooter from "./SiteFooter.jsx";
 import { isInCentre, commuteShort } from "./commuteText.js";
 
@@ -187,6 +188,12 @@ export default function AreaPage({ area, areas, photo, city }) {
   const finderLink = `${city.path}?borough=${encodeURIComponent(area.borough)}`;
   // Cities built from data (e.g. Liverpool) have no hand-set ratings to mark.
   const allFromData = Boolean(area.dataSources?.lifestyle);
+  // Cities with several work locations (see workLocation.js) list a journey
+  // time to each; areas missing a time are left out of the list.
+  const workLocations = workLocationsFor(city);
+  const journeyTimes = workLocations
+    ?.map((w) => [w, area.commuteMinutes?.[w.id]])
+    .filter(([, minutes]) => minutes != null);
 
   return (
     <div className="app-shell">
@@ -221,7 +228,7 @@ export default function AreaPage({ area, areas, photo, city }) {
               <strong>{money(area.averageHousePrice)}</strong>
             </div>
             <div className="fact">
-              <span className="fact-label">To the city centre</span>
+              <span className="fact-label">{workLocations ? `To ${workLocations[0].name}` : "To the city centre"}</span>
               <strong>{commuteShort(area.commuteCityMinutes)}</strong>
             </div>
             {city.hasTram !== false && (
@@ -235,6 +242,21 @@ export default function AreaPage({ area, areas, photo, city }) {
               <strong>{area.train ? "Yes" : "No"}</strong>
             </div>
           </div>
+
+          {journeyTimes && (
+            <>
+              <h2 className="journey-heading">Journey times to work</h2>
+              <p className="muted">Typical weekday morning journey by public transport, time on board.</p>
+              <div className="fact-grid">
+                {journeyTimes.map(([w, minutes]) => (
+                  <div className="fact" key={w.id}>
+                    <span className="fact-label">{w.name}</span>
+                    <strong>{commuteShort(minutes)}</strong>
+                  </div>
+                ))}
+              </div>
+            </>
+          )}
 
           <div className="property-links">
             <a href={finderLink} className="btn btn-primary">

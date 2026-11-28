@@ -1,6 +1,6 @@
 # Plan: add Leeds (West Yorkshire)
 
-Status: approved, including the five work locations. Step 1 (area list, 65 areas) done and approved. Step 2 in progress on the `leeds` branch.
+Status: steps 1, 2, 3, 4b and 5 done on the `leeds` branch. Step 4 (commute times) waits for the Yorkshire bus timetable from Bus Open Data.
 
 ## What we're adding
 
@@ -76,9 +76,9 @@ All work happens on a branch called `leeds`, with a small commit after each step
    - Huddersfield: St George's Square, by the station
    - Halifax: the Piece Hall, by the station
 
-   **4b. "Where do you work?" in the finder.** Add the work-location list to `src/cities.js` and the drop-down to `src/App.jsx`. Use the chosen place's journey time in the commute score, the explanations, the sorting, the shareable link and the area guide's journey-time table. Update `SCORING.md` to describe it. Before merging, check that Manchester and Liverpool results are exactly the same as before: same settings, same order.
+   **4b. "Where do you work?" in the finder.** Add the work-location list to `src/cities.js` and the drop-down to `src/App.jsx`. Use the chosen place's journey time in the commute score, the explanations, the sorting, the shareable link and the area guide's journey-time table. Update `SCORING.md` to describe it. Before merging, check that Manchester and Liverpool results are exactly the same as before: same settings, same order. *Done: `src/workLocation.js`; Manchester and Liverpool results and all built pages checked identical.*
 5. **Lifestyle ratings.** Count green space, cafés, nightlife, culture, quietness, cycling, driving and train stations from the West Yorkshire OpenStreetMap extract.
-6. **Build the dataset.** Run `build-city.mjs --city=leeds`, which writes `src/data/leeds/areas.json`. Check the results for anything odd, such as an area with a far-too-high rent or a missing station.
+6. **Build the dataset.** Run `build-city.mjs --city=leeds`, which writes `src/data/leeds/areas.json`. Check the results for anything odd, such as an area with a far-too-high rent or a missing station. **Check every area has a journey time to all five work locations** (`commuteMinutes`); if one is missing, the finder falls back to the Leeds time but labels it with the chosen place. Also review Bradford city centre's modelled rent (£550, which looks low).
 7. **Photos.** Find and choose a photo for each area with the existing photo review page, keeping each photographer's credit and licence. Then set up the Rightmove links for each area's postcode district (LS, BD, WF, HD, HX), with hand-set districts where an area sits near a boundary.
 8. **Pages.**
    - Add Leeds to `src/cities.js` and `src/cityData.js`.

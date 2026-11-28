@@ -984,6 +984,11 @@ hr,
   color: var(--primary-strong);
 }
 
+.journey-heading {
+  margin-top: 28px;
+  margin-bottom: 6px;
+}
+
 .fact-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));

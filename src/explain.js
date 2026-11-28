@@ -49,11 +49,13 @@ export function explainMatch(area, settings) {
   else if (fit < 65) watch.push(`Weaker fit for ${who}`);
 
   // Commute
+  // `commuteWhere` is set where a city has work locations (see workLocation.js).
   if (settings.commutePreference === "city-centre") {
     const mins = area.commuteCityMinutes;
-    if (isInCentre(mins)) good.push("In the city centre");
-    else if (mins <= 20) good.push(`Quick to the city centre (about ${mins} mins)`);
-    else if (mins > 40) watch.push(`Long trip to the city centre (about ${mins} mins)`);
+    const where = settings.commuteWhere ?? "the city centre";
+    if (isInCentre(mins)) good.push(`In ${where}`);
+    else if (mins <= 20) good.push(`Quick to ${where} (about ${mins} mins)`);
+    else if (mins > 40) watch.push(`Long trip to ${where} (about ${mins} mins)`);
   }
 
   // Sliders: shortfalls first (they cost points), then clear strengths
