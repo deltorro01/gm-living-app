@@ -107,5 +107,7 @@ for (const { area, candidates: list } of candidates) {
   console.log(`saved ${slug}.jpg`);
 }
 
+// A new city may not have its data folder yet (its areas.json is built later).
+await mkdir(new URL(".", PHOTOS_FILE), { recursive: true });
 await writeFile(PHOTOS_FILE, JSON.stringify(photos, null, 2) + "\n");
 console.log(`photos for ${Object.keys(photos).length} areas; written areaPhotos.json for ${CITY}`);
