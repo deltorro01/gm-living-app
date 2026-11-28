@@ -1,0 +1,1838 @@
+{
+  "source": "TravelWhiz GB Bus/Metro GTFS for Yorkshire (from Bus Open Data and Traveline TNDS; CC BY 4.0) and the national rail timetable (Rail Delivery Group)",
+  "travelDate": "20261215",
+  "departTimes": [
+    "07:30",
+    "07:45",
+    "08:00",
+    "08:15",
+    "08:30"
+  ],
+  "cityCentre": {
+    "lat": 53.7967,
+    "lng": -1.54286,
+    "name": "Briggate"
+  },
+  "results": [
+    {
+      "area": "Leeds City Centre",
+      "doorToDoorMinutes": 0,
+      "onBoardMinutes": 0,
+      "accessStops": 160,
+      "byWorkLocation": {
+        "leeds": {
+          "doorToDoorMinutes": 0,
+          "onBoardMinutes": 0
+        },
+        "bradford": {
+          "doorToDoorMinutes": 36,
+          "onBoardMinutes": 19
+        },
+        "wakefield": {
+          "doorToDoorMinutes": 32,
+          "onBoardMinutes": 13
+        },
+        "huddersfield": {
+          "doorToDoorMinutes": 35,
+          "onBoardMinutes": 19
+        },
+        "halifax": {
+          "doorToDoorMinutes": 49,
+          "onBoardMinutes": 34
+        }
+      }
+    },
+    {
+      "area": "Headingley",
+      "doorToDoorMinutes": 29,
+      "onBoardMinutes": 16,
+      "accessStops": 68,
+      "byWorkLocation": {
+        "leeds": {
+          "doorToDoorMinutes": 29,
+          "onBoardMinutes": 16
+        },
+        "bradford": {
+          "doorToDoorMinutes": 59,
+          "onBoardMinutes": 41
+        },
+        "wakefield": {
+          "doorToDoorMinutes": 52,
+          "onBoardMinutes": 35
+        },
+        "huddersfield": {
+          "doorToDoorMinutes": 50,
+          "onBoardMinutes": 38
+        },
+        "halifax": {
+          "doorToDoorMinutes": 73,
+          "onBoardMinutes": 59
+        }
+      }
+    },
+    {
+      "area": "Hyde Park",
+      "doorToDoorMinutes": 26,
+      "onBoardMinutes": 12,
+      "accessStops": 73,
+      "byWorkLocation": {
+        "leeds": {
+          "doorToDoorMinutes": 26,
+          "onBoardMinutes": 12
+        },
+        "bradford": {
+          "doorToDoorMinutes": 59,
+          "onBoardMinutes": 42
+        },
+        "wakefield": {
+          "doorToDoorMinutes": 52,
+          "onBoardMinutes": 30
+        },
+        "huddersfield": {
+          "doorToDoorMinutes": 50,
+          "onBoardMinutes": 34
+        },
+        "halifax": {
+          "doorToDoorMinutes": 73,
+          "onBoardMinutes": 54
+        }
+      }
+    },
+    {
+      "area": "Chapel Allerton",
+      "doorToDoorMinutes": 30,
+      "onBoardMinutes": 18,
+      "accessStops": 77,
+      "byWorkLocation": {
+        "leeds": {
+          "doorToDoorMinutes": 30,
+          "onBoardMinutes": 18
+        },
+        "bradford": {
+          "doorToDoorMinutes": 68,
+          "onBoardMinutes": 56
+        },
+        "wakefield": {
+          "doorToDoorMinutes": 64,
+          "onBoardMinutes": 51
+        },
+        "huddersfield": {
+          "doorToDoorMinutes": 66,
+          "onBoardMinutes": 59
+        },
+        "halifax": {
+          "doorToDoorMinutes": 81,
+          "onBoardMinutes": 72
+        }
+      }
+    },
+    {
+      "area": "Roundhay",
+      "doorToDoorMinutes": 42,
+      "onBoardMinutes": 29,
+      "accessStops": 32,
+      "byWorkLocation": {
+        "leeds": {
+          "doorToDoorMinutes": 42,
+          "onBoardMinutes": 29
+        },
+        "bradford": {
+          "doorToDoorMinutes": 81,
+          "onBoardMinutes": 67
+        },
+        "wakefield": {
+          "doorToDoorMinutes": 80,
+          "onBoardMinutes": 63
+        },
+        "huddersfield": {
+          "doorToDoorMinutes": 74,
+          "onBoardMinutes": 64
+        },
+        "halifax": {
+          "doorToDoorMinutes": 94,
+          "onBoardMinutes": 82
+        }
+      }
+    },
+    {
+      "area": "Meanwood",
+      "doorToDoorMinutes": 40,
+      "onBoardMinutes": 23,
+      "accessStops": 64,
+      "byWorkLocation": {
+        "leeds": {
+          "doorToDoorMinutes": 40,
+          "onBoardMinutes": 23
+        },
+        "bradford": {
+          "doorToDoorMinutes": 77,
+          "onBoardMinutes": 59
+        },
+        "wakefield": {
+          "doorToDoorMinutes": 77,
+          "onBoardMinutes": 56
+        },
+        "huddersfield": {
+          "doorToDoorMinutes": 72,
+          "onBoardMinutes": 57
+        },
+        "halifax": {
+          "doorToDoorMinutes": 91,
+          "onBoardMinutes": 74
+        }
+      }
+    },
+    {
+      "area": "Kirkstall",
+      "doorToDoorMinutes": 31,
+      "onBoardMinutes": 20,
+      "accessStops": 80,
+      "byWorkLocation": {
+        "leeds": {
+          "doorToDoorMinutes": 31,
+          "onBoardMinutes": 20
+        },
+        "bradford": {
+          "doorToDoorMinutes": 51,
+          "onBoardMinutes": 39
+        },
+        "wakefield": {
+          "doorToDoorMinutes": 54,
+          "onBoardMinutes": 37
+        },
+        "huddersfield": {
+          "doorToDoorMinutes": 52,
+          "onBoardMinutes": 42
+        },
+        "halifax": {
+          "doorToDoorMinutes": 72,
+          "onBoardMinutes": 59
+        }
+      }
+    },
+    {
+      "area": "Horsforth",
+      "doorToDoorMinutes": 43,
+      "onBoardMinutes": 32,
+      "accessStops": 69,
+      "byWorkLocation": {
+        "leeds": {
+          "doorToDoorMinutes": 43,
+          "onBoardMinutes": 32
+        },
+        "bradford": {
+          "doorToDoorMinutes": 62,
+          "onBoardMinutes": 52
+        },
+        "wakefield": {
+          "doorToDoorMinutes": 62,
+          "onBoardMinutes": 48
+        },
+        "huddersfield": {
+          "doorToDoorMinutes": 62,
+          "onBoardMinutes": 55
+        },
+        "halifax": {
+          "doorToDoorMinutes": 78,
+          "onBoardMinutes": 68
+        }
+      }
+    },
+    {
+      "area": "Alwoodley",
+      "doorToDoorMinutes": 43,
+      "onBoardMinutes": 27,
+      "accessStops": 73,
+      "byWorkLocation": {
+        "leeds": {
+          "doorToDoorMinutes": 43,
+          "onBoardMinutes": 27
+        },
+        "bradford": {
+          "doorToDoorMinutes": 81,
+          "onBoardMinutes": 65
+        },
+        "wakefield": {
+          "doorToDoorMinutes": 80,
+          "onBoardMinutes": 60
+        },
+        "huddersfield": {
+          "doorToDoorMinutes": 76,
+          "onBoardMinutes": 64
+        },
+        "halifax": {
+          "doorToDoorMinutes": 94,
+          "onBoardMinutes": 80
+        }
+      }
+    },
+    {
+      "area": "Moortown",
+      "doorToDoorMinutes": 34,
+      "onBoardMinutes": 22,
+      "accessStops": 90,
+      "byWorkLocation": {
+        "leeds": {
+          "doorToDoorMinutes": 34,
+          "onBoardMinutes": 22
+        },
+        "bradford": {
+          "doorToDoorMinutes": 72,
+          "onBoardMinutes": 60
+        },
+        "wakefield": {
+          "doorToDoorMinutes": 65,
+          "onBoardMinutes": 52
+        },
+        "huddersfield": {
+          "doorToDoorMinutes": 66,
+          "onBoardMinutes": 59
+        },
+        "halifax": {
+          "doorToDoorMinutes": 84,
+          "onBoardMinutes": 74
+        }
+      }
+    },
+    {
+      "area": "Otley",
+      "doorToDoorMinutes": 57,
+      "onBoardMinutes": 35,
+      "accessStops": 65,
+      "byWorkLocation": {
+        "leeds": {
+          "doorToDoorMinutes": 57,
+          "onBoardMinutes": 35
+        },
+        "bradford": {
+          "doorToDoorMinutes": 73,
+          "onBoardMinutes": 54
+        },
+        "wakefield": {
+          "doorToDoorMinutes": 72,
+          "onBoardMinutes": 49
+        },
+        "huddersfield": {
+          "doorToDoorMinutes": 75,
+          "onBoardMinutes": 59
+        },
+        "halifax": {
+          "doorToDoorMinutes": 91,
+          "onBoardMinutes": 73
+        }
+      }
+    },
+    {
+      "area": "Guiseley",
+      "doorToDoorMinutes": 35,
+      "onBoardMinutes": 19,
+      "accessStops": 56,
+      "byWorkLocation": {
+        "leeds": {
+          "doorToDoorMinutes": 35,
+          "onBoardMinutes": 19
+        },
+        "bradford": {
+          "doorToDoorMinutes": 41,
+          "onBoardMinutes": 24
+        },
+        "wakefield": {
+          "doorToDoorMinutes": 52,
+          "onBoardMinutes": 37
+        },
+        "huddersfield": {
+          "doorToDoorMinutes": 54,
+          "onBoardMinutes": 44
+        },
+        "halifax": {
+          "doorToDoorMinutes": 63,
+          "onBoardMinutes": 53
+        }
+      }
+    },
+    {
+      "area": "Yeadon",
+      "doorToDoorMinutes": 50,
+      "onBoardMinutes": 34,
+      "accessStops": 86,
+      "byWorkLocation": {
+        "leeds": {
+          "doorToDoorMinutes": 50,
+          "onBoardMinutes": 34
+        },
+        "bradford": {
+          "doorToDoorMinutes": 57,
+          "onBoardMinutes": 43
+        },
+        "wakefield": {
+          "doorToDoorMinutes": 69,
+          "onBoardMinutes": 52
+        },
+        "huddersfield": {
+          "doorToDoorMinutes": 71,
+          "onBoardMinutes": 60
+        },
+        "halifax": {
+          "doorToDoorMinutes": 83,
+          "onBoardMinutes": 71
+        }
+      }
+    },
+    {
+      "area": "Wetherby",
+      "doorToDoorMinutes": 67,
+      "onBoardMinutes": 57,
+      "accessStops": 51,
+      "byWorkLocation": {
+        "leeds": {
+          "doorToDoorMinutes": 67,
+          "onBoardMinutes": 57
+        },
+        "bradford": {
+          "doorToDoorMinutes": 108,
+          "onBoardMinutes": 96
+        },
+        "wakefield": {
+          "doorToDoorMinutes": 100,
+          "onBoardMinutes": 87
+        },
+        "huddersfield": {
+          "doorToDoorMinutes": 91,
+          "onBoardMinutes": 84
+        },
+        "halifax": {
+          "doorToDoorMinutes": 121,
+          "onBoardMinutes": 111
+        }
+      }
+    },
+    {
+      "area": "Boston Spa",
+      "doorToDoorMinutes": 82,
+      "onBoardMinutes": 59,
+      "accessStops": 38,
+      "byWorkLocation": {
+        "leeds": {
+          "doorToDoorMinutes": 82,
+          "onBoardMinutes": 59
+        },
+        "bradford": {
+          "doorToDoorMinutes": 114,
+          "onBoardMinutes": 92
+        },
+        "wakefield": {
+          "doorToDoorMinutes": 116,
+          "onBoardMinutes": 91
+        },
+        "huddersfield": {
+          "doorToDoorMinutes": 112,
+          "onBoardMinutes": 94
+        },
+        "halifax": {
+          "doorToDoorMinutes": 127,
+          "onBoardMinutes": 107
+        }
+      }
+    },
+    {
+      "area": "Garforth",
+      "doorToDoorMinutes": 39,
+      "onBoardMinutes": 22,
+      "accessStops": 84,
+      "byWorkLocation": {
+        "leeds": {
+          "doorToDoorMinutes": 39,
+          "onBoardMinutes": 22
+        },
+        "bradford": {
+          "doorToDoorMinutes": 61,
+          "onBoardMinutes": 40
+        },
+        "wakefield": {
+          "doorToDoorMinutes": 58,
+          "onBoardMinutes": 41
+        },
+        "huddersfield": {
+          "doorToDoorMinutes": 58,
+          "onBoardMinutes": 44
+        },
+        "halifax": {
+          "doorToDoorMinutes": 74,
+          "onBoardMinutes": 55
+        }
+      }
+    },
+    {
+      "area": "Rothwell",
+      "doorToDoorMinutes": 37,
+      "onBoardMinutes": 30,
+      "accessStops": 54,
+      "byWorkLocation": {
+        "leeds": {
+          "doorToDoorMinutes": 37,
+          "onBoardMinutes": 30
+        },
+        "bradford": {
+          "doorToDoorMinutes": 72,
+          "onBoardMinutes": 61
+        },
+        "wakefield": {
+          "doorToDoorMinutes": 51,
+          "onBoardMinutes": 41
+        },
+        "huddersfield": {
+          "doorToDoorMinutes": 67,
+          "onBoardMinutes": 61
+        },
+        "halifax": {
+          "doorToDoorMinutes": 84,
+          "onBoardMinutes": 75
+        }
+      }
+    },
+    {
+      "area": "Morley",
+      "doorToDoorMinutes": 42,
+      "onBoardMinutes": 19,
+      "accessStops": 92,
+      "byWorkLocation": {
+        "leeds": {
+          "doorToDoorMinutes": 42,
+          "onBoardMinutes": 19
+        },
+        "bradford": {
+          "doorToDoorMinutes": 64,
+          "onBoardMinutes": 43
+        },
+        "wakefield": {
+          "doorToDoorMinutes": 60,
+          "onBoardMinutes": 41
+        },
+        "huddersfield": {
+          "doorToDoorMinutes": 53,
+          "onBoardMinutes": 36
+        },
+        "halifax": {
+          "doorToDoorMinutes": 68,
+          "onBoardMinutes": 47
+        }
+      }
+    },
+    {
+      "area": "Pudsey",
+      "doorToDoorMinutes": 40,
+      "onBoardMinutes": 29,
+      "accessStops": 78,
+      "byWorkLocation": {
+        "leeds": {
+          "doorToDoorMinutes": 40,
+          "onBoardMinutes": 29
+        },
+        "bradford": {
+          "doorToDoorMinutes": 36,
+          "onBoardMinutes": 26
+        },
+        "wakefield": {
+          "doorToDoorMinutes": 61,
+          "onBoardMinutes": 52
+        },
+        "huddersfield": {
+          "doorToDoorMinutes": 60,
+          "onBoardMinutes": 56
+        },
+        "halifax": {
+          "doorToDoorMinutes": 49,
+          "onBoardMinutes": 41
+        }
+      }
+    },
+    {
+      "area": "Armley",
+      "doorToDoorMinutes": 20,
+      "onBoardMinutes": 9,
+      "accessStops": 97,
+      "byWorkLocation": {
+        "leeds": {
+          "doorToDoorMinutes": 20,
+          "onBoardMinutes": 9
+        },
+        "bradford": {
+          "doorToDoorMinutes": 41,
+          "onBoardMinutes": 28
+        },
+        "wakefield": {
+          "doorToDoorMinutes": 51,
+          "onBoardMinutes": 39
+        },
+        "huddersfield": {
+          "doorToDoorMinutes": 50,
+          "onBoardMinutes": 44
+        },
+        "halifax": {
+          "doorToDoorMinutes": 62,
+          "onBoardMinutes": 53
+        }
+      }
+    },
+    {
+      "area": "Bramley",
+      "doorToDoorMinutes": 33,
+      "onBoardMinutes": 14,
+      "accessStops": 126,
+      "byWorkLocation": {
+        "leeds": {
+          "doorToDoorMinutes": 33,
+          "onBoardMinutes": 14
+        },
+        "bradford": {
+          "doorToDoorMinutes": 39,
+          "onBoardMinutes": 16
+        },
+        "wakefield": {
+          "doorToDoorMinutes": 56,
+          "onBoardMinutes": 35
+        },
+        "huddersfield": {
+          "doorToDoorMinutes": 56,
+          "onBoardMinutes": 40
+        },
+        "halifax": {
+          "doorToDoorMinutes": 53,
+          "onBoardMinutes": 26
+        }
+      }
+    },
+    {
+      "area": "Beeston",
+      "doorToDoorMinutes": 30,
+      "onBoardMinutes": 19,
+      "accessStops": 82,
+      "byWorkLocation": {
+        "leeds": {
+          "doorToDoorMinutes": 30,
+          "onBoardMinutes": 19
+        },
+        "bradford": {
+          "doorToDoorMinutes": 66,
+          "onBoardMinutes": 51
+        },
+        "wakefield": {
+          "doorToDoorMinutes": 58,
+          "onBoardMinutes": 40
+        },
+        "huddersfield": {
+          "doorToDoorMinutes": 57,
+          "onBoardMinutes": 46
+        },
+        "halifax": {
+          "doorToDoorMinutes": 76,
+          "onBoardMinutes": 57
+        }
+      }
+    },
+    {
+      "area": "Cross Gates",
+      "doorToDoorMinutes": 28,
+      "onBoardMinutes": 14,
+      "accessStops": 77,
+      "byWorkLocation": {
+        "leeds": {
+          "doorToDoorMinutes": 28,
+          "onBoardMinutes": 14
+        },
+        "bradford": {
+          "doorToDoorMinutes": 54,
+          "onBoardMinutes": 35
+        },
+        "wakefield": {
+          "doorToDoorMinutes": 52,
+          "onBoardMinutes": 32
+        },
+        "huddersfield": {
+          "doorToDoorMinutes": 52,
+          "onBoardMinutes": 40
+        },
+        "halifax": {
+          "doorToDoorMinutes": 67,
+          "onBoardMinutes": 49
+        }
+      }
+    },
+    {
+      "area": "Harehills",
+      "doorToDoorMinutes": 26,
+      "onBoardMinutes": 16,
+      "accessStops": 97,
+      "byWorkLocation": {
+        "leeds": {
+          "doorToDoorMinutes": 26,
+          "onBoardMinutes": 16
+        },
+        "bradford": {
+          "doorToDoorMinutes": 66,
+          "onBoardMinutes": 52
+        },
+        "wakefield": {
+          "doorToDoorMinutes": 63,
+          "onBoardMinutes": 46
+        },
+        "huddersfield": {
+          "doorToDoorMinutes": 61,
+          "onBoardMinutes": 50
+        },
+        "halifax": {
+          "doorToDoorMinutes": 79,
+          "onBoardMinutes": 66
+        }
+      }
+    },
+    {
+      "area": "Bradford City Centre",
+      "doorToDoorMinutes": 40,
+      "onBoardMinutes": 21,
+      "accessStops": 169,
+      "byWorkLocation": {
+        "leeds": {
+          "doorToDoorMinutes": 40,
+          "onBoardMinutes": 21
+        },
+        "bradford": {
+          "doorToDoorMinutes": 0,
+          "onBoardMinutes": 0
+        },
+        "wakefield": {
+          "doorToDoorMinutes": 59,
+          "onBoardMinutes": 40
+        },
+        "huddersfield": {
+          "doorToDoorMinutes": 55,
+          "onBoardMinutes": 45
+        },
+        "halifax": {
+          "doorToDoorMinutes": 33,
+          "onBoardMinutes": 12
+        }
+      }
+    },
+    {
+      "area": "Saltaire",
+      "doorToDoorMinutes": 36,
+      "onBoardMinutes": 24,
+      "accessStops": 104,
+      "byWorkLocation": {
+        "leeds": {
+          "doorToDoorMinutes": 36,
+          "onBoardMinutes": 24
+        },
+        "bradford": {
+          "doorToDoorMinutes": 29,
+          "onBoardMinutes": 17
+        },
+        "wakefield": {
+          "doorToDoorMinutes": 60,
+          "onBoardMinutes": 47
+        },
+        "huddersfield": {
+          "doorToDoorMinutes": 56,
+          "onBoardMinutes": 50
+        },
+        "halifax": {
+          "doorToDoorMinutes": 57,
+          "onBoardMinutes": 48
+        }
+      }
+    },
+    {
+      "area": "Shipley",
+      "doorToDoorMinutes": 35,
+      "onBoardMinutes": 16,
+      "accessStops": 133,
+      "byWorkLocation": {
+        "leeds": {
+          "doorToDoorMinutes": 35,
+          "onBoardMinutes": 16
+        },
+        "bradford": {
+          "doorToDoorMinutes": 27,
+          "onBoardMinutes": 9
+        },
+        "wakefield": {
+          "doorToDoorMinutes": 57,
+          "onBoardMinutes": 36
+        },
+        "huddersfield": {
+          "doorToDoorMinutes": 56,
+          "onBoardMinutes": 44
+        },
+        "halifax": {
+          "doorToDoorMinutes": 54,
+          "onBoardMinutes": 41
+        }
+      }
+    },
+    {
+      "area": "Baildon",
+      "doorToDoorMinutes": 57,
+      "onBoardMinutes": 37,
+      "accessStops": 76,
+      "byWorkLocation": {
+        "leeds": {
+          "doorToDoorMinutes": 57,
+          "onBoardMinutes": 37
+        },
+        "bradford": {
+          "doorToDoorMinutes": 42,
+          "onBoardMinutes": 23
+        },
+        "wakefield": {
+          "doorToDoorMinutes": 76,
+          "onBoardMinutes": 56
+        },
+        "huddersfield": {
+          "doorToDoorMinutes": 76,
+          "onBoardMinutes": 63
+        },
+        "halifax": {
+          "doorToDoorMinutes": 68,
+          "onBoardMinutes": 52
+        }
+      }
+    },
+    {
+      "area": "Bingley",
+      "doorToDoorMinutes": 42,
+      "onBoardMinutes": 26,
+      "accessStops": 52,
+      "byWorkLocation": {
+        "leeds": {
+          "doorToDoorMinutes": 42,
+          "onBoardMinutes": 26
+        },
+        "bradford": {
+          "doorToDoorMinutes": 32,
+          "onBoardMinutes": 20
+        },
+        "wakefield": {
+          "doorToDoorMinutes": 61,
+          "onBoardMinutes": 44
+        },
+        "huddersfield": {
+          "doorToDoorMinutes": 63,
+          "onBoardMinutes": 53
+        },
+        "halifax": {
+          "doorToDoorMinutes": 59,
+          "onBoardMinutes": 50
+        }
+      }
+    },
+    {
+      "area": "Ilkley",
+      "doorToDoorMinutes": 45,
+      "onBoardMinutes": 30,
+      "accessStops": 50,
+      "byWorkLocation": {
+        "leeds": {
+          "doorToDoorMinutes": 45,
+          "onBoardMinutes": 30
+        },
+        "bradford": {
+          "doorToDoorMinutes": 53,
+          "onBoardMinutes": 32
+        },
+        "wakefield": {
+          "doorToDoorMinutes": 61,
+          "onBoardMinutes": 46
+        },
+        "huddersfield": {
+          "doorToDoorMinutes": 66,
+          "onBoardMinutes": 57
+        },
+        "halifax": {
+          "doorToDoorMinutes": 76,
+          "onBoardMinutes": 66
+        }
+      }
+    },
+    {
+      "area": "Burley-in-Wharfedale",
+      "doorToDoorMinutes": 49,
+      "onBoardMinutes": 25,
+      "accessStops": 37,
+      "byWorkLocation": {
+        "leeds": {
+          "doorToDoorMinutes": 49,
+          "onBoardMinutes": 25
+        },
+        "bradford": {
+          "doorToDoorMinutes": 53,
+          "onBoardMinutes": 29
+        },
+        "wakefield": {
+          "doorToDoorMinutes": 64,
+          "onBoardMinutes": 40
+        },
+        "huddersfield": {
+          "doorToDoorMinutes": 69,
+          "onBoardMinutes": 52
+        },
+        "halifax": {
+          "doorToDoorMinutes": 76,
+          "onBoardMinutes": 57
+        }
+      }
+    },
+    {
+      "area": "Keighley",
+      "doorToDoorMinutes": 53,
+      "onBoardMinutes": 31,
+      "accessStops": 145,
+      "byWorkLocation": {
+        "leeds": {
+          "doorToDoorMinutes": 53,
+          "onBoardMinutes": 31
+        },
+        "bradford": {
+          "doorToDoorMinutes": 45,
+          "onBoardMinutes": 26
+        },
+        "wakefield": {
+          "doorToDoorMinutes": 73,
+          "onBoardMinutes": 50
+        },
+        "huddersfield": {
+          "doorToDoorMinutes": 74,
+          "onBoardMinutes": 59
+        },
+        "halifax": {
+          "doorToDoorMinutes": 71,
+          "onBoardMinutes": 55
+        }
+      }
+    },
+    {
+      "area": "Haworth",
+      "doorToDoorMinutes": 101,
+      "onBoardMinutes": 84,
+      "accessStops": 51,
+      "byWorkLocation": {
+        "leeds": {
+          "doorToDoorMinutes": 101,
+          "onBoardMinutes": 84
+        },
+        "bradford": {
+          "doorToDoorMinutes": 85,
+          "onBoardMinutes": 69
+        },
+        "wakefield": {
+          "doorToDoorMinutes": 120,
+          "onBoardMinutes": 103
+        },
+        "huddersfield": {
+          "doorToDoorMinutes": 112,
+          "onBoardMinutes": 101
+        },
+        "halifax": {
+          "doorToDoorMinutes": 93,
+          "onBoardMinutes": 78
+        }
+      }
+    },
+    {
+      "area": "Thornton",
+      "doorToDoorMinutes": 80,
+      "onBoardMinutes": 67,
+      "accessStops": 28,
+      "byWorkLocation": {
+        "leeds": {
+          "doorToDoorMinutes": 80,
+          "onBoardMinutes": 67
+        },
+        "bradford": {
+          "doorToDoorMinutes": 37,
+          "onBoardMinutes": 26
+        },
+        "wakefield": {
+          "doorToDoorMinutes": 102,
+          "onBoardMinutes": 87
+        },
+        "huddersfield": {
+          "doorToDoorMinutes": 95,
+          "onBoardMinutes": 88
+        },
+        "halifax": {
+          "doorToDoorMinutes": 62,
+          "onBoardMinutes": 53
+        }
+      }
+    },
+    {
+      "area": "Queensbury",
+      "doorToDoorMinutes": 81,
+      "onBoardMinutes": 68,
+      "accessStops": 40,
+      "byWorkLocation": {
+        "leeds": {
+          "doorToDoorMinutes": 81,
+          "onBoardMinutes": 68
+        },
+        "bradford": {
+          "doorToDoorMinutes": 44,
+          "onBoardMinutes": 32
+        },
+        "wakefield": {
+          "doorToDoorMinutes": 102,
+          "onBoardMinutes": 87
+        },
+        "huddersfield": {
+          "doorToDoorMinutes": 83,
+          "onBoardMinutes": 70
+        },
+        "halifax": {
+          "doorToDoorMinutes": 36,
+          "onBoardMinutes": 22
+        }
+      }
+    },
+    {
+      "area": "Idle",
+      "doorToDoorMinutes": 58,
+      "onBoardMinutes": 40,
+      "accessStops": 98,
+      "byWorkLocation": {
+        "leeds": {
+          "doorToDoorMinutes": 58,
+          "onBoardMinutes": 40
+        },
+        "bradford": {
+          "doorToDoorMinutes": 43,
+          "onBoardMinutes": 26
+        },
+        "wakefield": {
+          "doorToDoorMinutes": 78,
+          "onBoardMinutes": 60
+        },
+        "huddersfield": {
+          "doorToDoorMinutes": 77,
+          "onBoardMinutes": 66
+        },
+        "halifax": {
+          "doorToDoorMinutes": 67,
+          "onBoardMinutes": 53
+        }
+      }
+    },
+    {
+      "area": "Heaton",
+      "doorToDoorMinutes": 63,
+      "onBoardMinutes": 45,
+      "accessStops": 59,
+      "byWorkLocation": {
+        "leeds": {
+          "doorToDoorMinutes": 63,
+          "onBoardMinutes": 45
+        },
+        "bradford": {
+          "doorToDoorMinutes": 31,
+          "onBoardMinutes": 17
+        },
+        "wakefield": {
+          "doorToDoorMinutes": 81,
+          "onBoardMinutes": 62
+        },
+        "huddersfield": {
+          "doorToDoorMinutes": 78,
+          "onBoardMinutes": 67
+        },
+        "halifax": {
+          "doorToDoorMinutes": 56,
+          "onBoardMinutes": 41
+        }
+      }
+    },
+    {
+      "area": "Wibsey",
+      "doorToDoorMinutes": 69,
+      "onBoardMinutes": 56,
+      "accessStops": 134,
+      "byWorkLocation": {
+        "leeds": {
+          "doorToDoorMinutes": 69,
+          "onBoardMinutes": 56
+        },
+        "bradford": {
+          "doorToDoorMinutes": 30,
+          "onBoardMinutes": 20
+        },
+        "wakefield": {
+          "doorToDoorMinutes": 87,
+          "onBoardMinutes": 73
+        },
+        "huddersfield": {
+          "doorToDoorMinutes": 72,
+          "onBoardMinutes": 57
+        },
+        "halifax": {
+          "doorToDoorMinutes": 44,
+          "onBoardMinutes": 33
+        }
+      }
+    },
+    {
+      "area": "Wakefield City Centre",
+      "doorToDoorMinutes": 37,
+      "onBoardMinutes": 26,
+      "accessStops": 139,
+      "byWorkLocation": {
+        "leeds": {
+          "doorToDoorMinutes": 37,
+          "onBoardMinutes": 26
+        },
+        "bradford": {
+          "doorToDoorMinutes": 61,
+          "onBoardMinutes": 52
+        },
+        "wakefield": {
+          "doorToDoorMinutes": 0,
+          "onBoardMinutes": 0
+        },
+        "huddersfield": {
+          "doorToDoorMinutes": 50,
+          "onBoardMinutes": 45
+        },
+        "halifax": {
+          "doorToDoorMinutes": 73,
+          "onBoardMinutes": 66
+        }
+      }
+    },
+    {
+      "area": "Sandal",
+      "doorToDoorMinutes": 48,
+      "onBoardMinutes": 31,
+      "accessStops": 50,
+      "byWorkLocation": {
+        "leeds": {
+          "doorToDoorMinutes": 48,
+          "onBoardMinutes": 31
+        },
+        "bradford": {
+          "doorToDoorMinutes": 70,
+          "onBoardMinutes": 54
+        },
+        "wakefield": {
+          "doorToDoorMinutes": 18,
+          "onBoardMinutes": 9
+        },
+        "huddersfield": {
+          "doorToDoorMinutes": 64,
+          "onBoardMinutes": 54
+        },
+        "halifax": {
+          "doorToDoorMinutes": 82,
+          "onBoardMinutes": 69
+        }
+      }
+    },
+    {
+      "area": "Outwood",
+      "doorToDoorMinutes": 49,
+      "onBoardMinutes": 30,
+      "accessStops": 71,
+      "byWorkLocation": {
+        "leeds": {
+          "doorToDoorMinutes": 49,
+          "onBoardMinutes": 30
+        },
+        "bradford": {
+          "doorToDoorMinutes": 72,
+          "onBoardMinutes": 48
+        },
+        "wakefield": {
+          "doorToDoorMinutes": 27,
+          "onBoardMinutes": 14
+        },
+        "huddersfield": {
+          "doorToDoorMinutes": 66,
+          "onBoardMinutes": 53
+        },
+        "halifax": {
+          "doorToDoorMinutes": 85,
+          "onBoardMinutes": 62
+        }
+      }
+    },
+    {
+      "area": "Ossett",
+      "doorToDoorMinutes": 58,
+      "onBoardMinutes": 47,
+      "accessStops": 96,
+      "byWorkLocation": {
+        "leeds": {
+          "doorToDoorMinutes": 58,
+          "onBoardMinutes": 47
+        },
+        "bradford": {
+          "doorToDoorMinutes": 81,
+          "onBoardMinutes": 71
+        },
+        "wakefield": {
+          "doorToDoorMinutes": 38,
+          "onBoardMinutes": 27
+        },
+        "huddersfield": {
+          "doorToDoorMinutes": 56,
+          "onBoardMinutes": 49
+        },
+        "halifax": {
+          "doorToDoorMinutes": 86,
+          "onBoardMinutes": 79
+        }
+      }
+    },
+    {
+      "area": "Horbury",
+      "doorToDoorMinutes": 57,
+      "onBoardMinutes": 44,
+      "accessStops": 52,
+      "byWorkLocation": {
+        "leeds": {
+          "doorToDoorMinutes": 57,
+          "onBoardMinutes": 44
+        },
+        "bradford": {
+          "doorToDoorMinutes": 81,
+          "onBoardMinutes": 70
+        },
+        "wakefield": {
+          "doorToDoorMinutes": 28,
+          "onBoardMinutes": 19
+        },
+        "huddersfield": {
+          "doorToDoorMinutes": 65,
+          "onBoardMinutes": 58
+        },
+        "halifax": {
+          "doorToDoorMinutes": 93,
+          "onBoardMinutes": 84
+        }
+      }
+    },
+    {
+      "area": "Normanton",
+      "doorToDoorMinutes": 50,
+      "onBoardMinutes": 38,
+      "accessStops": 68,
+      "byWorkLocation": {
+        "leeds": {
+          "doorToDoorMinutes": 50,
+          "onBoardMinutes": 38
+        },
+        "bradford": {
+          "doorToDoorMinutes": 76,
+          "onBoardMinutes": 65
+        },
+        "wakefield": {
+          "doorToDoorMinutes": 32,
+          "onBoardMinutes": 23
+        },
+        "huddersfield": {
+          "doorToDoorMinutes": 62,
+          "onBoardMinutes": 56
+        },
+        "halifax": {
+          "doorToDoorMinutes": 88,
+          "onBoardMinutes": 79
+        }
+      }
+    },
+    {
+      "area": "Castleford",
+      "doorToDoorMinutes": 49,
+      "onBoardMinutes": 27,
+      "accessStops": 86,
+      "byWorkLocation": {
+        "leeds": {
+          "doorToDoorMinutes": 49,
+          "onBoardMinutes": 27
+        },
+        "bradford": {
+          "doorToDoorMinutes": 73,
+          "onBoardMinutes": 47
+        },
+        "wakefield": {
+          "doorToDoorMinutes": 37,
+          "onBoardMinutes": 19
+        },
+        "huddersfield": {
+          "doorToDoorMinutes": 62,
+          "onBoardMinutes": 39
+        },
+        "halifax": {
+          "doorToDoorMinutes": 86,
+          "onBoardMinutes": 62
+        }
+      }
+    },
+    {
+      "area": "Pontefract",
+      "doorToDoorMinutes": 66,
+      "onBoardMinutes": 50,
+      "accessStops": 108,
+      "byWorkLocation": {
+        "leeds": {
+          "doorToDoorMinutes": 66,
+          "onBoardMinutes": 50
+        },
+        "bradford": {
+          "doorToDoorMinutes": 88,
+          "onBoardMinutes": 71
+        },
+        "wakefield": {
+          "doorToDoorMinutes": 53,
+          "onBoardMinutes": 40
+        },
+        "huddersfield": {
+          "doorToDoorMinutes": 85,
+          "onBoardMinutes": 75
+        },
+        "halifax": {
+          "doorToDoorMinutes": 100,
+          "onBoardMinutes": 86
+        }
+      }
+    },
+    {
+      "area": "Hemsworth",
+      "doorToDoorMinutes": 70,
+      "onBoardMinutes": 54,
+      "accessStops": 42,
+      "byWorkLocation": {
+        "leeds": {
+          "doorToDoorMinutes": 70,
+          "onBoardMinutes": 54
+        },
+        "bradford": {
+          "doorToDoorMinutes": 90,
+          "onBoardMinutes": 76
+        },
+        "wakefield": {
+          "doorToDoorMinutes": 51,
+          "onBoardMinutes": 35
+        },
+        "huddersfield": {
+          "doorToDoorMinutes": 86,
+          "onBoardMinutes": 76
+        },
+        "halifax": {
+          "doorToDoorMinutes": 103,
+          "onBoardMinutes": 90
+        }
+      }
+    },
+    {
+      "area": "Huddersfield Town Centre",
+      "doorToDoorMinutes": 33,
+      "onBoardMinutes": 22,
+      "accessStops": 135,
+      "byWorkLocation": {
+        "leeds": {
+          "doorToDoorMinutes": 33,
+          "onBoardMinutes": 22
+        },
+        "bradford": {
+          "doorToDoorMinutes": 52,
+          "onBoardMinutes": 45
+        },
+        "wakefield": {
+          "doorToDoorMinutes": 46,
+          "onBoardMinutes": 34
+        },
+        "huddersfield": {
+          "doorToDoorMinutes": 0,
+          "onBoardMinutes": 0
+        },
+        "halifax": {
+          "doorToDoorMinutes": 54,
+          "onBoardMinutes": 41
+        }
+      }
+    },
+    {
+      "area": "Lindley",
+      "doorToDoorMinutes": 58,
+      "onBoardMinutes": 43,
+      "accessStops": 117,
+      "byWorkLocation": {
+        "leeds": {
+          "doorToDoorMinutes": 58,
+          "onBoardMinutes": 43
+        },
+        "bradford": {
+          "doorToDoorMinutes": 74,
+          "onBoardMinutes": 59
+        },
+        "wakefield": {
+          "doorToDoorMinutes": 73,
+          "onBoardMinutes": 59
+        },
+        "huddersfield": {
+          "doorToDoorMinutes": 21,
+          "onBoardMinutes": 10
+        },
+        "halifax": {
+          "doorToDoorMinutes": 47,
+          "onBoardMinutes": 38
+        }
+      }
+    },
+    {
+      "area": "Almondbury",
+      "doorToDoorMinutes": 68,
+      "onBoardMinutes": 51,
+      "accessStops": 69,
+      "byWorkLocation": {
+        "leeds": {
+          "doorToDoorMinutes": 68,
+          "onBoardMinutes": 51
+        },
+        "bradford": {
+          "doorToDoorMinutes": 89,
+          "onBoardMinutes": 75
+        },
+        "wakefield": {
+          "doorToDoorMinutes": 87,
+          "onBoardMinutes": 72
+        },
+        "huddersfield": {
+          "doorToDoorMinutes": 33,
+          "onBoardMinutes": 20
+        },
+        "halifax": {
+          "doorToDoorMinutes": 82,
+          "onBoardMinutes": 71
+        }
+      }
+    },
+    {
+      "area": "Honley",
+      "doorToDoorMinutes": 71,
+      "onBoardMinutes": 55,
+      "accessStops": 48,
+      "byWorkLocation": {
+        "leeds": {
+          "doorToDoorMinutes": 71,
+          "onBoardMinutes": 55
+        },
+        "bradford": {
+          "doorToDoorMinutes": 92,
+          "onBoardMinutes": 77
+        },
+        "wakefield": {
+          "doorToDoorMinutes": 90,
+          "onBoardMinutes": 76
+        },
+        "huddersfield": {
+          "doorToDoorMinutes": 37,
+          "onBoardMinutes": 23
+        },
+        "halifax": {
+          "doorToDoorMinutes": 83,
+          "onBoardMinutes": 70
+        }
+      }
+    },
+    {
+      "area": "Holmfirth",
+      "doorToDoorMinutes": 81,
+      "onBoardMinutes": 68,
+      "accessStops": 80,
+      "byWorkLocation": {
+        "leeds": {
+          "doorToDoorMinutes": 81,
+          "onBoardMinutes": 68
+        },
+        "bradford": {
+          "doorToDoorMinutes": 98,
+          "onBoardMinutes": 88
+        },
+        "wakefield": {
+          "doorToDoorMinutes": 94,
+          "onBoardMinutes": 83
+        },
+        "huddersfield": {
+          "doorToDoorMinutes": 47,
+          "onBoardMinutes": 36
+        },
+        "halifax": {
+          "doorToDoorMinutes": 89,
+          "onBoardMinutes": 81
+        }
+      }
+    },
+    {
+      "area": "Marsden",
+      "doorToDoorMinutes": 66,
+      "onBoardMinutes": 44,
+      "accessStops": 56,
+      "byWorkLocation": {
+        "leeds": {
+          "doorToDoorMinutes": 66,
+          "onBoardMinutes": 44
+        },
+        "bradford": {
+          "doorToDoorMinutes": 90,
+          "onBoardMinutes": 70
+        },
+        "wakefield": {
+          "doorToDoorMinutes": 77,
+          "onBoardMinutes": 57
+        },
+        "huddersfield": {
+          "doorToDoorMinutes": 36,
+          "onBoardMinutes": 21
+        },
+        "halifax": {
+          "doorToDoorMinutes": 86,
+          "onBoardMinutes": 70
+        }
+      }
+    },
+    {
+      "area": "Mirfield",
+      "doorToDoorMinutes": 51,
+      "onBoardMinutes": 30,
+      "accessStops": 47,
+      "byWorkLocation": {
+        "leeds": {
+          "doorToDoorMinutes": 51,
+          "onBoardMinutes": 30
+        },
+        "bradford": {
+          "doorToDoorMinutes": 68,
+          "onBoardMinutes": 49
+        },
+        "wakefield": {
+          "doorToDoorMinutes": 56,
+          "onBoardMinutes": 26
+        },
+        "huddersfield": {
+          "doorToDoorMinutes": 35,
+          "onBoardMinutes": 15
+        },
+        "halifax": {
+          "doorToDoorMinutes": 58,
+          "onBoardMinutes": 39
+        }
+      }
+    },
+    {
+      "area": "Dewsbury",
+      "doorToDoorMinutes": 36,
+      "onBoardMinutes": 17,
+      "accessStops": 110,
+      "byWorkLocation": {
+        "leeds": {
+          "doorToDoorMinutes": 36,
+          "onBoardMinutes": 17
+        },
+        "bradford": {
+          "doorToDoorMinutes": 58,
+          "onBoardMinutes": 41
+        },
+        "wakefield": {
+          "doorToDoorMinutes": 50,
+          "onBoardMinutes": 37
+        },
+        "huddersfield": {
+          "doorToDoorMinutes": 28,
+          "onBoardMinutes": 9
+        },
+        "halifax": {
+          "doorToDoorMinutes": 60,
+          "onBoardMinutes": 42
+        }
+      }
+    },
+    {
+      "area": "Batley",
+      "doorToDoorMinutes": 51,
+      "onBoardMinutes": 31,
+      "accessStops": 117,
+      "byWorkLocation": {
+        "leeds": {
+          "doorToDoorMinutes": 51,
+          "onBoardMinutes": 31
+        },
+        "bradford": {
+          "doorToDoorMinutes": 67,
+          "onBoardMinutes": 50
+        },
+        "wakefield": {
+          "doorToDoorMinutes": 58,
+          "onBoardMinutes": 40
+        },
+        "huddersfield": {
+          "doorToDoorMinutes": 48,
+          "onBoardMinutes": 30
+        },
+        "halifax": {
+          "doorToDoorMinutes": 68,
+          "onBoardMinutes": 49
+        }
+      }
+    },
+    {
+      "area": "Cleckheaton",
+      "doorToDoorMinutes": 71,
+      "onBoardMinutes": 62,
+      "accessStops": 85,
+      "byWorkLocation": {
+        "leeds": {
+          "doorToDoorMinutes": 71,
+          "onBoardMinutes": 62
+        },
+        "bradford": {
+          "doorToDoorMinutes": 56,
+          "onBoardMinutes": 43
+        },
+        "wakefield": {
+          "doorToDoorMinutes": 81,
+          "onBoardMinutes": 70
+        },
+        "huddersfield": {
+          "doorToDoorMinutes": 58,
+          "onBoardMinutes": 49
+        },
+        "halifax": {
+          "doorToDoorMinutes": 55,
+          "onBoardMinutes": 43
+        }
+      }
+    },
+    {
+      "area": "Halifax Town Centre",
+      "doorToDoorMinutes": 57,
+      "onBoardMinutes": 37,
+      "accessStops": 137,
+      "byWorkLocation": {
+        "leeds": {
+          "doorToDoorMinutes": 57,
+          "onBoardMinutes": 37
+        },
+        "bradford": {
+          "doorToDoorMinutes": 28,
+          "onBoardMinutes": 13
+        },
+        "wakefield": {
+          "doorToDoorMinutes": 75,
+          "onBoardMinutes": 55
+        },
+        "huddersfield": {
+          "doorToDoorMinutes": 55,
+          "onBoardMinutes": 40
+        },
+        "halifax": {
+          "doorToDoorMinutes": 0,
+          "onBoardMinutes": 0
+        }
+      }
+    },
+    {
+      "area": "Sowerby Bridge",
+      "doorToDoorMinutes": 60,
+      "onBoardMinutes": 43,
+      "accessStops": 97,
+      "byWorkLocation": {
+        "leeds": {
+          "doorToDoorMinutes": 60,
+          "onBoardMinutes": 43
+        },
+        "bradford": {
+          "doorToDoorMinutes": 40,
+          "onBoardMinutes": 19
+        },
+        "wakefield": {
+          "doorToDoorMinutes": 72,
+          "onBoardMinutes": 57
+        },
+        "huddersfield": {
+          "doorToDoorMinutes": 55,
+          "onBoardMinutes": 43
+        },
+        "halifax": {
+          "doorToDoorMinutes": 23,
+          "onBoardMinutes": 9
+        }
+      }
+    },
+    {
+      "area": "Ripponden",
+      "doorToDoorMinutes": 104,
+      "onBoardMinutes": 84,
+      "accessStops": 60,
+      "byWorkLocation": {
+        "leeds": {
+          "doorToDoorMinutes": 104,
+          "onBoardMinutes": 84
+        },
+        "bradford": {
+          "doorToDoorMinutes": 82,
+          "onBoardMinutes": 65
+        },
+        "wakefield": {
+          "doorToDoorMinutes": 111,
+          "onBoardMinutes": 93
+        },
+        "huddersfield": {
+          "doorToDoorMinutes": 87,
+          "onBoardMinutes": 61
+        },
+        "halifax": {
+          "doorToDoorMinutes": 61,
+          "onBoardMinutes": 44
+        }
+      }
+    },
+    {
+      "area": "Hebden Bridge",
+      "doorToDoorMinutes": 71,
+      "onBoardMinutes": 51,
+      "accessStops": 90,
+      "byWorkLocation": {
+        "leeds": {
+          "doorToDoorMinutes": 71,
+          "onBoardMinutes": 51
+        },
+        "bradford": {
+          "doorToDoorMinutes": 52,
+          "onBoardMinutes": 35
+        },
+        "wakefield": {
+          "doorToDoorMinutes": 83,
+          "onBoardMinutes": 64
+        },
+        "huddersfield": {
+          "doorToDoorMinutes": 69,
+          "onBoardMinutes": 54
+        },
+        "halifax": {
+          "doorToDoorMinutes": 38,
+          "onBoardMinutes": 22
+        }
+      }
+    },
+    {
+      "area": "Todmorden",
+      "doorToDoorMinutes": 78,
+      "onBoardMinutes": 61,
+      "accessStops": 88,
+      "byWorkLocation": {
+        "leeds": {
+          "doorToDoorMinutes": 78,
+          "onBoardMinutes": 61
+        },
+        "bradford": {
+          "doorToDoorMinutes": 57,
+          "onBoardMinutes": 38
+        },
+        "wakefield": {
+          "doorToDoorMinutes": 87,
+          "onBoardMinutes": 71
+        },
+        "huddersfield": {
+          "doorToDoorMinutes": 69,
+          "onBoardMinutes": 62
+        },
+        "halifax": {
+          "doorToDoorMinutes": 43,
+          "onBoardMinutes": 25
+        }
+      }
+    },
+    {
+      "area": "Elland",
+      "doorToDoorMinutes": 66,
+      "onBoardMinutes": 54,
+      "accessStops": 105,
+      "byWorkLocation": {
+        "leeds": {
+          "doorToDoorMinutes": 66,
+          "onBoardMinutes": 54
+        },
+        "bradford": {
+          "doorToDoorMinutes": 56,
+          "onBoardMinutes": 46
+        },
+        "wakefield": {
+          "doorToDoorMinutes": 83,
+          "onBoardMinutes": 70
+        },
+        "huddersfield": {
+          "doorToDoorMinutes": 33,
+          "onBoardMinutes": 24
+        },
+        "halifax": {
+          "doorToDoorMinutes": 27,
+          "onBoardMinutes": 22
+        }
+      }
+    },
+    {
+      "area": "Brighouse",
+      "doorToDoorMinutes": 66,
+      "onBoardMinutes": 39,
+      "accessStops": 105,
+      "byWorkLocation": {
+        "leeds": {
+          "doorToDoorMinutes": 66,
+          "onBoardMinutes": 39
+        },
+        "bradford": {
+          "doorToDoorMinutes": 47,
+          "onBoardMinutes": 34
+        },
+        "wakefield": {
+          "doorToDoorMinutes": 76,
+          "onBoardMinutes": 51
+        },
+        "huddersfield": {
+          "doorToDoorMinutes": 38,
+          "onBoardMinutes": 24
+        },
+        "halifax": {
+          "doorToDoorMinutes": 37,
+          "onBoardMinutes": 16
+        }
+      }
+    },
+    {
+      "area": "Hipperholme",
+      "doorToDoorMinutes": 81,
+      "onBoardMinutes": 68,
+      "accessStops": 49,
+      "byWorkLocation": {
+        "leeds": {
+          "doorToDoorMinutes": 81,
+          "onBoardMinutes": 68
+        },
+        "bradford": {
+          "doorToDoorMinutes": 57,
+          "onBoardMinutes": 47
+        },
+        "wakefield": {
+          "doorToDoorMinutes": 88,
+          "onBoardMinutes": 78
+        },
+        "huddersfield": {
+          "doorToDoorMinutes": 55,
+          "onBoardMinutes": 48
+        },
+        "halifax": {
+          "doorToDoorMinutes": 27,
+          "onBoardMinutes": 13
+        }
+      }
+    }
+  ]
+}

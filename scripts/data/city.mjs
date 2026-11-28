@@ -63,6 +63,13 @@ const SETTINGS = {
     // 2026 rail timetable. Check the Yorkshire bus timetable has a normal
     // number of trips on this day before relying on it (step 4).
     travelDate: "20261215",
+    // Buses: the Yorkshire "Bus, Metro & Tram" GTFS from TravelWhiz
+    // (github.com/travelwhiz-ltd/GB-Bus-Train-Metro-GTFS), built from Bus Open
+    // Data and Traveline TNDS; used while the Bus Open Data site was down. The
+    // repository says CC BY 4.0 in its README (LICENSE file: CC0), so credit it.
+    // Trains: national rail timetable via cif-to-gtfs.mjs.
+    commuteSource:
+      "TravelWhiz GB Bus/Metro GTFS for Yorkshire (from Bus Open Data and Traveline TNDS; CC BY 4.0) and the national rail timetable (Rail Delivery Group)",
     wikiCounties: ["West Yorkshire"],
     // Ofsted lists West Yorkshire under "North East, Yorkshire and the Humber".
     // North West is included for schools just over the border from Todmorden and Marsden.

@@ -270,7 +270,7 @@ const results = locations.map((loc) => ({
 await writeFile(
   new URL("commute.json", OUT),
   JSON.stringify(
-    { source: "TfGM GTFS (bus and Metrolink)", travelDate: TRAVEL_DATE, departTimes: DEPART_TIMES, cityCentre: CITY_CENTRE, results },
+    { source: SETTINGS_FOR_CITY.commuteSource ?? "TfGM GTFS (bus and Metrolink)", travelDate: TRAVEL_DATE, departTimes: DEPART_TIMES, cityCentre: CITY_CENTRE, results },
     null,
     2
   ) + "\n"

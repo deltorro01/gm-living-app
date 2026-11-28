@@ -1,6 +1,6 @@
 # Plan: add Leeds (West Yorkshire)
 
-Status: steps 1, 2, 3, 4b and 5 done on the `leeds` branch. For step 4, the rail timetable is converted (2,578 trains on 15 Dec 2026) and `commute.mjs` handles the five work locations; it waits for the Yorkshire bus timetable from Bus Open Data.
+Status: steps 1–5 and 4b done, and step 7's photos, on the `leeds` branch. Commute times use the TravelWhiz Yorkshire bus GTFS (Bus Open Data was down) plus the national rail timetable. Next: step 6, build the dataset.
 
 ## What we're adding
 
