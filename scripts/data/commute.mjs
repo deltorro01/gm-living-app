@@ -15,6 +15,9 @@
 //
 // Source: Transport for Greater Manchester, GM public transport schedules (GTFS).
 //
+// Where a city has work locations (city.mjs `workLocations`), each area also
+// gets times to every one of them, in `byWorkLocation`.
+//
 // Usage: node scripts/data/commute.mjs <GTFS folder> [<GTFS folder> ...] [--city=liverpool]
 // Writes scripts/data/out/commute.json
 
@@ -187,17 +190,24 @@ function transfersFrom(i) {
   }
   return transfers.get(i);
 }
-const egress = new Map(stopsNear(CITY_CENTRE, MAX_EGRESS_M).map((t) => [t.i, walkSec(t.d)]));
+// Stops within walking distance of a destination, with the walking time.
+const egressFor = (dest) => new Map(stopsNear(dest, MAX_EGRESS_M).map((t) => [t.i, walkSec(t.d)]));
 
-// 5. Connection scan for one origin and departure time.
+// Destinations: the city centre, plus each work location where the city has
+// several (city.mjs `workLocations`, e.g. Leeds, Bradford, Wakefield...).
+const WORK_LOCATIONS = SETTINGS_FOR_CITY.workLocations ?? [];
+const centreEgress = egressFor(CITY_CENTRE);
+const workEgress = WORK_LOCATIONS.map((w) => [w, egressFor(w)]);
+
+// 5. Connection scan for one origin, departure time and destination.
 // Returns the door-to-door arrival time and, for that journey, the time from
 // first boarding to final alighting (on-board plus any waits between vehicles).
-function earliestArrival(origin, departSec) {
+function earliestArrival(origin, departSec, dest = CITY_CENTRE, egress = centreEgress) {
   const best = new Float64Array(stops.length).fill(Infinity);
   const boardedAt = new Float64Array(stops.length).fill(NaN); // first boarding time of the journey that reached the stop
   const onTrip = new Uint8Array(tripNumbers.size);
   const tripBoarded = new Float64Array(tripNumbers.size).fill(NaN);
-  let arrival = departSec + walkSec(distanceKm(origin, CITY_CENTRE) * 1000); // walk all the way
+  let arrival = departSec + walkSec(distanceKm(origin, dest) * 1000); // walk all the way
   let rideSec = 0;
   const reach = (i, t, firstBoard) => {
     if (t < best[i]) {
@@ -235,18 +245,27 @@ function earliestArrival(origin, departSec) {
   return { arrival, rideSec };
 }
 
-const results = locations.map((loc) => {
-  const runs = DEPART_TIMES.map((t) => earliestArrival(loc, toSec(t)));
+// Average door-to-door and on-board minutes over DEPART_TIMES to one destination.
+function averageJourney(loc, dest, egress) {
+  const runs = DEPART_TIMES.map((t) => earliestArrival(loc, toSec(t), dest, egress));
   const door = runs.map((r, i) => (r.arrival - toSec(DEPART_TIMES[i])) / 60);
   const ride = runs.map((r) => r.rideSec / 60);
   const avg = (v) => Math.round(v.reduce((s, x) => s + x, 0) / v.length);
   return {
-    area: loc.area,
     doorToDoorMinutes: avg(door), // includes walking at both ends and waiting for the first vehicle
     onBoardMinutes: avg(ride), // first boarding to final alighting, including changes
-    accessStops: stopsNear(loc, MAX_ACCESS_M).length,
   };
-});
+}
+
+const results = locations.map((loc) => ({
+  area: loc.area,
+  ...averageJourney(loc, CITY_CENTRE, centreEgress),
+  accessStops: stopsNear(loc, MAX_ACCESS_M).length,
+  // Only for cities with work locations, so other cities' output is unchanged.
+  ...(WORK_LOCATIONS.length
+    ? { byWorkLocation: Object.fromEntries(workEgress.map(([w, egress]) => [w.id, averageJourney(loc, w, egress)])) }
+    : {}),
+}));
 
 await writeFile(
   new URL("commute.json", OUT),
