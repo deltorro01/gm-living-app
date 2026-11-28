@@ -5,7 +5,7 @@ Open items only. When an item is done, mark it `[x]` and add the commit hash. Do
 ## Next
 
 - [x] Check the live site after the latest deploy: the home page city chooser, `/manchester`, `/liverpool`, the results map, the area guide pages, the favicon and the share images. (`3c9da6e`)
-- [ ] Review the Leeds preview (branch `leeds`), then merge it into `main` and check `/leeds` on the live site.
+- [x] Review the Leeds preview (branch `leeds`), then merge it into `main` and check `/leeds` on the live site. (`71f1720`)
 - [ ] Decide the product name (see `DECISIONS.md`).
 
 ## Clean-up (once confirmed unused)
