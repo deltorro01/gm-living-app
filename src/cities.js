@@ -53,6 +53,40 @@ export const CITIES = {
       page: "https://commons.wikimedia.org/wiki/File:View_of_Liverpool_from_top_of_Liverpool_Cathedral.jpg",
     },
   },
+  leeds: {
+    id: "leeds",
+    name: "Leeds",
+    region: "West Yorkshire",
+    path: "/leeds",
+    pageFile: "leeds.html",
+    centreLabel: "Leeds city centre",
+    centrePoint: "Briggate",
+    transitOperator: "Bus Open Data, Traveline and Rail Delivery Group",
+    transitModes: "bus or train",
+    transitModesPlural: "buses or trains",
+    mapCenter: [53.75, -1.7],
+    hasTram: false, // hides the "With a tram stop" filter
+    // "Where do you work?" (see src/workLocation.js). The first is the default
+    // and matches centreLabel. Journey times are in each area's commuteMinutes.
+    workLocations: [
+      { id: "leeds", name: "Leeds city centre" },
+      { id: "bradford", name: "Bradford city centre" },
+      { id: "wakefield", name: "Wakefield city centre" },
+      { id: "huddersfield", name: "Huddersfield town centre" },
+      { id: "halifax", name: "Halifax town centre" },
+    ],
+    // The Leeds City Centre area photo (credited there too).
+    homePhoto: {
+      src: "/images/areas/leeds/leeds-city-centre.jpg",
+      width: 960,
+      height: 720,
+      alt: "The Trinity shopping centre in Leeds city centre",
+      author: "Ian S",
+      licence: "CC BY-SA 2.0",
+      licenceUrl: "https://creativecommons.org/licenses/by-sa/2.0",
+      page: "https://commons.wikimedia.org/wiki/File:The_Trinity_Shopping_Centre,_Leeds_-_geograph.org.uk_-_3551901.jpg",
+    },
+  },
 };
 
 export const DEFAULT_CITY = "manchester";

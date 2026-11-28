@@ -8,6 +8,10 @@
     {
       "source": "/liverpool",
       "destination": "/liverpool.html"
+    },
+    {
+      "source": "/leeds",
+      "destination": "/leeds.html"
     }
   ],
   "headers": [

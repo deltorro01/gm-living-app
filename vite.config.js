@@ -10,6 +10,7 @@ export default defineConfig({
         main: resolve(__dirname, 'index.html'),
         manchester: resolve(__dirname, 'manchester.html'),
         liverpool: resolve(__dirname, 'liverpool.html'),
+        leeds: resolve(__dirname, 'leeds.html'),
       },
     },
   },

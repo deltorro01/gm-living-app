@@ -5,6 +5,7 @@
 const LOADERS = {
   manchester: () => import("./data/manchester/areas.json"),
   liverpool: () => import("./data/liverpool/areas.json"),
+  leeds: () => import("./data/leeds/areas.json"),
 };
 
 export async function loadAreas(cityId) {

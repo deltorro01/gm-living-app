@@ -1,6 +1,6 @@
 # Plan: add Leeds (West Yorkshire)
 
-Status: steps 1–5 and 4b done, and step 7's photos, on the `leeds` branch. Commute times use the TravelWhiz Yorkshire bus GTFS (Bus Open Data was down) plus the national rail timetable. Next: step 6, build the dataset.
+Status: steps 1–8 done on the `leeds` branch: dataset built, /leeds finder and 65 area guides live in the preview. Left: step 9 (docs, including the "Adding a city" checklist) and step 10 (your review of the Vercel preview, then merge).
 
 ## What we're adding
 
