@@ -6,9 +6,10 @@ export const IN_CENTRE_MAX_MINUTES = 2;
 
 export const isInCentre = (minutes) => minutes <= IN_CENTRE_MAX_MINUTES;
 
-// "About 12 mins to the city centre" / "In the city centre"
-export function commuteLabel(minutes) {
-  return isInCentre(minutes) ? "In the city centre" : `About ${minutes} mins to the city centre`;
+// "About 12 mins to the city centre" / "In the city centre". `where` is what the
+// time is measured to (see workLocation.js), e.g. "Bradford city centre".
+export function commuteLabel(minutes, where = "the city centre") {
+  return isInCentre(minutes) ? `In ${where}` : `About ${minutes} mins to ${where}`;
 }
 
 // "About 12 mins" / "In the centre" (short form for facts and tables)

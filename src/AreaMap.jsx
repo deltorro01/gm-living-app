@@ -14,7 +14,7 @@ function escapeHtml(text) {
   return String(text).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
 }
 
-export default function AreaMap({ areas, budgetType, money, onSelect, center = [53.48, -2.24] }) {
+export default function AreaMap({ areas, budgetType, money, onSelect, center = [53.48, -2.24], commuteWhere }) {
   const box = useRef(null);
   const map = useRef(null);
   const layer = useRef(null);
@@ -57,12 +57,12 @@ export default function AreaMap({ areas, budgetType, money, onSelect, center = [
         .bindTooltip(`${escapeHtml(area.area)} ${area.match}%`)
         .bindPopup(
           `<strong>#${rank} ${escapeHtml(area.area)}</strong> (${escapeHtml(area.borough)})<br>` +
-            `${area.match}% match<br>${escapeHtml(cost)}<br>${commuteLabel(area.commuteCityMinutes)}`
+            `${area.match}% match<br>${escapeHtml(cost)}<br>${commuteLabel(area.commuteCityMinutes, commuteWhere)}`
         );
       if (onSelect) marker.on("click", () => onSelect(area.area));
       marker.addTo(layer.current);
     });
-  }, [areas, budgetType, money, onSelect]);
+  }, [areas, budgetType, money, onSelect, commuteWhere]);
 
   return (
     <div>

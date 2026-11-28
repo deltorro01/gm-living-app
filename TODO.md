@@ -5,6 +5,7 @@ Open items only. When an item is done, mark it `[x]` and add the commit hash. Do
 ## Next
 
 - [x] Check the live site after the latest deploy: the home page city chooser, `/manchester`, `/liverpool`, the results map, the area guide pages, the favicon and the share images. (`3c9da6e`)
+- [ ] Review the Leeds preview (branch `leeds`), then merge it into `main` and check `/leeds` on the live site.
 - [ ] Decide the product name (see `DECISIONS.md`).
 
 ## Clean-up (once confirmed unused)
@@ -15,17 +16,20 @@ Open items only. When an item is done, mark it `[x]` and add the commit hash. Do
 ## Decisions needed
 
 - [ ] Commute option names: the app says "Hybrid" and "Work from home", the handover says "MediaCity / Salford Quays" and "Remote / flexible".
-- [ ] Leeds area list: approve the draft of about 60 areas (step 1 of `LEEDS-PLAN.md`).
-- [ ] Leeds work locations: approve commute times to five centres (Leeds, Bradford, Wakefield, Huddersfield, Halifax) and the "Where do you work?" choice in the finder. This changes which journey time feeds the commute score, so it needs sign-off (see `LEEDS-PLAN.md`).
+- [x] Leeds area list: approve the draft of about 60 areas Approved: 65 areas, in `scripts/data/leeds/area-list.json`. (`978c91e`)
+- [x] Leeds work locations: approve commute times to five centres (Leeds, Bradford, Wakefield, Huddersfield, Halifax) and the "Where do you work?" choice in the finder. This changes which journey time feeds the commute score, so it needed sign-off. Approved and built. (`b052f84`)
 - [ ] Non-negotiables: the app has tram-only and train-only settings. The handover lists seven requirements, and the rest are not implemented. Adding any changes rankings.
 
 ## Data
 
 - [x] Green space for Liverpool: calculated from OpenStreetMap by `osm-ratings.mjs`. (`426bfc5`)
-- [ ] Green space for Manchester: still hand-set. Either measure it from OpenStreetMap like Liverpool (needs the free Greater Manchester extract from Geofabrik, about 92 MB), or combine OS Open Greenspace with OS Open Built Up Areas (see `README.md`).
+- [ ] Green space for Manchester: still hand-set. Either measure it from OpenStreetMap like Liverpool (needs the free Greater Manchester extract from Geofabrik, about 92 MB; a copy dated 26 Nov 2026 is already in the `leeds-data` folder), or combine OS Open Greenspace with OS Open Built Up Areas (see `README.md`).
 - [ ] Refresh figures when new official data is published, using the steps in `README.md`.
 
 ## Later
 
-- [ ] Add Leeds (West Yorkshire) as the third city. Follow `LEEDS-PLAN.md`, which lists the steps, downloads and checks.
+- [x] Add Leeds (West Yorkshire) as the third city: 65 areas, five work locations, photos and pages, on the `leeds` branch. (`978c91e` to `43a5d86`)
+- [ ] Leeds: swap the home page card and share image (now the Trinity Leeds area photo) for a wider view of the city, if a good freely licensed one turns up.
+- [ ] Leeds: when the Bus Open Data site is back, consider re-running the commute times with its own Yorkshire GTFS instead of the TravelWhiz copy (see `README.md`).
+- [ ] Next city: follow "Adding a city" in `README.md`. Sheffield (South Yorkshire, with Supertram) was the runner-up to Leeds.
 - [ ] Improve the scoring approach, with a plan and sign-off first (see `SCORING.md`).

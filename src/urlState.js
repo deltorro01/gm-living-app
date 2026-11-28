@@ -9,6 +9,7 @@ export const DEFAULTS = {
   monthlyBudget: 1300,
   buyBudget: 325000,
   commutePreference: "city-centre",
+  workLocation: "", // "" = the city's first work location (see workLocation.js)
   nightlife: 3,
   green: 3,
   value: 4,
@@ -29,6 +30,7 @@ const FIELDS = {
   monthlyBudget: ["rent", "int", [700, 2500]],
   buyBudget: ["price", "int", [150000, 800000]],
   commutePreference: ["commute", "enum", ["city-centre", "balanced", "space"]],
+  workLocation: ["work", "text"], // checked against the city's list in App.jsx
   nightlife: ["nightlife", "int", [1, 5]],
   green: ["green", "int", [1, 5]],
   value: ["value", "int", [1, 5]],

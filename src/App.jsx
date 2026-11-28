@@ -7,6 +7,7 @@ import { areaPath } from "./slug.js";
 import SiteHeader from "./SiteHeader.jsx";
 import SiteFooter from "./SiteFooter.jsx";
 import { commuteLabel } from "./commuteText.js";
+import { workLocationsFor, applyWorkLocation, commuteDestination } from "./workLocation.js";
 
 // The map (and the Leaflet library) only downloads when someone opens it.
 const AreaMap = lazy(() => import("./AreaMap.jsx"));
@@ -182,6 +183,8 @@ export default function App({ city, areas }) {
   const BOROUGHS = useMemo(() => [...new Set(areas.map((a) => a.borough))].sort(), [areas]);
   const AREA_NAMES = useMemo(() => new Set(areas.map((a) => a.area)), [areas]);
   const compareCountFromLink = (names) => new Set(names.filter((name) => AREA_NAMES.has(name))).size;
+  // "Where do you work?" choices, or null for one-centre cities (see workLocation.js).
+  const WORK_LOCATIONS = workLocationsFor(city);
 
 
   const DEFAULT_VISIBLE = 10;
@@ -194,6 +197,11 @@ export default function App({ city, areas }) {
   const [monthlyBudget, setMonthlyBudget] = useState(initial.monthlyBudget);
   const [buyBudget, setBuyBudget] = useState(initial.buyBudget);
   const [commutePreference, setCommutePreference] = useState(initial.commutePreference);
+  // Shared links are untrusted: keep only one of this city's work locations.
+  const [workLocation, setWorkLocation] = useState(
+    WORK_LOCATIONS?.some((w) => w.id === initial.workLocation) ? initial.workLocation : ""
+  );
+  const commuteWhere = WORK_LOCATIONS ? commuteDestination(city, workLocation) : undefined;
 
   const [nightlifePriority, setNightlifePriority] = useState(initial.nightlife);
   const [greenPriority, setGreenPriority] = useState(initial.green);
@@ -218,7 +226,9 @@ export default function App({ city, areas }) {
   const [linkCopied, setLinkCopied] = useState(false);
 
   const results = useMemo(() => {
-    const scored = areas.map((area) => {
+    // Uses the chosen work location's journey time where the city has them;
+    // otherwise the areas are unchanged.
+    const scored = applyWorkLocation(areas, city, workLocation).map((area) => {
       const scores = {
         affordability: getAffordabilityScore(
           area,
@@ -277,6 +287,8 @@ export default function App({ city, areas }) {
     safetyPriority,
     lifeStage,
     areas,
+    city,
+    workLocation,
   ]);
 
   const settings = {
@@ -285,6 +297,8 @@ export default function App({ city, areas }) {
     monthlyBudget,
     buyBudget,
     commutePreference,
+    workLocation,
+    commuteWhere, // for explanations and labels; not saved in the link
     nightlife: nightlifePriority,
     green: greenPriority,
     value: valuePriority,
@@ -424,11 +438,24 @@ export default function App({ city, areas }) {
                 value={commutePreference}
                 onChange={(e) => setCommutePreference(e.target.value)}
               >
-                <option value="city-centre">{city.centreLabel}</option>
+                <option value="city-centre">{WORK_LOCATIONS ? "Every day" : city.centreLabel}</option>
                 <option value="balanced">Hybrid</option>
                 <option value="space">Work from home</option>
               </select>
             </div>
+
+            {WORK_LOCATIONS && (
+              <div className="field-group">
+                <label htmlFor="work-location">Where do you work?</label>
+                <select id="work-location" value={workLocation || WORK_LOCATIONS[0].id} onChange={(e) => setWorkLocation(e.target.value)}>
+                  {WORK_LOCATIONS.map((w) => (
+                    <option key={w.id} value={w.id}>
+                      {w.name}
+                    </option>
+                  ))}
+                </select>
+              </div>
+            )}
           </div>
 
           <div className="more-filters-row">
@@ -506,7 +533,7 @@ export default function App({ city, areas }) {
           {showMap && (
             <div className="map-wrap">
               <Suspense fallback={<p className="muted">Loading map…</p>}>
-                <AreaMap areas={filtered} budgetType={budgetType} money={money} center={city.mapCenter} />
+                <AreaMap areas={filtered} budgetType={budgetType} money={money} center={city.mapCenter} commuteWhere={commuteWhere} />
               </Suspense>
             </div>
           )}
@@ -549,7 +576,7 @@ export default function App({ city, areas }) {
 
                   <p className="fit-label">{scoreBand(area.match)}</p>
 
-                  <AreaDetails area={area} budgetType={budgetType} />
+                  <AreaDetails area={area} budgetType={budgetType} commuteWhere={commuteWhere} />
 
                   <WhyThisMatch area={area} settings={settings} />
 
@@ -586,7 +613,7 @@ export default function App({ city, areas }) {
                             <span className="tag dark">{scoreBand(area.match)}</span>
                           </div>
 
-                          <AreaDetails area={area} budgetType={budgetType} />
+                          <AreaDetails area={area} budgetType={budgetType} commuteWhere={commuteWhere} />
 
                           <WhyThisMatch area={area} settings={settings} />
 
@@ -671,7 +698,7 @@ const CARD_RATINGS = [
 ];
 
 // Price line, ratings as dots and transport badges for one result card.
-function AreaDetails({ area, budgetType }) {
+function AreaDetails({ area, budgetType, commuteWhere }) {
   const rent = `${money(area.averageRent)} a month`;
   const price = money(area.averageHousePrice);
   return (
@@ -686,7 +713,7 @@ function AreaDetails({ area, budgetType }) {
             <strong>{price}</strong> · Rent {rent}
           </>
         )}{" "}
-        · {commuteLabel(area.commuteCityMinutes)}
+        · {commuteLabel(area.commuteCityMinutes, commuteWhere)}
       </p>
 
       <ul className="rating-dots">

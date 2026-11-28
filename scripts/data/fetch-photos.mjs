@@ -10,7 +10,9 @@
 //
 // Requests are sent one at a time with a pause between them, as Wikimedia asks.
 //
-// Usage: node scripts/data/fetch-photos.mjs
+// Usage: node scripts/data/fetch-photos.mjs [--city=liverpool]
+// A new city can be searched before its areas.json exists (it uses the map
+// points in scripts/data/out/<city>/locations.json instead).
 // Writes scripts/data/out/photo-candidates.json (used by the review page and
 // by apply-photos.mjs). Nothing on the site changes.
 
@@ -24,7 +26,11 @@ const THUMB_WIDTH = 1280; // a standard Wikimedia thumbnail width
 // Wikimedia asks automated tools to identify themselves with a website address.
 const HEADERS = { "User-Agent": "WhereShouldILiveAreaGuides/1.0 (https://www.whereshouldiliveinthe.uk/) Node.js" };
 
-const areas = JSON.parse(await readFile(AREAS_FILE, "utf8"));
+// The city's dataset if it exists; for a new city still being built, the
+// checked map points from check-area-list.mjs (same area, borough, lat, lng).
+const areas = JSON.parse(
+  await readFile(AREAS_FILE, "utf8").catch(() => readFile(new URL("locations.json", OUT), "utf8"))
+);
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 async function getJson(url) {

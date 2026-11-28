@@ -4,6 +4,8 @@ import manchesterAreas from "./data/manchester/areas.json";
 import manchesterPhotos from "./data/manchester/areaPhotos.json";
 import liverpoolAreas from "./data/liverpool/areas.json";
 import liverpoolPhotos from "./data/liverpool/areaPhotos.json";
+import leedsAreas from "./data/leeds/areas.json";
+import leedsPhotos from "./data/leeds/areaPhotos.json";
 
 export { default as App } from "./App.jsx";
 export { default as AreaPage, areaDescription } from "./AreaPage.jsx";
@@ -17,4 +19,5 @@ export { CITIES } from "./cities.js";
 export const cityData = {
   manchester: { areas: manchesterAreas, photos: manchesterPhotos },
   liverpool: { areas: liverpoolAreas, photos: liverpoolPhotos },
+  leeds: { areas: leedsAreas, photos: leedsPhotos },
 };

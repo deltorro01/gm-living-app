@@ -4,10 +4,11 @@ Read this file first in every session. Then read `DECISIONS.md` before changing 
 
 ## What the app is
 
-"Where Should I Live?" is a React + Vite site that helps people find the best place to live, based on life stage, budget, commute and lifestyle. It covers two areas:
+"Where Should I Live?" is a React + Vite site that helps people find the best place to live, based on life stage, budget, commute and lifestyle. It covers three areas:
 
 - **Greater Manchester**: 86 areas, at `/manchester`.
 - **Liverpool City Region**: 55 areas, at `/liverpool`.
+- **West Yorkshire**: 65 areas, at `/leeds`, with a "Where do you work?" choice of five centres.
 
 The home page (`/`) is a city chooser. Live at https://www.whereshouldiliveinthe.uk/, hosted on Vercel from the `main` branch.
 
@@ -16,7 +17,8 @@ Stack: React 18, Vite 6, Framer Motion, Lucide React, Leaflet (results map), pla
 ## Key files
 
 - `src/App.jsx`: the finder (form, scoring, results).
-- `src/cities.js`: settings for each city. Adding a city starts here.
+- `src/cities.js`: settings for each city. Adding a city starts here; follow "Adding a city" in `README.md`.
+- `src/workLocation.js`: "Where do you work?" for cities with several work locations. It must leave cities without work locations unchanged.
 - `src/data/<city>/areas.json`: each city's dataset. This is the only place area data lives. It includes `BuyURL` and `RentURL`, which must be kept.
 - `src/explain.js`, `src/ResultParts.jsx`, `src/bands.js`, `src/urlState.js`: explanations, result panels, fit labels, and settings shared in the web address.
 - `src/AreaMap.jsx`: the results map. `src/AreaPage.jsx`: the guide page for each area.

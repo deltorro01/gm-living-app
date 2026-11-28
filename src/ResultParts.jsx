@@ -49,7 +49,7 @@ export function CompareView({ city, areas, settings, money, onRemove, onClose })
     ["Borough", (a) => a.borough],
     ["Rent", (a) => `${money(a.averageRent)} pcm`],
     ["Typical price", (a) => money(a.averageHousePrice)],
-    ["To city centre", (a) => commuteShort(a.commuteCityMinutes)],
+    [settings?.commuteWhere ? `To ${settings.commuteWhere}` : "To city centre", (a) => commuteShort(a.commuteCityMinutes)],
     ["Tram stop", (a) => (a.tram ? "Yes" : "No")],
     ["Train station", (a) => (a.train ? "Yes" : "No")],
     ["Safety", (a) => `${a.safety}/5`],

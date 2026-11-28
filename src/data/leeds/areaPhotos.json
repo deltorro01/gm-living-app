@@ -1,0 +1,652 @@
+{
+  "Leeds City Centre": {
+    "src": "/images/areas/leeds/leeds-city-centre.jpg",
+    "width": 960,
+    "height": 720,
+    "author": "Ian S",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Trinity_Shopping_Centre,_Leeds_-_geograph.org.uk_-_3551901.jpg",
+    "alt": "Leeds City Centre: The Trinity Shopping Centre, Leeds"
+  },
+  "Headingley": {
+    "src": "/images/areas/leeds/headingley.jpg",
+    "width": 960,
+    "height": 720,
+    "author": "Stephen Craven",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bainbrigge_Road,_Headingley_-_geograph.org.uk_-_6540754.jpg",
+    "alt": "Bainbrigge Road, Headingley"
+  },
+  "Hyde Park": {
+    "src": "/images/areas/leeds/hyde-park.jpg",
+    "width": 960,
+    "height": 641,
+    "author": "Chris Heaton",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Beside_Hyde_Park_Road_-_geograph.org.uk_-_4965045.jpg",
+    "alt": "Beside Hyde Park Road"
+  },
+  "Chapel Allerton": {
+    "src": "/images/areas/leeds/chapel-allerton.jpg",
+    "width": 960,
+    "height": 540,
+    "author": "Mark Stevenson",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Church_St_Matthew,_Leeds_(34996906914).jpg",
+    "alt": "Chapel Allerton: Church St Matthew, Leeds"
+  },
+  "Roundhay": {
+    "src": "/images/areas/leeds/roundhay.jpg",
+    "width": 960,
+    "height": 571,
+    "author": "Rich Tea",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Banyan_Bar_and_Kitchen,_Street_Lane,_Roundhay,_Leeds_-_geograph.org.uk_-_6865713.jpg",
+    "alt": "Banyan Bar and Kitchen, Street Lane, Roundhay, Leeds"
+  },
+  "Meanwood": {
+    "src": "/images/areas/leeds/meanwood.jpg",
+    "width": 960,
+    "height": 720,
+    "author": "Simon Cobb",
+    "licence": "CC0",
+    "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Alder_Hill_Cottages.jpg",
+    "alt": "Alder Hill Cottages, Meanwood"
+  },
+  "Kirkstall": {
+    "src": "/images/areas/leeds/kirkstall.jpg",
+    "width": 960,
+    "height": 720,
+    "author": "Stephen Craven",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kirkstall_Abbey_viewed_from_Morris_Lane_-_geograph.org.uk_-_5787669.jpg",
+    "alt": "Kirkstall Abbey viewed from Morris Lane"
+  },
+  "Horsforth": {
+    "src": "/images/areas/leeds/horsforth.jpg",
+    "width": 960,
+    "height": 597,
+    "author": "Chemical Engineer",
+    "licence": "Public domain",
+    "licenceUrl": null,
+    "page": "https://commons.wikimedia.org/wiki/File:TownStreetHorsforth.jpg",
+    "alt": "Town Street, Horsforth, Leeds LS18, with the Old Kings Arms on the left"
+  },
+  "Alwoodley": {
+    "src": "/images/areas/leeds/alwoodley.jpg",
+    "width": 960,
+    "height": 639,
+    "author": "Ian S",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Fir_Tree_Approach_Leeds_-_geograph.org.uk_-_5844719.jpg",
+    "alt": "Alwoodley: Fir Tree Approach Leeds"
+  },
+  "Moortown": {
+    "src": "/images/areas/leeds/moortown.jpg",
+    "width": 960,
+    "height": 560,
+    "author": "Chemical Engineer",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Moortown_Corner_7_Jan_2018_1a.jpg",
+    "alt": "Parade of shops at Moortown Corner, where Street Lane meets Harrogate Road"
+  },
+  "Otley": {
+    "src": "/images/areas/leeds/otley.jpg",
+    "width": 960,
+    "height": 758,
+    "author": "Chemical Engineer",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Otley_Market_Place_clock_7_August_2017.jpg",
+    "alt": "Otley Jubilee Tower and marketplace viewed from Kirkgate"
+  },
+  "Guiseley": {
+    "src": "/images/areas/leeds/guiseley.jpg",
+    "width": 960,
+    "height": 720,
+    "author": "Chemical Engineer",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Guiseley_View_01_2015.jpg",
+    "alt": "A view over Guiseley from the tower of St Oswald's church"
+  },
+  "Yeadon": {
+    "src": "/images/areas/leeds/yeadon.jpg",
+    "width": 960,
+    "height": 720,
+    "author": "Stephen Craven",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Yeadon_Town_Hall_-_geograph.org.uk_-_6213654.jpg",
+    "alt": "Yeadon Town Hall"
+  },
+  "Wetherby": {
+    "src": "/images/areas/leeds/wetherby.jpg",
+    "width": 960,
+    "height": 717,
+    "author": "habiloid",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Church_Street,_Wetherby_-_geograph.org.uk_-_7084192.jpg",
+    "alt": "Church Street, Wetherby"
+  },
+  "Boston Spa": {
+    "src": "/images/areas/leeds/boston-spa.jpg",
+    "width": 960,
+    "height": 641,
+    "author": "DS Pugh",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Boston_Spa_High_Street_-_geograph.org.uk_-_7834962.jpg",
+    "alt": "Boston Spa High Street"
+  },
+  "Garforth": {
+    "src": "/images/areas/leeds/garforth.jpg",
+    "width": 960,
+    "height": 638,
+    "author": "Ian S",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Garforth_Library,_Garforth_near_Leeds_-_geograph.org.uk_-_3951106.jpg",
+    "alt": "Garforth Library, Garforth near Leeds"
+  },
+  "Rothwell": {
+    "src": "/images/areas/leeds/rothwell.jpg",
+    "width": 960,
+    "height": 720,
+    "author": "Mike Kirby",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rothwell_in_Bloom_(1)_-_geograph.org.uk_-_3351836.jpg",
+    "alt": "Rothwell in Bloom flower displays"
+  },
+  "Morley": {
+    "src": "/images/areas/leeds/morley.jpg",
+    "width": 960,
+    "height": 720,
+    "author": "Kevin Waterhouse",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Royal_-_geograph.org.uk_-_8196746.jpg",
+    "alt": "Morley: The Royal"
+  },
+  "Pudsey": {
+    "src": "/images/areas/leeds/pudsey.jpg",
+    "width": 960,
+    "height": 539,
+    "author": "Robert Graves",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pudsey_Town_Centre_-_geograph.org.uk_-_6755029.jpg",
+    "alt": "Pudsey Town Centre"
+  },
+  "Armley": {
+    "src": "/images/areas/leeds/armley.jpg",
+    "width": 960,
+    "height": 720,
+    "author": "Tim Green from Bradford",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:School_(2317364192).jpg",
+    "alt": "Splendidly overbearing former school, Armley"
+  },
+  "Bramley": {
+    "src": "/images/areas/leeds/bramley.jpg",
+    "width": 960,
+    "height": 721,
+    "author": "Stephen Craven",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Voujon,_Hough_Lane_-_geograph.org.uk_-_6726105.jpg",
+    "alt": "Bramley: Voujon, Hough Lane"
+  },
+  "Beeston": {
+    "src": "/images/areas/leeds/beeston.jpg",
+    "width": 960,
+    "height": 640,
+    "author": "Mark Stevenson",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:John_Charles_Approach,_Leeds_(36696169114).jpg",
+    "alt": "View towards Beeston Hill from John Charles Approach, Leeds"
+  },
+  "Cross Gates": {
+    "src": "/images/areas/leeds/cross-gates.jpg",
+    "width": 960,
+    "height": 514,
+    "author": "Rick Carn",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bike_Shops_of_Leeds_-_geograph.org.uk_-_2735326.jpg",
+    "alt": "Cross Gates: Bike Shops of Leeds"
+  },
+  "Harehills": {
+    "src": "/images/areas/leeds/harehills.jpg",
+    "width": 960,
+    "height": 640,
+    "author": "Chris Heaton",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Strathmore_Avenue,_Harehills_-_geograph.org.uk_-_7105822.jpg",
+    "alt": "Strathmore Avenue, Harehills"
+  },
+  "Bradford City Centre": {
+    "src": "/images/areas/leeds/bradford-city-centre.jpg",
+    "width": 960,
+    "height": 720,
+    "author": "Gerald England",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bradford_Town_Hall_clocks_-_geograph.org.uk_-_8052159.jpg",
+    "alt": "Bradford City Centre: Bradford Town Hall clocks"
+  },
+  "Saltaire": {
+    "src": "/images/areas/leeds/saltaire.jpg",
+    "width": 960,
+    "height": 639,
+    "author": "Ian S",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:William_Henry_Street,_Saltaire_-_geograph.org.uk_-_4958515.jpg",
+    "alt": "William Henry Street, Saltaire"
+  },
+  "Shipley": {
+    "src": "/images/areas/leeds/shipley.jpg",
+    "width": 960,
+    "height": 643,
+    "author": "Bill Boaden",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Shipley_Baptist_Church_-_geograph.org.uk_-_3938047.jpg",
+    "alt": "Shipley Baptist Church"
+  },
+  "Baildon": {
+    "src": "/images/areas/leeds/baildon.jpg",
+    "width": 960,
+    "height": 720,
+    "author": "Mtaylor848",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Browgate_roundabout.jpg",
+    "alt": "The Browgate roundabout, Baildon, West Yorkshire"
+  },
+  "Bingley": {
+    "src": "/images/areas/leeds/bingley.jpg",
+    "width": 960,
+    "height": 641,
+    "author": "David Robinson",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Damart_Mills,_Bingley_-_geograph.org.uk_-_5906074.jpg",
+    "alt": "Damart Mills, Bingley"
+  },
+  "Ilkley": {
+    "src": "/images/areas/leeds/ilkley.jpg",
+    "width": 960,
+    "height": 659,
+    "author": "Tim Green",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Grove,_Ilkley.jpg",
+    "alt": "The Grove, Ilkley"
+  },
+  "Burley-in-Wharfedale": {
+    "src": "/images/areas/leeds/burley-in-wharfedale.jpg",
+    "width": 960,
+    "height": 720,
+    "author": "Stephen Craven",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Shops_on_Station_Road,_Burley-in-Wharfedale_-_detail_-_geograph.org.uk_-_6720952.jpg",
+    "alt": "Shops on Station Road, Burley-in-Wharfedale"
+  },
+  "Keighley": {
+    "src": "/images/areas/leeds/keighley.jpg",
+    "width": 960,
+    "height": 641,
+    "author": "Flickr user:Tim Green atouch",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:A_view_over_Keighley_(31st_July_2010).jpg",
+    "alt": "A view over Keighley, West Yorkshire"
+  },
+  "Haworth": {
+    "src": "/images/areas/leeds/haworth.jpg",
+    "width": 960,
+    "height": 720,
+    "author": "ianpudsey",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Haworth_Main_Street_-_panoramio.jpg",
+    "alt": "Haworth Main Street"
+  },
+  "Thornton": {
+    "src": "/images/areas/leeds/thornton.jpg",
+    "width": 960,
+    "height": 856,
+    "author": "Jon Farman",
+    "licence": "Public domain",
+    "licenceUrl": null,
+    "page": "https://commons.wikimedia.org/wiki/File:Thornton_viaduct_bradford.jpg",
+    "alt": "Thornton Viaduct"
+  },
+  "Queensbury": {
+    "src": "/images/areas/leeds/queensbury.jpg",
+    "width": 960,
+    "height": 640,
+    "author": "Tim Green from Bradford",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Queensbury_(15207507968).jpg",
+    "alt": "Queensbury"
+  },
+  "Idle": {
+    "src": "/images/areas/leeds/idle.jpg",
+    "width": 960,
+    "height": 720,
+    "author": "Stephen Craven",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Stitch_in_Time,_Albion_Road_-_geograph.org.uk_-_6832085.jpg",
+    "alt": "Idle: Stitch in Time, Albion Road"
+  },
+  "Heaton": {
+    "src": "/images/areas/leeds/heaton.jpg",
+    "width": 960,
+    "height": 674,
+    "author": "Tim Green from Bradford",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:St_Barnabas,_Heaton_(5454056065).jpg",
+    "alt": "St Barnabas, Heaton"
+  },
+  "Wibsey": {
+    "src": "/images/areas/leeds/wibsey.jpg",
+    "width": 960,
+    "height": 720,
+    "author": "Stephen Craven",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:A_wet_afternoon_in_Wibsey_-_geograph.org.uk_-_8355463.jpg",
+    "alt": "A wet afternoon in Wibsey"
+  },
+  "Wakefield City Centre": {
+    "src": "/images/areas/leeds/wakefield-city-centre.jpg",
+    "width": 960,
+    "height": 720,
+    "author": "Mike Kirby",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Wakefield_Stars,_walk_of_fame,_the_Bull_Ring_(1)_-_geograph.org.uk_-_2735047.jpg",
+    "alt": "The Wakefield Stars walk of fame in the Bull Ring, Wakefield city centre"
+  },
+  "Sandal": {
+    "src": "/images/areas/leeds/sandal.jpg",
+    "width": 960,
+    "height": 720,
+    "author": "Ian S",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Castle_Road,_Sandal_-_geograph.org.uk_-_3077124.jpg",
+    "alt": "Castle Road, Sandal"
+  },
+  "Outwood": {
+    "src": "/images/areas/leeds/outwood.jpg",
+    "width": 960,
+    "height": 720,
+    "author": "Stephen Craven",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Coach_Road_View_-_geograph.org.uk_-_7858849.jpg",
+    "alt": "Outwood: Coach Road View"
+  },
+  "Ossett": {
+    "src": "/images/areas/leeds/ossett.jpg",
+    "width": 960,
+    "height": 680,
+    "author": "habiloid",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ossett_Market_-_geograph.org.uk_-_8236687.jpg",
+    "alt": "Ossett Market"
+  },
+  "Horbury": {
+    "src": "/images/areas/leeds/horbury.jpg",
+    "width": 960,
+    "height": 730,
+    "author": "Dave Bevis",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Horbury_-_house_at_junction_of_Tithe_Barn_Street_and_Northgate_-_geograph.org.uk_-_3045119.jpg",
+    "alt": "Horbury - house at junction of Tithe Barn Street and Northgate"
+  },
+  "Normanton": {
+    "src": "/images/areas/leeds/normanton.jpg",
+    "width": 960,
+    "height": 814,
+    "author": "Mel Towler",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Normanton,_Baptist_Church_-_geograph.org.uk_-_7173063.jpg",
+    "alt": "Normanton, Baptist Church"
+  },
+  "Castleford": {
+    "src": "/images/areas/leeds/castleford.jpg",
+    "width": 960,
+    "height": 640,
+    "author": "Mark Stevenson",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bank_Street,_Castleford_-_geograph.org.uk_-_4965735.jpg",
+    "alt": "Bank Street, Castleford"
+  },
+  "Pontefract": {
+    "src": "/images/areas/leeds/pontefract.jpg",
+    "width": 960,
+    "height": 539,
+    "author": "Mtaylor848",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:An_almost_deserted_Market_Place,_Pontefract_during_the_COVID-19_pandemic_(23rd_May_2020).jpg",
+    "alt": "An almost deserted Market Place, Pontefract, West Yorkshire during the COVID-19 pandemic"
+  },
+  "Hemsworth": {
+    "src": "/images/areas/leeds/hemsworth.jpg",
+    "width": 960,
+    "height": 686,
+    "author": "Neil Theasby",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:St_Helen%27s_Church,_Hemsworth_-_geograph.org.uk_-_7114663.jpg",
+    "alt": "St Helen's Church, Hemsworth"
+  },
+  "Huddersfield Town Centre": {
+    "src": "/images/areas/leeds/huddersfield-town-centre.jpg",
+    "width": 960,
+    "height": 686,
+    "author": "Tim Green",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Huddersfield_Station.jpg",
+    "alt": "Huddersfield Town Centre: Huddersfield Station"
+  },
+  "Lindley": {
+    "src": "/images/areas/leeds/lindley.jpg",
+    "width": 960,
+    "height": 643,
+    "author": "Bill Boaden",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Lindley_Liberal_Club_-_geograph.org.uk_-_3542117.jpg",
+    "alt": "Lindley Liberal Club"
+  },
+  "Almondbury": {
+    "src": "/images/areas/leeds/almondbury.jpg",
+    "width": 960,
+    "height": 722,
+    "author": "Darren Haddock",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Access_road_between_properties_on_Townend_-_geograph.org.uk_-_8364180.jpg",
+    "alt": "Almondbury: Access road between properties on Townend"
+  },
+  "Honley": {
+    "src": "/images/areas/leeds/honley.jpg",
+    "width": 960,
+    "height": 720,
+    "author": "Dave.Dunford",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:3_and_5,_New_Street,_Honley_01.jpg",
+    "alt": "3, 5, New Street: Grade II listed houses in Honley, Metropolitan Borough of Kirklees"
+  },
+  "Holmfirth": {
+    "src": "/images/areas/leeds/holmfirth.jpg",
+    "width": 960,
+    "height": 629,
+    "author": "Humphrey Bolton",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Victoria_Street,_decorated_for_the_Tour-de-France_-_geograph.org.uk_-_4142109.jpg",
+    "alt": "Holmfirth: Victoria Street, decorated for the Tour-de-France"
+  },
+  "Marsden": {
+    "src": "/images/areas/leeds/marsden.jpg",
+    "width": 960,
+    "height": 720,
+    "author": "Andrew Farquhar",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Marsden_Mill.jpg",
+    "alt": "Mill at Marsden, West Yorkshire"
+  },
+  "Mirfield": {
+    "src": "/images/areas/leeds/mirfield.jpg",
+    "width": 960,
+    "height": 720,
+    "author": "Andrew Hill",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Huddersfield_Road,_Mirfield_-_geograph.org.uk_-_3785839.jpg",
+    "alt": "Huddersfield Road, Mirfield"
+  },
+  "Dewsbury": {
+    "src": "/images/areas/leeds/dewsbury.jpg",
+    "width": 960,
+    "height": 720,
+    "author": "No Swan So Fine",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Dewsbury_Town_Hall,_2018.jpg",
+    "alt": "Dewsbury Town Hall"
+  },
+  "Batley": {
+    "src": "/images/areas/leeds/batley.jpg",
+    "width": 960,
+    "height": 975,
+    "author": "habiloid",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:The_library_and_art_gallery,_Market_Square,_Batley_-_geograph.org.uk_-_8355137.jpg",
+    "alt": "The library and art gallery, Market Square, Batley"
+  },
+  "Cleckheaton": {
+    "src": "/images/areas/leeds/cleckheaton.jpg",
+    "width": 960,
+    "height": 589,
+    "author": "habiloid",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Parkside,_Cleckheaton_-_geograph.org.uk_-_7656675.jpg",
+    "alt": "Parkside, Cleckheaton"
+  },
+  "Halifax Town Centre": {
+    "src": "/images/areas/leeds/halifax-town-centre.jpg",
+    "width": 960,
+    "height": 638,
+    "author": "Ian Taylor",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Piece_Hall_-_east_entrance_-_geograph.org.uk_-_5829364.jpg",
+    "alt": "Halifax Town Centre: The Piece Hall - east entrance"
+  },
+  "Sowerby Bridge": {
+    "src": "/images/areas/leeds/sowerby-bridge.jpg",
+    "width": 960,
+    "height": 735,
+    "author": "Dave Bevis",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sowerby_Bridge_-_Valley_Mill_-_Holmes_Road_frontage_-_geograph.org.uk_-_3870359.jpg",
+    "alt": "Sowerby Bridge - Valley Mill - Holmes Road frontage"
+  },
+  "Ripponden": {
+    "src": "/images/areas/leeds/ripponden.jpg",
+    "width": 960,
+    "height": 960,
+    "author": "Tim Green",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ripponden_-_53034589976.jpg",
+    "alt": "Ripponden"
+  },
+  "Hebden Bridge": {
+    "src": "/images/areas/leeds/hebden-bridge.jpg",
+    "width": 960,
+    "height": 500,
+    "author": "Ambrose113",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hebden_1_crop.jpg",
+    "alt": "Hebden Bridge"
+  },
+  "Todmorden": {
+    "src": "/images/areas/leeds/todmorden.jpg",
+    "width": 960,
+    "height": 648,
+    "author": "Robert Wade",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Todmorden_Town_Hall_-_geograph.org.uk_-_2108571.jpg",
+    "alt": "Todmorden Town Hall"
+  },
+  "Elland": {
+    "src": "/images/areas/leeds/elland.jpg",
+    "width": 960,
+    "height": 720,
+    "author": "Ian S",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Elizabeth_Street,_Elland_-_geograph.org.uk_-_2114010.jpg",
+    "alt": "Elizabeth Street, Elland"
+  },
+  "Brighouse": {
+    "src": "/images/areas/leeds/brighouse.jpg",
+    "width": 960,
+    "height": 663,
+    "author": "Humphrey Bolton",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rydings_Hall_Surgery,_Parsonage_Lane,_Brighouse_-_geograph.org.uk_-_2200649.jpg",
+    "alt": "Rydings Hall Surgery, Parsonage Lane, Brighouse"
+  },
+  "Hipperholme": {
+    "src": "/images/areas/leeds/hipperholme.jpg",
+    "width": 960,
+    "height": 671,
+    "author": "Humphrey Bolton",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Lane_Ends_Green,_Hipperholme_-_geograph.org.uk_-_7268346.jpg",
+    "alt": "Lane Ends Green, Hipperholme"
+  }
+}

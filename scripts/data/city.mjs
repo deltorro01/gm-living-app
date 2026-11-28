@@ -42,6 +42,44 @@ const SETTINGS = {
     // near a boundary and the nearest district isn't the one the area is known by.
     rightmoveOutcodes: { "Georgian Quarter": "L8", Kensington: "L7", Allerton: "L18", Aigburth: "L17", Bebington: "CH63", Crosby: "L23" },
   },
+  leeds: {
+    // West Yorkshire, plus neighbouring counties so areas near a boundary
+    // (e.g. Wetherby, Boston Spa, Ilkley, Hemsworth, Todmorden, Marsden) get
+    // nearby sales.
+    priceCounties: ["WEST YORKSHIRE", "NORTH YORKSHIRE", "SOUTH YORKSHIRE", "GREATER MANCHESTER", "LANCASHIRE"],
+    priceDistricts: [],
+    // The main commute destination (the "Leeds city centre" work location).
+    cityCentre: { lat: 53.7967, lng: -1.54286, name: "Briggate" },
+    // Commute times are worked out to each of these (approved, see DECISIONS.md).
+    // Each point is a postcode at the spot named, looked up on postcodes.io.
+    workLocations: [
+      { id: "leeds", name: "Leeds city centre", lat: 53.7967, lng: -1.54286, spot: "Briggate", postcode: "LS1 6HD" },
+      { id: "bradford", name: "Bradford city centre", lat: 53.79233, lng: -1.7533, spot: "Centenary Square", postcode: "BD1 1HY" },
+      { id: "wakefield", name: "Wakefield city centre", lat: 53.68318, lng: -1.49839, spot: "the Bull Ring", postcode: "WF1 1HB" },
+      { id: "huddersfield", name: "Huddersfield town centre", lat: 53.64842, lng: -1.78445, spot: "St George's Square", postcode: "HD1 1JB" },
+      { id: "halifax", name: "Halifax town centre", lat: 53.72207, lng: -1.85636, spot: "the Piece Hall", postcode: "HX1 1RE" },
+    ],
+    // Tuesday 15 Dec 2026, as for Liverpool: first full week of the December
+    // 2026 rail timetable. Check the Yorkshire bus timetable has a normal
+    // number of trips on this day before relying on it (step 4).
+    travelDate: "20261215",
+    // Buses: the Yorkshire "Bus, Metro & Tram" GTFS from TravelWhiz
+    // (github.com/travelwhiz-ltd/GB-Bus-Train-Metro-GTFS), built from Bus Open
+    // Data and Traveline TNDS; used while the Bus Open Data site was down. The
+    // repository says CC BY 4.0 in its README (LICENSE file: CC0), so credit it.
+    // Trains: national rail timetable via cif-to-gtfs.mjs.
+    commuteSource:
+      "TravelWhiz GB Bus/Metro GTFS for Yorkshire (from Bus Open Data and Traveline TNDS; CC BY 4.0) and the national rail timetable (Rail Delivery Group)",
+    // Wording for each area's data sources (build-city.mjs).
+    commuteSourceShort: "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables",
+    commuteModes: "bus or train",
+    wikiCounties: ["West Yorkshire"],
+    // Ofsted lists West Yorkshire under "North East, Yorkshire and the Humber".
+    // North West is included for schools just over the border from Todmorden and Marsden.
+    ofstedRegions: ["Yorkshire and the Humber", "North West"],
+    // Hand-set Rightmove postcode districts, added at step 7 where needed.
+    rightmoveOutcodes: { "Leeds City Centre": "LS1" }, // nearby sales are mostly LS10 (South Bank); Briggate is LS1
+  },
 };
 
 export const SETTINGS_FOR_CITY = SETTINGS[CITY];

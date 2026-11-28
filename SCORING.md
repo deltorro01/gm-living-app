@@ -4,7 +4,7 @@ This document describes how each area's match score is calculated in `src/App.js
 
 ## Overview
 
-Each area gets a score from 0 to 100. Areas are sorted from highest to lowest score. If two areas have the same score, the one with the shorter commute to Manchester city centre (`commuteCityMinutes`) ranks higher.
+Each area gets a score from 0 to 100. Areas are sorted from highest to lowest score. If two areas have the same score, the one with the shorter commute (`commuteCityMinutes`: to the city centre, or to the chosen work location where a city has several, see below) ranks higher.
 
 The final score is a weighted total of these parts:
 
@@ -55,9 +55,13 @@ If the budget is zero or missing, the score is 50.
 
 The score depends on the commute preference the user chooses:
 
-- **Manchester city centre:** 10 minutes or less = 100, up to 20 minutes = 85, up to 30 minutes = 65, up to 40 minutes = 40, over 40 minutes = 18.
+- **City centre** (shown as the city centre's name, or "Every day" where a city has work locations): 10 minutes or less = 100, up to 20 minutes = 85, up to 30 minutes = 65, up to 40 minutes = 40, over 40 minutes = 18.
 - **Hybrid:** a blend of value (35%), green space (25%), cycling (10%) and commute time (30%). Unlike the sliders, these use the area's raw rating, not a match against a slider setting. The commute part gives 85 up to 20 minutes, 65 up to 30 minutes, 45 up to 40 minutes, and 25 beyond that.
 - **Work from home:** a blend of green space (40%), quietness (40%) and commute time (20%). The commute part gives 70 up to 25 minutes, 55 up to 35 minutes, and 35 beyond that.
+
+### Work locations ("Where do you work?")
+
+Some city regions have several big centres. A city can list work locations in `src/cities.js` (`workLocations`), and each area then has a journey time to each one (`commuteMinutes` in `areas.json`). The visitor picks one under "Where do you work?", and its journey time is used in place of `commuteCityMinutes` everywhere: in all three commute options above, the tie-break, the explanations and the labels. The bands and weights are the same. The first location in the list is the default. Cities without work locations (Manchester, Liverpool) are not affected. See `src/workLocation.js`.
 
 ## Life-stage fit
 
@@ -100,3 +104,4 @@ Any change to these rules will change existing rankings, so it should be agreed 
 
 - **November 2026:** green space, value for money, schools, safety and cycling changed from "closest match" to "meets or beats". Affordability changed so that any area within budget scores 100; previously areas at 75% of budget or less scored 78 and those at 75% to 90% scored 90. The weights did not change.
 - **November 2026:** the tram and train "must-have" buttons, which added 5 points to areas with access and took 10 from those without, were merged into the tram and train filters, which hide areas without access. Among the areas shown, the order is the same as before, except where the old bonus pushed several areas to 100 and they tied. The fit-label thresholds were raised from 85 / 72 / 58 to 92 / 82 / 65, so the labels appear about as often as before the scoring change: across a range of typical settings the best match is "Excellent" about 60% of the time (66% before), and about half of all results are "Strong" or better (52% before).
+- **November 2026:** added the "Where do you work?" choice for cities with several work locations (first used for West Yorkshire: Leeds, Bradford, Wakefield, Huddersfield, Halifax). It changes which journey time feeds the existing commute bands; the bands and weights did not change. Manchester and Liverpool results were checked and are identical before and after.
