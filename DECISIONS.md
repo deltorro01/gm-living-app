@@ -25,6 +25,7 @@ One line per decision: what was decided, why, and the commit where it happened. 
 - **Leeds value for money uses the nearest work location.** In West Yorkshire the "value for money" rating counts the commute to the nearest of the five work locations, not always Leeds, so towns such as Halifax and Huddersfield aren't marked down for being far from Leeds. Manchester and Liverpool are unchanged (their rebuilt datasets are identical). (`263c20b`)
 - **Leeds home card and share image.** The home page card and the /leeds share image reuse the chosen Leeds City Centre area photo (Trinity Leeds, Ian S, CC BY-SA 2.0), credited on the card. It can be swapped for a wider view later. (`43a5d86`)
 - **Adding a city is documented in the README.** The Leeds plan (`LEEDS-PLAN.md`) has been retired; its reusable steps are now the "Adding a city" checklist in `README.md`, and the Leeds specifics are under "West Yorkshire (Leeds)" in its data sources. The plan stays in the git history. (this commit)
+- **Project agents.** Three read-only Claude Code agents live in `.claude/agents/`: `release-checker` (full build and prerender output check before merging), `data-checker` (area data and photo credit check after a refresh) and `privacy-reviewer` (Content-Security-Policy, analytics consent, privacy notice, secrets and npm audit). They report problems but never change files. General SEO and content work uses the installed searchfit-seo plugin rather than custom agents. Only `.claude/agents/` is committed; the rest of `.claude/` stays local. (this commit)
 
 ## Open
 
