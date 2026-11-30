@@ -11,9 +11,9 @@ export const CITIES = {
     pageFile: "manchester.html", // source page for the finder (and area guide template)
     centreLabel: "Manchester city centre",
     centrePoint: "Piccadilly Gardens",
-    transitOperator: "Transport for Greater Manchester",
-    transitModes: "bus or tram", // "by bus or tram"
-    transitModesPlural: "buses or trams", // "time spent on buses or trams"
+    transitOperator: "Transport for Greater Manchester and Rail Delivery Group",
+    transitModes: "bus, tram or train", // "by bus, tram or train"
+    transitModesPlural: "buses, trams or trains", // "time spent on buses, trams or trains"
     mapCenter: [53.48, -2.24],
     hasTram: true,
     // Photo on the home page's city card (credited there).

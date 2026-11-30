@@ -6,9 +6,8 @@
 //   schools (1-5)       <- Ofsted grades of nearby schools (schools.mjs)
 //   greenSpace (1-5)    <- OS green space near the area (greenspace.mjs), only
 //                          when out/greenspace.json has a "score" per area
-//   commuteCityMinutes  <- on-board bus/tram time (commute.mjs); for areas with
-//                          a train station the existing figure is kept when it
-//                          is faster, as the timetable data has no trains
+//   commuteCityMinutes  <- on-board bus/tram/train time (commute.mjs, run with
+//                          the TfGM timetable and the converted rail timetable)
 //   lat, lng            <- added (fetch-locations.mjs)
 //   dataSources         <- added: where each calculated figure came from
 //
@@ -100,12 +99,8 @@ const updated = areas.map((a) => {
   }
   if (commute) {
     const m = commute[a.area];
-    const calculated = m.onBoardMinutes;
-    const keepTrain = a.train && a.commuteCityMinutes < calculated;
-    out.commuteCityMinutes = keepTrain ? a.commuteCityMinutes : calculated;
-    out.dataSources.commuteCityMinutes = keepTrain
-      ? `Train estimate (not recalculated); bus/tram on board ${calculated} min, door to door ${m.doorToDoorMinutes} min`
-      : `TfGM timetable, weekday 07:30-08:30, average time on board bus/tram ${calculated} min (door to door ${m.doorToDoorMinutes} min)`;
+    out.commuteCityMinutes = m.onBoardMinutes;
+    out.dataSources.commuteCityMinutes = `TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train ${m.onBoardMinutes} min (door to door ${m.doorToDoorMinutes} min)`;
   }
   return out;
 });
