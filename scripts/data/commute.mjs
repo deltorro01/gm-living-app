@@ -1,5 +1,6 @@
 // Weekday morning public transport time to the city centre (set in city.mjs),
-// from one or more GTFS timetables: for Manchester the TfGM buses and trams;
+// from one or more GTFS timetables: for Manchester the TfGM buses and trams plus
+// trains converted from the national rail timetable (cif-to-gtfs.mjs);
 // for Liverpool the Bus Open Data buses and ferries plus trains converted
 // from the national rail timetable (cif-to-gtfs.mjs).
 //
@@ -13,7 +14,8 @@
 //   - The commute is the AVERAGE door-to-door time over DEPART_TIMES, so it
 //     includes typical waiting time, not just the fastest possible trip.
 //
-// Source: Transport for Greater Manchester, GM public transport schedules (GTFS).
+// Sources: Transport for Greater Manchester, GM public transport schedules (GTFS);
+// Rail Delivery Group national rail timetable.
 //
 // Where a city has work locations (city.mjs `workLocations`), each area also
 // gets times to every one of them, in `byWorkLocation`.
@@ -270,7 +272,7 @@ const results = locations.map((loc) => ({
 await writeFile(
   new URL("commute.json", OUT),
   JSON.stringify(
-    { source: SETTINGS_FOR_CITY.commuteSource ?? "TfGM GTFS (bus and Metrolink)", travelDate: TRAVEL_DATE, departTimes: DEPART_TIMES, cityCentre: CITY_CENTRE, results },
+    { source: SETTINGS_FOR_CITY.commuteSource ?? "TfGM GTFS (bus and Metrolink) and national rail timetable (Rail Delivery Group)", travelDate: TRAVEL_DATE, departTimes: DEPART_TIMES, cityCentre: CITY_CENTRE, results },
     null,
     2
   ) + "\n"

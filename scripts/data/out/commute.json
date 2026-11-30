@@ -1,5 +1,5 @@
 {
-  "source": "TfGM GTFS (bus and Metrolink)",
+  "source": "TfGM GTFS (bus and Metrolink) and national rail timetable (Rail Delivery Group)",
   "travelDate": "20261201",
   "departTimes": [
     "07:30",
@@ -16,44 +16,44 @@
   "results": [
     {
       "area": "Bolton",
-      "doorToDoorMinutes": 85,
-      "onBoardMinutes": 72,
-      "accessStops": 126
+      "doorToDoorMinutes": 45,
+      "onBoardMinutes": 28,
+      "accessStops": 127
     },
     {
       "area": "Horwich",
-      "doorToDoorMinutes": 114,
-      "onBoardMinutes": 108,
+      "doorToDoorMinutes": 73,
+      "onBoardMinutes": 65,
       "accessStops": 58
     },
     {
       "area": "Kearsley",
-      "doorToDoorMinutes": 63,
-      "onBoardMinutes": 57,
-      "accessStops": 55
+      "doorToDoorMinutes": 56,
+      "onBoardMinutes": 42,
+      "accessStops": 56
     },
     {
       "area": "Westhoughton",
-      "doorToDoorMinutes": 114,
-      "onBoardMinutes": 106,
-      "accessStops": 62
+      "doorToDoorMinutes": 63,
+      "onBoardMinutes": 50,
+      "accessStops": 64
     },
     {
       "area": "Farnworth",
-      "doorToDoorMinutes": 69,
-      "onBoardMinutes": 64,
-      "accessStops": 82
+      "doorToDoorMinutes": 49,
+      "onBoardMinutes": 39,
+      "accessStops": 84
     },
     {
       "area": "Little Lever",
-      "doorToDoorMinutes": 60,
-      "onBoardMinutes": 55,
+      "doorToDoorMinutes": 56,
+      "onBoardMinutes": 50,
       "accessStops": 54
     },
     {
       "area": "Blackrod",
-      "doorToDoorMinutes": 135,
-      "onBoardMinutes": 125,
+      "doorToDoorMinutes": 78,
+      "onBoardMinutes": 66,
       "accessStops": 15
     },
     {
@@ -88,8 +88,8 @@
     },
     {
       "area": "Ainsworth",
-      "doorToDoorMinutes": 72,
-      "onBoardMinutes": 59,
+      "doorToDoorMinutes": 70,
+      "onBoardMinutes": 58,
       "accessStops": 33
     },
     {
@@ -102,13 +102,13 @@
       "area": "Ancoats",
       "doorToDoorMinutes": 10,
       "onBoardMinutes": 3,
-      "accessStops": 168
+      "accessStops": 169
     },
     {
       "area": "Northern Quarter",
       "doorToDoorMinutes": 6,
       "onBoardMinutes": 0,
-      "accessStops": 170
+      "accessStops": 173
     },
     {
       "area": "Chorlton",
@@ -118,9 +118,9 @@
     },
     {
       "area": "Didsbury",
-      "doorToDoorMinutes": 37,
+      "doorToDoorMinutes": 36,
       "onBoardMinutes": 24,
-      "accessStops": 94
+      "accessStops": 96
     },
     {
       "area": "Withington",
@@ -160,21 +160,21 @@
     },
     {
       "area": "Levenshulme",
-      "doorToDoorMinutes": 37,
-      "onBoardMinutes": 28,
-      "accessStops": 71
+      "doorToDoorMinutes": 28,
+      "onBoardMinutes": 16,
+      "accessStops": 72
     },
     {
       "area": "Burnage",
-      "doorToDoorMinutes": 49,
-      "onBoardMinutes": 38,
-      "accessStops": 62
+      "doorToDoorMinutes": 36,
+      "onBoardMinutes": 24,
+      "accessStops": 64
     },
     {
       "area": "Gorton",
       "doorToDoorMinutes": 29,
-      "onBoardMinutes": 22,
-      "accessStops": 89
+      "onBoardMinutes": 21,
+      "accessStops": 92
     },
     {
       "area": "Benchill",
@@ -196,8 +196,8 @@
     },
     {
       "area": "Saddleworth",
-      "doorToDoorMinutes": 73,
-      "onBoardMinutes": 66,
+      "doorToDoorMinutes": 53,
+      "onBoardMinutes": 48,
       "accessStops": 33
     },
     {
@@ -226,50 +226,50 @@
     },
     {
       "area": "Delph",
-      "doorToDoorMinutes": 78,
-      "onBoardMinutes": 68,
+      "doorToDoorMinutes": 68,
+      "onBoardMinutes": 60,
       "accessStops": 21
     },
     {
       "area": "Greenfield",
-      "doorToDoorMinutes": 88,
-      "onBoardMinutes": 74,
-      "accessStops": 34
+      "doorToDoorMinutes": 71,
+      "onBoardMinutes": 56,
+      "accessStops": 35
     },
     {
       "area": "Rochdale",
-      "doorToDoorMinutes": 72,
-      "onBoardMinutes": 59,
-      "accessStops": 112
+      "doorToDoorMinutes": 44,
+      "onBoardMinutes": 29,
+      "accessStops": 113
     },
     {
       "area": "Littleborough",
-      "doorToDoorMinutes": 103,
-      "onBoardMinutes": 92,
-      "accessStops": 53
+      "doorToDoorMinutes": 51,
+      "onBoardMinutes": 29,
+      "accessStops": 54
     },
     {
       "area": "Milnrow",
-      "doorToDoorMinutes": 57,
-      "onBoardMinutes": 49,
+      "doorToDoorMinutes": 55,
+      "onBoardMinutes": 47,
       "accessStops": 62
     },
     {
       "area": "Wardle",
-      "doorToDoorMinutes": 109,
-      "onBoardMinutes": 95,
+      "doorToDoorMinutes": 79,
+      "onBoardMinutes": 59,
       "accessStops": 18
     },
     {
       "area": "Whitworth",
-      "doorToDoorMinutes": 102,
-      "onBoardMinutes": 96,
+      "doorToDoorMinutes": 78,
+      "onBoardMinutes": 71,
       "accessStops": 24
     },
     {
       "area": "Heywood",
-      "doorToDoorMinutes": 72,
-      "onBoardMinutes": 64,
+      "doorToDoorMinutes": 65,
+      "onBoardMinutes": 52,
       "accessStops": 76
     },
     {
@@ -286,21 +286,21 @@
     },
     {
       "area": "Monton",
-      "doorToDoorMinutes": 54,
-      "onBoardMinutes": 47,
-      "accessStops": 55
+      "doorToDoorMinutes": 39,
+      "onBoardMinutes": 26,
+      "accessStops": 56
     },
     {
       "area": "Worsley",
-      "doorToDoorMinutes": 55,
+      "doorToDoorMinutes": 54,
       "onBoardMinutes": 37,
       "accessStops": 39
     },
     {
       "area": "Eccles",
-      "doorToDoorMinutes": 38,
-      "onBoardMinutes": 32,
-      "accessStops": 76
+      "doorToDoorMinutes": 36,
+      "onBoardMinutes": 26,
+      "accessStops": 77
     },
     {
       "area": "Boothstown",
@@ -310,117 +310,117 @@
     },
     {
       "area": "Walkden",
-      "doorToDoorMinutes": 57,
-      "onBoardMinutes": 52,
-      "accessStops": 74
+      "doorToDoorMinutes": 45,
+      "onBoardMinutes": 28,
+      "accessStops": 75
     },
     {
       "area": "Swinton",
-      "doorToDoorMinutes": 43,
-      "onBoardMinutes": 36,
-      "accessStops": 87
+      "doorToDoorMinutes": 41,
+      "onBoardMinutes": 28,
+      "accessStops": 89
     },
     {
       "area": "Pendlebury",
-      "doorToDoorMinutes": 48,
-      "onBoardMinutes": 40,
-      "accessStops": 73
+      "doorToDoorMinutes": 43,
+      "onBoardMinutes": 22,
+      "accessStops": 75
     },
     {
       "area": "Heaton Moor",
-      "doorToDoorMinutes": 50,
-      "onBoardMinutes": 38,
-      "accessStops": 65
+      "doorToDoorMinutes": 33,
+      "onBoardMinutes": 20,
+      "accessStops": 66
     },
     {
       "area": "Bramhall",
-      "doorToDoorMinutes": 82,
-      "onBoardMinutes": 73,
-      "accessStops": 46
+      "doorToDoorMinutes": 50,
+      "onBoardMinutes": 38,
+      "accessStops": 47
     },
     {
       "area": "Cheadle",
-      "doorToDoorMinutes": 71,
-      "onBoardMinutes": 56,
+      "doorToDoorMinutes": 50,
+      "onBoardMinutes": 39,
       "accessStops": 54
     },
     {
       "area": "Marple",
-      "doorToDoorMinutes": 96,
-      "onBoardMinutes": 81,
-      "accessStops": 42
+      "doorToDoorMinutes": 53,
+      "onBoardMinutes": 36,
+      "accessStops": 44
     },
     {
       "area": "Stockport",
-      "doorToDoorMinutes": 48,
-      "onBoardMinutes": 41,
-      "accessStops": 124
+      "doorToDoorMinutes": 30,
+      "onBoardMinutes": 16,
+      "accessStops": 126
     },
     {
       "area": "Broadbottom",
-      "doorToDoorMinutes": 95,
-      "onBoardMinutes": 84,
-      "accessStops": 28
+      "doorToDoorMinutes": 61,
+      "onBoardMinutes": 36,
+      "accessStops": 29
     },
     {
       "area": "Hattersley",
-      "doorToDoorMinutes": 76,
-      "onBoardMinutes": 69,
-      "accessStops": 80
+      "doorToDoorMinutes": 61,
+      "onBoardMinutes": 38,
+      "accessStops": 82
     },
     {
       "area": "Guide Bridge",
-      "doorToDoorMinutes": 52,
-      "onBoardMinutes": 43,
-      "accessStops": 66
+      "doorToDoorMinutes": 40,
+      "onBoardMinutes": 20,
+      "accessStops": 67
     },
     {
       "area": "Ashton-under-Lyne",
-      "doorToDoorMinutes": 53,
-      "onBoardMinutes": 33,
-      "accessStops": 119
+      "doorToDoorMinutes": 42,
+      "onBoardMinutes": 27,
+      "accessStops": 121
     },
     {
       "area": "Stalybridge",
-      "doorToDoorMinutes": 68,
-      "onBoardMinutes": 60,
-      "accessStops": 88
+      "doorToDoorMinutes": 39,
+      "onBoardMinutes": 17,
+      "accessStops": 89
     },
     {
       "area": "Hyde",
-      "doorToDoorMinutes": 62,
-      "onBoardMinutes": 54,
-      "accessStops": 90
+      "doorToDoorMinutes": 51,
+      "onBoardMinutes": 35,
+      "accessStops": 93
     },
     {
       "area": "Dukinfield",
-      "doorToDoorMinutes": 62,
-      "onBoardMinutes": 56,
+      "doorToDoorMinutes": 50,
+      "onBoardMinutes": 37,
       "accessStops": 104
     },
     {
       "area": "Droylsden",
       "doorToDoorMinutes": 38,
       "onBoardMinutes": 32,
-      "accessStops": 79
+      "accessStops": 80
     },
     {
       "area": "Mossley",
-      "doorToDoorMinutes": 70,
-      "onBoardMinutes": 65,
-      "accessStops": 71
+      "doorToDoorMinutes": 53,
+      "onBoardMinutes": 38,
+      "accessStops": 72
     },
     {
       "area": "Audenshaw",
-      "doorToDoorMinutes": 51,
-      "onBoardMinutes": 34,
-      "accessStops": 58
+      "doorToDoorMinutes": 44,
+      "onBoardMinutes": 35,
+      "accessStops": 59
     },
     {
       "area": "Altrincham",
-      "doorToDoorMinutes": 40,
+      "doorToDoorMinutes": 39,
       "onBoardMinutes": 30,
-      "accessStops": 62
+      "accessStops": 65
     },
     {
       "area": "Sale",
@@ -432,13 +432,13 @@
       "area": "Stretford",
       "doorToDoorMinutes": 25,
       "onBoardMinutes": 18,
-      "accessStops": 65
+      "accessStops": 66
     },
     {
       "area": "Urmston",
-      "doorToDoorMinutes": 47,
-      "onBoardMinutes": 41,
-      "accessStops": 76
+      "doorToDoorMinutes": 43,
+      "onBoardMinutes": 37,
+      "accessStops": 77
     },
     {
       "area": "Timperley",
@@ -450,78 +450,78 @@
       "area": "Hale",
       "doorToDoorMinutes": 48,
       "onBoardMinutes": 35,
-      "accessStops": 65
+      "accessStops": 67
     },
     {
       "area": "Hale Barns",
-      "doorToDoorMinutes": 70,
-      "onBoardMinutes": 57,
+      "doorToDoorMinutes": 69,
+      "onBoardMinutes": 58,
       "accessStops": 38
     },
     {
       "area": "Partington",
-      "doorToDoorMinutes": 64,
-      "onBoardMinutes": 56,
+      "doorToDoorMinutes": 57,
+      "onBoardMinutes": 47,
       "accessStops": 36
     },
     {
       "area": "Carrington",
-      "doorToDoorMinutes": 58,
-      "onBoardMinutes": 47,
-      "accessStops": 19
+      "doorToDoorMinutes": 54,
+      "onBoardMinutes": 43,
+      "accessStops": 20
     },
     {
       "area": "Wigan",
-      "doorToDoorMinutes": 119,
-      "onBoardMinutes": 114,
-      "accessStops": 98
+      "doorToDoorMinutes": 58,
+      "onBoardMinutes": 47,
+      "accessStops": 100
     },
     {
       "area": "Standish",
-      "doorToDoorMinutes": 144,
-      "onBoardMinutes": 137,
+      "doorToDoorMinutes": 85,
+      "onBoardMinutes": 75,
       "accessStops": 46
     },
     {
       "area": "Shevington",
-      "doorToDoorMinutes": 156,
-      "onBoardMinutes": 147,
+      "doorToDoorMinutes": 85,
+      "onBoardMinutes": 76,
       "accessStops": 32
     },
     {
       "area": "Hindley",
-      "doorToDoorMinutes": 106,
-      "onBoardMinutes": 102,
-      "accessStops": 42
+      "doorToDoorMinutes": 72,
+      "onBoardMinutes": 48,
+      "accessStops": 43
     },
     {
       "area": "Atherton",
-      "doorToDoorMinutes": 84,
-      "onBoardMinutes": 71,
-      "accessStops": 72
+      "doorToDoorMinutes": 63,
+      "onBoardMinutes": 47,
+      "accessStops": 73
     },
     {
       "area": "Leigh",
-      "doorToDoorMinutes": 71,
-      "onBoardMinutes": 65,
+      "doorToDoorMinutes": 63,
+      "onBoardMinutes": 57,
       "accessStops": 101
     },
     {
       "area": "Golborne",
-      "doorToDoorMinutes": 111,
-      "onBoardMinutes": 103,
+      "doorToDoorMinutes": 65,
+      "onBoardMinutes": 52,
       "accessStops": 44
     },
     {
       "area": "Lowton",
-      "doorToDoorMinutes": 106,
-      "onBoardMinutes": 90,
+      "doorToDoorMinutes": 81,
+      "onBoardMinutes": 59,
       "accessStops": 65
     },
     {
       "area": "Ashton-in-Makerfield",
-      "doorToDoorMinutes": 121,
-      "onBoardMinutes": 113,
+      "doorToDoorMinutes": 82,
+      "onBoardMinutes": 73,
       "accessStops": 52
     },
     {
