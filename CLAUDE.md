@@ -12,7 +12,7 @@ Read this file first in every session. Then read `DECISIONS.md` before changing 
 
 The home page (`/`) is a city chooser. Live at https://www.whereshouldiliveinthe.uk/, hosted on Vercel from the `main` branch.
 
-Stack: React 18, Vite 6, Framer Motion, Lucide React, Leaflet (results map), plain CSS. No TypeScript, no router library. The build is `vite build && node scripts/prerender.mjs`. The prerender step writes the HTML that search engines read, the area guide pages and the sitemap, so a build is not complete until it has run.
+Stack: React 18, Vite 6, Leaflet (results map), plain CSS, self-hosted fonts via `@fontsource`. No TypeScript, no router library. The build is `vite build && node scripts/prerender.mjs`. The prerender step writes the HTML that search engines read, the area guide pages and the sitemap, so a build is not complete until it has run.
 
 ## Key files
 
