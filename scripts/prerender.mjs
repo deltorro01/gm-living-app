@@ -13,8 +13,9 @@
 //      every area to dist/<city>/<area>/index.html, using the finder page's
 //      <head> with its own title, description, canonical link and share tags.
 //      These pages load no JavaScript.
-//   4. Writes the privacy notice and dist/sitemap.xml (home page, each city
-//      page and every area page).
+//   4. Writes the privacy notice, the all-areas page (/areas), the header
+//      search list (dist/search-index.json) and dist/sitemap.xml (home page,
+//      each city page, /areas and every area page).
 //   5. Deletes the temporary folder.
 //
 // On the finder pages, src/main.jsx replaces everything inside #root with the
@@ -147,6 +148,7 @@ function sitemap(ssr, today) {
   const urls = [{ loc: `${ssr.SITE_URL}/`, priority: "1.0" }];
   for (const city of Object.values(ssr.CITIES)) {
     urls.push({ loc: `${ssr.SITE_URL}${city.path}`, priority: "0.9" });
+    if (city === Object.values(ssr.CITIES)[0]) urls.push({ loc: `${ssr.SITE_URL}/areas`, priority: "0.6" });
     for (const a of ssr.cityData[city.id].areas) urls.push({ loc: `${ssr.SITE_URL}${ssr.areaPath(a.area, city)}`, priority: "0.7" });
   }
   return (
@@ -243,6 +245,27 @@ try {
     })
   );
   console.log("wrote dist/privacy/index.html");
+
+  // 4b. All areas page and the header search list
+  const allCities = cities.map((city) => ({ city, areas: ssr.cityData[city.id].areas }));
+  const allAreasBody = renderToStaticMarkup(React.createElement(ssr.AllAreasPage, { cities: allCities }));
+  await mkdir(resolve(dist, "areas"), { recursive: true });
+  await writeFile(
+    resolve(dist, "areas", "index.html"),
+    staticPageHtml(templates[homeCity.id], ssr, allAreasBody, {
+      path: "/areas",
+      title: "All areas | Where Should I Live?",
+      description: "Guides to every area covered: Greater Manchester, the Liverpool City Region and West Yorkshire, by city and borough.",
+      crumbs: [
+        ["Home", "/"],
+        ["All areas", "/areas"],
+      ],
+    })
+  );
+  const searchIndex = ssr.buildSearchIndex(ssr.CITIES, ssr.cityData);
+  await writeFile(resolve(dist, "search-index.json"), JSON.stringify(searchIndex));
+  console.log(`wrote dist/areas/index.html and dist/search-index.json (${searchIndex.length} entries)`);
+  pageCount += 1;
 
   // 5. Sitemap
   const today = new Date().toISOString().slice(0, 10);

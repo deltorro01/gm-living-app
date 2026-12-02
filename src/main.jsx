@@ -10,9 +10,25 @@ import { loadAreas } from './cityData.js'
 const city = cityFromPath(window.location.pathname)
 
 loadAreas(city.id).then((areas) => {
+  // Keep anything typed into the header search while the page was loading:
+  // the app replaces the prerendered header, search box included.
+  const box = document.querySelector('.site-search-input')
+  const typed = box?.value ?? ''
+  const wasFocused = box !== null && document.activeElement === box
+
   createRoot(document.getElementById('root')).render(
     <StrictMode>
       <App city={city} areas={areas} />
     </StrictMode>,
   )
+
+  if (typed || wasFocused) {
+    requestAnimationFrame(() => {
+      const fresh = document.querySelector('.site-search-input')
+      if (!fresh) return
+      fresh.value = typed
+      if (wasFocused) fresh.focus()
+      if (typed) fresh.dispatchEvent(new Event('input', { bubbles: true }))
+    })
+  }
 })

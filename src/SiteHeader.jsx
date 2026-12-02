@@ -4,6 +4,10 @@
 // Most of those pages load no app JavaScript, so the Cities dropdown is a plain
 // <details> element: it opens and closes without any script.
 //
+// The search box is a plain form that goes to /areas (the full list of areas).
+// public/search.js, loaded on every page, turns it into a live search with
+// suggestions as you type.
+//
 // current: "home", a city id (e.g. "manchester"), or nothing (other pages).
 
 import { CITIES } from "./cities.js";
@@ -44,6 +48,30 @@ export default function SiteHeader({ current }) {
           Where Should I Live?
         </span>
       </a>
+
+      <form className="site-search" role="search" action="/areas" method="get" autoComplete="off">
+        <label htmlFor="site-search-input" className="visually-hidden">
+          Search for an area, borough or city
+        </label>
+        <input
+          id="site-search-input"
+          className="site-search-input"
+          type="search"
+          name="q"
+          placeholder="Search areas, e.g. Chorlton"
+          role="combobox"
+          aria-autocomplete="list"
+          aria-expanded="false"
+          aria-controls="site-search-results"
+        />
+        <button type="submit" className="site-search-btn" aria-label="Search">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="7" />
+            <path d="m20 20-4-4" />
+          </svg>
+        </button>
+        <ul id="site-search-results" className="site-search-results" role="listbox" aria-label="Search suggestions" hidden />
+      </form>
 
       <nav className="site-nav" aria-label="Main">
         <a className="site-nav-link" href="/" aria-current={current === "home" ? "page" : undefined}>
