@@ -8,6 +8,8 @@
 //                          when out/greenspace.json has a "score" per area
 //   commuteCityMinutes  <- on-board bus/tram/train time (commute.mjs, run with
 //                          the TfGM timetable and the converted rail timetable)
+//   train               <- a national rail station within about a mile
+//                          (rail-stations.mjs), when out/stations.json exists
 //   lat, lng            <- added (fetch-locations.mjs)
 //   dataSources         <- added: where each calculated figure came from
 //
@@ -20,7 +22,7 @@
 // Usage:
 //   node scripts/data/apply.mjs            preview only: writes scripts/data/out/areas.candidate.json
 //   node scripts/data/apply.mjs --write    also overwrites src/data/manchester/areas.json
-// Optional: --skip=rents,schools,commute,greenspace  leaves those fields unchanged.
+// Optional: --skip=rents,schools,commute,greenspace,stations  leaves those fields unchanged.
 
 import { readFile, writeFile } from "node:fs/promises";
 import { CITY, args, OUT, AREAS_FILE, PHOTOS_FILE, SETTINGS_FOR_CITY, readOut, optionalOut } from "./city.mjs";
@@ -48,6 +50,8 @@ const rentsFile = skip.has("rents") ? null : await optionalOut("rents.json");
 const schoolsFile = skip.has("schools") ? null : await optionalOut("schools.json");
 const commuteFile = skip.has("commute") ? null : await optionalOut("commute.json");
 const greenFile = skip.has("greenspace") ? null : await optionalOut("greenspace.json");
+const stationsFile = skip.has("stations") ? null : await optionalOut("stations.json");
+const station = stationsFile && byArea(stationsFile.results);
 const rent = rentsFile && byArea(rentsFile.results);
 const school = schoolsFile && byArea(schoolsFile.results);
 const commute = commuteFile && byArea(commuteFile.results);
@@ -97,6 +101,7 @@ const updated = areas.map((a) => {
     out.greenSpace = greenRating[a.area];
     out.dataSources.greenSpace = g.note;
   }
+  if (station) out.train = station[a.area].station;
   if (commute) {
     const m = commute[a.area];
     out.commuteCityMinutes = m.onBoardMinutes;
@@ -109,5 +114,5 @@ const updated = areas.map((a) => {
 const text = JSON.stringify(updated, null, 2).replace(/\n/g, "\r\n");
 await writeFile(new URL("areas.candidate.json", OUT), text);
 if (write) await writeFile(areasFile, text);
-const used = ["prices", "safety", rent && "rents", school && "schools", commute && "commute", green && "greenspace"].filter(Boolean);
+const used = ["prices", "safety", rent && "rents", school && "schools", commute && "commute", green && "greenspace", station && "stations"].filter(Boolean);
 console.log(`applied: ${used.join(", ")}${write ? " (written to src/data/manchester/areas.json)" : " (preview only)"}`);

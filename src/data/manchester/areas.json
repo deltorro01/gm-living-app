@@ -74,7 +74,7 @@
     "schools": 3,
     "safety": 3,
     "tram": false,
-    "train": true,
+    "train": false,
     "cycling": 3,
     "driving": 4,
     "commuteCityMinutes": 65,
@@ -295,9 +295,9 @@
       "cafes": 4,
       "culturalVenues": 2,
       "stations": [
-        "Kearsley",
+        "Farnworth",
         "Moses Gate",
-        "Farnworth"
+        "Kearsley"
       ]
     },
     "lat": 53.5505,
@@ -806,7 +806,7 @@
     "schools": 3,
     "safety": 3,
     "tram": true,
-    "train": true,
+    "train": false,
     "cycling": 3,
     "driving": 4,
     "commuteCityMinutes": 33,
@@ -840,9 +840,7 @@
       "barsAndPubs": 21,
       "cafes": 3,
       "culturalVenues": 5,
-      "stations": [
-        "Bury, Bolton Street"
-      ]
+      "stations": []
     },
     "lat": 53.59269,
     "lng": -2.29877,
@@ -903,10 +901,10 @@
       "cafes": 103,
       "culturalVenues": 9,
       "stations": [
-        "Ardwick",
         "Manchester Piccadilly",
+        "Manchester Victoria",
         "Manchester Oxford Road",
-        "Manchester Victoria"
+        "Ardwick"
       ]
     },
     "lat": 53.48116,
@@ -968,11 +966,11 @@
       "cafes": 146,
       "culturalVenues": 16,
       "stations": [
+        "Manchester Victoria",
         "Manchester Piccadilly",
         "Manchester Oxford Road",
-        "Deansgate",
         "Salford Central",
-        "Manchester Victoria"
+        "Deansgate"
       ]
     },
     "lat": 53.4835,
@@ -1059,7 +1057,7 @@
     "schools": 4,
     "safety": 4,
     "tram": true,
-    "train": false,
+    "train": true,
     "cycling": 4,
     "driving": 3,
     "commuteCityMinutes": 24,
@@ -1093,7 +1091,10 @@
       "barsAndPubs": 18,
       "cafes": 21,
       "culturalVenues": 3,
-      "stations": []
+      "stations": [
+        "East Didsbury",
+        "Burnage"
+      ]
     },
     "lat": 53.41748,
     "lng": -2.23039,
@@ -1119,7 +1120,7 @@
     "schools": 5,
     "safety": 3,
     "tram": false,
-    "train": false,
+    "train": true,
     "cycling": 4,
     "driving": 3,
     "commuteCityMinutes": 31,
@@ -1153,7 +1154,10 @@
       "barsAndPubs": 16,
       "cafes": 7,
       "culturalVenues": 2,
-      "stations": []
+      "stations": [
+        "Mauldeth Road",
+        "Burnage"
+      ]
     },
     "lat": 53.43153,
     "lng": -2.22867,
@@ -1179,7 +1183,7 @@
     "schools": 4,
     "safety": 3,
     "tram": false,
-    "train": false,
+    "train": true,
     "cycling": 4,
     "driving": 2,
     "commuteCityMinutes": 23,
@@ -1213,7 +1217,9 @@
       "barsAndPubs": 11,
       "cafes": 11,
       "culturalVenues": 3,
-      "stations": []
+      "stations": [
+        "Mauldeth Road"
+      ]
     },
     "lat": 53.44343,
     "lng": -2.22675,
@@ -1299,7 +1305,7 @@
     "schools": 3,
     "safety": 2,
     "tram": true,
-    "train": true,
+    "train": false,
     "cycling": 2,
     "driving": 3,
     "commuteCityMinutes": 18,
@@ -1419,7 +1425,7 @@
     "schools": 3,
     "safety": 2,
     "tram": false,
-    "train": false,
+    "train": true,
     "cycling": 2,
     "driving": 3,
     "commuteCityMinutes": 27,
@@ -1453,7 +1459,9 @@
       "barsAndPubs": 1,
       "cafes": 0,
       "culturalVenues": 1,
-      "stations": []
+      "stations": [
+        "Moston"
+      ]
     },
     "lat": 53.51367,
     "lng": -2.18633,
@@ -1639,10 +1647,10 @@
       "cafes": 2,
       "culturalVenues": 1,
       "stations": [
-        "Ryder Brow",
-        "Ashburys",
         "Belle Vue",
-        "Gorton"
+        "Ryder Brow",
+        "Gorton",
+        "Ashburys"
       ]
     },
     "lat": 53.46245,
@@ -1849,7 +1857,7 @@
     "schools": 2,
     "safety": 4,
     "tram": false,
-    "train": false,
+    "train": true,
     "cycling": 2,
     "driving": 4,
     "commuteCityMinutes": 48,
@@ -1883,7 +1891,9 @@
       "barsAndPubs": 7,
       "cafes": 12,
       "culturalVenues": 2,
-      "stations": []
+      "stations": [
+        "Greenfield"
+      ]
     },
     "lat": 53.54861,
     "lng": -2.00532,
@@ -2755,7 +2765,7 @@
     "schools": 3,
     "safety": 3,
     "tram": false,
-    "train": false,
+    "train": true,
     "cycling": 3,
     "driving": 4,
     "commuteCityMinutes": 26,
@@ -2789,7 +2799,9 @@
       "barsAndPubs": 12,
       "cafes": 4,
       "culturalVenues": 1,
-      "stations": []
+      "stations": [
+        "Patricroft"
+      ]
     },
     "lat": 53.49195,
     "lng": -2.35585,
@@ -3123,7 +3135,7 @@
     "schools": 3,
     "safety": 3,
     "tram": false,
-    "train": false,
+    "train": true,
     "cycling": 2,
     "driving": 4,
     "commuteCityMinutes": 22,
@@ -3157,7 +3169,10 @@
       "barsAndPubs": 5,
       "cafes": 2,
       "culturalVenues": 0,
-      "stations": []
+      "stations": [
+        "Swinton (Manchester)",
+        "Clifton (Manchester)"
+      ]
     },
     "lat": 53.51316,
     "lng": -2.32342,
@@ -3402,8 +3417,8 @@
       "cafes": 5,
       "culturalVenues": 3,
       "stations": [
-        "Rose Hill Marple",
-        "Marple"
+        "Marple",
+        "Rose Hill Marple"
       ]
     },
     "lat": 53.39713,
@@ -3554,7 +3569,7 @@
     "schools": 2,
     "safety": 3,
     "tram": false,
-    "train": false,
+    "train": true,
     "cycling": 2,
     "driving": 4,
     "commuteCityMinutes": 38,
@@ -3588,7 +3603,11 @@
       "barsAndPubs": 3,
       "cafes": 1,
       "culturalVenues": 1,
-      "stations": []
+      "stations": [
+        "Hattersley",
+        "Broadbottom",
+        "Godley"
+      ]
     },
     "lat": 53.4486,
     "lng": -2.02812,
@@ -3711,7 +3730,7 @@
       "cafes": 5,
       "culturalVenues": 4,
       "stations": [
-        "Ashton-under-Lyne"
+        "Ashton-Under-Lyne"
       ]
     },
     "lat": 53.49033,
@@ -3836,9 +3855,9 @@
       "culturalVenues": 2,
       "stations": [
         "Hyde Central",
-        "Hyde North",
+        "Newton For Hyde",
         "Flowery Field",
-        "Newton for Hyde"
+        "Hyde North"
       ]
     },
     "lat": 53.45131,
@@ -3865,7 +3884,7 @@
     "schools": 2,
     "safety": 3,
     "tram": false,
-    "train": false,
+    "train": true,
     "cycling": 2,
     "driving": 4,
     "commuteCityMinutes": 37,
@@ -3899,7 +3918,10 @@
       "barsAndPubs": 7,
       "cafes": 0,
       "culturalVenues": 0,
-      "stations": []
+      "stations": [
+        "Stalybridge",
+        "Hyde North"
+      ]
     },
     "lat": 53.47702,
     "lng": -2.08193,
@@ -3925,7 +3947,7 @@
     "schools": 3,
     "safety": 3,
     "tram": true,
-    "train": false,
+    "train": true,
     "cycling": 3,
     "driving": 4,
     "commuteCityMinutes": 32,
@@ -3959,7 +3981,9 @@
       "barsAndPubs": 13,
       "cafes": 0,
       "culturalVenues": 2,
-      "stations": []
+      "stations": [
+        "Fairfield"
+      ]
     },
     "lat": 53.48078,
     "lng": -2.14474,
@@ -4020,7 +4044,7 @@
       "cafes": 0,
       "culturalVenues": 0,
       "stations": [
-        "Mossley"
+        "Mossley (Manchester)"
       ]
     },
     "lat": 53.51818,
@@ -4047,7 +4071,7 @@
     "schools": 3,
     "safety": 3,
     "tram": false,
-    "train": false,
+    "train": true,
     "cycling": 2,
     "driving": 4,
     "commuteCityMinutes": 35,
@@ -4081,7 +4105,10 @@
       "barsAndPubs": 7,
       "cafes": 2,
       "culturalVenues": 1,
-      "stations": []
+      "stations": [
+        "Guide Bridge",
+        "Fairfield"
+      ]
     },
     "lat": 53.47211,
     "lng": -2.12449,
@@ -4142,8 +4169,8 @@
       "cafes": 20,
       "culturalVenues": 6,
       "stations": [
-        "Navigation Road",
         "Altrincham",
+        "Navigation Road",
         "Hale"
       ]
     },
@@ -4231,7 +4258,7 @@
     "schools": 3,
     "safety": 4,
     "tram": true,
-    "train": false,
+    "train": true,
     "cycling": 4,
     "driving": 3,
     "commuteCityMinutes": 18,
@@ -4265,7 +4292,9 @@
       "barsAndPubs": 5,
       "cafes": 9,
       "culturalVenues": 2,
-      "stations": []
+      "stations": [
+        "Trafford Park"
+      ]
     },
     "lat": 53.44609,
     "lng": -2.30742,
@@ -4326,8 +4355,8 @@
       "cafes": 4,
       "culturalVenues": 3,
       "stations": [
-        "Chassen Road",
-        "Urmston"
+        "Urmston",
+        "Chassen Road"
       ]
     },
     "lat": 53.45762,
@@ -4451,8 +4480,8 @@
       "cafes": 18,
       "culturalVenues": 3,
       "stations": [
-        "Altrincham",
-        "Hale"
+        "Hale",
+        "Altrincham"
       ]
     },
     "lat": 53.38,
@@ -4599,7 +4628,7 @@
     "schools": 3,
     "safety": 4,
     "tram": false,
-    "train": false,
+    "train": true,
     "cycling": 2,
     "driving": 4,
     "commuteCityMinutes": 43,
@@ -4633,7 +4662,9 @@
       "barsAndPubs": 2,
       "cafes": 1,
       "culturalVenues": 0,
-      "stations": []
+      "stations": [
+        "Flixton"
+      ]
     },
     "lat": 53.43352,
     "lng": -2.38537,
@@ -4696,7 +4727,7 @@
       "stations": [
         "Wigan Wallgate",
         "Wigan North Western",
-        "Ince"
+        "Ince (Manchester)"
       ]
     },
     "lat": 53.54554,
@@ -4783,7 +4814,7 @@
     "schools": 3,
     "safety": 5,
     "tram": false,
-    "train": false,
+    "train": true,
     "cycling": 2,
     "driving": 4,
     "commuteCityMinutes": 76,
@@ -4817,7 +4848,9 @@
       "barsAndPubs": 1,
       "cafes": 0,
       "culturalVenues": 1,
-      "stations": []
+      "stations": [
+        "Gathurst"
+      ]
     },
     "lat": 53.57281,
     "lng": -2.69254,
@@ -4940,8 +4973,7 @@
       "cafes": 3,
       "culturalVenues": 1,
       "stations": [
-        "Atherton",
-        "Hag Fold"
+        "Atherton"
       ]
     },
     "lat": 53.52551,

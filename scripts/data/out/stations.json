@@ -1,0 +1,650 @@
+{
+  "source": "National rail timetable (Rail Delivery Group), via cif-to-gtfs.mjs",
+  "radiusKm": 1.6,
+  "results": [
+    {
+      "area": "Bolton",
+      "station": true,
+      "stationNames": [
+        "Bolton"
+      ],
+      "nearestKm": 0.5
+    },
+    {
+      "area": "Horwich",
+      "station": false,
+      "stationNames": [],
+      "nearestKm": null
+    },
+    {
+      "area": "Kearsley",
+      "station": true,
+      "stationNames": [
+        "Kearsley",
+        "Farnworth"
+      ],
+      "nearestKm": 0.6
+    },
+    {
+      "area": "Westhoughton",
+      "station": true,
+      "stationNames": [
+        "Westhoughton",
+        "Daisy Hill"
+      ],
+      "nearestKm": 0.8
+    },
+    {
+      "area": "Farnworth",
+      "station": true,
+      "stationNames": [
+        "Farnworth",
+        "Moses Gate",
+        "Kearsley"
+      ],
+      "nearestKm": 0.5
+    },
+    {
+      "area": "Little Lever",
+      "station": false,
+      "stationNames": [],
+      "nearestKm": null
+    },
+    {
+      "area": "Blackrod",
+      "station": true,
+      "stationNames": [
+        "Blackrod"
+      ],
+      "nearestKm": 1.3
+    },
+    {
+      "area": "Prestwich",
+      "station": false,
+      "stationNames": [],
+      "nearestKm": null
+    },
+    {
+      "area": "Whitefield",
+      "station": false,
+      "stationNames": [],
+      "nearestKm": null
+    },
+    {
+      "area": "Ramsbottom",
+      "station": false,
+      "stationNames": [],
+      "nearestKm": null
+    },
+    {
+      "area": "Radcliffe",
+      "station": false,
+      "stationNames": [],
+      "nearestKm": null
+    },
+    {
+      "area": "Tottington",
+      "station": false,
+      "stationNames": [],
+      "nearestKm": null
+    },
+    {
+      "area": "Ainsworth",
+      "station": false,
+      "stationNames": [],
+      "nearestKm": null
+    },
+    {
+      "area": "Bury",
+      "station": false,
+      "stationNames": [],
+      "nearestKm": null
+    },
+    {
+      "area": "Ancoats",
+      "station": true,
+      "stationNames": [
+        "Manchester Piccadilly",
+        "Manchester Victoria",
+        "Manchester Oxford Road",
+        "Ardwick"
+      ],
+      "nearestKm": 0.5
+    },
+    {
+      "area": "Northern Quarter",
+      "station": true,
+      "stationNames": [
+        "Manchester Victoria",
+        "Manchester Piccadilly",
+        "Manchester Oxford Road",
+        "Salford Central",
+        "Deansgate"
+      ],
+      "nearestKm": 0.7
+    },
+    {
+      "area": "Chorlton",
+      "station": false,
+      "stationNames": [],
+      "nearestKm": null
+    },
+    {
+      "area": "Didsbury",
+      "station": true,
+      "stationNames": [
+        "East Didsbury",
+        "Burnage"
+      ],
+      "nearestKm": 1
+    },
+    {
+      "area": "Withington",
+      "station": true,
+      "stationNames": [
+        "Mauldeth Road",
+        "Burnage"
+      ],
+      "nearestKm": 1.3
+    },
+    {
+      "area": "Fallowfield",
+      "station": true,
+      "stationNames": [
+        "Mauldeth Road"
+      ],
+      "nearestKm": 1.6
+    },
+    {
+      "area": "Astley",
+      "station": false,
+      "stationNames": [],
+      "nearestKm": null
+    },
+    {
+      "area": "Newton Heath",
+      "station": false,
+      "stationNames": [],
+      "nearestKm": null
+    },
+    {
+      "area": "Harpurhey",
+      "station": false,
+      "stationNames": [],
+      "nearestKm": null
+    },
+    {
+      "area": "Moston",
+      "station": true,
+      "stationNames": [
+        "Moston"
+      ],
+      "nearestKm": 1.4
+    },
+    {
+      "area": "Levenshulme",
+      "station": true,
+      "stationNames": [
+        "Levenshulme"
+      ],
+      "nearestKm": 0.6
+    },
+    {
+      "area": "Burnage",
+      "station": true,
+      "stationNames": [
+        "Burnage",
+        "Mauldeth Road"
+      ],
+      "nearestKm": 0.9
+    },
+    {
+      "area": "Gorton",
+      "station": true,
+      "stationNames": [
+        "Belle Vue",
+        "Ryder Brow",
+        "Gorton",
+        "Ashburys"
+      ],
+      "nearestKm": 0.4
+    },
+    {
+      "area": "Benchill",
+      "station": false,
+      "stationNames": [],
+      "nearestKm": null
+    },
+    {
+      "area": "Wythenshawe",
+      "station": false,
+      "stationNames": [],
+      "nearestKm": null
+    },
+    {
+      "area": "Oldham",
+      "station": false,
+      "stationNames": [],
+      "nearestKm": null
+    },
+    {
+      "area": "Saddleworth",
+      "station": true,
+      "stationNames": [
+        "Greenfield"
+      ],
+      "nearestKm": 1.3
+    },
+    {
+      "area": "Failsworth",
+      "station": false,
+      "stationNames": [],
+      "nearestKm": null
+    },
+    {
+      "area": "Royton",
+      "station": false,
+      "stationNames": [],
+      "nearestKm": null
+    },
+    {
+      "area": "Chadderton",
+      "station": false,
+      "stationNames": [],
+      "nearestKm": null
+    },
+    {
+      "area": "Lees",
+      "station": false,
+      "stationNames": [],
+      "nearestKm": null
+    },
+    {
+      "area": "Delph",
+      "station": false,
+      "stationNames": [],
+      "nearestKm": null
+    },
+    {
+      "area": "Greenfield",
+      "station": true,
+      "stationNames": [
+        "Greenfield"
+      ],
+      "nearestKm": 0.9
+    },
+    {
+      "area": "Rochdale",
+      "station": true,
+      "stationNames": [
+        "Rochdale"
+      ],
+      "nearestKm": 0.8
+    },
+    {
+      "area": "Littleborough",
+      "station": true,
+      "stationNames": [
+        "Littleborough"
+      ],
+      "nearestKm": 0.1
+    },
+    {
+      "area": "Milnrow",
+      "station": false,
+      "stationNames": [],
+      "nearestKm": null
+    },
+    {
+      "area": "Wardle",
+      "station": false,
+      "stationNames": [],
+      "nearestKm": null
+    },
+    {
+      "area": "Whitworth",
+      "station": false,
+      "stationNames": [],
+      "nearestKm": null
+    },
+    {
+      "area": "Heywood",
+      "station": false,
+      "stationNames": [],
+      "nearestKm": null
+    },
+    {
+      "area": "Middleton",
+      "station": false,
+      "stationNames": [],
+      "nearestKm": null
+    },
+    {
+      "area": "Salford Quays",
+      "station": false,
+      "stationNames": [],
+      "nearestKm": null
+    },
+    {
+      "area": "Monton",
+      "station": true,
+      "stationNames": [
+        "Patricroft"
+      ],
+      "nearestKm": 0.7
+    },
+    {
+      "area": "Worsley",
+      "station": false,
+      "stationNames": [],
+      "nearestKm": null
+    },
+    {
+      "area": "Eccles",
+      "station": true,
+      "stationNames": [
+        "Eccles",
+        "Patricroft"
+      ],
+      "nearestKm": 0.4
+    },
+    {
+      "area": "Boothstown",
+      "station": false,
+      "stationNames": [],
+      "nearestKm": null
+    },
+    {
+      "area": "Walkden",
+      "station": true,
+      "stationNames": [
+        "Walkden"
+      ],
+      "nearestKm": 0.5
+    },
+    {
+      "area": "Swinton",
+      "station": true,
+      "stationNames": [
+        "Swinton (Manchester)",
+        "Moorside"
+      ],
+      "nearestKm": 0.3
+    },
+    {
+      "area": "Pendlebury",
+      "station": true,
+      "stationNames": [
+        "Swinton (Manchester)",
+        "Clifton (Manchester)"
+      ],
+      "nearestKm": 0.9
+    },
+    {
+      "area": "Heaton Moor",
+      "station": true,
+      "stationNames": [
+        "Heaton Chapel"
+      ],
+      "nearestKm": 0.5
+    },
+    {
+      "area": "Bramhall",
+      "station": true,
+      "stationNames": [
+        "Bramhall"
+      ],
+      "nearestKm": 0.3
+    },
+    {
+      "area": "Cheadle",
+      "station": false,
+      "stationNames": [],
+      "nearestKm": null
+    },
+    {
+      "area": "Marple",
+      "station": true,
+      "stationNames": [
+        "Marple",
+        "Rose Hill Marple"
+      ],
+      "nearestKm": 0.6
+    },
+    {
+      "area": "Stockport",
+      "station": true,
+      "stationNames": [
+        "Stockport"
+      ],
+      "nearestKm": 0.4
+    },
+    {
+      "area": "Broadbottom",
+      "station": true,
+      "stationNames": [
+        "Broadbottom"
+      ],
+      "nearestKm": 0.4
+    },
+    {
+      "area": "Hattersley",
+      "station": true,
+      "stationNames": [
+        "Hattersley",
+        "Broadbottom",
+        "Godley"
+      ],
+      "nearestKm": 0.9
+    },
+    {
+      "area": "Guide Bridge",
+      "station": true,
+      "stationNames": [
+        "Guide Bridge"
+      ],
+      "nearestKm": 0.4
+    },
+    {
+      "area": "Ashton-under-Lyne",
+      "station": true,
+      "stationNames": [
+        "Ashton-Under-Lyne"
+      ],
+      "nearestKm": 0.1
+    },
+    {
+      "area": "Stalybridge",
+      "station": true,
+      "stationNames": [
+        "Stalybridge"
+      ],
+      "nearestKm": 0.5
+    },
+    {
+      "area": "Hyde",
+      "station": true,
+      "stationNames": [
+        "Hyde Central",
+        "Newton For Hyde",
+        "Flowery Field",
+        "Hyde North"
+      ],
+      "nearestKm": 0.4
+    },
+    {
+      "area": "Dukinfield",
+      "station": true,
+      "stationNames": [
+        "Stalybridge",
+        "Hyde North"
+      ],
+      "nearestKm": 1.4
+    },
+    {
+      "area": "Droylsden",
+      "station": true,
+      "stationNames": [
+        "Fairfield"
+      ],
+      "nearestKm": 1
+    },
+    {
+      "area": "Mossley",
+      "station": true,
+      "stationNames": [
+        "Mossley (Manchester)"
+      ],
+      "nearestKm": 0.5
+    },
+    {
+      "area": "Audenshaw",
+      "station": true,
+      "stationNames": [
+        "Guide Bridge",
+        "Fairfield"
+      ],
+      "nearestKm": 0.8
+    },
+    {
+      "area": "Altrincham",
+      "station": true,
+      "stationNames": [
+        "Altrincham",
+        "Navigation Road",
+        "Hale"
+      ],
+      "nearestKm": 0.3
+    },
+    {
+      "area": "Sale",
+      "station": false,
+      "stationNames": [],
+      "nearestKm": null
+    },
+    {
+      "area": "Stretford",
+      "station": true,
+      "stationNames": [
+        "Trafford Park"
+      ],
+      "nearestKm": 1
+    },
+    {
+      "area": "Urmston",
+      "station": true,
+      "stationNames": [
+        "Urmston",
+        "Chassen Road"
+      ],
+      "nearestKm": 1
+    },
+    {
+      "area": "Timperley",
+      "station": true,
+      "stationNames": [
+        "Navigation Road"
+      ],
+      "nearestKm": 1.3
+    },
+    {
+      "area": "Hale",
+      "station": true,
+      "stationNames": [
+        "Hale",
+        "Altrincham"
+      ],
+      "nearestKm": 0.5
+    },
+    {
+      "area": "Hale Barns",
+      "station": false,
+      "stationNames": [],
+      "nearestKm": null
+    },
+    {
+      "area": "Partington",
+      "station": false,
+      "stationNames": [],
+      "nearestKm": null
+    },
+    {
+      "area": "Carrington",
+      "station": true,
+      "stationNames": [
+        "Flixton"
+      ],
+      "nearestKm": 1.2
+    },
+    {
+      "area": "Wigan",
+      "station": true,
+      "stationNames": [
+        "Wigan Wallgate",
+        "Wigan North Western",
+        "Ince (Manchester)"
+      ],
+      "nearestKm": 0.3
+    },
+    {
+      "area": "Standish",
+      "station": false,
+      "stationNames": [],
+      "nearestKm": null
+    },
+    {
+      "area": "Shevington",
+      "station": true,
+      "stationNames": [
+        "Gathurst"
+      ],
+      "nearestKm": 1.5
+    },
+    {
+      "area": "Hindley",
+      "station": true,
+      "stationNames": [
+        "Hindley"
+      ],
+      "nearestKm": 1
+    },
+    {
+      "area": "Atherton",
+      "station": true,
+      "stationNames": [
+        "Atherton"
+      ],
+      "nearestKm": 0.7
+    },
+    {
+      "area": "Leigh",
+      "station": false,
+      "stationNames": [],
+      "nearestKm": null
+    },
+    {
+      "area": "Golborne",
+      "station": false,
+      "stationNames": [],
+      "nearestKm": null
+    },
+    {
+      "area": "Lowton",
+      "station": false,
+      "stationNames": [],
+      "nearestKm": null
+    },
+    {
+      "area": "Ashton-in-Makerfield",
+      "station": false,
+      "stationNames": [],
+      "nearestKm": null
+    },
+    {
+      "area": "Tyldesley",
+      "station": false,
+      "stationNames": [],
+      "nearestKm": null
+    }
+  ]
+}
