@@ -1,0 +1,1262 @@
+{
+  "source": "OpenStreetMap (Geofabrik extracts)",
+  "radiusM": 1000,
+  "results": [
+    {
+      "area": "Bolton",
+      "nightlife": 44,
+      "cafes": 41,
+      "culture": 7,
+      "amenities": 587,
+      "mainRoadKm": 13.9,
+      "cycleKm": 5.3,
+      "motorwayKm": 0.7,
+      "station": true,
+      "stationNames": [
+        "Bolton"
+      ],
+      "greenShare": 12.7
+    },
+    {
+      "area": "Horwich",
+      "nightlife": 18,
+      "cafes": 9,
+      "culture": 2,
+      "amenities": 207,
+      "mainRoadKm": 2.5,
+      "cycleKm": 0.2,
+      "motorwayKm": 1.7,
+      "station": false,
+      "stationNames": [],
+      "greenShare": 26.3
+    },
+    {
+      "area": "Kearsley",
+      "nightlife": 6,
+      "cafes": 1,
+      "culture": 0,
+      "amenities": 64,
+      "mainRoadKm": 7.3,
+      "cycleKm": 3.2,
+      "motorwayKm": 1,
+      "station": true,
+      "stationNames": [
+        "Kearsley",
+        "Farnworth"
+      ],
+      "greenShare": 36.7
+    },
+    {
+      "area": "Westhoughton",
+      "nightlife": 11,
+      "cafes": 4,
+      "culture": 1,
+      "amenities": 212,
+      "mainRoadKm": 3.1,
+      "cycleKm": 1.6,
+      "motorwayKm": 2,
+      "station": true,
+      "stationNames": [
+        "Westhoughton",
+        "Daisy Hill"
+      ],
+      "greenShare": 22.7
+    },
+    {
+      "area": "Farnworth",
+      "nightlife": 15,
+      "cafes": 4,
+      "culture": 2,
+      "amenities": 249,
+      "mainRoadKm": 11.3,
+      "cycleKm": 3.2,
+      "motorwayKm": 0.8,
+      "station": true,
+      "stationNames": [
+        "Kearsley",
+        "Moses Gate",
+        "Farnworth"
+      ],
+      "greenShare": 32.3
+    },
+    {
+      "area": "Little Lever",
+      "nightlife": 6,
+      "cafes": 3,
+      "culture": 1,
+      "amenities": 115,
+      "mainRoadKm": 2.2,
+      "cycleKm": 6.7,
+      "motorwayKm": 1.9,
+      "station": false,
+      "stationNames": [],
+      "greenShare": 34.7
+    },
+    {
+      "area": "Blackrod",
+      "nightlife": 3,
+      "cafes": 1,
+      "culture": 1,
+      "amenities": 32,
+      "mainRoadKm": 1.9,
+      "cycleKm": 0,
+      "motorwayKm": 1.1,
+      "station": true,
+      "stationNames": [
+        "Blackrod"
+      ],
+      "greenShare": 69.2
+    },
+    {
+      "area": "Prestwich",
+      "nightlife": 13,
+      "cafes": 4,
+      "culture": 1,
+      "amenities": 126,
+      "mainRoadKm": 7.1,
+      "cycleKm": 5.2,
+      "motorwayKm": 0.8,
+      "station": false,
+      "stationNames": [],
+      "greenShare": 26.1
+    },
+    {
+      "area": "Whitefield",
+      "nightlife": 7,
+      "cafes": 1,
+      "culture": 1,
+      "amenities": 143,
+      "mainRoadKm": 7,
+      "cycleKm": 0.4,
+      "motorwayKm": 1,
+      "station": false,
+      "stationNames": [],
+      "greenShare": 24.6
+    },
+    {
+      "area": "Ramsbottom",
+      "nightlife": 14,
+      "cafes": 8,
+      "culture": 3,
+      "amenities": 117,
+      "mainRoadKm": 5,
+      "cycleKm": 0.5,
+      "motorwayKm": 2.8,
+      "station": true,
+      "stationNames": [
+        "Ramsbottom"
+      ],
+      "greenShare": 49.5
+    },
+    {
+      "area": "Radcliffe",
+      "nightlife": 7,
+      "cafes": 2,
+      "culture": 1,
+      "amenities": 96,
+      "mainRoadKm": 3.7,
+      "cycleKm": 7.2,
+      "motorwayKm": 3.4,
+      "station": false,
+      "stationNames": [],
+      "greenShare": 36.5
+    },
+    {
+      "area": "Tottington",
+      "nightlife": 4,
+      "cafes": 0,
+      "culture": 1,
+      "amenities": 43,
+      "mainRoadKm": 0,
+      "cycleKm": 2.9,
+      "motorwayKm": 3.5,
+      "station": false,
+      "stationNames": [],
+      "greenShare": 51
+    },
+    {
+      "area": "Ainsworth",
+      "nightlife": 2,
+      "cafes": 0,
+      "culture": 1,
+      "amenities": 18,
+      "mainRoadKm": 0.2,
+      "cycleKm": 0,
+      "motorwayKm": 4.3,
+      "station": false,
+      "stationNames": [],
+      "greenShare": 76.8
+    },
+    {
+      "area": "Bury",
+      "nightlife": 21,
+      "cafes": 3,
+      "culture": 5,
+      "amenities": 259,
+      "mainRoadKm": 9.4,
+      "cycleKm": 11.5,
+      "motorwayKm": 1.8,
+      "station": true,
+      "stationNames": [
+        "Bury, Bolton Street"
+      ],
+      "greenShare": 14.5
+    },
+    {
+      "area": "Ancoats",
+      "nightlife": 176,
+      "cafes": 103,
+      "culture": 9,
+      "amenities": 1494,
+      "mainRoadKm": 15.3,
+      "cycleKm": 13.4,
+      "motorwayKm": 0.9,
+      "station": true,
+      "stationNames": [
+        "Ardwick",
+        "Manchester Piccadilly",
+        "Manchester Oxford Road",
+        "Manchester Victoria"
+      ],
+      "greenShare": 8.6
+    },
+    {
+      "area": "Northern Quarter",
+      "nightlife": 227,
+      "cafes": 146,
+      "culture": 16,
+      "amenities": 2014,
+      "mainRoadKm": 14.1,
+      "cycleKm": 12.1,
+      "motorwayKm": 1.2,
+      "station": true,
+      "stationNames": [
+        "Manchester Piccadilly",
+        "Manchester Oxford Road",
+        "Deansgate",
+        "Salford Central",
+        "Manchester Victoria"
+      ],
+      "greenShare": 4.1
+    },
+    {
+      "area": "Chorlton",
+      "nightlife": 18,
+      "cafes": 12,
+      "culture": 1,
+      "amenities": 289,
+      "mainRoadKm": 3.6,
+      "cycleKm": 10.3,
+      "motorwayKm": 2.1,
+      "station": false,
+      "stationNames": [],
+      "greenShare": 15.3
+    },
+    {
+      "area": "Didsbury",
+      "nightlife": 18,
+      "cafes": 21,
+      "culture": 3,
+      "amenities": 354,
+      "mainRoadKm": 3.8,
+      "cycleKm": 4.3,
+      "motorwayKm": 1.8,
+      "station": true,
+      "stationNames": [
+        "East Didsbury",
+        "Burnage"
+      ],
+      "greenShare": 18.5
+    },
+    {
+      "area": "Withington",
+      "nightlife": 16,
+      "cafes": 7,
+      "culture": 2,
+      "amenities": 215,
+      "mainRoadKm": 0,
+      "cycleKm": 4.2,
+      "motorwayKm": 2.6,
+      "station": true,
+      "stationNames": [
+        "Burnage",
+        "Mauldeth Road"
+      ],
+      "greenShare": 7
+    },
+    {
+      "area": "Fallowfield",
+      "nightlife": 11,
+      "cafes": 11,
+      "culture": 3,
+      "amenities": 329,
+      "mainRoadKm": 3.5,
+      "cycleKm": 5.6,
+      "motorwayKm": 3.2,
+      "station": false,
+      "stationNames": [],
+      "greenShare": 21.5
+    },
+    {
+      "area": "Astley",
+      "nightlife": 6,
+      "cafes": 5,
+      "culture": 4,
+      "amenities": 103,
+      "mainRoadKm": 6.5,
+      "cycleKm": 7.6,
+      "motorwayKm": 1.5,
+      "station": true,
+      "stationNames": [
+        "Whitehead Lane",
+        "Trencherbone Platform"
+      ],
+      "greenShare": 27.2
+    },
+    {
+      "area": "Newton Heath",
+      "nightlife": 4,
+      "cafes": 1,
+      "culture": 2,
+      "amenities": 88,
+      "mainRoadKm": 2.2,
+      "cycleKm": 17,
+      "motorwayKm": 3.6,
+      "station": false,
+      "stationNames": [],
+      "greenShare": 27
+    },
+    {
+      "area": "Harpurhey",
+      "nightlife": 3,
+      "cafes": 1,
+      "culture": 2,
+      "amenities": 86,
+      "mainRoadKm": 2.6,
+      "cycleKm": 3.9,
+      "motorwayKm": 3.1,
+      "station": false,
+      "stationNames": [],
+      "greenShare": 29.5
+    },
+    {
+      "area": "Moston",
+      "nightlife": 1,
+      "cafes": 0,
+      "culture": 1,
+      "amenities": 64,
+      "mainRoadKm": 0,
+      "cycleKm": 4.1,
+      "motorwayKm": 1.8,
+      "station": true,
+      "stationNames": [
+        "Moston"
+      ],
+      "greenShare": 36.9
+    },
+    {
+      "area": "Levenshulme",
+      "nightlife": 14,
+      "cafes": 8,
+      "culture": 2,
+      "amenities": 346,
+      "mainRoadKm": 2.4,
+      "cycleKm": 8.9,
+      "motorwayKm": 3.5,
+      "station": true,
+      "stationNames": [
+        "Levenshulme"
+      ],
+      "greenShare": 31.2
+    },
+    {
+      "area": "Burnage",
+      "nightlife": 2,
+      "cafes": 2,
+      "culture": 1,
+      "amenities": 114,
+      "mainRoadKm": 3.5,
+      "cycleKm": 6.8,
+      "motorwayKm": 2.5,
+      "station": true,
+      "stationNames": [
+        "Burnage",
+        "Mauldeth Road"
+      ],
+      "greenShare": 19.5
+    },
+    {
+      "area": "Gorton",
+      "nightlife": 5,
+      "cafes": 2,
+      "culture": 1,
+      "amenities": 157,
+      "mainRoadKm": 2.9,
+      "cycleKm": 6.9,
+      "motorwayKm": 2.9,
+      "station": true,
+      "stationNames": [
+        "Ryder Brow",
+        "Ashburys",
+        "Belle Vue",
+        "Gorton"
+      ],
+      "greenShare": 12.5
+    },
+    {
+      "area": "Benchill",
+      "nightlife": 1,
+      "cafes": 1,
+      "culture": 0,
+      "amenities": 98,
+      "mainRoadKm": 7.7,
+      "cycleKm": 8.6,
+      "motorwayKm": 0.5,
+      "station": false,
+      "stationNames": [],
+      "greenShare": 9.4
+    },
+    {
+      "area": "Wythenshawe",
+      "nightlife": 1,
+      "cafes": 0,
+      "culture": 0,
+      "amenities": 99,
+      "mainRoadKm": 5.4,
+      "cycleKm": 9.7,
+      "motorwayKm": 0.3,
+      "station": false,
+      "stationNames": [],
+      "greenShare": 12.6
+    },
+    {
+      "area": "Oldham",
+      "nightlife": 18,
+      "cafes": 20,
+      "culture": 6,
+      "amenities": 515,
+      "mainRoadKm": 14.3,
+      "cycleKm": 13.2,
+      "motorwayKm": 0.5,
+      "station": false,
+      "stationNames": [],
+      "greenShare": 21.6
+    },
+    {
+      "area": "Saddleworth",
+      "nightlife": 7,
+      "cafes": 12,
+      "culture": 2,
+      "amenities": 216,
+      "mainRoadKm": 3.1,
+      "cycleKm": 3.6,
+      "motorwayKm": 7,
+      "station": true,
+      "stationNames": [
+        "Greenfield"
+      ],
+      "greenShare": 62.8
+    },
+    {
+      "area": "Failsworth",
+      "nightlife": 11,
+      "cafes": 1,
+      "culture": 2,
+      "amenities": 140,
+      "mainRoadKm": 4.6,
+      "cycleKm": 5.7,
+      "motorwayKm": 1.7,
+      "station": false,
+      "stationNames": [],
+      "greenShare": 22.8
+    },
+    {
+      "area": "Royton",
+      "nightlife": 16,
+      "cafes": 2,
+      "culture": 1,
+      "amenities": 176,
+      "mainRoadKm": 4.4,
+      "cycleKm": 4.6,
+      "motorwayKm": 1.7,
+      "station": false,
+      "stationNames": [],
+      "greenShare": 22.5
+    },
+    {
+      "area": "Chadderton",
+      "nightlife": 5,
+      "cafes": 3,
+      "culture": 1,
+      "amenities": 231,
+      "mainRoadKm": 8.9,
+      "cycleKm": 12.2,
+      "motorwayKm": 1,
+      "station": false,
+      "stationNames": [],
+      "greenShare": 22
+    },
+    {
+      "area": "Lees",
+      "nightlife": 9,
+      "cafes": 3,
+      "culture": 1,
+      "amenities": 120,
+      "mainRoadKm": 2.1,
+      "cycleKm": 4.3,
+      "motorwayKm": 2.5,
+      "station": false,
+      "stationNames": [],
+      "greenShare": 36.8
+    },
+    {
+      "area": "Delph",
+      "nightlife": 6,
+      "cafes": 1,
+      "culture": 1,
+      "amenities": 38,
+      "mainRoadKm": 4.1,
+      "cycleKm": 0.8,
+      "motorwayKm": 6.6,
+      "station": false,
+      "stationNames": [],
+      "greenShare": 69.7
+    },
+    {
+      "area": "Greenfield",
+      "nightlife": 5,
+      "cafes": 3,
+      "culture": 1,
+      "amenities": 91,
+      "mainRoadKm": 4.4,
+      "cycleKm": 2.6,
+      "motorwayKm": 7,
+      "station": true,
+      "stationNames": [
+        "Greenfield"
+      ],
+      "greenShare": 59.6
+    },
+    {
+      "area": "Rochdale",
+      "nightlife": 18,
+      "cafes": 4,
+      "culture": 5,
+      "amenities": 212,
+      "mainRoadKm": 10.1,
+      "cycleKm": 7.4,
+      "motorwayKm": 2.1,
+      "station": true,
+      "stationNames": [
+        "Rochdale"
+      ],
+      "greenShare": 11.6
+    },
+    {
+      "area": "Littleborough",
+      "nightlife": 7,
+      "cafes": 0,
+      "culture": 0,
+      "amenities": 57,
+      "mainRoadKm": 3,
+      "cycleKm": 4,
+      "motorwayKm": 4.3,
+      "station": true,
+      "stationNames": [
+        "Littleborough"
+      ],
+      "greenShare": 35.4
+    },
+    {
+      "area": "Milnrow",
+      "nightlife": 8,
+      "cafes": 1,
+      "culture": 1,
+      "amenities": 83,
+      "mainRoadKm": 4.2,
+      "cycleKm": 12.1,
+      "motorwayKm": 1,
+      "station": false,
+      "stationNames": [],
+      "greenShare": 21.5
+    },
+    {
+      "area": "Wardle",
+      "nightlife": 2,
+      "cafes": 0,
+      "culture": 1,
+      "amenities": 21,
+      "mainRoadKm": 0,
+      "cycleKm": 0.2,
+      "motorwayKm": 5.2,
+      "station": false,
+      "stationNames": [],
+      "greenShare": 13.1
+    },
+    {
+      "area": "Whitworth",
+      "nightlife": 0,
+      "cafes": 0,
+      "culture": 0,
+      "amenities": 0,
+      "mainRoadKm": 0.5,
+      "cycleKm": 0.6,
+      "motorwayKm": 6.8,
+      "station": false,
+      "stationNames": [],
+      "greenShare": 14.5
+    },
+    {
+      "area": "Heywood",
+      "nightlife": 8,
+      "cafes": 6,
+      "culture": 1,
+      "amenities": 121,
+      "mainRoadKm": 3.6,
+      "cycleKm": 0.7,
+      "motorwayKm": 2.1,
+      "station": true,
+      "stationNames": [
+        "Heywood"
+      ],
+      "greenShare": 17.2
+    },
+    {
+      "area": "Middleton",
+      "nightlife": 14,
+      "cafes": 2,
+      "culture": 1,
+      "amenities": 141,
+      "mainRoadKm": 5.7,
+      "cycleKm": 3.2,
+      "motorwayKm": 1.7,
+      "station": false,
+      "stationNames": [],
+      "greenShare": 24.1
+    },
+    {
+      "area": "Salford Quays",
+      "nightlife": 10,
+      "cafes": 11,
+      "culture": 3,
+      "amenities": 278,
+      "mainRoadKm": 7.6,
+      "cycleKm": 27,
+      "motorwayKm": 1.3,
+      "station": false,
+      "stationNames": [],
+      "greenShare": 10.7
+    },
+    {
+      "area": "Monton",
+      "nightlife": 12,
+      "cafes": 4,
+      "culture": 1,
+      "amenities": 139,
+      "mainRoadKm": 3.7,
+      "cycleKm": 10.3,
+      "motorwayKm": 1.1,
+      "station": true,
+      "stationNames": [
+        "Patricroft"
+      ],
+      "greenShare": 25.5
+    },
+    {
+      "area": "Worsley",
+      "nightlife": 2,
+      "cafes": 1,
+      "culture": 1,
+      "amenities": 130,
+      "mainRoadKm": 10.3,
+      "cycleKm": 18.7,
+      "motorwayKm": 0.6,
+      "station": false,
+      "stationNames": [],
+      "greenShare": 56
+    },
+    {
+      "area": "Eccles",
+      "nightlife": 11,
+      "cafes": 4,
+      "culture": 1,
+      "amenities": 115,
+      "mainRoadKm": 10.7,
+      "cycleKm": 10.6,
+      "motorwayKm": 0.3,
+      "station": true,
+      "stationNames": [
+        "Eccles",
+        "Patricroft"
+      ],
+      "greenShare": 7.4
+    },
+    {
+      "area": "Boothstown",
+      "nightlife": 7,
+      "cafes": 4,
+      "culture": 1,
+      "amenities": 213,
+      "mainRoadKm": 6.1,
+      "cycleKm": 16.4,
+      "motorwayKm": 2,
+      "station": false,
+      "stationNames": [],
+      "greenShare": 42.3
+    },
+    {
+      "area": "Walkden",
+      "nightlife": 6,
+      "cafes": 6,
+      "culture": 1,
+      "amenities": 192,
+      "mainRoadKm": 5.3,
+      "cycleKm": 12.9,
+      "motorwayKm": 1.3,
+      "station": true,
+      "stationNames": [
+        "Walkden"
+      ],
+      "greenShare": 19.3
+    },
+    {
+      "area": "Swinton",
+      "nightlife": 10,
+      "cafes": 1,
+      "culture": 1,
+      "amenities": 135,
+      "mainRoadKm": 6.2,
+      "cycleKm": 9.9,
+      "motorwayKm": 1.5,
+      "station": true,
+      "stationNames": [
+        "Swinton (Manchester)",
+        "Moorside"
+      ],
+      "greenShare": 11.4
+    },
+    {
+      "area": "Pendlebury",
+      "nightlife": 5,
+      "cafes": 2,
+      "culture": 0,
+      "amenities": 73,
+      "mainRoadKm": 4.1,
+      "cycleKm": 11.9,
+      "motorwayKm": 1.2,
+      "station": true,
+      "stationNames": [
+        "Clifton",
+        "Swinton (Manchester)"
+      ],
+      "greenShare": 28.7
+    },
+    {
+      "area": "Heaton Moor",
+      "nightlife": 14,
+      "cafes": 8,
+      "culture": 2,
+      "amenities": 281,
+      "mainRoadKm": 2.7,
+      "cycleKm": 6.3,
+      "motorwayKm": 1.6,
+      "station": true,
+      "stationNames": [
+        "Heaton Chapel"
+      ],
+      "greenShare": 16.2
+    },
+    {
+      "area": "Bramhall",
+      "nightlife": 7,
+      "cafes": 2,
+      "culture": 1,
+      "amenities": 97,
+      "mainRoadKm": 3.2,
+      "cycleKm": 5.2,
+      "motorwayKm": 1.5,
+      "station": true,
+      "stationNames": [
+        "Bramhall"
+      ],
+      "greenShare": 21.6
+    },
+    {
+      "area": "Cheadle",
+      "nightlife": 4,
+      "cafes": 1,
+      "culture": 1,
+      "amenities": 91,
+      "mainRoadKm": 2.5,
+      "cycleKm": 7.1,
+      "motorwayKm": 1.4,
+      "station": false,
+      "stationNames": [],
+      "greenShare": 23.9
+    },
+    {
+      "area": "Marple",
+      "nightlife": 13,
+      "cafes": 5,
+      "culture": 3,
+      "amenities": 151,
+      "mainRoadKm": 2.1,
+      "cycleKm": 3.9,
+      "motorwayKm": 5.2,
+      "station": true,
+      "stationNames": [
+        "Rose Hill Marple",
+        "Marple"
+      ],
+      "greenShare": 28.6
+    },
+    {
+      "area": "Stockport",
+      "nightlife": 54,
+      "cafes": 45,
+      "culture": 9,
+      "amenities": 747,
+      "mainRoadKm": 13.8,
+      "cycleKm": 22.8,
+      "motorwayKm": 0.7,
+      "station": true,
+      "stationNames": [
+        "Stockport"
+      ],
+      "greenShare": 15.9
+    },
+    {
+      "area": "Broadbottom",
+      "nightlife": 1,
+      "cafes": 0,
+      "culture": 0,
+      "amenities": 24,
+      "mainRoadKm": 0,
+      "cycleKm": 0.5,
+      "motorwayKm": 1.9,
+      "station": true,
+      "stationNames": [
+        "Broadbottom"
+      ],
+      "greenShare": 68.1
+    },
+    {
+      "area": "Hattersley",
+      "nightlife": 3,
+      "cafes": 1,
+      "culture": 1,
+      "amenities": 36,
+      "mainRoadKm": 7.2,
+      "cycleKm": 1,
+      "motorwayKm": 0.7,
+      "station": true,
+      "stationNames": [
+        "Broadbottom",
+        "Hattersley"
+      ],
+      "greenShare": 46.3
+    },
+    {
+      "area": "Guide Bridge",
+      "nightlife": 6,
+      "cafes": 4,
+      "culture": 0,
+      "amenities": 72,
+      "mainRoadKm": 12.1,
+      "cycleKm": 14,
+      "motorwayKm": 0.9,
+      "station": true,
+      "stationNames": [
+        "Guide Bridge"
+      ],
+      "greenShare": 17.8
+    },
+    {
+      "area": "Ashton-under-Lyne",
+      "nightlife": 10,
+      "cafes": 5,
+      "culture": 4,
+      "amenities": 172,
+      "mainRoadKm": 9.6,
+      "cycleKm": 7.2,
+      "motorwayKm": 1.5,
+      "station": true,
+      "stationNames": [
+        "Ashton-under-Lyne"
+      ],
+      "greenShare": 9.2
+    },
+    {
+      "area": "Stalybridge",
+      "nightlife": 20,
+      "cafes": 2,
+      "culture": 2,
+      "amenities": 160,
+      "mainRoadKm": 3.2,
+      "cycleKm": 2.5,
+      "motorwayKm": 3.6,
+      "station": true,
+      "stationNames": [
+        "Stalybridge"
+      ],
+      "greenShare": 26
+    },
+    {
+      "area": "Hyde",
+      "nightlife": 14,
+      "cafes": 5,
+      "culture": 2,
+      "amenities": 112,
+      "mainRoadKm": 8.8,
+      "cycleKm": 4.3,
+      "motorwayKm": 0.4,
+      "station": true,
+      "stationNames": [
+        "Hyde Central",
+        "Hyde North",
+        "Flowery Field",
+        "Newton for Hyde"
+      ],
+      "greenShare": 22
+    },
+    {
+      "area": "Dukinfield",
+      "nightlife": 7,
+      "cafes": 0,
+      "culture": 0,
+      "amenities": 66,
+      "mainRoadKm": 1.4,
+      "cycleKm": 3.7,
+      "motorwayKm": 2.5,
+      "station": true,
+      "stationNames": [
+        "Hyde North",
+        "Stalybridge"
+      ],
+      "greenShare": 18.1
+    },
+    {
+      "area": "Droylsden",
+      "nightlife": 13,
+      "cafes": 0,
+      "culture": 2,
+      "amenities": 141,
+      "mainRoadKm": 4.1,
+      "cycleKm": 13.2,
+      "motorwayKm": 1.4,
+      "station": true,
+      "stationNames": [
+        "Fairfield"
+      ],
+      "greenShare": 17.7
+    },
+    {
+      "area": "Mossley",
+      "nightlife": 5,
+      "cafes": 0,
+      "culture": 0,
+      "amenities": 63,
+      "mainRoadKm": 4.1,
+      "cycleKm": 1.6,
+      "motorwayKm": 4.8,
+      "station": true,
+      "stationNames": [
+        "Mossley"
+      ],
+      "greenShare": 52.2
+    },
+    {
+      "area": "Audenshaw",
+      "nightlife": 7,
+      "cafes": 2,
+      "culture": 1,
+      "amenities": 72,
+      "mainRoadKm": 10.3,
+      "cycleKm": 10.6,
+      "motorwayKm": 0.4,
+      "station": true,
+      "stationNames": [
+        "Guide Bridge",
+        "Fairfield"
+      ],
+      "greenShare": 14.7
+    },
+    {
+      "area": "Altrincham",
+      "nightlife": 17,
+      "cafes": 20,
+      "culture": 6,
+      "amenities": 320,
+      "mainRoadKm": 6.1,
+      "cycleKm": 2.3,
+      "motorwayKm": 4.4,
+      "station": true,
+      "stationNames": [
+        "Navigation Road",
+        "Altrincham",
+        "Hale"
+      ],
+      "greenShare": 13.8
+    },
+    {
+      "area": "Sale",
+      "nightlife": 16,
+      "cafes": 19,
+      "culture": 4,
+      "amenities": 349,
+      "mainRoadKm": 3.9,
+      "cycleKm": 4.9,
+      "motorwayKm": 1.3,
+      "station": false,
+      "stationNames": [],
+      "greenShare": 10.1
+    },
+    {
+      "area": "Stretford",
+      "nightlife": 5,
+      "cafes": 9,
+      "culture": 2,
+      "amenities": 214,
+      "mainRoadKm": 8,
+      "cycleKm": 12,
+      "motorwayKm": 1.2,
+      "station": true,
+      "stationNames": [
+        "Trafford Park",
+        "Humphrey Park"
+      ],
+      "greenShare": 27.1
+    },
+    {
+      "area": "Urmston",
+      "nightlife": 3,
+      "cafes": 4,
+      "culture": 3,
+      "amenities": 207,
+      "mainRoadKm": 2.8,
+      "cycleKm": 7.8,
+      "motorwayKm": 0.7,
+      "station": true,
+      "stationNames": [
+        "Chassen Road",
+        "Urmston"
+      ],
+      "greenShare": 19.1
+    },
+    {
+      "area": "Timperley",
+      "nightlife": 5,
+      "cafes": 2,
+      "culture": 1,
+      "amenities": 104,
+      "mainRoadKm": 3.3,
+      "cycleKm": 5.1,
+      "motorwayKm": 3.4,
+      "station": true,
+      "stationNames": [
+        "Navigation Road"
+      ],
+      "greenShare": 19
+    },
+    {
+      "area": "Hale",
+      "nightlife": 13,
+      "cafes": 18,
+      "culture": 3,
+      "amenities": 288,
+      "mainRoadKm": 3,
+      "cycleKm": 0.1,
+      "motorwayKm": 3.4,
+      "station": true,
+      "stationNames": [
+        "Altrincham",
+        "Hale"
+      ],
+      "greenShare": 18.8
+    },
+    {
+      "area": "Hale Barns",
+      "nightlife": 1,
+      "cafes": 0,
+      "culture": 0,
+      "amenities": 74,
+      "mainRoadKm": 1.9,
+      "cycleKm": 0.5,
+      "motorwayKm": 1.2,
+      "station": false,
+      "stationNames": [],
+      "greenShare": 33
+    },
+    {
+      "area": "Partington",
+      "nightlife": 1,
+      "cafes": 2,
+      "culture": 1,
+      "amenities": 131,
+      "mainRoadKm": 3.6,
+      "cycleKm": 3.6,
+      "motorwayKm": 6.5,
+      "station": false,
+      "stationNames": [],
+      "greenShare": 22.2
+    },
+    {
+      "area": "Carrington",
+      "nightlife": 2,
+      "cafes": 1,
+      "culture": 0,
+      "amenities": 22,
+      "mainRoadKm": 2.2,
+      "cycleKm": 0.2,
+      "motorwayKm": 3.3,
+      "station": true,
+      "stationNames": [
+        "Flixton"
+      ],
+      "greenShare": 60.3
+    },
+    {
+      "area": "Wigan",
+      "nightlife": 41,
+      "cafes": 15,
+      "culture": 4,
+      "amenities": 435,
+      "mainRoadKm": 8.9,
+      "cycleKm": 11.7,
+      "motorwayKm": 3.4,
+      "station": true,
+      "stationNames": [
+        "Wigan Wallgate",
+        "Wigan North Western",
+        "Ince"
+      ],
+      "greenShare": 13.3
+    },
+    {
+      "area": "Standish",
+      "nightlife": 9,
+      "cafes": 4,
+      "culture": 1,
+      "amenities": 145,
+      "mainRoadKm": 3.3,
+      "cycleKm": 3.7,
+      "motorwayKm": 2,
+      "station": false,
+      "stationNames": [],
+      "greenShare": 36.2
+    },
+    {
+      "area": "Shevington",
+      "nightlife": 1,
+      "cafes": 0,
+      "culture": 1,
+      "amenities": 23,
+      "mainRoadKm": 3.7,
+      "cycleKm": 3.8,
+      "motorwayKm": 1.4,
+      "station": true,
+      "stationNames": [
+        "Gathurst"
+      ],
+      "greenShare": 29.7
+    },
+    {
+      "area": "Hindley",
+      "nightlife": 13,
+      "cafes": 4,
+      "culture": 1,
+      "amenities": 138,
+      "mainRoadKm": 4.2,
+      "cycleKm": 1,
+      "motorwayKm": 5,
+      "station": true,
+      "stationNames": [
+        "Hindley"
+      ],
+      "greenShare": 29.9
+    },
+    {
+      "area": "Atherton",
+      "nightlife": 15,
+      "cafes": 3,
+      "culture": 1,
+      "amenities": 122,
+      "mainRoadKm": 4,
+      "cycleKm": 0.4,
+      "motorwayKm": 3.1,
+      "station": true,
+      "stationNames": [
+        "Atherton",
+        "Hag Fold"
+      ],
+      "greenShare": 19.4
+    },
+    {
+      "area": "Leigh",
+      "nightlife": 22,
+      "cafes": 12,
+      "culture": 3,
+      "amenities": 417,
+      "mainRoadKm": 5.8,
+      "cycleKm": 8.6,
+      "motorwayKm": 3.3,
+      "station": false,
+      "stationNames": [],
+      "greenShare": 6.9
+    },
+    {
+      "area": "Golborne",
+      "nightlife": 5,
+      "cafes": 3,
+      "culture": 1,
+      "amenities": 158,
+      "mainRoadKm": 5,
+      "cycleKm": 3.7,
+      "motorwayKm": 4.1,
+      "station": false,
+      "stationNames": [],
+      "greenShare": 29.5
+    },
+    {
+      "area": "Lowton",
+      "nightlife": 2,
+      "cafes": 2,
+      "culture": 0,
+      "amenities": 92,
+      "mainRoadKm": 0,
+      "cycleKm": 2.2,
+      "motorwayKm": 5.4,
+      "station": false,
+      "stationNames": [],
+      "greenShare": 30.2
+    },
+    {
+      "area": "Ashton-in-Makerfield",
+      "nightlife": 15,
+      "cafes": 8,
+      "culture": 1,
+      "amenities": 268,
+      "mainRoadKm": 6.7,
+      "cycleKm": 0,
+      "motorwayKm": 1.1,
+      "station": true,
+      "stationNames": [
+        "Bryn"
+      ],
+      "greenShare": 16.9
+    },
+    {
+      "area": "Tyldesley",
+      "nightlife": 12,
+      "cafes": 1,
+      "culture": 2,
+      "amenities": 168,
+      "mainRoadKm": 2.9,
+      "cycleKm": 4.6,
+      "motorwayKm": 2.8,
+      "station": false,
+      "stationNames": [],
+      "greenShare": 25.9
+    }
+  ]
+}

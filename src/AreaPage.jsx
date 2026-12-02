@@ -7,6 +7,14 @@ import SiteHeader from "./SiteHeader.jsx";
 import { workLocationsFor } from "./workLocation.js";
 import SiteFooter from "./SiteFooter.jsx";
 import { isInCentre, commuteShort } from "./commuteText.js";
+import { areaHighlights, areaComparisons } from "./areaSummary.js";
+
+const HOME_TYPES = [
+  ["flat", "Flats"],
+  ["terraced", "Terraced houses"],
+  ["semi", "Semi-detached houses"],
+  ["detached", "Detached houses"],
+];
 
 function money(value) {
   return new Intl.NumberFormat("en-GB", { style: "currency", currency: "GBP", maximumFractionDigits: 0 }).format(value);
@@ -194,6 +202,10 @@ export default function AreaPage({ area, areas, photo, city }) {
   const journeyTimes = workLocations
     ?.map((w) => [w, area.commuteMinutes?.[w.id]])
     .filter(([, minutes]) => minutes != null);
+  const { goodFor, worthKnowing } = areaHighlights(area);
+  const comparisons = areaComparisons(area, areas, city, workLocations?.[0]?.name);
+  const homeTypes = area.homeTypes && HOME_TYPES.filter(([key]) => area.homeTypes[key]?.share > 0);
+  const near = area.nearby;
 
   return (
     <div className="app-shell">
@@ -276,6 +288,99 @@ export default function AreaPage({ area, areas, photo, city }) {
         </div>
 
         <div className="panel section-gap">
+          <h2>{area.area} at a glance</h2>
+          <div className="glance-grid">
+            {goodFor.length > 0 && (
+              <div>
+                <h3>Good for</h3>
+                <ul className="glance-list">
+                  {goodFor.map((t) => (
+                    <li key={t} className="why-good">
+                      <span aria-hidden="true">✓</span> {t}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            )}
+            {worthKnowing.length > 0 && (
+              <div>
+                <h3>Worth knowing</h3>
+                <ul className="glance-list">
+                  {worthKnowing.map((t) => (
+                    <li key={t} className="why-watch">
+                      <span aria-hidden="true">!</span> {t}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            )}
+            <div>
+              <h3>Compared with other areas</h3>
+              <ul className="glance-list plain">
+                {comparisons.map((t) => (
+                  <li key={t}>{t}</li>
+                ))}
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        {(homeTypes?.length > 0 || near) && (
+          <div className="panel section-gap">
+            {homeTypes?.length > 0 && (
+              <>
+                <h2>Homes in {area.area}</h2>
+                <p className="muted">Homes sold over the last year, by type (HM Land Registry).</p>
+                <table className="home-type-table">
+                  <thead>
+                    <tr>
+                      <th scope="col">Type of home</th>
+                      <th scope="col">Share of sales</th>
+                      <th scope="col">Typical price</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {homeTypes.map(([key, label]) => (
+                      <tr key={key}>
+                        <th scope="row">{label}</th>
+                        <td>{area.homeTypes[key].share}%</td>
+                        <td>{area.homeTypes[key].price ? money(area.homeTypes[key].price) : "Too few sales"}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </>
+            )}
+
+            {near && (
+              <>
+                <h2 className={homeTypes?.length > 0 ? "spaced-top" : undefined}>Within walking distance</h2>
+                <p className="muted">{`Places within ${near.radiusKm} km (about a 12-minute walk) of the middle of ${area.area}, from OpenStreetMap.`}</p>
+                <div className="fact-grid">
+                  <div className="fact">
+                    <span className="fact-label">Bars and pubs</span>
+                    <strong>{near.barsAndPubs}</strong>
+                  </div>
+                  <div className="fact">
+                    <span className="fact-label">Cafés</span>
+                    <strong>{near.cafes}</strong>
+                  </div>
+                  <div className="fact">
+                    <span className="fact-label">Museums, theatres and venues</span>
+                    <strong>{near.culturalVenues}</strong>
+                  </div>
+                </div>
+                {near.stations?.length > 0 && (
+                  <p className="spaced-top">
+                    <strong>Train stations within about a mile:</strong> {near.stations.join(", ")}.
+                  </p>
+                )}
+              </>
+            )}
+          </div>
+        )}
+
+        <div className="panel section-gap">
           <h2>How {area.area} rates</h2>
           <p className="muted">{`Ratings from 1 to 5 compare the ${areas.length} areas in ${city.regionInSentence ?? city.region} covered by this site.`}</p>
           <ul className="rating-list">
@@ -316,7 +421,7 @@ export default function AreaPage({ area, areas, photo, city }) {
             and database right 2026. Contains public sector information from the Office for National Statistics, Ofsted
             and the Ministry of Housing, Communities and Local Government, licensed under the Open Government Licence
             v3.0. Timetable data from {city.transitOperator}.
-            {allFromData && " Map data © OpenStreetMap contributors, available under the Open Database Licence."}
+            {(allFromData || near) && " Map data © OpenStreetMap contributors, available under the Open Database Licence."}
           </p>
         </div>
 

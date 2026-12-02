@@ -23,6 +23,36 @@
     "value": 5,
     "BuyURL": "https://www.rightmove.co.uk/property-for-sale/L1.html",
     "RentURL": "https://www.rightmove.co.uk/property-to-rent/L1.html",
+    "homeTypes": {
+      "flat": {
+        "share": 97,
+        "price": 145000
+      },
+      "terraced": {
+        "share": 2,
+        "price": 296000
+      },
+      "semi": {
+        "share": 1,
+        "price": null
+      },
+      "detached": {
+        "share": 0,
+        "price": null
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 279,
+      "cafes": 119,
+      "culturalVenues": 25,
+      "stations": [
+        "Liverpool Lime Street",
+        "Liverpool James Street",
+        "Moorfields",
+        "Liverpool Central"
+      ]
+    },
     "lat": 53.4048,
     "lng": -2.9847,
     "dataSources": {
@@ -59,6 +89,37 @@
     "value": 5,
     "BuyURL": "https://www.rightmove.co.uk/property-for-sale/L1.html",
     "RentURL": "https://www.rightmove.co.uk/property-to-rent/L1.html",
+    "homeTypes": {
+      "flat": {
+        "share": 83,
+        "price": 150000
+      },
+      "terraced": {
+        "share": 11,
+        "price": 185000
+      },
+      "semi": {
+        "share": 6,
+        "price": 250000
+      },
+      "detached": {
+        "share": 0,
+        "price": null
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 167,
+      "cafes": 64,
+      "culturalVenues": 11,
+      "stations": [
+        "Brunswick",
+        "Liverpool Lime Street",
+        "Liverpool James Street",
+        "Moorfields",
+        "Liverpool Central"
+      ]
+    },
     "lat": 53.3962,
     "lng": -2.98,
     "dataSources": {
@@ -95,6 +156,37 @@
     "value": 5,
     "BuyURL": "https://www.rightmove.co.uk/property-for-sale/L8.html",
     "RentURL": "https://www.rightmove.co.uk/property-to-rent/L8.html",
+    "homeTypes": {
+      "flat": {
+        "share": 76,
+        "price": 134000
+      },
+      "terraced": {
+        "share": 17,
+        "price": 185000
+      },
+      "semi": {
+        "share": 8,
+        "price": 236000
+      },
+      "detached": {
+        "share": 0,
+        "price": null
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 184,
+      "cafes": 72,
+      "culturalVenues": 17,
+      "stations": [
+        "Edge Hill",
+        "Liverpool Lime Street",
+        "Liverpool James Street",
+        "Moorfields",
+        "Liverpool Central"
+      ]
+    },
     "lat": 53.4005,
     "lng": -2.9705,
     "dataSources": {
@@ -131,6 +223,33 @@
     "value": 5,
     "BuyURL": "https://www.rightmove.co.uk/property-for-sale/L8.html",
     "RentURL": "https://www.rightmove.co.uk/property-to-rent/L8.html",
+    "homeTypes": {
+      "flat": {
+        "share": 54,
+        "price": 165000
+      },
+      "terraced": {
+        "share": 37,
+        "price": 172000
+      },
+      "semi": {
+        "share": 7,
+        "price": 217000
+      },
+      "detached": {
+        "share": 1,
+        "price": null
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 16,
+      "cafes": 5,
+      "culturalVenues": 1,
+      "stations": [
+        "Brunswick"
+      ]
+    },
     "lat": 53.38679,
     "lng": -2.97178,
     "dataSources": {
@@ -167,6 +286,36 @@
     "value": 3,
     "BuyURL": "https://www.rightmove.co.uk/property-for-sale/L17.html",
     "RentURL": "https://www.rightmove.co.uk/property-to-rent/L17.html",
+    "homeTypes": {
+      "flat": {
+        "share": 14,
+        "price": 153000
+      },
+      "terraced": {
+        "share": 33,
+        "price": 260000
+      },
+      "semi": {
+        "share": 42,
+        "price": 397000
+      },
+      "detached": {
+        "share": 11,
+        "price": 520000
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 1,
+      "cafes": 5,
+      "culturalVenues": 1,
+      "stations": [
+        "Cressington",
+        "Aigburth",
+        "Mossley Hill",
+        "West Allerton"
+      ]
+    },
     "lat": 53.36594,
     "lng": -2.91704,
     "dataSources": {
@@ -203,6 +352,34 @@
     "value": 4,
     "BuyURL": "https://www.rightmove.co.uk/property-for-sale/L18.html",
     "RentURL": "https://www.rightmove.co.uk/property-to-rent/L18.html",
+    "homeTypes": {
+      "flat": {
+        "share": 15,
+        "price": 186000
+      },
+      "terraced": {
+        "share": 49,
+        "price": 283000
+      },
+      "semi": {
+        "share": 30,
+        "price": 410000
+      },
+      "detached": {
+        "share": 6,
+        "price": 620000
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 9,
+      "cafes": 3,
+      "culturalVenues": 2,
+      "stations": [
+        "Mossley Hill",
+        "West Allerton"
+      ]
+    },
     "lat": 53.37841,
     "lng": -2.91702,
     "dataSources": {
@@ -239,6 +416,34 @@
     "value": 3,
     "BuyURL": "https://www.rightmove.co.uk/property-for-sale/L18.html",
     "RentURL": "https://www.rightmove.co.uk/property-to-rent/L18.html",
+    "homeTypes": {
+      "flat": {
+        "share": 12,
+        "price": 158000
+      },
+      "terraced": {
+        "share": 24,
+        "price": 243000
+      },
+      "semi": {
+        "share": 49,
+        "price": 363000
+      },
+      "detached": {
+        "share": 15,
+        "price": 654000
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 2,
+      "cafes": 0,
+      "culturalVenues": 0,
+      "stations": [
+        "West Allerton",
+        "Liverpool South Parkway"
+      ]
+    },
     "lat": 53.36858,
     "lng": -2.88869,
     "dataSources": {
@@ -275,6 +480,31 @@
     "value": 3,
     "BuyURL": "https://www.rightmove.co.uk/property-for-sale/L25.html",
     "RentURL": "https://www.rightmove.co.uk/property-to-rent/L25.html",
+    "homeTypes": {
+      "flat": {
+        "share": 13,
+        "price": 141000
+      },
+      "terraced": {
+        "share": 22,
+        "price": 228000
+      },
+      "semi": {
+        "share": 40,
+        "price": 305000
+      },
+      "detached": {
+        "share": 24,
+        "price": 505000
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 8,
+      "cafes": 1,
+      "culturalVenues": 2,
+      "stations": []
+    },
     "lat": 53.37426,
     "lng": -2.8693,
     "dataSources": {
@@ -311,6 +541,33 @@
     "value": 2,
     "BuyURL": "https://www.rightmove.co.uk/property-for-sale/L16.html",
     "RentURL": "https://www.rightmove.co.uk/property-to-rent/L16.html",
+    "homeTypes": {
+      "flat": {
+        "share": 9,
+        "price": 185000
+      },
+      "terraced": {
+        "share": 13,
+        "price": 210000
+      },
+      "semi": {
+        "share": 54,
+        "price": 319000
+      },
+      "detached": {
+        "share": 24,
+        "price": 479000
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 1,
+      "cafes": 3,
+      "culturalVenues": 0,
+      "stations": [
+        "Broad Green"
+      ]
+    },
     "lat": 53.39466,
     "lng": -2.88087,
     "dataSources": {
@@ -347,6 +604,33 @@
     "value": 3,
     "BuyURL": "https://www.rightmove.co.uk/property-for-sale/L15.html",
     "RentURL": "https://www.rightmove.co.uk/property-to-rent/L15.html",
+    "homeTypes": {
+      "flat": {
+        "share": 8,
+        "price": 146000
+      },
+      "terraced": {
+        "share": 64,
+        "price": 232000
+      },
+      "semi": {
+        "share": 25,
+        "price": 304000
+      },
+      "detached": {
+        "share": 3,
+        "price": 330000
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 20,
+      "cafes": 8,
+      "culturalVenues": 1,
+      "stations": [
+        "Wavertree Technology Park"
+      ]
+    },
     "lat": 53.39688,
     "lng": -2.91832,
     "dataSources": {
@@ -383,6 +667,34 @@
     "value": 4,
     "BuyURL": "https://www.rightmove.co.uk/property-for-sale/L19.html",
     "RentURL": "https://www.rightmove.co.uk/property-to-rent/L19.html",
+    "homeTypes": {
+      "flat": {
+        "share": 15,
+        "price": 105000
+      },
+      "terraced": {
+        "share": 45,
+        "price": 215000
+      },
+      "semi": {
+        "share": 34,
+        "price": 278000
+      },
+      "detached": {
+        "share": 6,
+        "price": 533000
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 9,
+      "cafes": 8,
+      "culturalVenues": 1,
+      "stations": [
+        "Cressington",
+        "Liverpool South Parkway"
+      ]
+    },
     "lat": 53.35317,
     "lng": -2.8968,
     "dataSources": {
@@ -419,6 +731,31 @@
     "value": 5,
     "BuyURL": "https://www.rightmove.co.uk/property-for-sale/L24.html",
     "RentURL": "https://www.rightmove.co.uk/property-to-rent/L24.html",
+    "homeTypes": {
+      "flat": {
+        "share": 8,
+        "price": 105000
+      },
+      "terraced": {
+        "share": 48,
+        "price": 160000
+      },
+      "semi": {
+        "share": 38,
+        "price": 205000
+      },
+      "detached": {
+        "share": 6,
+        "price": 255000
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 4,
+      "cafes": 5,
+      "culturalVenues": 0,
+      "stations": []
+    },
     "lat": 53.34363,
     "lng": -2.85948,
     "dataSources": {
@@ -455,6 +792,31 @@
     "value": 4,
     "BuyURL": "https://www.rightmove.co.uk/property-for-sale/L12.html",
     "RentURL": "https://www.rightmove.co.uk/property-to-rent/L12.html",
+    "homeTypes": {
+      "flat": {
+        "share": 7,
+        "price": 109000
+      },
+      "terraced": {
+        "share": 30,
+        "price": 157000
+      },
+      "semi": {
+        "share": 38,
+        "price": 210000
+      },
+      "detached": {
+        "share": 25,
+        "price": 300000
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 1,
+      "cafes": 2,
+      "culturalVenues": 0,
+      "stations": []
+    },
     "lat": 53.4397,
     "lng": -2.89239,
     "dataSources": {
@@ -491,6 +853,34 @@
     "value": 4,
     "BuyURL": "https://www.rightmove.co.uk/property-for-sale/L13.html",
     "RentURL": "https://www.rightmove.co.uk/property-to-rent/L13.html",
+    "homeTypes": {
+      "flat": {
+        "share": 9,
+        "price": 113000
+      },
+      "terraced": {
+        "share": 53,
+        "price": 165000
+      },
+      "semi": {
+        "share": 32,
+        "price": 230000
+      },
+      "detached": {
+        "share": 6,
+        "price": 336000
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 9,
+      "cafes": 9,
+      "culturalVenues": 1,
+      "stations": [
+        "Wavertree Technology Park",
+        "Broad Green"
+      ]
+    },
     "lat": 53.41273,
     "lng": -2.91254,
     "dataSources": {
@@ -527,6 +917,33 @@
     "value": 5,
     "BuyURL": "https://www.rightmove.co.uk/property-for-sale/L7.html",
     "RentURL": "https://www.rightmove.co.uk/property-to-rent/L7.html",
+    "homeTypes": {
+      "flat": {
+        "share": 19,
+        "price": 91000
+      },
+      "terraced": {
+        "share": 58,
+        "price": 150000
+      },
+      "semi": {
+        "share": 21,
+        "price": 168000
+      },
+      "detached": {
+        "share": 3,
+        "price": 300000
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 14,
+      "cafes": 7,
+      "culturalVenues": 2,
+      "stations": [
+        "Edge Hill"
+      ]
+    },
     "lat": 53.41206,
     "lng": -2.9479,
     "dataSources": {
@@ -563,6 +980,31 @@
     "value": 5,
     "BuyURL": "https://www.rightmove.co.uk/property-for-sale/L4.html",
     "RentURL": "https://www.rightmove.co.uk/property-to-rent/L4.html",
+    "homeTypes": {
+      "flat": {
+        "share": 5,
+        "price": 72000
+      },
+      "terraced": {
+        "share": 71,
+        "price": 125000
+      },
+      "semi": {
+        "share": 22,
+        "price": 180000
+      },
+      "detached": {
+        "share": 2,
+        "price": null
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 13,
+      "cafes": 2,
+      "culturalVenues": 1,
+      "stations": []
+    },
     "lat": 53.43225,
     "lng": -2.95393,
     "dataSources": {
@@ -599,6 +1041,37 @@
     "value": 5,
     "BuyURL": "https://www.rightmove.co.uk/property-for-sale/L4.html",
     "RentURL": "https://www.rightmove.co.uk/property-to-rent/L4.html",
+    "homeTypes": {
+      "flat": {
+        "share": 14,
+        "price": 67000
+      },
+      "terraced": {
+        "share": 64,
+        "price": 125000
+      },
+      "semi": {
+        "share": 19,
+        "price": 190000
+      },
+      "detached": {
+        "share": 3,
+        "price": 265000
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 18,
+      "cafes": 4,
+      "culturalVenues": 1,
+      "stations": [
+        "Bootle New Strand",
+        "Bootle Oriel Road",
+        "Kirkdale",
+        "Bank Hall",
+        "Walton"
+      ]
+    },
     "lat": 53.4446,
     "lng": -2.9763,
     "dataSources": {
@@ -635,6 +1108,33 @@
     "value": 5,
     "BuyURL": "https://www.rightmove.co.uk/property-for-sale/L9.html",
     "RentURL": "https://www.rightmove.co.uk/property-to-rent/L9.html",
+    "homeTypes": {
+      "flat": {
+        "share": 3,
+        "price": null
+      },
+      "terraced": {
+        "share": 51,
+        "price": 140000
+      },
+      "semi": {
+        "share": 36,
+        "price": 176000
+      },
+      "detached": {
+        "share": 10,
+        "price": 300000
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 0,
+      "cafes": 5,
+      "culturalVenues": 0,
+      "stations": [
+        "Fazakerley"
+      ]
+    },
     "lat": 53.46005,
     "lng": -2.9355,
     "dataSources": {
@@ -671,6 +1171,36 @@
     "value": 5,
     "BuyURL": "https://www.rightmove.co.uk/property-for-sale/CH41.html",
     "RentURL": "https://www.rightmove.co.uk/property-to-rent/CH41.html",
+    "homeTypes": {
+      "flat": {
+        "share": 18,
+        "price": 104000
+      },
+      "terraced": {
+        "share": 68,
+        "price": 106000
+      },
+      "semi": {
+        "share": 13,
+        "price": 175000
+      },
+      "detached": {
+        "share": 1,
+        "price": null
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 23,
+      "cafes": 13,
+      "culturalVenues": 7,
+      "stations": [
+        "Birkenhead Central",
+        "Green Lane",
+        "Hamilton Square",
+        "Conway Park"
+      ]
+    },
     "lat": 53.39385,
     "lng": -3.01449,
     "dataSources": {
@@ -707,6 +1237,31 @@
     "value": 4,
     "BuyURL": "https://www.rightmove.co.uk/property-for-sale/CH43.html",
     "RentURL": "https://www.rightmove.co.uk/property-to-rent/CH43.html",
+    "homeTypes": {
+      "flat": {
+        "share": 25,
+        "price": 135000
+      },
+      "terraced": {
+        "share": 22,
+        "price": 174000
+      },
+      "semi": {
+        "share": 38,
+        "price": 251000
+      },
+      "detached": {
+        "share": 16,
+        "price": 400000
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 5,
+      "cafes": 2,
+      "culturalVenues": 1,
+      "stations": []
+    },
     "lat": 53.38172,
     "lng": -3.05223,
     "dataSources": {
@@ -743,6 +1298,31 @@
     "value": 5,
     "BuyURL": "https://www.rightmove.co.uk/property-for-sale/CH42.html",
     "RentURL": "https://www.rightmove.co.uk/property-to-rent/CH42.html",
+    "homeTypes": {
+      "flat": {
+        "share": 12,
+        "price": 143000
+      },
+      "terraced": {
+        "share": 22,
+        "price": 185000
+      },
+      "semi": {
+        "share": 50,
+        "price": 240000
+      },
+      "detached": {
+        "share": 16,
+        "price": 435000
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 5,
+      "cafes": 1,
+      "culturalVenues": 0,
+      "stations": []
+    },
     "lat": 53.36854,
     "lng": -3.04274,
     "dataSources": {
@@ -779,6 +1359,34 @@
     "value": 5,
     "BuyURL": "https://www.rightmove.co.uk/property-for-sale/CH42.html",
     "RentURL": "https://www.rightmove.co.uk/property-to-rent/CH42.html",
+    "homeTypes": {
+      "flat": {
+        "share": 6,
+        "price": 79000
+      },
+      "terraced": {
+        "share": 45,
+        "price": 131000
+      },
+      "semi": {
+        "share": 45,
+        "price": 215000
+      },
+      "detached": {
+        "share": 4,
+        "price": 295000
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 7,
+      "cafes": 5,
+      "culturalVenues": 0,
+      "stations": [
+        "Green Lane",
+        "Rock Ferry"
+      ]
+    },
     "lat": 53.37235,
     "lng": -3.00947,
     "dataSources": {
@@ -815,6 +1423,35 @@
     "value": 4,
     "BuyURL": "https://www.rightmove.co.uk/property-for-sale/CH63.html",
     "RentURL": "https://www.rightmove.co.uk/property-to-rent/CH63.html",
+    "homeTypes": {
+      "flat": {
+        "share": 12,
+        "price": 119000
+      },
+      "terraced": {
+        "share": 21,
+        "price": 190000
+      },
+      "semi": {
+        "share": 39,
+        "price": 240000
+      },
+      "detached": {
+        "share": 28,
+        "price": 380000
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 2,
+      "cafes": 4,
+      "culturalVenues": 1,
+      "stations": [
+        "Bromborough Rake",
+        "Spital",
+        "Bromborough"
+      ]
+    },
     "lat": 53.33213,
     "lng": -2.97779,
     "dataSources": {
@@ -851,6 +1488,35 @@
     "value": 4,
     "BuyURL": "https://www.rightmove.co.uk/property-for-sale/CH62.html",
     "RentURL": "https://www.rightmove.co.uk/property-to-rent/CH62.html",
+    "homeTypes": {
+      "flat": {
+        "share": 10,
+        "price": 127000
+      },
+      "terraced": {
+        "share": 22,
+        "price": 190000
+      },
+      "semi": {
+        "share": 37,
+        "price": 232000
+      },
+      "detached": {
+        "share": 31,
+        "price": 380000
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 2,
+      "cafes": 5,
+      "culturalVenues": 2,
+      "stations": [
+        "Bromborough Rake",
+        "Spital",
+        "Bromborough"
+      ]
+    },
     "lat": 53.33425,
     "lng": -2.9776,
     "dataSources": {
@@ -887,6 +1553,31 @@
     "value": 4,
     "BuyURL": "https://www.rightmove.co.uk/property-for-sale/CH62.html",
     "RentURL": "https://www.rightmove.co.uk/property-to-rent/CH62.html",
+    "homeTypes": {
+      "flat": {
+        "share": 7,
+        "price": 118000
+      },
+      "terraced": {
+        "share": 19,
+        "price": 185000
+      },
+      "semi": {
+        "share": 56,
+        "price": 233000
+      },
+      "detached": {
+        "share": 17,
+        "price": 345000
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 1,
+      "cafes": 1,
+      "culturalVenues": 2,
+      "stations": []
+    },
     "lat": 53.3174,
     "lng": -2.96262,
     "dataSources": {
@@ -923,6 +1614,34 @@
     "value": 4,
     "BuyURL": "https://www.rightmove.co.uk/property-for-sale/CH45.html",
     "RentURL": "https://www.rightmove.co.uk/property-to-rent/CH45.html",
+    "homeTypes": {
+      "flat": {
+        "share": 14,
+        "price": 116000
+      },
+      "terraced": {
+        "share": 16,
+        "price": 168000
+      },
+      "semi": {
+        "share": 59,
+        "price": 257000
+      },
+      "detached": {
+        "share": 11,
+        "price": 368000
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 5,
+      "cafes": 6,
+      "culturalVenues": 1,
+      "stations": [
+        "Wallasey Village",
+        "Wallasey Grove Road"
+      ]
+    },
     "lat": 53.42338,
     "lng": -3.0649,
     "dataSources": {
@@ -959,6 +1678,33 @@
     "value": 4,
     "BuyURL": "https://www.rightmove.co.uk/property-for-sale/CH45.html",
     "RentURL": "https://www.rightmove.co.uk/property-to-rent/CH45.html",
+    "homeTypes": {
+      "flat": {
+        "share": 19,
+        "price": 130000
+      },
+      "terraced": {
+        "share": 29,
+        "price": 180000
+      },
+      "semi": {
+        "share": 44,
+        "price": 265000
+      },
+      "detached": {
+        "share": 7,
+        "price": 460000
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 17,
+      "cafes": 13,
+      "culturalVenues": 4,
+      "stations": [
+        "New Brighton"
+      ]
+    },
     "lat": 53.43415,
     "lng": -3.04343,
     "dataSources": {
@@ -995,6 +1741,34 @@
     "value": 5,
     "BuyURL": "https://www.rightmove.co.uk/property-for-sale/CH46.html",
     "RentURL": "https://www.rightmove.co.uk/property-to-rent/CH46.html",
+    "homeTypes": {
+      "flat": {
+        "share": 3,
+        "price": 113000
+      },
+      "terraced": {
+        "share": 19,
+        "price": 173000
+      },
+      "semi": {
+        "share": 52,
+        "price": 215000
+      },
+      "detached": {
+        "share": 25,
+        "price": 310000
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 6,
+      "cafes": 4,
+      "culturalVenues": 1,
+      "stations": [
+        "Leasowe",
+        "Moreton"
+      ]
+    },
     "lat": 53.40126,
     "lng": -3.11162,
     "dataSources": {
@@ -1031,6 +1805,33 @@
     "value": 4,
     "BuyURL": "https://www.rightmove.co.uk/property-for-sale/CH49.html",
     "RentURL": "https://www.rightmove.co.uk/property-to-rent/CH49.html",
+    "homeTypes": {
+      "flat": {
+        "share": 6,
+        "price": 139000
+      },
+      "terraced": {
+        "share": 19,
+        "price": 165000
+      },
+      "semi": {
+        "share": 57,
+        "price": 245000
+      },
+      "detached": {
+        "share": 18,
+        "price": 345000
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 6,
+      "cafes": 5,
+      "culturalVenues": 0,
+      "stations": [
+        "Upton"
+      ]
+    },
     "lat": 53.38459,
     "lng": -3.10219,
     "dataSources": {
@@ -1067,6 +1868,31 @@
     "value": 4,
     "BuyURL": "https://www.rightmove.co.uk/property-for-sale/CH49.html",
     "RentURL": "https://www.rightmove.co.uk/property-to-rent/CH49.html",
+    "homeTypes": {
+      "flat": {
+        "share": 7,
+        "price": 160000
+      },
+      "terraced": {
+        "share": 4,
+        "price": 265000
+      },
+      "semi": {
+        "share": 63,
+        "price": 253000
+      },
+      "detached": {
+        "share": 27,
+        "price": 358000
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 4,
+      "cafes": 0,
+      "culturalVenues": 1,
+      "stations": []
+    },
     "lat": 53.37726,
     "lng": -3.1198,
     "dataSources": {
@@ -1103,6 +1929,35 @@
     "value": 2,
     "BuyURL": "https://www.rightmove.co.uk/property-for-sale/CH47.html",
     "RentURL": "https://www.rightmove.co.uk/property-to-rent/CH47.html",
+    "homeTypes": {
+      "flat": {
+        "share": 28,
+        "price": 216000
+      },
+      "terraced": {
+        "share": 24,
+        "price": 315000
+      },
+      "semi": {
+        "share": 34,
+        "price": 409000
+      },
+      "detached": {
+        "share": 14,
+        "price": 548000
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 8,
+      "cafes": 14,
+      "culturalVenues": 0,
+      "stations": [
+        "Meols",
+        "Manor Road",
+        "Hoylake"
+      ]
+    },
     "lat": 53.39466,
     "lng": -3.17479,
     "dataSources": {
@@ -1139,6 +1994,33 @@
     "value": 3,
     "BuyURL": "https://www.rightmove.co.uk/property-for-sale/CH48.html",
     "RentURL": "https://www.rightmove.co.uk/property-to-rent/CH48.html",
+    "homeTypes": {
+      "flat": {
+        "share": 28,
+        "price": 231000
+      },
+      "terraced": {
+        "share": 22,
+        "price": 254000
+      },
+      "semi": {
+        "share": 29,
+        "price": 378000
+      },
+      "detached": {
+        "share": 21,
+        "price": 710000
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 10,
+      "cafes": 11,
+      "culturalVenues": 2,
+      "stations": [
+        "West Kirby"
+      ]
+    },
     "lat": 53.373,
     "lng": -3.1842,
     "dataSources": {
@@ -1175,6 +2057,33 @@
     "value": 1,
     "BuyURL": "https://www.rightmove.co.uk/property-for-sale/CH60.html",
     "RentURL": "https://www.rightmove.co.uk/property-to-rent/CH60.html",
+    "homeTypes": {
+      "flat": {
+        "share": 16,
+        "price": 179000
+      },
+      "terraced": {
+        "share": 5,
+        "price": 279000
+      },
+      "semi": {
+        "share": 33,
+        "price": 340000
+      },
+      "detached": {
+        "share": 46,
+        "price": 570000
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 12,
+      "cafes": 11,
+      "culturalVenues": 1,
+      "stations": [
+        "Heswall"
+      ]
+    },
     "lat": 53.32737,
     "lng": -3.09638,
     "dataSources": {
@@ -1211,6 +2120,35 @@
     "value": 5,
     "BuyURL": "https://www.rightmove.co.uk/property-for-sale/L20.html",
     "RentURL": "https://www.rightmove.co.uk/property-to-rent/L20.html",
+    "homeTypes": {
+      "flat": {
+        "share": 12,
+        "price": 65000
+      },
+      "terraced": {
+        "share": 51,
+        "price": 120000
+      },
+      "semi": {
+        "share": 34,
+        "price": 180000
+      },
+      "detached": {
+        "share": 3,
+        "price": 260000
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 12,
+      "cafes": 6,
+      "culturalVenues": 1,
+      "stations": [
+        "Seaforth & Litherland",
+        "Bootle New Strand",
+        "Bootle Oriel Road"
+      ]
+    },
     "lat": 53.4545,
     "lng": -2.99138,
     "dataSources": {
@@ -1247,6 +2185,33 @@
     "value": 5,
     "BuyURL": "https://www.rightmove.co.uk/property-for-sale/L21.html",
     "RentURL": "https://www.rightmove.co.uk/property-to-rent/L21.html",
+    "homeTypes": {
+      "flat": {
+        "share": 10,
+        "price": 133000
+      },
+      "terraced": {
+        "share": 39,
+        "price": 137000
+      },
+      "semi": {
+        "share": 45,
+        "price": 200000
+      },
+      "detached": {
+        "share": 6,
+        "price": 278000
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 4,
+      "cafes": 0,
+      "culturalVenues": 0,
+      "stations": [
+        "Seaforth & Litherland"
+      ]
+    },
     "lat": 53.471,
     "lng": -3.00024,
     "dataSources": {
@@ -1283,6 +2248,34 @@
     "value": 3,
     "BuyURL": "https://www.rightmove.co.uk/property-for-sale/L22.html",
     "RentURL": "https://www.rightmove.co.uk/property-to-rent/L22.html",
+    "homeTypes": {
+      "flat": {
+        "share": 22,
+        "price": 165000
+      },
+      "terraced": {
+        "share": 37,
+        "price": 234000
+      },
+      "semi": {
+        "share": 37,
+        "price": 280000
+      },
+      "detached": {
+        "share": 4,
+        "price": 525000
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 16,
+      "cafes": 6,
+      "culturalVenues": 2,
+      "stations": [
+        "Waterloo",
+        "Blundellsands & Crosby"
+      ]
+    },
     "lat": 53.47606,
     "lng": -3.03058,
     "dataSources": {
@@ -1319,6 +2312,33 @@
     "value": 4,
     "BuyURL": "https://www.rightmove.co.uk/property-for-sale/L23.html",
     "RentURL": "https://www.rightmove.co.uk/property-to-rent/L23.html",
+    "homeTypes": {
+      "flat": {
+        "share": 16,
+        "price": 135000
+      },
+      "terraced": {
+        "share": 38,
+        "price": 225000
+      },
+      "semi": {
+        "share": 44,
+        "price": 270000
+      },
+      "detached": {
+        "share": 2,
+        "price": 345000
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 15,
+      "cafes": 6,
+      "culturalVenues": 2,
+      "stations": [
+        "Waterloo"
+      ]
+    },
     "lat": 53.47632,
     "lng": -3.0228,
     "dataSources": {
@@ -1355,6 +2375,34 @@
     "value": 3,
     "BuyURL": "https://www.rightmove.co.uk/property-for-sale/L31.html",
     "RentURL": "https://www.rightmove.co.uk/property-to-rent/L31.html",
+    "homeTypes": {
+      "flat": {
+        "share": 11,
+        "price": 129000
+      },
+      "terraced": {
+        "share": 12,
+        "price": 216000
+      },
+      "semi": {
+        "share": 64,
+        "price": 250000
+      },
+      "detached": {
+        "share": 13,
+        "price": 327000
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 4,
+      "cafes": 2,
+      "culturalVenues": 0,
+      "stations": [
+        "Maghull",
+        "Maghull North"
+      ]
+    },
     "lat": 53.51573,
     "lng": -2.9448,
     "dataSources": {
@@ -1391,6 +2439,34 @@
     "value": 2,
     "BuyURL": "https://www.rightmove.co.uk/property-for-sale/L37.html",
     "RentURL": "https://www.rightmove.co.uk/property-to-rent/L37.html",
+    "homeTypes": {
+      "flat": {
+        "share": 12,
+        "price": 197000
+      },
+      "terraced": {
+        "share": 6,
+        "price": 249000
+      },
+      "semi": {
+        "share": 48,
+        "price": 296000
+      },
+      "detached": {
+        "share": 33,
+        "price": 468000
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 8,
+      "cafes": 5,
+      "culturalVenues": 2,
+      "stations": [
+        "Formby",
+        "Freshfield"
+      ]
+    },
     "lat": 53.5571,
     "lng": -3.06008,
     "dataSources": {
@@ -1427,6 +2503,33 @@
     "value": 3,
     "BuyURL": "https://www.rightmove.co.uk/property-for-sale/PR8.html",
     "RentURL": "https://www.rightmove.co.uk/property-to-rent/PR8.html",
+    "homeTypes": {
+      "flat": {
+        "share": 9,
+        "price": 140000
+      },
+      "terraced": {
+        "share": 6,
+        "price": 160000
+      },
+      "semi": {
+        "share": 46,
+        "price": 240000
+      },
+      "detached": {
+        "share": 39,
+        "price": 366000
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 11,
+      "cafes": 4,
+      "culturalVenues": 0,
+      "stations": [
+        "Ainsdale"
+      ]
+    },
     "lat": 53.60201,
     "lng": -3.04043,
     "dataSources": {
@@ -1463,6 +2566,34 @@
     "value": 2,
     "BuyURL": "https://www.rightmove.co.uk/property-for-sale/PR8.html",
     "RentURL": "https://www.rightmove.co.uk/property-to-rent/PR8.html",
+    "homeTypes": {
+      "flat": {
+        "share": 29,
+        "price": 170000
+      },
+      "terraced": {
+        "share": 9,
+        "price": 213000
+      },
+      "semi": {
+        "share": 45,
+        "price": 239000
+      },
+      "detached": {
+        "share": 16,
+        "price": 570000
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 5,
+      "cafes": 4,
+      "culturalVenues": 0,
+      "stations": [
+        "Birkdale",
+        "Hillside"
+      ]
+    },
     "lat": 53.62909,
     "lng": -3.01451,
     "dataSources": {
@@ -1499,6 +2630,36 @@
     "value": 4,
     "BuyURL": "https://www.rightmove.co.uk/property-for-sale/PR8.html",
     "RentURL": "https://www.rightmove.co.uk/property-to-rent/PR8.html",
+    "homeTypes": {
+      "flat": {
+        "share": 53,
+        "price": 130000
+      },
+      "terraced": {
+        "share": 8,
+        "price": 198000
+      },
+      "semi": {
+        "share": 31,
+        "price": 220000
+      },
+      "detached": {
+        "share": 7,
+        "price": 400000
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 37,
+      "cafes": 50,
+      "culturalVenues": 7,
+      "stations": [
+        "Southport",
+        "Southport Princes Park",
+        "Southport Marine Parade",
+        "Birkdale"
+      ]
+    },
     "lat": 53.64729,
     "lng": -3.00732,
     "dataSources": {
@@ -1535,6 +2696,34 @@
     "value": 4,
     "BuyURL": "https://www.rightmove.co.uk/property-for-sale/L36.html",
     "RentURL": "https://www.rightmove.co.uk/property-to-rent/L36.html",
+    "homeTypes": {
+      "flat": {
+        "share": 11,
+        "price": 90000
+      },
+      "terraced": {
+        "share": 41,
+        "price": 150000
+      },
+      "semi": {
+        "share": 36,
+        "price": 220000
+      },
+      "detached": {
+        "share": 12,
+        "price": 337000
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 6,
+      "cafes": 7,
+      "culturalVenues": 1,
+      "stations": [
+        "Huyton",
+        "Roby"
+      ]
+    },
     "lat": 53.41506,
     "lng": -2.83634,
     "dataSources": {
@@ -1571,6 +2760,34 @@
     "value": 4,
     "BuyURL": "https://www.rightmove.co.uk/property-for-sale/L34.html",
     "RentURL": "https://www.rightmove.co.uk/property-to-rent/L34.html",
+    "homeTypes": {
+      "flat": {
+        "share": 10,
+        "price": 115000
+      },
+      "terraced": {
+        "share": 21,
+        "price": 140000
+      },
+      "semi": {
+        "share": 46,
+        "price": 232000
+      },
+      "detached": {
+        "share": 23,
+        "price": 333000
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 15,
+      "cafes": 8,
+      "culturalVenues": 2,
+      "stations": [
+        "Prescot",
+        "Knowsley Safari Park Train Station"
+      ]
+    },
     "lat": 53.42963,
     "lng": -2.80555,
     "dataSources": {
@@ -1607,6 +2824,34 @@
     "value": 4,
     "BuyURL": "https://www.rightmove.co.uk/property-for-sale/L35.html",
     "RentURL": "https://www.rightmove.co.uk/property-to-rent/L35.html",
+    "homeTypes": {
+      "flat": {
+        "share": 7,
+        "price": 102000
+      },
+      "terraced": {
+        "share": 27,
+        "price": 150000
+      },
+      "semi": {
+        "share": 47,
+        "price": 210000
+      },
+      "detached": {
+        "share": 20,
+        "price": 324000
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 2,
+      "cafes": 6,
+      "culturalVenues": 1,
+      "stations": [
+        "Whiston",
+        "Prescot"
+      ]
+    },
     "lat": 53.41682,
     "lng": -2.79503,
     "dataSources": {
@@ -1643,6 +2888,34 @@
     "value": 3,
     "BuyURL": "https://www.rightmove.co.uk/property-for-sale/L26.html",
     "RentURL": "https://www.rightmove.co.uk/property-to-rent/L26.html",
+    "homeTypes": {
+      "flat": {
+        "share": 4,
+        "price": 100000
+      },
+      "terraced": {
+        "share": 21,
+        "price": 190000
+      },
+      "semi": {
+        "share": 44,
+        "price": 230000
+      },
+      "detached": {
+        "share": 31,
+        "price": 350000
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 2,
+      "cafes": 0,
+      "culturalVenues": 1,
+      "stations": [
+        "Hunts Cross",
+        "Halewood"
+      ]
+    },
     "lat": 53.3626,
     "lng": -2.8336,
     "dataSources": {
@@ -1679,6 +2952,34 @@
     "value": 5,
     "BuyURL": "https://www.rightmove.co.uk/property-for-sale/L32.html",
     "RentURL": "https://www.rightmove.co.uk/property-to-rent/L32.html",
+    "homeTypes": {
+      "flat": {
+        "share": 2,
+        "price": null
+      },
+      "terraced": {
+        "share": 37,
+        "price": 135000
+      },
+      "semi": {
+        "share": 42,
+        "price": 179000
+      },
+      "detached": {
+        "share": 19,
+        "price": 265000
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 4,
+      "cafes": 0,
+      "culturalVenues": 1,
+      "stations": [
+        "Kirkby",
+        "Headbolt Lane"
+      ]
+    },
     "lat": 53.48219,
     "lng": -2.89188,
     "dataSources": {
@@ -1715,6 +3016,33 @@
     "value": 4,
     "BuyURL": "https://www.rightmove.co.uk/property-for-sale/WA10.html",
     "RentURL": "https://www.rightmove.co.uk/property-to-rent/WA10.html",
+    "homeTypes": {
+      "flat": {
+        "share": 5,
+        "price": 100000
+      },
+      "terraced": {
+        "share": 62,
+        "price": 118000
+      },
+      "semi": {
+        "share": 24,
+        "price": 175000
+      },
+      "detached": {
+        "share": 9,
+        "price": 250000
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 37,
+      "cafes": 17,
+      "culturalVenues": 7,
+      "stations": [
+        "St Helens Central"
+      ]
+    },
     "lat": 53.45534,
     "lng": -2.73819,
     "dataSources": {
@@ -1751,6 +3079,31 @@
     "value": 3,
     "BuyURL": "https://www.rightmove.co.uk/property-for-sale/WA10.html",
     "RentURL": "https://www.rightmove.co.uk/property-to-rent/WA10.html",
+    "homeTypes": {
+      "flat": {
+        "share": 7,
+        "price": 110000
+      },
+      "terraced": {
+        "share": 27,
+        "price": 127000
+      },
+      "semi": {
+        "share": 48,
+        "price": 245000
+      },
+      "detached": {
+        "share": 17,
+        "price": 357000
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 3,
+      "cafes": 1,
+      "culturalVenues": 2,
+      "stations": []
+    },
     "lat": 53.456,
     "lng": -2.77648,
     "dataSources": {
@@ -1787,6 +3140,33 @@
     "value": 4,
     "BuyURL": "https://www.rightmove.co.uk/property-for-sale/L35.html",
     "RentURL": "https://www.rightmove.co.uk/property-to-rent/L35.html",
+    "homeTypes": {
+      "flat": {
+        "share": 5,
+        "price": 104000
+      },
+      "terraced": {
+        "share": 25,
+        "price": 165000
+      },
+      "semi": {
+        "share": 50,
+        "price": 236000
+      },
+      "detached": {
+        "share": 20,
+        "price": 327000
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 6,
+      "cafes": 0,
+      "culturalVenues": 2,
+      "stations": [
+        "Rainhill"
+      ]
+    },
     "lat": 53.41372,
     "lng": -2.7655,
     "dataSources": {
@@ -1823,6 +3203,31 @@
     "value": 5,
     "BuyURL": "https://www.rightmove.co.uk/property-for-sale/WA11.html",
     "RentURL": "https://www.rightmove.co.uk/property-to-rent/WA11.html",
+    "homeTypes": {
+      "flat": {
+        "share": 7,
+        "price": 89000
+      },
+      "terraced": {
+        "share": 32,
+        "price": 134000
+      },
+      "semi": {
+        "share": 52,
+        "price": 186000
+      },
+      "detached": {
+        "share": 9,
+        "price": 266000
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 0,
+      "cafes": 1,
+      "culturalVenues": 1,
+      "stations": []
+    },
     "lat": 53.46647,
     "lng": -2.67572,
     "dataSources": {
@@ -1859,6 +3264,33 @@
     "value": 4,
     "BuyURL": "https://www.rightmove.co.uk/property-for-sale/WA12.html",
     "RentURL": "https://www.rightmove.co.uk/property-to-rent/WA12.html",
+    "homeTypes": {
+      "flat": {
+        "share": 3,
+        "price": 105000
+      },
+      "terraced": {
+        "share": 39,
+        "price": 165000
+      },
+      "semi": {
+        "share": 40,
+        "price": 200000
+      },
+      "detached": {
+        "share": 18,
+        "price": 340000
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 3,
+      "cafes": 1,
+      "culturalVenues": 1,
+      "stations": [
+        "Earlestown"
+      ]
+    },
     "lat": 53.45408,
     "lng": -2.645,
     "dataSources": {
@@ -1895,6 +3327,31 @@
     "value": 3,
     "BuyURL": "https://www.rightmove.co.uk/property-for-sale/WN5.html",
     "RentURL": "https://www.rightmove.co.uk/property-to-rent/WN5.html",
+    "homeTypes": {
+      "flat": {
+        "share": 4,
+        "price": null
+      },
+      "terraced": {
+        "share": 4,
+        "price": null
+      },
+      "semi": {
+        "share": 61,
+        "price": 235000
+      },
+      "detached": {
+        "share": 32,
+        "price": 383000
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 6,
+      "cafes": 1,
+      "culturalVenues": 2,
+      "stations": []
+    },
     "lat": 53.49382,
     "lng": -2.71096,
     "dataSources": {
@@ -1931,6 +3388,31 @@
     "value": 5,
     "BuyURL": "https://www.rightmove.co.uk/property-for-sale/WA8.html",
     "RentURL": "https://www.rightmove.co.uk/property-to-rent/WA8.html",
+    "homeTypes": {
+      "flat": {
+        "share": 7,
+        "price": 60000
+      },
+      "terraced": {
+        "share": 52,
+        "price": 125000
+      },
+      "semi": {
+        "share": 34,
+        "price": 180000
+      },
+      "detached": {
+        "share": 7,
+        "price": 300000
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 15,
+      "cafes": 10,
+      "culturalVenues": 2,
+      "stations": []
+    },
     "lat": 53.3621,
     "lng": -2.7341,
     "dataSources": {
@@ -1967,6 +3449,33 @@
     "value": 4,
     "BuyURL": "https://www.rightmove.co.uk/property-for-sale/WA7.html",
     "RentURL": "https://www.rightmove.co.uk/property-to-rent/WA7.html",
+    "homeTypes": {
+      "flat": {
+        "share": 13,
+        "price": 90000
+      },
+      "terraced": {
+        "share": 42,
+        "price": 139000
+      },
+      "semi": {
+        "share": 39,
+        "price": 193000
+      },
+      "detached": {
+        "share": 5,
+        "price": 350000
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 16,
+      "cafes": 9,
+      "culturalVenues": 3,
+      "stations": [
+        "Runcorn"
+      ]
+    },
     "lat": 53.3417,
     "lng": -2.7313,
     "dataSources": {
