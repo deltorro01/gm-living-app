@@ -7,6 +7,14 @@ import SiteHeader from "./SiteHeader.jsx";
 import { workLocationsFor } from "./workLocation.js";
 import SiteFooter from "./SiteFooter.jsx";
 import { isInCentre, commuteShort } from "./commuteText.js";
+import { areaHighlights, areaComparisons } from "./areaSummary.js";
+
+const HOME_TYPES = [
+  ["flat", "Flats"],
+  ["terraced", "Terraced houses"],
+  ["semi", "Semi-detached houses"],
+  ["detached", "Detached houses"],
+];
 
 function money(value) {
   return new Intl.NumberFormat("en-GB", { style: "currency", currency: "GBP", maximumFractionDigits: 0 }).format(value);
@@ -121,11 +129,15 @@ export function plainSources(area, city) {
     ]);
   }
 
-  const green = ds.greenSpace?.match(/OpenStreetMap: ([\d.]+)% of land within 1 km is green/);
+  const green = ds.greenSpace?.match(/OpenStreetMap: ([\d.]+)% of land within ([\d.]+) km is green( or open countryside)?/);
   if (green) {
+    const [, share, km, countryside] = green;
+    const within = Number(km) <= 1 ? "about half a mile" : miles(km);
     out.push([
       "Green space",
-      `About ${Math.round(Number(green[1]))}% of the land within about half a mile of the centre of ${area.area} is green: parks, playing fields, woods, fields, heath and beaches, from OpenStreetMap. Private gardens aren't counted for any area.`,
+      countryside
+        ? `About ${Math.round(Number(share))}% of the land within ${within} of the centre of ${area.area} is green or open countryside: parks, playing fields, woods, fields, heath and unbuilt land, from OpenStreetMap. Private gardens aren't counted for any area.`
+        : `About ${Math.round(Number(share))}% of the land within ${within} of the centre of ${area.area} is green: parks, playing fields, woods, fields, heath and beaches, from OpenStreetMap. Private gardens aren't counted for any area.`,
     ]);
   }
 
@@ -137,7 +149,7 @@ export function plainSources(area, city) {
   } else {
     out.push([
       "Other ratings",
-      "Green space, value for money, nightlife, cafés, culture, quietness and cycling are our own estimates, not official figures.",
+      `${green ? "Value" : "Green space, value"} for money, nightlife, cafés, culture, quietness and cycling are our own estimates, not official figures.`,
     ]);
   }
   return out;
@@ -188,12 +200,18 @@ export default function AreaPage({ area, areas, photo, city }) {
   const finderLink = `${city.path}?borough=${encodeURIComponent(area.borough)}`;
   // Cities built from data (e.g. Liverpool) have no hand-set ratings to mark.
   const allFromData = Boolean(area.dataSources?.lifestyle);
+  // Manchester's green space is calculated (green-space-osm.mjs) though its other ratings are hand-set.
+  const greenFromData = Boolean(area.dataSources?.greenSpace);
   // Cities with several work locations (see workLocation.js) list a journey
   // time to each; areas missing a time are left out of the list.
   const workLocations = workLocationsFor(city);
   const journeyTimes = workLocations
     ?.map((w) => [w, area.commuteMinutes?.[w.id]])
     .filter(([, minutes]) => minutes != null);
+  const { goodFor, worthKnowing } = areaHighlights(area);
+  const comparisons = areaComparisons(area, areas, city, workLocations?.[0]?.name);
+  const homeTypes = area.homeTypes && HOME_TYPES.filter(([key]) => area.homeTypes[key]?.share > 0);
+  const near = area.nearby;
 
   return (
     <div className="app-shell">
@@ -276,6 +294,99 @@ export default function AreaPage({ area, areas, photo, city }) {
         </div>
 
         <div className="panel section-gap">
+          <h2>{area.area} at a glance</h2>
+          <div className="glance-grid">
+            {goodFor.length > 0 && (
+              <div>
+                <h3>Good for</h3>
+                <ul className="glance-list">
+                  {goodFor.map((t) => (
+                    <li key={t} className="why-good">
+                      <span aria-hidden="true">✓</span> {t}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            )}
+            {worthKnowing.length > 0 && (
+              <div>
+                <h3>Worth knowing</h3>
+                <ul className="glance-list">
+                  {worthKnowing.map((t) => (
+                    <li key={t} className="why-watch">
+                      <span aria-hidden="true">!</span> {t}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            )}
+            <div>
+              <h3>Compared with other areas</h3>
+              <ul className="glance-list plain">
+                {comparisons.map((t) => (
+                  <li key={t}>{t}</li>
+                ))}
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        {(homeTypes?.length > 0 || near) && (
+          <div className="panel section-gap">
+            {homeTypes?.length > 0 && (
+              <>
+                <h2>Homes in {area.area}</h2>
+                <p className="muted">Homes sold over the last year, by type (HM Land Registry).</p>
+                <table className="home-type-table">
+                  <thead>
+                    <tr>
+                      <th scope="col">Type of home</th>
+                      <th scope="col">Share of sales</th>
+                      <th scope="col">Typical price</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {homeTypes.map(([key, label]) => (
+                      <tr key={key}>
+                        <th scope="row">{label}</th>
+                        <td>{area.homeTypes[key].share}%</td>
+                        <td>{area.homeTypes[key].price ? money(area.homeTypes[key].price) : "Too few sales"}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </>
+            )}
+
+            {near && (
+              <>
+                <h2 className={homeTypes?.length > 0 ? "spaced-top" : undefined}>Within walking distance</h2>
+                <p className="muted">{`Places within ${near.radiusKm} km (about a 12-minute walk) of the middle of ${area.area}, from OpenStreetMap.`}</p>
+                <div className="fact-grid">
+                  <div className="fact">
+                    <span className="fact-label">Bars and pubs</span>
+                    <strong>{near.barsAndPubs}</strong>
+                  </div>
+                  <div className="fact">
+                    <span className="fact-label">Cafés</span>
+                    <strong>{near.cafes}</strong>
+                  </div>
+                  <div className="fact">
+                    <span className="fact-label">Museums, theatres and venues</span>
+                    <strong>{near.culturalVenues}</strong>
+                  </div>
+                </div>
+                {near.stations?.length > 0 && (
+                  <p className="spaced-top">
+                    <strong>Train stations within about a mile:</strong> {near.stations.join(", ")}.
+                  </p>
+                )}
+              </>
+            )}
+          </div>
+        )}
+
+        <div className="panel section-gap">
           <h2>How {area.area} rates</h2>
           <p className="muted">{`Ratings from 1 to 5 compare the ${areas.length} areas in ${city.regionInSentence ?? city.region} covered by this site.`}</p>
           <ul className="rating-list">
@@ -283,7 +394,7 @@ export default function AreaPage({ area, areas, photo, city }) {
               <li key={field}>
                 <span className="rating-name">
                   {label}
-                  {official || allFromData ? "" : " *"}
+                  {official || allFromData || (field === "greenSpace" && greenFromData) ? "" : " *"}
                 </span>
                 <span className="rating-bar" aria-hidden="true">
                   <span style={{ width: `${(area[field] / 5) * 100}%` }} />
@@ -297,7 +408,9 @@ export default function AreaPage({ area, areas, photo, city }) {
           <p className="muted compact">
             {allFromData
               ? "All ratings are worked out from official and OpenStreetMap data."
-              : "* Estimate. Safety and schools are based on official data."}
+              : greenFromData
+                ? "* Estimate. Safety and schools are based on official data, and green space on OpenStreetMap."
+                : "* Estimate. Safety and schools are based on official data."}
           </p>
         </div>
 
@@ -316,7 +429,7 @@ export default function AreaPage({ area, areas, photo, city }) {
             and database right 2026. Contains public sector information from the Office for National Statistics, Ofsted
             and the Ministry of Housing, Communities and Local Government, licensed under the Open Government Licence
             v3.0. Timetable data from {city.transitOperator}.
-            {allFromData && " Map data © OpenStreetMap contributors, available under the Open Database Licence."}
+            {(allFromData || near) && " Map data © OpenStreetMap contributors, available under the Open Database Licence."}
           </p>
         </div>
 

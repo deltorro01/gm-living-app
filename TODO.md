@@ -23,7 +23,9 @@ Open items only. When an item is done, mark it `[x]` and add the commit hash. Do
 ## Data
 
 - [x] Green space for Liverpool: calculated from OpenStreetMap by `osm-ratings.mjs`. (`426bfc5`)
-- [ ] Green space for Manchester: still hand-set. Either measure it from OpenStreetMap like Liverpool (needs the free Greater Manchester extract from Geofabrik, about 92 MB; a copy dated 26 Nov 2026 is already in the `leeds-data` folder), or combine OS Open Greenspace with OS Open Built Up Areas (see `README.md`).
+- [x] Green space for Manchester: calculated from OpenStreetMap, including unmapped countryside, within 1.5 km (`green-space-osm.mjs`). (this commit)
+- [ ] Green space for Liverpool and Leeds: consider the same method as Manchester (countryside rule, 1.5 km). It would change their rankings.
+- [ ] Review Wythenshawe (now 1) and Heaton Moor (now 1) green space: possibly harsh, because grass verges and nearby parks fall outside what is mapped or measured.
 - [ ] Refresh figures when new official data is published, using the steps in `README.md`.
 
 ## Later

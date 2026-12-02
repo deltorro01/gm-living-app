@@ -172,3 +172,4 @@ await mkdir(new URL(".", AREAS_FILE), { recursive: true });
 // Same style as Manchester's file: 2-space JSON, Windows line endings, no final newline.
 await writeFile(AREAS_FILE, JSON.stringify(areas, null, 2).replace(/\n/g, "\r\n"));
 console.log(`written ${areas.length} areas to src/data/${CITY}/areas.json`);
+console.log(`now run: node scripts/data/add-guide-extras.mjs --city=${CITY}  (adds homeTypes and nearby for the area guides)`);
