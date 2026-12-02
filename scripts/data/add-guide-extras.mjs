@@ -9,14 +9,14 @@
 //   nearby     counts within 1 km and train stations within about a mile, from
 //              osm-ratings.json (OpenStreetMap). Station names are only kept
 //              where the area's own `train` field is true, so the guide never
-//              lists stations for an area marked as having none (Manchester's
-//              `train` values were set by hand).
+//              lists stations for an area marked as having none. Names come
+//              from stations.json (national rail timetable) if it exists.
 //
 // Usage: node scripts/data/add-guide-extras.mjs --city=liverpool
 // Run house-prices.mjs and osm-ratings.mjs for the city first.
 
 import { readFile, writeFile } from "node:fs/promises";
-import { CITY, AREAS_FILE, readOut } from "./city.mjs";
+import { CITY, AREAS_FILE, readOut, optionalOut } from "./city.mjs";
 
 const text = await readFile(AREAS_FILE, "utf8");
 const areas = JSON.parse(text);
@@ -24,6 +24,10 @@ const byArea = (file) => Object.fromEntries(file.results.map((r) => [r.area, r])
 const prices = byArea(await readOut("house-prices.json"));
 const osmFile = await readOut("osm-ratings.json");
 const osm = byArea(osmFile);
+// Station names from the national rail timetable (rail-stations.mjs) when it
+// has been run for this city; otherwise OpenStreetMap's stations.
+const stationsFile = await optionalOut("stations.json");
+const railStations = stationsFile && byArea(stationsFile);
 
 const TYPES = [
   ["flat", "F"],
@@ -46,7 +50,7 @@ const updated = areas.map((a) => {
     barsAndPubs: o.nightlife,
     cafes: o.cafes,
     culturalVenues: o.culture,
-    stations: a.train ? o.stationNames : [],
+    stations: a.train ? (railStations ? railStations[a.area].stationNames : o.stationNames) : [],
   };
   // Keep the existing key order; put the new fields just before the map point.
   const out = {};

@@ -26,6 +26,8 @@ Open items only. When an item is done, mark it `[x]` and add the commit hash. Do
 - [x] Green space for Manchester: calculated from OpenStreetMap, including unmapped countryside, within 1.5 km (`green-space-osm.mjs`). (this commit)
 - [x] Green space for Liverpool and Leeds: recalculated within 1.5 km (Leeds also counts unbuilt countryside; Liverpool doesn't, because of the coast). (this commit)
 - [ ] Review Wythenshawe (now 1) and Heaton Moor (now 1) green space: possibly harsh, because grass verges and nearby parks fall outside what is mapped or measured.
+- [x] Manchester train station flags: worked out from the national rail timetable (`rail-stations.mjs`); 17 areas changed. (this commit)
+- [ ] Leeds: Haworth is marked as having a train station, but Haworth and Oakworth are on the Keighley & Worth Valley heritage railway. Check Leeds and Liverpool station flags against the timetable the same way (Liverpool needs a rail timetable that includes Merseyrail).
 - [ ] Refresh figures when new official data is published, using the steps in `README.md`.
 
 ## Later
