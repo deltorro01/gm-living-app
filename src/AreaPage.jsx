@@ -129,11 +129,15 @@ export function plainSources(area, city) {
     ]);
   }
 
-  const green = ds.greenSpace?.match(/OpenStreetMap: ([\d.]+)% of land within 1 km is green/);
+  const green = ds.greenSpace?.match(/OpenStreetMap: ([\d.]+)% of land within ([\d.]+) km is green( or open countryside)?/);
   if (green) {
+    const [, share, km, countryside] = green;
+    const within = Number(km) <= 1 ? "about half a mile" : miles(km);
     out.push([
       "Green space",
-      `About ${Math.round(Number(green[1]))}% of the land within about half a mile of the centre of ${area.area} is green: parks, playing fields, woods, fields, heath and beaches, from OpenStreetMap. Private gardens aren't counted for any area.`,
+      countryside
+        ? `About ${Math.round(Number(share))}% of the land within ${within} of the centre of ${area.area} is green or open countryside: parks, playing fields, woods, fields, heath and unbuilt land, from OpenStreetMap. Private gardens aren't counted for any area.`
+        : `About ${Math.round(Number(share))}% of the land within ${within} of the centre of ${area.area} is green: parks, playing fields, woods, fields, heath and beaches, from OpenStreetMap. Private gardens aren't counted for any area.`,
     ]);
   }
 
@@ -145,7 +149,7 @@ export function plainSources(area, city) {
   } else {
     out.push([
       "Other ratings",
-      "Green space, value for money, nightlife, cafés, culture, quietness and cycling are our own estimates, not official figures.",
+      `${green ? "Value" : "Green space, value"} for money, nightlife, cafés, culture, quietness and cycling are our own estimates, not official figures.`,
     ]);
   }
   return out;
@@ -196,6 +200,8 @@ export default function AreaPage({ area, areas, photo, city }) {
   const finderLink = `${city.path}?borough=${encodeURIComponent(area.borough)}`;
   // Cities built from data (e.g. Liverpool) have no hand-set ratings to mark.
   const allFromData = Boolean(area.dataSources?.lifestyle);
+  // Manchester's green space is calculated (green-space-osm.mjs) though its other ratings are hand-set.
+  const greenFromData = Boolean(area.dataSources?.greenSpace);
   // Cities with several work locations (see workLocation.js) list a journey
   // time to each; areas missing a time are left out of the list.
   const workLocations = workLocationsFor(city);
@@ -388,7 +394,7 @@ export default function AreaPage({ area, areas, photo, city }) {
               <li key={field}>
                 <span className="rating-name">
                   {label}
-                  {official || allFromData ? "" : " *"}
+                  {official || allFromData || (field === "greenSpace" && greenFromData) ? "" : " *"}
                 </span>
                 <span className="rating-bar" aria-hidden="true">
                   <span style={{ width: `${(area[field] / 5) * 100}%` }} />
@@ -402,7 +408,9 @@ export default function AreaPage({ area, areas, photo, city }) {
           <p className="muted compact">
             {allFromData
               ? "All ratings are worked out from official and OpenStreetMap data."
-              : "* Estimate. Safety and schools are based on official data."}
+              : greenFromData
+                ? "* Estimate. Safety and schools are based on official data, and green space on OpenStreetMap."
+                : "* Estimate. Safety and schools are based on official data."}
           </p>
         </div>
 

@@ -1,522 +1,608 @@
 {
-  "source": "OS Open Greenspace",
-  "radiusM": 1000,
+  "source": "OpenStreetMap (Geofabrik extract), green-space-osm.mjs",
+  "radiusM": 1500,
   "results": [
     {
       "area": "Bolton",
-      "sites": 40,
-      "greenShare": 6.7,
-      "parkShare": 5.2
+      "score": 19.1,
+      "greenShare": 18.4,
+      "openShare": 0.8,
+      "note": "OpenStreetMap: 19.1% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     },
     {
       "area": "Horwich",
-      "sites": 27,
-      "greenShare": 9.3,
-      "parkShare": 6.1
+      "score": 52.8,
+      "greenShare": 36.1,
+      "openShare": 16.7,
+      "note": "OpenStreetMap: 52.8% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     },
     {
       "area": "Kearsley",
-      "sites": 29,
-      "greenShare": 6.1,
-      "parkShare": 2.1
+      "score": 57.3,
+      "greenShare": 49.4,
+      "openShare": 7.9,
+      "note": "OpenStreetMap: 57.3% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     },
     {
       "area": "Westhoughton",
-      "sites": 34,
-      "greenShare": 11.5,
-      "parkShare": 4.9
+      "score": 39,
+      "greenShare": 37.9,
+      "openShare": 1,
+      "note": "OpenStreetMap: 39% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     },
     {
       "area": "Farnworth",
-      "sites": 38,
-      "greenShare": 17,
-      "parkShare": 14.1
+      "score": 40.4,
+      "greenShare": 38.5,
+      "openShare": 1.9,
+      "note": "OpenStreetMap: 40.4% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     },
     {
       "area": "Little Lever",
-      "sites": 21,
-      "greenShare": 5.2,
-      "parkShare": 4.4
+      "score": 52.9,
+      "greenShare": 50.7,
+      "openShare": 2.1,
+      "note": "OpenStreetMap: 52.9% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     },
     {
       "area": "Blackrod",
-      "sites": 10,
-      "greenShare": 6.1,
-      "parkShare": 1.5
+      "score": 79.1,
+      "greenShare": 69.1,
+      "openShare": 10,
+      "note": "OpenStreetMap: 79.1% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     },
     {
       "area": "Prestwich",
-      "sites": 27,
-      "greenShare": 17.9,
-      "parkShare": 13.2
+      "score": 37.9,
+      "greenShare": 35.3,
+      "openShare": 2.7,
+      "note": "OpenStreetMap: 37.9% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     },
     {
       "area": "Whitefield",
-      "sites": 32,
-      "greenShare": 22.5,
-      "parkShare": 4.7
+      "score": 31.5,
+      "greenShare": 27.9,
+      "openShare": 3.6,
+      "note": "OpenStreetMap: 31.5% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     },
     {
       "area": "Ramsbottom",
-      "sites": 29,
-      "greenShare": 6.7,
-      "parkShare": 4.6
+      "score": 61.9,
+      "greenShare": 51.9,
+      "openShare": 10,
+      "note": "OpenStreetMap: 61.9% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     },
     {
       "area": "Radcliffe",
-      "sites": 45,
-      "greenShare": 8.7,
-      "parkShare": 5.4
+      "score": 48,
+      "greenShare": 43.8,
+      "openShare": 4.3,
+      "note": "OpenStreetMap: 48% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     },
     {
       "area": "Tottington",
-      "sites": 20,
-      "greenShare": 4.5,
-      "parkShare": 3.2
+      "score": 67,
+      "greenShare": 59.2,
+      "openShare": 7.8,
+      "note": "OpenStreetMap: 67% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     },
     {
       "area": "Ainsworth",
-      "sites": 11,
-      "greenShare": 1.7,
-      "parkShare": 0.2
+      "score": 75.3,
+      "greenShare": 72.3,
+      "openShare": 3.1,
+      "note": "OpenStreetMap: 75.3% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     },
     {
       "area": "Bury",
-      "sites": 28,
-      "greenShare": 4.7,
-      "parkShare": 2.8
+      "score": 25.8,
+      "greenShare": 20.1,
+      "openShare": 5.7,
+      "note": "OpenStreetMap: 25.8% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     },
     {
       "area": "Ancoats",
-      "sites": 24,
-      "greenShare": 4.4,
-      "parkShare": 4.3
+      "score": 13.7,
+      "greenShare": 11.2,
+      "openShare": 2.5,
+      "note": "OpenStreetMap: 13.7% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     },
     {
       "area": "Northern Quarter",
-      "sites": 18,
-      "greenShare": 1.5,
-      "parkShare": 1.3
+      "score": 11.2,
+      "greenShare": 8.9,
+      "openShare": 2.3,
+      "note": "OpenStreetMap: 11.2% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     },
     {
       "area": "Chorlton",
-      "sites": 45,
-      "greenShare": 14.4,
-      "parkShare": 7
+      "score": 32.4,
+      "greenShare": 30.6,
+      "openShare": 1.8,
+      "note": "OpenStreetMap: 32.4% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     },
     {
       "area": "Didsbury",
-      "sites": 35,
-      "greenShare": 18.4,
-      "parkShare": 10.8
+      "score": 24.1,
+      "greenShare": 19.1,
+      "openShare": 5,
+      "note": "OpenStreetMap: 24.1% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     },
     {
       "area": "Withington",
-      "sites": 29,
-      "greenShare": 6.1,
-      "parkShare": 4.4
+      "score": 11.2,
+      "greenShare": 11,
+      "openShare": 0.2,
+      "note": "OpenStreetMap: 11.2% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     },
     {
       "area": "Fallowfield",
-      "sites": 43,
-      "greenShare": 15.9,
-      "parkShare": 13.2
+      "score": 18.7,
+      "greenShare": 18.4,
+      "openShare": 0.3,
+      "note": "OpenStreetMap: 18.7% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     },
     {
       "area": "Astley",
-      "sites": 20,
-      "greenShare": 3.4,
-      "parkShare": 2.8
+      "score": 54,
+      "greenShare": 37,
+      "openShare": 17,
+      "note": "OpenStreetMap: 54% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     },
     {
       "area": "Newton Heath",
-      "sites": 29,
-      "greenShare": 16.9,
-      "parkShare": 11.9
+      "score": 35.2,
+      "greenShare": 27.6,
+      "openShare": 7.5,
+      "note": "OpenStreetMap: 35.2% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     },
     {
       "area": "Harpurhey",
-      "sites": 33,
-      "greenShare": 11.9,
-      "parkShare": 9.9
+      "score": 38,
+      "greenShare": 30.3,
+      "openShare": 7.6,
+      "note": "OpenStreetMap: 38% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     },
     {
       "area": "Moston",
-      "sites": 31,
-      "greenShare": 16.7,
-      "parkShare": 10.6
+      "score": 33.6,
+      "greenShare": 30.9,
+      "openShare": 2.7,
+      "note": "OpenStreetMap: 33.6% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     },
     {
       "area": "Levenshulme",
-      "sites": 35,
-      "greenShare": 27.4,
-      "parkShare": 18.4
+      "score": 28.3,
+      "greenShare": 25,
+      "openShare": 3.2,
+      "note": "OpenStreetMap: 28.3% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     },
     {
       "area": "Burnage",
-      "sites": 35,
-      "greenShare": 19.6,
-      "parkShare": 6.4
+      "score": 17.7,
+      "greenShare": 16.9,
+      "openShare": 0.8,
+      "note": "OpenStreetMap: 17.7% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     },
     {
       "area": "Gorton",
-      "sites": 30,
-      "greenShare": 8,
-      "parkShare": 4.5
+      "score": 18.4,
+      "greenShare": 14.1,
+      "openShare": 4.3,
+      "note": "OpenStreetMap: 18.4% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     },
     {
       "area": "Benchill",
-      "sites": 27,
-      "greenShare": 3,
-      "parkShare": 1.8
+      "score": 17.1,
+      "greenShare": 13,
+      "openShare": 4.1,
+      "note": "OpenStreetMap: 17.1% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     },
     {
       "area": "Wythenshawe",
-      "sites": 32,
-      "greenShare": 4.4,
-      "parkShare": 3.9
+      "score": 17.1,
+      "greenShare": 12.6,
+      "openShare": 4.5,
+      "note": "OpenStreetMap: 17.1% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     },
     {
       "area": "Oldham",
-      "sites": 46,
-      "greenShare": 5.1,
-      "parkShare": 3.3
+      "score": 23,
+      "greenShare": 21.6,
+      "openShare": 1.4,
+      "note": "OpenStreetMap: 23% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     },
     {
       "area": "Saddleworth",
-      "sites": 24,
-      "greenShare": 16.8,
-      "parkShare": 4.3
+      "score": 70.2,
+      "greenShare": 68.2,
+      "openShare": 2,
+      "note": "OpenStreetMap: 70.2% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     },
     {
       "area": "Failsworth",
-      "sites": 40,
-      "greenShare": 6.9,
-      "parkShare": 2.3
+      "score": 26.4,
+      "greenShare": 23.3,
+      "openShare": 3.1,
+      "note": "OpenStreetMap: 26.4% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     },
     {
       "area": "Royton",
-      "sites": 23,
-      "greenShare": 13.5,
-      "parkShare": 2.8
+      "score": 38.7,
+      "greenShare": 33.3,
+      "openShare": 5.4,
+      "note": "OpenStreetMap: 38.7% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     },
     {
       "area": "Chadderton",
-      "sites": 31,
-      "greenShare": 10.2,
-      "parkShare": 3.5
+      "score": 23.4,
+      "greenShare": 21.4,
+      "openShare": 1.9,
+      "note": "OpenStreetMap: 23.4% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     },
     {
       "area": "Lees",
-      "sites": 32,
-      "greenShare": 16.5,
-      "parkShare": 9
+      "score": 41.8,
+      "greenShare": 36.6,
+      "openShare": 5.2,
+      "note": "OpenStreetMap: 41.8% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     },
     {
       "area": "Delph",
-      "sites": 10,
-      "greenShare": 0.9,
-      "parkShare": 0.5
+      "score": 80.1,
+      "greenShare": 76.6,
+      "openShare": 3.4,
+      "note": "OpenStreetMap: 80.1% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     },
     {
       "area": "Greenfield",
-      "sites": 12,
-      "greenShare": 1.6,
-      "parkShare": 1.2
+      "score": 74,
+      "greenShare": 71.1,
+      "openShare": 2.9,
+      "note": "OpenStreetMap: 74% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     },
     {
       "area": "Rochdale",
-      "sites": 46,
-      "greenShare": 8.3,
-      "parkShare": 6.6
+      "score": 20.4,
+      "greenShare": 16.8,
+      "openShare": 3.7,
+      "note": "OpenStreetMap: 20.4% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     },
     {
       "area": "Littleborough",
-      "sites": 18,
-      "greenShare": 7.1,
-      "parkShare": 5.7
+      "score": 51.4,
+      "greenShare": 34.6,
+      "openShare": 16.8,
+      "note": "OpenStreetMap: 51.4% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     },
     {
       "area": "Milnrow",
-      "sites": 19,
-      "greenShare": 4.6,
-      "parkShare": 3.7
+      "score": 50.3,
+      "greenShare": 37.1,
+      "openShare": 13.2,
+      "note": "OpenStreetMap: 50.3% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     },
     {
       "area": "Wardle",
-      "sites": 19,
-      "greenShare": 1.7,
-      "parkShare": 1.3
+      "score": 60.6,
+      "greenShare": 20.3,
+      "openShare": 40.3,
+      "note": "OpenStreetMap: 60.6% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     },
     {
       "area": "Whitworth",
-      "sites": 16,
-      "greenShare": 4.2,
-      "parkShare": 2.3
+      "score": 95.2,
+      "greenShare": 24.2,
+      "openShare": 70.9,
+      "note": "OpenStreetMap: 95.2% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     },
     {
       "area": "Heywood",
-      "sites": 36,
-      "greenShare": 11.2,
-      "parkShare": 7.4
+      "score": 35.5,
+      "greenShare": 28.9,
+      "openShare": 6.6,
+      "note": "OpenStreetMap: 35.5% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     },
     {
       "area": "Middleton",
-      "sites": 40,
-      "greenShare": 15.8,
-      "parkShare": 11
+      "score": 32.1,
+      "greenShare": 28.8,
+      "openShare": 3.3,
+      "note": "OpenStreetMap: 32.1% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     },
     {
       "area": "Salford Quays",
-      "sites": 8,
-      "greenShare": 6.8,
-      "parkShare": 1.5
+      "score": 12,
+      "greenShare": 9.8,
+      "openShare": 2.2,
+      "note": "OpenStreetMap: 12% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     },
     {
       "area": "Monton",
-      "sites": 30,
-      "greenShare": 23.9,
-      "parkShare": 10.1
+      "score": 28.2,
+      "greenShare": 24,
+      "openShare": 4.2,
+      "note": "OpenStreetMap: 28.2% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     },
     {
       "area": "Worsley",
-      "sites": 14,
-      "greenShare": 17,
-      "parkShare": 2.7
+      "score": 62.8,
+      "greenShare": 51.8,
+      "openShare": 11,
+      "note": "OpenStreetMap: 62.8% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     },
     {
       "area": "Eccles",
-      "sites": 20,
-      "greenShare": 2.2,
-      "parkShare": 1.8
+      "score": 10.2,
+      "greenShare": 8.4,
+      "openShare": 1.9,
+      "note": "OpenStreetMap: 10.2% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     },
     {
       "area": "Boothstown",
-      "sites": 15,
-      "greenShare": 14,
-      "parkShare": 2.9
+      "score": 56.9,
+      "greenShare": 48.8,
+      "openShare": 8.1,
+      "note": "OpenStreetMap: 56.9% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     },
     {
       "area": "Walkden",
-      "sites": 37,
-      "greenShare": 12.9,
-      "parkShare": 10.8
+      "score": 33.4,
+      "greenShare": 28.9,
+      "openShare": 4.5,
+      "note": "OpenStreetMap: 33.4% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     },
     {
       "area": "Swinton",
-      "sites": 39,
-      "greenShare": 8.2,
-      "parkShare": 5.7
+      "score": 26.6,
+      "greenShare": 21.2,
+      "openShare": 5.4,
+      "note": "OpenStreetMap: 26.6% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     },
     {
       "area": "Pendlebury",
-      "sites": 26,
-      "greenShare": 21.2,
-      "parkShare": 19.6
+      "score": 36.6,
+      "greenShare": 28.1,
+      "openShare": 8.5,
+      "note": "OpenStreetMap: 36.6% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     },
     {
       "area": "Heaton Moor",
-      "sites": 41,
-      "greenShare": 15.5,
-      "parkShare": 1.8
+      "score": 16.4,
+      "greenShare": 14.7,
+      "openShare": 1.6,
+      "note": "OpenStreetMap: 16.4% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     },
     {
       "area": "Bramhall",
-      "sites": 12,
-      "greenShare": 19.9,
-      "parkShare": 3.2
+      "score": 37.6,
+      "greenShare": 31.5,
+      "openShare": 6.1,
+      "note": "OpenStreetMap: 37.6% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     },
     {
       "area": "Cheadle",
-      "sites": 45,
-      "greenShare": 15.7,
-      "parkShare": 8
+      "score": 31.3,
+      "greenShare": 24.6,
+      "openShare": 6.7,
+      "note": "OpenStreetMap: 31.3% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     },
     {
       "area": "Marple",
-      "sites": 27,
-      "greenShare": 7.4,
-      "parkShare": 6.4
+      "score": 46,
+      "greenShare": 42.9,
+      "openShare": 3.1,
+      "note": "OpenStreetMap: 46% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     },
     {
       "area": "Stockport",
-      "sites": 41,
-      "greenShare": 5.7,
-      "parkShare": 4.3
+      "score": 23.1,
+      "greenShare": 20,
+      "openShare": 3.1,
+      "note": "OpenStreetMap: 23.1% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     },
     {
       "area": "Broadbottom",
-      "sites": 12,
-      "greenShare": 1.9,
-      "parkShare": 1.6
+      "score": 81.3,
+      "greenShare": 56,
+      "openShare": 25.3,
+      "note": "OpenStreetMap: 81.3% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     },
     {
       "area": "Hattersley",
-      "sites": 20,
-      "greenShare": 2.4,
-      "parkShare": 2
+      "score": 69.8,
+      "greenShare": 63.6,
+      "openShare": 6.1,
+      "note": "OpenStreetMap: 69.8% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     },
     {
       "area": "Guide Bridge",
-      "sites": 24,
-      "greenShare": 7.6,
-      "parkShare": 5.9
+      "score": 33.2,
+      "greenShare": 16.8,
+      "openShare": 16.5,
+      "note": "OpenStreetMap: 33.2% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     },
     {
       "area": "Ashton-under-Lyne",
-      "sites": 33,
-      "greenShare": 4.7,
-      "parkShare": 3.1
+      "score": 22,
+      "greenShare": 13.7,
+      "openShare": 8.3,
+      "note": "OpenStreetMap: 22% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     },
     {
       "area": "Stalybridge",
-      "sites": 26,
-      "greenShare": 12.8,
-      "parkShare": 10.8
+      "score": 32.6,
+      "greenShare": 28.4,
+      "openShare": 4.2,
+      "note": "OpenStreetMap: 32.6% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     },
     {
       "area": "Hyde",
-      "sites": 37,
-      "greenShare": 8.2,
-      "parkShare": 6
+      "score": 34.2,
+      "greenShare": 27.4,
+      "openShare": 6.7,
+      "note": "OpenStreetMap: 34.2% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     },
     {
       "area": "Dukinfield",
-      "sites": 36,
-      "greenShare": 15,
-      "parkShare": 5.2
+      "score": 21.8,
+      "greenShare": 16.6,
+      "openShare": 5.2,
+      "note": "OpenStreetMap: 21.8% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     },
     {
       "area": "Droylsden",
-      "sites": 44,
-      "greenShare": 13.3,
-      "parkShare": 7.4
+      "score": 32.3,
+      "greenShare": 23.2,
+      "openShare": 9.1,
+      "note": "OpenStreetMap: 32.3% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     },
     {
       "area": "Mossley",
-      "sites": 26,
-      "greenShare": 2.9,
-      "parkShare": 1.7
+      "score": 68.9,
+      "greenShare": 65,
+      "openShare": 3.9,
+      "note": "OpenStreetMap: 68.9% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     },
     {
       "area": "Audenshaw",
-      "sites": 30,
-      "greenShare": 7,
-      "parkShare": 5.5
+      "score": 32.5,
+      "greenShare": 20.3,
+      "openShare": 12.2,
+      "note": "OpenStreetMap: 32.5% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     },
     {
       "area": "Altrincham",
-      "sites": 46,
-      "greenShare": 9.8,
-      "parkShare": 4.8
+      "score": 20,
+      "greenShare": 18.3,
+      "openShare": 1.7,
+      "note": "OpenStreetMap: 20% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     },
     {
       "area": "Sale",
-      "sites": 42,
-      "greenShare": 7.7,
-      "parkShare": 3.5
+      "score": 27.4,
+      "greenShare": 22.1,
+      "openShare": 5.4,
+      "note": "OpenStreetMap: 27.4% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     },
     {
       "area": "Stretford",
-      "sites": 34,
-      "greenShare": 15,
-      "parkShare": 11.8
+      "score": 39,
+      "greenShare": 34.6,
+      "openShare": 4.4,
+      "note": "OpenStreetMap: 39% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     },
     {
       "area": "Urmston",
-      "sites": 40,
-      "greenShare": 13.3,
-      "parkShare": 6.4
+      "score": 25.3,
+      "greenShare": 18.6,
+      "openShare": 6.7,
+      "note": "OpenStreetMap: 25.3% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     },
     {
       "area": "Timperley",
-      "sites": 33,
-      "greenShare": 15.5,
-      "parkShare": 3.7
+      "score": 30.3,
+      "greenShare": 25.3,
+      "openShare": 5,
+      "note": "OpenStreetMap: 30.3% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     },
     {
       "area": "Hale",
-      "sites": 27,
-      "greenShare": 14.2,
-      "parkShare": 4.9
+      "score": 22.6,
+      "greenShare": 19.3,
+      "openShare": 3.3,
+      "note": "OpenStreetMap: 22.6% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     },
     {
       "area": "Hale Barns",
-      "sites": 13,
-      "greenShare": 18.5,
-      "parkShare": 1.9
+      "score": 54,
+      "greenShare": 37.3,
+      "openShare": 16.7,
+      "note": "OpenStreetMap: 54% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     },
     {
       "area": "Partington",
-      "sites": 32,
-      "greenShare": 8.8,
-      "parkShare": 5.6
+      "score": 50.1,
+      "greenShare": 31.8,
+      "openShare": 18.3,
+      "note": "OpenStreetMap: 50.1% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     },
     {
       "area": "Carrington",
-      "sites": 8,
-      "greenShare": 7.8,
-      "parkShare": 0.5
+      "score": 63.3,
+      "greenShare": 54.7,
+      "openShare": 8.6,
+      "note": "OpenStreetMap: 63.3% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     },
     {
       "area": "Wigan",
-      "sites": 46,
-      "greenShare": 6.9,
-      "parkShare": 5
+      "score": 24.6,
+      "greenShare": 20.4,
+      "openShare": 4.2,
+      "note": "OpenStreetMap: 24.6% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     },
     {
       "area": "Standish",
-      "sites": 27,
-      "greenShare": 2.7,
-      "parkShare": 1.1
+      "score": 53.5,
+      "greenShare": 46.4,
+      "openShare": 7.1,
+      "note": "OpenStreetMap: 53.5% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     },
     {
       "area": "Shevington",
-      "sites": 12,
-      "greenShare": 9.3,
-      "parkShare": 2.5
+      "score": 76.1,
+      "greenShare": 42.7,
+      "openShare": 33.5,
+      "note": "OpenStreetMap: 76.1% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     },
     {
       "area": "Hindley",
-      "sites": 33,
-      "greenShare": 9,
-      "parkShare": 8.1
+      "score": 51.7,
+      "greenShare": 34.8,
+      "openShare": 16.9,
+      "note": "OpenStreetMap: 51.7% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     },
     {
       "area": "Atherton",
-      "sites": 34,
-      "greenShare": 5.2,
-      "parkShare": 4.4
+      "score": 42.5,
+      "greenShare": 31.6,
+      "openShare": 11,
+      "note": "OpenStreetMap: 42.5% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     },
     {
       "area": "Leigh",
-      "sites": 22,
-      "greenShare": 6.1,
-      "parkShare": 3.8
+      "score": 26.1,
+      "greenShare": 20.4,
+      "openShare": 5.6,
+      "note": "OpenStreetMap: 26.1% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     },
     {
       "area": "Golborne",
-      "sites": 20,
-      "greenShare": 3.9,
-      "parkShare": 2
+      "score": 49.5,
+      "greenShare": 42.2,
+      "openShare": 7.3,
+      "note": "OpenStreetMap: 49.5% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     },
     {
       "area": "Lowton",
-      "sites": 19,
-      "greenShare": 3.7,
-      "parkShare": 2.4
+      "score": 41,
+      "greenShare": 38.2,
+      "openShare": 2.8,
+      "note": "OpenStreetMap: 41% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     },
     {
       "area": "Ashton-in-Makerfield",
-      "sites": 35,
-      "greenShare": 10.7,
-      "parkShare": 7
+      "score": 37.6,
+      "greenShare": 29.5,
+      "openShare": 8.1,
+      "note": "OpenStreetMap: 37.6% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     },
     {
       "area": "Tyldesley",
-      "sites": 24,
-      "greenShare": 10.5,
-      "parkShare": 6.3
+      "score": 53.6,
+      "greenShare": 24.1,
+      "openShare": 29.5,
+      "note": "OpenStreetMap: 53.6% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     }
   ]
 }

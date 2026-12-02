@@ -6,7 +6,7 @@
     "averageHousePrice": 142000,
     "nightlife": 2,
     "cafes": 2,
-    "greenSpace": 4,
+    "greenSpace": 2,
     "culture": 1,
     "quietness": 3,
     "schools": 3,
@@ -57,7 +57,8 @@
       "safety": "English Indices of Deprivation 2025 crime domain, average national decile 2.1 (ranked against the other areas)",
       "averageRent": "Scaled so the Bolton areas average the ONS borough rent of £908 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 22 primary schools within 2 km and 8 secondary schools within 3 km, average score 3.16 of 5 (ranked against the other areas)",
-      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 28 min (door to door 45 min)"
+      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 28 min (door to door 45 min)",
+      "greenSpace": "OpenStreetMap: 19.1% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     }
   },
   {
@@ -116,7 +117,8 @@
       "safety": "English Indices of Deprivation 2025 crime domain, average national decile 3.7 (ranked against the other areas)",
       "averageRent": "Scaled so the Bolton areas average the ONS borough rent of £908 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 5 primary schools within 2 km and 2 secondary schools within 3 km, average score 3.18 of 5 (ranked against the other areas)",
-      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 65 min (door to door 73 min)"
+      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 65 min (door to door 73 min)",
+      "greenSpace": "OpenStreetMap: 52.8% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     }
   },
   {
@@ -126,7 +128,7 @@
     "averageHousePrice": 184000,
     "nightlife": 1,
     "cafes": 2,
-    "greenSpace": 3,
+    "greenSpace": 4,
     "culture": 1,
     "quietness": 3,
     "schools": 4,
@@ -178,7 +180,8 @@
       "safety": "English Indices of Deprivation 2025 crime domain, average national decile 3.3 (ranked against the other areas)",
       "averageRent": "Scaled so the Bolton areas average the ONS borough rent of £908 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 10 primary schools within 2 km and 7 secondary schools within 3 km, average score 3.33 of 5 (ranked against the other areas)",
-      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 42 min (door to door 56 min)"
+      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 42 min (door to door 56 min)",
+      "greenSpace": "OpenStreetMap: 57.3% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     }
   },
   {
@@ -240,7 +243,8 @@
       "safety": "English Indices of Deprivation 2025 crime domain, average national decile 5.6 (ranked against the other areas)",
       "averageRent": "Scaled so the Bolton areas average the ONS borough rent of £908 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 8 primary schools within 2 km and 1 secondary schools within 3 km, average score 2.79 of 5 (ranked against the other areas)",
-      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 50 min (door to door 63 min)"
+      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 50 min (door to door 63 min)",
+      "greenSpace": "OpenStreetMap: 39% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     }
   },
   {
@@ -303,7 +307,8 @@
       "safety": "English Indices of Deprivation 2025 crime domain, average national decile 1.9 (ranked against the other areas)",
       "averageRent": "Scaled so the Bolton areas average the ONS borough rent of £908 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 16 primary schools within 2 km and 6 secondary schools within 3 km, average score 3.25 of 5 (ranked against the other areas)",
-      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 39 min (door to door 49 min)"
+      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 39 min (door to door 49 min)",
+      "greenSpace": "OpenStreetMap: 40.4% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     }
   },
   {
@@ -313,7 +318,7 @@
     "averageHousePrice": 215000,
     "nightlife": 1,
     "cafes": 2,
-    "greenSpace": 3,
+    "greenSpace": 4,
     "culture": 1,
     "quietness": 3,
     "schools": 4,
@@ -362,7 +367,8 @@
       "safety": "English Indices of Deprivation 2025 crime domain, average national decile 4.6 (ranked against the other areas)",
       "averageRent": "Scaled so the Bolton areas average the ONS borough rent of £908 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 12 primary schools within 2 km and 2 secondary schools within 3 km, average score 3.47 of 5 (ranked against the other areas)",
-      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 50 min (door to door 56 min)"
+      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 50 min (door to door 56 min)",
+      "greenSpace": "OpenStreetMap: 52.9% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     }
   },
   {
@@ -372,7 +378,7 @@
     "averageHousePrice": 219000,
     "nightlife": 1,
     "cafes": 2,
-    "greenSpace": 4,
+    "greenSpace": 5,
     "culture": 1,
     "quietness": 4,
     "schools": 4,
@@ -423,7 +429,8 @@
       "safety": "English Indices of Deprivation 2025 crime domain, average national decile 6 (ranked against the other areas)",
       "averageRent": "Scaled so the Bolton areas average the ONS borough rent of £908 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 10 primary schools within 3 km and 1 secondary schools within 4 km, average score 3.39 of 5 (ranked against the other areas)",
-      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 66 min (door to door 78 min)"
+      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 66 min (door to door 78 min)",
+      "greenSpace": "OpenStreetMap: 79.1% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     }
   },
   {
@@ -482,7 +489,8 @@
       "safety": "English Indices of Deprivation 2025 crime domain, average national decile 4.5 (ranked against the other areas)",
       "averageRent": "Scaled so the Bury areas average the ONS borough rent of £976 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 13 primary schools within 2 km and 5 secondary schools within 3 km, average score 3.1 of 5 (ranked against the other areas)",
-      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 20 min (door to door 27 min)"
+      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 20 min (door to door 27 min)",
+      "greenSpace": "OpenStreetMap: 37.9% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     }
   },
   {
@@ -492,7 +500,7 @@
     "averageHousePrice": 280000,
     "nightlife": 2,
     "cafes": 2,
-    "greenSpace": 4,
+    "greenSpace": 3,
     "culture": 1,
     "quietness": 4,
     "schools": 3,
@@ -541,7 +549,8 @@
       "safety": "English Indices of Deprivation 2025 crime domain, average national decile 4.5 (ranked against the other areas)",
       "averageRent": "Scaled so the Bury areas average the ONS borough rent of £976 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 14 primary schools within 2 km and 6 secondary schools within 3 km, average score 3.08 of 5 (ranked against the other areas)",
-      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 25 min (door to door 34 min)"
+      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 25 min (door to door 34 min)",
+      "greenSpace": "OpenStreetMap: 31.5% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     }
   },
   {
@@ -551,7 +560,7 @@
     "averageHousePrice": 244000,
     "nightlife": 2,
     "cafes": 3,
-    "greenSpace": 5,
+    "greenSpace": 4,
     "culture": 2,
     "quietness": 5,
     "schools": 3,
@@ -600,7 +609,8 @@
       "safety": "English Indices of Deprivation 2025 crime domain, average national decile 6.1 (ranked against the other areas)",
       "averageRent": "Scaled so the Bury areas average the ONS borough rent of £976 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 6 primary schools within 2 km and 1 secondary schools within 3 km, average score 3.04 of 5 (ranked against the other areas)",
-      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 61 min (door to door 69 min)"
+      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 61 min (door to door 69 min)",
+      "greenSpace": "OpenStreetMap: 61.9% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     }
   },
   {
@@ -610,7 +620,7 @@
     "averageHousePrice": 193000,
     "nightlife": 1,
     "cafes": 2,
-    "greenSpace": 3,
+    "greenSpace": 4,
     "culture": 1,
     "quietness": 3,
     "schools": 3,
@@ -659,7 +669,8 @@
       "safety": "English Indices of Deprivation 2025 crime domain, average national decile 3.1 (ranked against the other areas)",
       "averageRent": "Scaled so the Bury areas average the ONS borough rent of £976 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 9 primary schools within 2 km and 2 secondary schools within 3 km, average score 2.94 of 5 (ranked against the other areas)",
-      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 27 min (door to door 42 min)"
+      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 27 min (door to door 42 min)",
+      "greenSpace": "OpenStreetMap: 48% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     }
   },
   {
@@ -718,7 +729,8 @@
       "safety": "English Indices of Deprivation 2025 crime domain, average national decile 6.5 (ranked against the other areas)",
       "averageRent": "Scaled so the Bury areas average the ONS borough rent of £976 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 5 primary schools within 2 km and 3 secondary schools within 3 km, average score 3.03 of 5 (ranked against the other areas)",
-      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 55 min (door to door 72 min)"
+      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 55 min (door to door 72 min)",
+      "greenSpace": "OpenStreetMap: 67% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     }
   },
   {
@@ -728,7 +740,7 @@
     "averageHousePrice": 260000,
     "nightlife": 1,
     "cafes": 2,
-    "greenSpace": 4,
+    "greenSpace": 5,
     "culture": 1,
     "quietness": 4,
     "schools": 3,
@@ -777,7 +789,8 @@
       "safety": "English Indices of Deprivation 2025 crime domain, average national decile 5.1 (ranked against the other areas)",
       "averageRent": "Scaled so the Bury areas average the ONS borough rent of £976 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 6 primary schools within 2 km and 2 secondary schools within 3 km, average score 2.86 of 5 (ranked against the other areas)",
-      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 58 min (door to door 70 min)"
+      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 58 min (door to door 70 min)",
+      "greenSpace": "OpenStreetMap: 75.3% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     }
   },
   {
@@ -838,7 +851,8 @@
       "safety": "English Indices of Deprivation 2025 crime domain, average national decile 2.5 (ranked against the other areas)",
       "averageRent": "Scaled so the Bury areas average the ONS borough rent of £976 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 15 primary schools within 2 km and 5 secondary schools within 3 km, average score 3.13 of 5 (ranked against the other areas)",
-      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 33 min (door to door 42 min)"
+      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 33 min (door to door 42 min)",
+      "greenSpace": "OpenStreetMap: 25.8% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     }
   },
   {
@@ -902,7 +916,8 @@
       "safety": "English Indices of Deprivation 2025 crime domain, average national decile 1.8 (ranked against the other areas)",
       "averageRent": "Scaled so the Manchester areas average the ONS borough rent of £1386 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 10 primary schools within 2 km and 7 secondary schools within 3 km, average score 3.14 of 5 (ranked against the other areas)",
-      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 3 min (door to door 10 min)"
+      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 3 min (door to door 10 min)",
+      "greenSpace": "OpenStreetMap: 13.7% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     }
   },
   {
@@ -967,7 +982,8 @@
       "safety": "English Indices of Deprivation 2025 crime domain, average national decile 2 (ranked against the other areas)",
       "averageRent": "Scaled so the Manchester areas average the ONS borough rent of £1386 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 14 primary schools within 2 km and 6 secondary schools within 3 km, average score 3.23 of 5 (ranked against the other areas)",
-      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 0 min (door to door 6 min)"
+      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 0 min (door to door 6 min)",
+      "greenSpace": "OpenStreetMap: 11.2% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     }
   },
   {
@@ -977,7 +993,7 @@
     "averageHousePrice": 410000,
     "nightlife": 3,
     "cafes": 5,
-    "greenSpace": 2,
+    "greenSpace": 3,
     "culture": 3,
     "quietness": 3,
     "schools": 4,
@@ -1026,7 +1042,8 @@
       "safety": "English Indices of Deprivation 2025 crime domain, average national decile 4 (ranked against the other areas)",
       "averageRent": "Scaled so the Manchester areas average the ONS borough rent of £1386 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 12 primary schools within 2 km and 7 secondary schools within 3 km, average score 3.41 of 5 (ranked against the other areas)",
-      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 19 min (door to door 27 min)"
+      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 19 min (door to door 27 min)",
+      "greenSpace": "OpenStreetMap: 32.4% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     }
   },
   {
@@ -1036,7 +1053,7 @@
     "averageHousePrice": 361000,
     "nightlife": 3,
     "cafes": 4,
-    "greenSpace": 2,
+    "greenSpace": 3,
     "culture": 2,
     "quietness": 4,
     "schools": 4,
@@ -1085,7 +1102,8 @@
       "safety": "English Indices of Deprivation 2025 crime domain, average national decile 5.4 (ranked against the other areas)",
       "averageRent": "Scaled so the Manchester areas average the ONS borough rent of £1386 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 11 primary schools within 2 km and 6 secondary schools within 3 km, average score 3.49 of 5 (ranked against the other areas)",
-      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 24 min (door to door 36 min)"
+      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 24 min (door to door 36 min)",
+      "greenSpace": "OpenStreetMap: 24.1% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     }
   },
   {
@@ -1095,7 +1113,7 @@
     "averageHousePrice": 310000,
     "nightlife": 3,
     "cafes": 3,
-    "greenSpace": 2,
+    "greenSpace": 1,
     "culture": 2,
     "quietness": 3,
     "schools": 5,
@@ -1144,7 +1162,8 @@
       "safety": "English Indices of Deprivation 2025 crime domain, average national decile 3.6 (ranked against the other areas)",
       "averageRent": "Scaled so the Manchester areas average the ONS borough rent of £1386 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 13 primary schools within 2 km and 11 secondary schools within 3 km, average score 3.63 of 5 (ranked against the other areas)",
-      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 31 min (door to door 36 min)"
+      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 31 min (door to door 36 min)",
+      "greenSpace": "OpenStreetMap: 11.2% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     }
   },
   {
@@ -1203,7 +1222,8 @@
       "safety": "English Indices of Deprivation 2025 crime domain, average national decile 2.3 (ranked against the other areas)",
       "averageRent": "Scaled so the Manchester areas average the ONS borough rent of £1386 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 16 primary schools within 2 km and 12 secondary schools within 3 km, average score 3.46 of 5 (ranked against the other areas)",
-      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 23 min (door to door 36 min)"
+      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 23 min (door to door 36 min)",
+      "greenSpace": "OpenStreetMap: 18.7% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     }
   },
   {
@@ -1262,7 +1282,8 @@
       "safety": "English Indices of Deprivation 2025 crime domain, average national decile 5.6 (ranked against the other areas)",
       "averageRent": "Scaled so the Wigan areas average the ONS borough rent of £754 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 7 primary schools within 2 km and 2 secondary schools within 3 km, average score 3.34 of 5 (ranked against the other areas)",
-      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 72 min (door to door 87 min)"
+      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 72 min (door to door 87 min)",
+      "greenSpace": "OpenStreetMap: 54% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     }
   },
   {
@@ -1272,7 +1293,7 @@
     "averageHousePrice": 190000,
     "nightlife": 1,
     "cafes": 2,
-    "greenSpace": 1,
+    "greenSpace": 3,
     "culture": 1,
     "quietness": 2,
     "schools": 3,
@@ -1321,7 +1342,8 @@
       "safety": "English Indices of Deprivation 2025 crime domain, average national decile 1.5 (ranked against the other areas)",
       "averageRent": "Scaled so the Manchester areas average the ONS borough rent of £1386 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 14 primary schools within 2 km and 7 secondary schools within 3 km, average score 3.2 of 5 (ranked against the other areas)",
-      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 18 min (door to door 25 min)"
+      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 18 min (door to door 25 min)",
+      "greenSpace": "OpenStreetMap: 35.2% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     }
   },
   {
@@ -1331,7 +1353,7 @@
     "averageHousePrice": 200000,
     "nightlife": 1,
     "cafes": 1,
-    "greenSpace": 1,
+    "greenSpace": 3,
     "culture": 1,
     "quietness": 2,
     "schools": 3,
@@ -1380,7 +1402,8 @@
       "safety": "English Indices of Deprivation 2025 crime domain, average national decile 1.3 (ranked against the other areas)",
       "averageRent": "Scaled so the Manchester areas average the ONS borough rent of £1386 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 15 primary schools within 2 km and 9 secondary schools within 3 km, average score 3.23 of 5 (ranked against the other areas)",
-      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 19 min (door to door 25 min)"
+      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 19 min (door to door 25 min)",
+      "greenSpace": "OpenStreetMap: 38% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     }
   },
   {
@@ -1390,7 +1413,7 @@
     "averageHousePrice": 214000,
     "nightlife": 1,
     "cafes": 2,
-    "greenSpace": 1,
+    "greenSpace": 3,
     "culture": 1,
     "quietness": 2,
     "schools": 3,
@@ -1439,7 +1462,8 @@
       "safety": "English Indices of Deprivation 2025 crime domain, average national decile 1.5 (ranked against the other areas)",
       "averageRent": "Scaled so the Manchester areas average the ONS borough rent of £1386 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 20 primary schools within 2 km and 5 secondary schools within 3 km, average score 3.09 of 5 (ranked against the other areas)",
-      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 27 min (door to door 37 min)"
+      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 27 min (door to door 37 min)",
+      "greenSpace": "OpenStreetMap: 33.6% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     }
   },
   {
@@ -1449,7 +1473,7 @@
     "averageHousePrice": 256000,
     "nightlife": 3,
     "cafes": 3,
-    "greenSpace": 1,
+    "greenSpace": 3,
     "culture": 2,
     "quietness": 3,
     "schools": 4,
@@ -1500,7 +1524,8 @@
       "safety": "English Indices of Deprivation 2025 crime domain, average national decile 2.8 (ranked against the other areas)",
       "averageRent": "Scaled so the Manchester areas average the ONS borough rent of £1386 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 19 primary schools within 2 km and 10 secondary schools within 3 km, average score 3.44 of 5 (ranked against the other areas)",
-      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 16 min (door to door 28 min)"
+      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 16 min (door to door 28 min)",
+      "greenSpace": "OpenStreetMap: 28.3% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     }
   },
   {
@@ -1562,7 +1587,8 @@
       "safety": "English Indices of Deprivation 2025 crime domain, average national decile 4.3 (ranked against the other areas)",
       "averageRent": "Scaled so the Manchester areas average the ONS borough rent of £1386 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 18 primary schools within 2 km and 6 secondary schools within 3 km, average score 3.47 of 5 (ranked against the other areas)",
-      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 24 min (door to door 36 min)"
+      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 24 min (door to door 36 min)",
+      "greenSpace": "OpenStreetMap: 17.7% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     }
   },
   {
@@ -1572,7 +1598,7 @@
     "averageHousePrice": 198000,
     "nightlife": 1,
     "cafes": 2,
-    "greenSpace": 1,
+    "greenSpace": 2,
     "culture": 1,
     "quietness": 2,
     "schools": 4,
@@ -1626,7 +1652,8 @@
       "safety": "English Indices of Deprivation 2025 crime domain, average national decile 1.5 (ranked against the other areas)",
       "averageRent": "Scaled so the Manchester areas average the ONS borough rent of £1386 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 19 primary schools within 2 km and 10 secondary schools within 3 km, average score 3.47 of 5 (ranked against the other areas)",
-      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 21 min (door to door 29 min)"
+      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 21 min (door to door 29 min)",
+      "greenSpace": "OpenStreetMap: 18.4% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     }
   },
   {
@@ -1685,7 +1712,8 @@
       "safety": "English Indices of Deprivation 2025 crime domain, average national decile 2.5 (ranked against the other areas)",
       "averageRent": "Scaled so the Manchester areas average the ONS borough rent of £1386 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 13 primary schools within 2 km and 5 secondary schools within 3 km, average score 2.82 of 5 (ranked against the other areas)",
-      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 44 min (door to door 57 min)"
+      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 44 min (door to door 57 min)",
+      "greenSpace": "OpenStreetMap: 17.1% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     }
   },
   {
@@ -1695,7 +1723,7 @@
     "averageHousePrice": 240000,
     "nightlife": 1,
     "cafes": 2,
-    "greenSpace": 2,
+    "greenSpace": 1,
     "culture": 1,
     "quietness": 3,
     "schools": 2,
@@ -1744,7 +1772,8 @@
       "safety": "English Indices of Deprivation 2025 crime domain, average national decile 2.2 (ranked against the other areas)",
       "averageRent": "Scaled so the Manchester areas average the ONS borough rent of £1386 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 10 primary schools within 2 km and 4 secondary schools within 3 km, average score 2.65 of 5 (ranked against the other areas)",
-      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 38 min (door to door 57 min)"
+      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 38 min (door to door 57 min)",
+      "greenSpace": "OpenStreetMap: 17.1% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     }
   },
   {
@@ -1754,7 +1783,7 @@
     "averageHousePrice": 155000,
     "nightlife": 1,
     "cafes": 1,
-    "greenSpace": 4,
+    "greenSpace": 3,
     "culture": 1,
     "quietness": 3,
     "schools": 3,
@@ -1803,7 +1832,8 @@
       "safety": "English Indices of Deprivation 2025 crime domain, average national decile 2.2 (ranked against the other areas)",
       "averageRent": "Scaled so the Oldham areas average the ONS borough rent of £954 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 19 primary schools within 2 km and 9 secondary schools within 3 km, average score 3.12 of 5 (ranked against the other areas)",
-      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 34 min (door to door 42 min)"
+      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 34 min (door to door 42 min)",
+      "greenSpace": "OpenStreetMap: 23% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     }
   },
   {
@@ -1862,7 +1892,8 @@
       "safety": "English Indices of Deprivation 2025 crime domain, average national decile 5.9 (ranked against the other areas)",
       "averageRent": "Scaled so the Oldham areas average the ONS borough rent of £954 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 4 primary schools within 2 km and 1 secondary schools within 3 km, average score 2.63 of 5 (ranked against the other areas)",
-      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 48 min (door to door 53 min)"
+      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 48 min (door to door 53 min)",
+      "greenSpace": "OpenStreetMap: 70.2% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     }
   },
   {
@@ -1921,7 +1952,8 @@
       "safety": "English Indices of Deprivation 2025 crime domain, average national decile 2.9 (ranked against the other areas)",
       "averageRent": "Scaled so the Oldham areas average the ONS borough rent of £954 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 17 primary schools within 2 km and 6 secondary schools within 3 km, average score 3.31 of 5 (ranked against the other areas)",
-      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 21 min (door to door 27 min)"
+      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 21 min (door to door 27 min)",
+      "greenSpace": "OpenStreetMap: 26.4% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     }
   },
   {
@@ -1980,7 +2012,8 @@
       "safety": "English Indices of Deprivation 2025 crime domain, average national decile 3.8 (ranked against the other areas)",
       "averageRent": "Scaled so the Oldham areas average the ONS borough rent of £954 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 11 primary schools within 2 km and 5 secondary schools within 3 km, average score 3.3 of 5 (ranked against the other areas)",
-      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 54 min (door to door 61 min)"
+      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 54 min (door to door 61 min)",
+      "greenSpace": "OpenStreetMap: 38.7% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     }
   },
   {
@@ -2039,7 +2072,8 @@
       "safety": "English Indices of Deprivation 2025 crime domain, average national decile 2.7 (ranked against the other areas)",
       "averageRent": "Scaled so the Oldham areas average the ONS borough rent of £954 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 16 primary schools within 2 km and 8 secondary schools within 3 km, average score 3.23 of 5 (ranked against the other areas)",
-      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 34 min (door to door 42 min)"
+      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 34 min (door to door 42 min)",
+      "greenSpace": "OpenStreetMap: 23.4% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     }
   },
   {
@@ -2098,7 +2132,8 @@
       "safety": "English Indices of Deprivation 2025 crime domain, average national decile 2.6 (ranked against the other areas)",
       "averageRent": "Scaled so the Oldham areas average the ONS borough rent of £954 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 15 primary schools within 2 km and 3 secondary schools within 3 km, average score 3.18 of 5 (ranked against the other areas)",
-      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 50 min (door to door 55 min)"
+      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 50 min (door to door 55 min)",
+      "greenSpace": "OpenStreetMap: 41.8% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     }
   },
   {
@@ -2157,7 +2192,8 @@
       "safety": "English Indices of Deprivation 2025 crime domain, average national decile 6.1 (ranked against the other areas)",
       "averageRent": "Scaled so the Oldham areas average the ONS borough rent of £954 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 5 primary schools within 3 km and 1 secondary schools within 3 km, average score 2.61 of 5 (ranked against the other areas)",
-      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 60 min (door to door 68 min)"
+      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 60 min (door to door 68 min)",
+      "greenSpace": "OpenStreetMap: 80.1% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     }
   },
   {
@@ -2218,7 +2254,8 @@
       "safety": "English Indices of Deprivation 2025 crime domain, average national decile 6.2 (ranked against the other areas)",
       "averageRent": "Scaled so the Oldham areas average the ONS borough rent of £954 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 6 primary schools within 3 km and 1 secondary schools within 3 km, average score 3.25 of 5 (ranked against the other areas)",
-      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 56 min (door to door 71 min)"
+      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 56 min (door to door 71 min)",
+      "greenSpace": "OpenStreetMap: 74% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     }
   },
   {
@@ -2228,7 +2265,7 @@
     "averageHousePrice": 146000,
     "nightlife": 2,
     "cafes": 2,
-    "greenSpace": 3,
+    "greenSpace": 2,
     "culture": 2,
     "quietness": 3,
     "schools": 3,
@@ -2279,7 +2316,8 @@
       "safety": "English Indices of Deprivation 2025 crime domain, average national decile 1.8 (ranked against the other areas)",
       "averageRent": "Scaled so the Rochdale areas average the ONS borough rent of £863 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 20 primary schools within 2 km and 3 secondary schools within 3 km, average score 3.18 of 5 (ranked against the other areas)",
-      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 29 min (door to door 44 min)"
+      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 29 min (door to door 44 min)",
+      "greenSpace": "OpenStreetMap: 20.4% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     }
   },
   {
@@ -2289,7 +2327,7 @@
     "averageHousePrice": 225000,
     "nightlife": 1,
     "cafes": 2,
-    "greenSpace": 5,
+    "greenSpace": 4,
     "culture": 1,
     "quietness": 4,
     "schools": 3,
@@ -2340,7 +2378,8 @@
       "safety": "English Indices of Deprivation 2025 crime domain, average national decile 5.1 (ranked against the other areas)",
       "averageRent": "Scaled so the Rochdale areas average the ONS borough rent of £863 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 6 primary schools within 2 km and 1 secondary schools within 3 km, average score 3.22 of 5 (ranked against the other areas)",
-      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 29 min (door to door 51 min)"
+      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 29 min (door to door 51 min)",
+      "greenSpace": "OpenStreetMap: 51.4% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     }
   },
   {
@@ -2399,7 +2438,8 @@
       "safety": "English Indices of Deprivation 2025 crime domain, average national decile 2.9 (ranked against the other areas)",
       "averageRent": "Scaled so the Rochdale areas average the ONS borough rent of £863 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 8 primary schools within 2 km and 2 secondary schools within 3 km, average score 2.96 of 5 (ranked against the other areas)",
-      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 47 min (door to door 55 min)"
+      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 47 min (door to door 55 min)",
+      "greenSpace": "OpenStreetMap: 50.3% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     }
   },
   {
@@ -2409,7 +2449,7 @@
     "averageHousePrice": 217000,
     "nightlife": 1,
     "cafes": 2,
-    "greenSpace": 5,
+    "greenSpace": 4,
     "culture": 1,
     "quietness": 4,
     "schools": 4,
@@ -2458,7 +2498,8 @@
       "safety": "English Indices of Deprivation 2025 crime domain, average national decile 3.5 (ranked against the other areas)",
       "averageRent": "Scaled so the Rochdale areas average the ONS borough rent of £863 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 3 primary schools within 2 km and 1 secondary schools within 3 km, average score 3.39 of 5 (ranked against the other areas)",
-      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 59 min (door to door 79 min)"
+      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 59 min (door to door 79 min)",
+      "greenSpace": "OpenStreetMap: 60.6% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     }
   },
   {
@@ -2517,7 +2558,8 @@
       "safety": "English Indices of Deprivation 2025 crime domain, average national decile 3.9 (ranked against the other areas)",
       "averageRent": "Scaled so the Rochdale areas average the ONS borough rent of £863 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 4 primary schools within 3 km and 1 secondary schools within 3 km, average score 3.25 of 5 (ranked against the other areas)",
-      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 71 min (door to door 78 min)"
+      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 71 min (door to door 78 min)",
+      "greenSpace": "OpenStreetMap: 95.2% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     }
   },
   {
@@ -2576,7 +2618,8 @@
       "safety": "English Indices of Deprivation 2025 crime domain, average national decile 2.6 (ranked against the other areas)",
       "averageRent": "Scaled so the Rochdale areas average the ONS borough rent of £863 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 7 primary schools within 2 km and 3 secondary schools within 3 km, average score 3.39 of 5 (ranked against the other areas)",
-      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 52 min (door to door 65 min)"
+      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 52 min (door to door 65 min)",
+      "greenSpace": "OpenStreetMap: 35.5% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     }
   },
   {
@@ -2635,7 +2678,8 @@
       "safety": "English Indices of Deprivation 2025 crime domain, average national decile 2.9 (ranked against the other areas)",
       "averageRent": "Scaled so the Rochdale areas average the ONS borough rent of £863 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 14 primary schools within 2 km and 8 secondary schools within 3 km, average score 3.32 of 5 (ranked against the other areas)",
-      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 37 min (door to door 45 min)"
+      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 37 min (door to door 45 min)",
+      "greenSpace": "OpenStreetMap: 32.1% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     }
   },
   {
@@ -2645,7 +2689,7 @@
     "averageHousePrice": 193000,
     "nightlife": 3,
     "cafes": 3,
-    "greenSpace": 2,
+    "greenSpace": 1,
     "culture": 3,
     "quietness": 3,
     "schools": 2,
@@ -2694,7 +2738,8 @@
       "safety": "English Indices of Deprivation 2025 crime domain, average national decile 3.4 (ranked against the other areas)",
       "averageRent": "Scaled so the Salford areas average the ONS borough rent of £1177 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 7 primary schools within 2 km and 8 secondary schools within 3 km, average score 2.7 of 5 (ranked against the other areas)",
-      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 18 min (door to door 30 min)"
+      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 18 min (door to door 30 min)",
+      "greenSpace": "OpenStreetMap: 12% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     }
   },
   {
@@ -2704,7 +2749,7 @@
     "averageHousePrice": 272000,
     "nightlife": 2,
     "cafes": 4,
-    "greenSpace": 4,
+    "greenSpace": 3,
     "culture": 2,
     "quietness": 4,
     "schools": 3,
@@ -2753,7 +2798,8 @@
       "safety": "English Indices of Deprivation 2025 crime domain, average national decile 3.2 (ranked against the other areas)",
       "averageRent": "Scaled so the Salford areas average the ONS borough rent of £1177 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 13 primary schools within 2 km and 6 secondary schools within 3 km, average score 3.31 of 5 (ranked against the other areas)",
-      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 26 min (door to door 39 min)"
+      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 26 min (door to door 39 min)",
+      "greenSpace": "OpenStreetMap: 28.2% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     }
   },
   {
@@ -2812,7 +2858,8 @@
       "safety": "English Indices of Deprivation 2025 crime domain, average national decile 4.4 (ranked against the other areas)",
       "averageRent": "Scaled so the Salford areas average the ONS borough rent of £1177 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 6 primary schools within 2 km and 6 secondary schools within 3 km, average score 3.34 of 5 (ranked against the other areas)",
-      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 37 min (door to door 54 min)"
+      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 37 min (door to door 54 min)",
+      "greenSpace": "OpenStreetMap: 62.8% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     }
   },
   {
@@ -2822,7 +2869,7 @@
     "averageHousePrice": 245000,
     "nightlife": 2,
     "cafes": 2,
-    "greenSpace": 3,
+    "greenSpace": 1,
     "culture": 1,
     "quietness": 3,
     "schools": 3,
@@ -2874,7 +2921,8 @@
       "safety": "English Indices of Deprivation 2025 crime domain, average national decile 2.8 (ranked against the other areas)",
       "averageRent": "Scaled so the Salford areas average the ONS borough rent of £1177 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 11 primary schools within 2 km and 7 secondary schools within 3 km, average score 3.21 of 5 (ranked against the other areas)",
-      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 26 min (door to door 36 min)"
+      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 26 min (door to door 36 min)",
+      "greenSpace": "OpenStreetMap: 10.2% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     }
   },
   {
@@ -2933,7 +2981,8 @@
       "safety": "English Indices of Deprivation 2025 crime domain, average national decile 5.5 (ranked against the other areas)",
       "averageRent": "Scaled so the Salford areas average the ONS borough rent of £1177 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 7 primary schools within 2 km and 3 secondary schools within 3 km, average score 3.33 of 5 (ranked against the other areas)",
-      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 45 min (door to door 58 min)"
+      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 45 min (door to door 58 min)",
+      "greenSpace": "OpenStreetMap: 56.9% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     }
   },
   {
@@ -2994,7 +3043,8 @@
       "safety": "English Indices of Deprivation 2025 crime domain, average national decile 3.3 (ranked against the other areas)",
       "averageRent": "Scaled so the Salford areas average the ONS borough rent of £1177 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 10 primary schools within 2 km and 6 secondary schools within 3 km, average score 3.38 of 5 (ranked against the other areas)",
-      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 28 min (door to door 45 min)"
+      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 28 min (door to door 45 min)",
+      "greenSpace": "OpenStreetMap: 33.4% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     }
   },
   {
@@ -3056,7 +3106,8 @@
       "safety": "English Indices of Deprivation 2025 crime domain, average national decile 3.5 (ranked against the other areas)",
       "averageRent": "Scaled so the Salford areas average the ONS borough rent of £1177 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 12 primary schools within 2 km and 6 secondary schools within 3 km, average score 3.3 of 5 (ranked against the other areas)",
-      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 28 min (door to door 41 min)"
+      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 28 min (door to door 41 min)",
+      "greenSpace": "OpenStreetMap: 26.6% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     }
   },
   {
@@ -3115,7 +3166,8 @@
       "safety": "English Indices of Deprivation 2025 crime domain, average national decile 3.2 (ranked against the other areas)",
       "averageRent": "Scaled so the Salford areas average the ONS borough rent of £1177 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 15 primary schools within 2 km and 6 secondary schools within 3 km, average score 3.11 of 5 (ranked against the other areas)",
-      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 22 min (door to door 43 min)"
+      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 22 min (door to door 43 min)",
+      "greenSpace": "OpenStreetMap: 36.6% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     }
   },
   {
@@ -3125,7 +3177,7 @@
     "averageHousePrice": 342000,
     "nightlife": 3,
     "cafes": 4,
-    "greenSpace": 3,
+    "greenSpace": 1,
     "culture": 2,
     "quietness": 4,
     "schools": 3,
@@ -3176,7 +3228,8 @@
       "safety": "English Indices of Deprivation 2025 crime domain, average national decile 4.8 (ranked against the other areas)",
       "averageRent": "Scaled so the Stockport areas average the ONS borough rent of £1130 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 15 primary schools within 2 km and 8 secondary schools within 3 km, average score 3.29 of 5 (ranked against the other areas)",
-      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 20 min (door to door 33 min)"
+      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 20 min (door to door 33 min)",
+      "greenSpace": "OpenStreetMap: 16.4% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     }
   },
   {
@@ -3186,7 +3239,7 @@
     "averageHousePrice": 555000,
     "nightlife": 2,
     "cafes": 3,
-    "greenSpace": 4,
+    "greenSpace": 3,
     "culture": 2,
     "quietness": 5,
     "schools": 4,
@@ -3237,7 +3290,8 @@
       "safety": "English Indices of Deprivation 2025 crime domain, average national decile 8.9 (ranked against the other areas)",
       "averageRent": "Scaled so the Stockport areas average the ONS borough rent of £1130 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 11 primary schools within 2 km and 4 secondary schools within 3 km, average score 3.58 of 5 (ranked against the other areas)",
-      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 38 min (door to door 50 min)"
+      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 38 min (door to door 50 min)",
+      "greenSpace": "OpenStreetMap: 37.6% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     }
   },
   {
@@ -3247,7 +3301,7 @@
     "averageHousePrice": 319000,
     "nightlife": 2,
     "cafes": 3,
-    "greenSpace": 4,
+    "greenSpace": 3,
     "culture": 2,
     "quietness": 4,
     "schools": 3,
@@ -3296,7 +3350,8 @@
       "safety": "English Indices of Deprivation 2025 crime domain, average national decile 5.1 (ranked against the other areas)",
       "averageRent": "Scaled so the Stockport areas average the ONS borough rent of £1130 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 10 primary schools within 2 km and 5 secondary schools within 3 km, average score 3.26 of 5 (ranked against the other areas)",
-      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 39 min (door to door 50 min)"
+      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 39 min (door to door 50 min)",
+      "greenSpace": "OpenStreetMap: 31.3% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     }
   },
   {
@@ -3306,7 +3361,7 @@
     "averageHousePrice": 365000,
     "nightlife": 1,
     "cafes": 2,
-    "greenSpace": 5,
+    "greenSpace": 4,
     "culture": 1,
     "quietness": 5,
     "schools": 3,
@@ -3358,7 +3413,8 @@
       "safety": "English Indices of Deprivation 2025 crime domain, average national decile 6.6 (ranked against the other areas)",
       "averageRent": "Scaled so the Stockport areas average the ONS borough rent of £1130 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 5 primary schools within 2 km and 1 secondary schools within 3 km, average score 3.25 of 5 (ranked against the other areas)",
-      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 36 min (door to door 53 min)"
+      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 36 min (door to door 53 min)",
+      "greenSpace": "OpenStreetMap: 46% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     }
   },
   {
@@ -3419,7 +3475,8 @@
       "safety": "English Indices of Deprivation 2025 crime domain, average national decile 2.7 (ranked against the other areas)",
       "averageRent": "Scaled so the Stockport areas average the ONS borough rent of £1130 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 19 primary schools within 2 km and 4 secondary schools within 3 km, average score 2.95 of 5 (ranked against the other areas)",
-      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 16 min (door to door 30 min)"
+      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 16 min (door to door 30 min)",
+      "greenSpace": "OpenStreetMap: 23.1% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     }
   },
   {
@@ -3429,7 +3486,7 @@
     "averageHousePrice": 205000,
     "nightlife": 1,
     "cafes": 2,
-    "greenSpace": 4,
+    "greenSpace": 5,
     "culture": 1,
     "quietness": 4,
     "schools": 1,
@@ -3480,7 +3537,8 @@
       "safety": "English Indices of Deprivation 2025 crime domain, average national decile 2.3 (ranked against the other areas)",
       "averageRent": "Scaled so the Tameside areas average the ONS borough rent of £937 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 5 primary schools within 2 km and 1 secondary schools within 3 km, average score 2.63 of 5 (ranked against the other areas)",
-      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 36 min (door to door 61 min)"
+      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 36 min (door to door 61 min)",
+      "greenSpace": "OpenStreetMap: 81.3% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     }
   },
   {
@@ -3490,7 +3548,7 @@
     "averageHousePrice": 213000,
     "nightlife": 1,
     "cafes": 2,
-    "greenSpace": 3,
+    "greenSpace": 5,
     "culture": 1,
     "quietness": 3,
     "schools": 2,
@@ -3539,7 +3597,8 @@
       "safety": "English Indices of Deprivation 2025 crime domain, average national decile 3.2 (ranked against the other areas)",
       "averageRent": "Scaled so the Tameside areas average the ONS borough rent of £937 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 6 primary schools within 2 km and 2 secondary schools within 3 km, average score 2.63 of 5 (ranked against the other areas)",
-      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 38 min (door to door 61 min)"
+      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 38 min (door to door 61 min)",
+      "greenSpace": "OpenStreetMap: 69.8% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     }
   },
   {
@@ -3600,7 +3659,8 @@
       "safety": "English Indices of Deprivation 2025 crime domain, average national decile 3 (ranked against the other areas)",
       "averageRent": "Scaled so the Tameside areas average the ONS borough rent of £937 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 10 primary schools within 2 km and 9 secondary schools within 3 km, average score 2.97 of 5 (ranked against the other areas)",
-      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 20 min (door to door 40 min)"
+      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 20 min (door to door 40 min)",
+      "greenSpace": "OpenStreetMap: 33.2% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     }
   },
   {
@@ -3610,7 +3670,7 @@
     "averageHousePrice": 184000,
     "nightlife": 2,
     "cafes": 2,
-    "greenSpace": 3,
+    "greenSpace": 2,
     "culture": 2,
     "quietness": 3,
     "schools": 3,
@@ -3661,7 +3721,8 @@
       "safety": "English Indices of Deprivation 2025 crime domain, average national decile 2.1 (ranked against the other areas)",
       "averageRent": "Scaled so the Tameside areas average the ONS borough rent of £937 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 15 primary schools within 2 km and 6 secondary schools within 3 km, average score 2.99 of 5 (ranked against the other areas)",
-      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 27 min (door to door 42 min)"
+      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 27 min (door to door 42 min)",
+      "greenSpace": "OpenStreetMap: 22% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     }
   },
   {
@@ -3671,7 +3732,7 @@
     "averageHousePrice": 200000,
     "nightlife": 2,
     "cafes": 2,
-    "greenSpace": 4,
+    "greenSpace": 3,
     "culture": 1,
     "quietness": 3,
     "schools": 3,
@@ -3722,7 +3783,8 @@
       "safety": "English Indices of Deprivation 2025 crime domain, average national decile 3.5 (ranked against the other areas)",
       "averageRent": "Scaled so the Tameside areas average the ONS borough rent of £937 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 13 primary schools within 2 km and 4 secondary schools within 3 km, average score 2.85 of 5 (ranked against the other areas)",
-      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 17 min (door to door 39 min)"
+      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 17 min (door to door 39 min)",
+      "greenSpace": "OpenStreetMap: 32.6% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     }
   },
   {
@@ -3786,7 +3848,8 @@
       "safety": "English Indices of Deprivation 2025 crime domain, average national decile 3.1 (ranked against the other areas)",
       "averageRent": "Scaled so the Tameside areas average the ONS borough rent of £937 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 12 primary schools within 2 km and 6 secondary schools within 3 km, average score 2.65 of 5 (ranked against the other areas)",
-      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 35 min (door to door 51 min)"
+      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 35 min (door to door 51 min)",
+      "greenSpace": "OpenStreetMap: 34.2% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     }
   },
   {
@@ -3796,7 +3859,7 @@
     "averageHousePrice": 205000,
     "nightlife": 1,
     "cafes": 2,
-    "greenSpace": 3,
+    "greenSpace": 2,
     "culture": 1,
     "quietness": 3,
     "schools": 2,
@@ -3845,7 +3908,8 @@
       "safety": "English Indices of Deprivation 2025 crime domain, average national decile 2.6 (ranked against the other areas)",
       "averageRent": "Scaled so the Tameside areas average the ONS borough rent of £937 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 13 primary schools within 2 km and 5 secondary schools within 3 km, average score 2.68 of 5 (ranked against the other areas)",
-      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 37 min (door to door 50 min)"
+      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 37 min (door to door 50 min)",
+      "greenSpace": "OpenStreetMap: 21.8% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     }
   },
   {
@@ -3904,7 +3968,8 @@
       "safety": "English Indices of Deprivation 2025 crime domain, average national decile 3.1 (ranked against the other areas)",
       "averageRent": "Scaled so the Tameside areas average the ONS borough rent of £937 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 14 primary schools within 2 km and 7 secondary schools within 3 km, average score 3.26 of 5 (ranked against the other areas)",
-      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 32 min (door to door 38 min)"
+      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 32 min (door to door 38 min)",
+      "greenSpace": "OpenStreetMap: 32.3% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     }
   },
   {
@@ -3914,7 +3979,7 @@
     "averageHousePrice": 197000,
     "nightlife": 1,
     "cafes": 2,
-    "greenSpace": 5,
+    "greenSpace": 4,
     "culture": 1,
     "quietness": 4,
     "schools": 3,
@@ -3965,7 +4030,8 @@
       "safety": "English Indices of Deprivation 2025 crime domain, average national decile 4.8 (ranked against the other areas)",
       "averageRent": "Scaled so the Tameside areas average the ONS borough rent of £937 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 5 primary schools within 2 km and 3 secondary schools within 3 km, average score 3.14 of 5 (ranked against the other areas)",
-      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 38 min (door to door 53 min)"
+      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 38 min (door to door 53 min)",
+      "greenSpace": "OpenStreetMap: 68.9% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     }
   },
   {
@@ -4024,7 +4090,8 @@
       "safety": "English Indices of Deprivation 2025 crime domain, average national decile 3.2 (ranked against the other areas)",
       "averageRent": "Scaled so the Tameside areas average the ONS borough rent of £937 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 11 primary schools within 2 km and 7 secondary schools within 3 km, average score 3.26 of 5 (ranked against the other areas)",
-      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 35 min (door to door 44 min)"
+      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 35 min (door to door 44 min)",
+      "greenSpace": "OpenStreetMap: 32.5% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     }
   },
   {
@@ -4034,7 +4101,7 @@
     "averageHousePrice": 465000,
     "nightlife": 3,
     "cafes": 4,
-    "greenSpace": 4,
+    "greenSpace": 2,
     "culture": 3,
     "quietness": 4,
     "schools": 5,
@@ -4087,7 +4154,8 @@
       "safety": "English Indices of Deprivation 2025 crime domain, average national decile 6.9 (ranked against the other areas)",
       "averageRent": "Scaled so the Trafford areas average the ONS borough rent of £1378 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 9 primary schools within 2 km and 7 secondary schools within 3 km, average score 3.77 of 5 (ranked against the other areas)",
-      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 30 min (door to door 39 min)"
+      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 30 min (door to door 39 min)",
+      "greenSpace": "OpenStreetMap: 20% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     }
   },
   {
@@ -4146,7 +4214,8 @@
       "safety": "English Indices of Deprivation 2025 crime domain, average national decile 6.6 (ranked against the other areas)",
       "averageRent": "Scaled so the Trafford areas average the ONS borough rent of £1378 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 17 primary schools within 2 km and 4 secondary schools within 3 km, average score 3.52 of 5 (ranked against the other areas)",
-      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 21 min (door to door 33 min)"
+      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 21 min (door to door 33 min)",
+      "greenSpace": "OpenStreetMap: 27.4% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     }
   },
   {
@@ -4156,7 +4225,7 @@
     "averageHousePrice": 294000,
     "nightlife": 2,
     "cafes": 3,
-    "greenSpace": 2,
+    "greenSpace": 3,
     "culture": 2,
     "quietness": 3,
     "schools": 3,
@@ -4205,7 +4274,8 @@
       "safety": "English Indices of Deprivation 2025 crime domain, average national decile 4.7 (ranked against the other areas)",
       "averageRent": "Scaled so the Trafford areas average the ONS borough rent of £1378 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 13 primary schools within 2 km and 4 secondary schools within 3 km, average score 3.03 of 5 (ranked against the other areas)",
-      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 18 min (door to door 25 min)"
+      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 18 min (door to door 25 min)",
+      "greenSpace": "OpenStreetMap: 39% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     }
   },
   {
@@ -4267,7 +4337,8 @@
       "safety": "English Indices of Deprivation 2025 crime domain, average national decile 6.1 (ranked against the other areas)",
       "averageRent": "Scaled so the Trafford areas average the ONS borough rent of £1378 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 11 primary schools within 2 km and 7 secondary schools within 3 km, average score 3.36 of 5 (ranked against the other areas)",
-      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 37 min (door to door 43 min)"
+      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 37 min (door to door 43 min)",
+      "greenSpace": "OpenStreetMap: 25.3% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     }
   },
   {
@@ -4328,7 +4399,8 @@
       "safety": "English Indices of Deprivation 2025 crime domain, average national decile 6.3 (ranked against the other areas)",
       "averageRent": "Scaled so the Trafford areas average the ONS borough rent of £1378 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 11 primary schools within 2 km and 11 secondary schools within 3 km, average score 3.62 of 5 (ranked against the other areas)",
-      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 47 min (door to door 53 min)"
+      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 47 min (door to door 53 min)",
+      "greenSpace": "OpenStreetMap: 30.3% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     }
   },
   {
@@ -4338,7 +4410,7 @@
     "averageHousePrice": 567000,
     "nightlife": 3,
     "cafes": 4,
-    "greenSpace": 4,
+    "greenSpace": 3,
     "culture": 3,
     "quietness": 4,
     "schools": 5,
@@ -4390,7 +4462,8 @@
       "safety": "English Indices of Deprivation 2025 crime domain, average national decile 7.1 (ranked against the other areas)",
       "averageRent": "Scaled so the Trafford areas average the ONS borough rent of £1378 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 9 primary schools within 2 km and 7 secondary schools within 3 km, average score 3.79 of 5 (ranked against the other areas)",
-      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 35 min (door to door 48 min)"
+      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 35 min (door to door 48 min)",
+      "greenSpace": "OpenStreetMap: 22.6% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     }
   },
   {
@@ -4449,7 +4522,8 @@
       "safety": "English Indices of Deprivation 2025 crime domain, average national decile 7.3 (ranked against the other areas)",
       "averageRent": "Scaled so the Trafford areas average the ONS borough rent of £1378 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 6 primary schools within 3 km and 5 secondary schools within 3 km, average score 3.69 of 5 (ranked against the other areas)",
-      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 58 min (door to door 69 min)"
+      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 58 min (door to door 69 min)",
+      "greenSpace": "OpenStreetMap: 54% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     }
   },
   {
@@ -4459,7 +4533,7 @@
     "averageHousePrice": 245000,
     "nightlife": 1,
     "cafes": 1,
-    "greenSpace": 3,
+    "greenSpace": 4,
     "culture": 1,
     "quietness": 3,
     "schools": 2,
@@ -4508,7 +4582,8 @@
       "safety": "English Indices of Deprivation 2025 crime domain, average national decile 3.6 (ranked against the other areas)",
       "averageRent": "Scaled so the Trafford areas average the ONS borough rent of £1378 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 4 primary schools within 2 km and 2 secondary schools within 3 km, average score 2.71 of 5 (ranked against the other areas)",
-      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 47 min (door to door 57 min)"
+      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 47 min (door to door 57 min)",
+      "greenSpace": "OpenStreetMap: 50.1% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     }
   },
   {
@@ -4518,7 +4593,7 @@
     "averageHousePrice": 349000,
     "nightlife": 1,
     "cafes": 1,
-    "greenSpace": 3,
+    "greenSpace": 4,
     "culture": 1,
     "quietness": 3,
     "schools": 3,
@@ -4567,7 +4642,8 @@
       "safety": "English Indices of Deprivation 2025 crime domain, average national decile 6.2 (ranked against the other areas)",
       "averageRent": "Scaled so the Trafford areas average the ONS borough rent of £1378 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 4 primary schools within 2 km and 3 secondary schools within 3 km, average score 3.25 of 5 (ranked against the other areas)",
-      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 43 min (door to door 54 min)"
+      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 43 min (door to door 54 min)",
+      "greenSpace": "OpenStreetMap: 63.3% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     }
   },
   {
@@ -4630,7 +4706,8 @@
       "safety": "English Indices of Deprivation 2025 crime domain, average national decile 2.9 (ranked against the other areas)",
       "averageRent": "Scaled so the Wigan areas average the ONS borough rent of £754 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 13 primary schools within 2 km and 4 secondary schools within 3 km, average score 3.15 of 5 (ranked against the other areas)",
-      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 47 min (door to door 58 min)"
+      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 47 min (door to door 58 min)",
+      "greenSpace": "OpenStreetMap: 24.6% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     }
   },
   {
@@ -4689,7 +4766,8 @@
       "safety": "English Indices of Deprivation 2025 crime domain, average national decile 6.6 (ranked against the other areas)",
       "averageRent": "Scaled so the Wigan areas average the ONS borough rent of £754 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 4 primary schools within 2 km and 2 secondary schools within 3 km, average score 3.6 of 5 (ranked against the other areas)",
-      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 75 min (door to door 85 min)"
+      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 75 min (door to door 85 min)",
+      "greenSpace": "OpenStreetMap: 53.5% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     }
   },
   {
@@ -4699,7 +4777,7 @@
     "averageHousePrice": 242000,
     "nightlife": 1,
     "cafes": 2,
-    "greenSpace": 4,
+    "greenSpace": 5,
     "culture": 1,
     "quietness": 4,
     "schools": 3,
@@ -4748,7 +4826,8 @@
       "safety": "English Indices of Deprivation 2025 crime domain, average national decile 8 (ranked against the other areas)",
       "averageRent": "Scaled so the Wigan areas average the ONS borough rent of £754 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 3 primary schools within 2 km and 2 secondary schools within 3 km, average score 3.06 of 5 (ranked against the other areas)",
-      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 76 min (door to door 85 min)"
+      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 76 min (door to door 85 min)",
+      "greenSpace": "OpenStreetMap: 76.1% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     }
   },
   {
@@ -4758,7 +4837,7 @@
     "averageHousePrice": 171000,
     "nightlife": 2,
     "cafes": 2,
-    "greenSpace": 3,
+    "greenSpace": 4,
     "culture": 1,
     "quietness": 3,
     "schools": 3,
@@ -4809,7 +4888,8 @@
       "safety": "English Indices of Deprivation 2025 crime domain, average national decile 2.4 (ranked against the other areas)",
       "averageRent": "Scaled so the Wigan areas average the ONS borough rent of £754 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 9 primary schools within 2 km and 2 secondary schools within 3 km, average score 2.98 of 5 (ranked against the other areas)",
-      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 48 min (door to door 72 min)"
+      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 48 min (door to door 72 min)",
+      "greenSpace": "OpenStreetMap: 51.7% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     }
   },
   {
@@ -4819,7 +4899,7 @@
     "averageHousePrice": 185000,
     "nightlife": 2,
     "cafes": 2,
-    "greenSpace": 3,
+    "greenSpace": 4,
     "culture": 1,
     "quietness": 3,
     "schools": 3,
@@ -4871,7 +4951,8 @@
       "safety": "English Indices of Deprivation 2025 crime domain, average national decile 3.1 (ranked against the other areas)",
       "averageRent": "Scaled so the Wigan areas average the ONS borough rent of £754 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 8 primary schools within 2 km and 2 secondary schools within 3 km, average score 3.24 of 5 (ranked against the other areas)",
-      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 47 min (door to door 63 min)"
+      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 47 min (door to door 63 min)",
+      "greenSpace": "OpenStreetMap: 42.5% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     }
   },
   {
@@ -4930,7 +5011,8 @@
       "safety": "English Indices of Deprivation 2025 crime domain, average national decile 2.9 (ranked against the other areas)",
       "averageRent": "Scaled so the Wigan areas average the ONS borough rent of £754 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 11 primary schools within 2 km and 2 secondary schools within 3 km, average score 3.19 of 5 (ranked against the other areas)",
-      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 57 min (door to door 63 min)"
+      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 57 min (door to door 63 min)",
+      "greenSpace": "OpenStreetMap: 26.1% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     }
   },
   {
@@ -4940,7 +5022,7 @@
     "averageHousePrice": 229000,
     "nightlife": 2,
     "cafes": 2,
-    "greenSpace": 3,
+    "greenSpace": 4,
     "culture": 1,
     "quietness": 3,
     "schools": 4,
@@ -4989,7 +5071,8 @@
       "safety": "English Indices of Deprivation 2025 crime domain, average national decile 4.7 (ranked against the other areas)",
       "averageRent": "Scaled so the Wigan areas average the ONS borough rent of £754 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 5 primary schools within 2 km and 4 secondary schools within 3 km, average score 3.33 of 5 (ranked against the other areas)",
-      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 52 min (door to door 65 min)"
+      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 52 min (door to door 65 min)",
+      "greenSpace": "OpenStreetMap: 49.5% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     }
   },
   {
@@ -4999,7 +5082,7 @@
     "averageHousePrice": 250000,
     "nightlife": 1,
     "cafes": 2,
-    "greenSpace": 4,
+    "greenSpace": 3,
     "culture": 1,
     "quietness": 4,
     "schools": 4,
@@ -5048,7 +5131,8 @@
       "safety": "English Indices of Deprivation 2025 crime domain, average national decile 5.3 (ranked against the other areas)",
       "averageRent": "Scaled so the Wigan areas average the ONS borough rent of £754 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 7 primary schools within 2 km and 2 secondary schools within 3 km, average score 3.62 of 5 (ranked against the other areas)",
-      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 59 min (door to door 81 min)"
+      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 59 min (door to door 81 min)",
+      "greenSpace": "OpenStreetMap: 41% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     }
   },
   {
@@ -5107,7 +5191,8 @@
       "safety": "English Indices of Deprivation 2025 crime domain, average national decile 6 (ranked against the other areas)",
       "averageRent": "Scaled so the Wigan areas average the ONS borough rent of £754 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 6 primary schools within 2 km and 4 secondary schools within 3 km, average score 3.32 of 5 (ranked against the other areas)",
-      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 73 min (door to door 82 min)"
+      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 73 min (door to door 82 min)",
+      "greenSpace": "OpenStreetMap: 37.6% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     }
   },
   {
@@ -5117,7 +5202,7 @@
     "averageHousePrice": 215000,
     "nightlife": 2,
     "cafes": 2,
-    "greenSpace": 3,
+    "greenSpace": 4,
     "culture": 1,
     "quietness": 3,
     "schools": 4,
@@ -5166,7 +5251,8 @@
       "safety": "English Indices of Deprivation 2025 crime domain, average national decile 4.6 (ranked against the other areas)",
       "averageRent": "Scaled so the Wigan areas average the ONS borough rent of £754 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 10 primary schools within 2 km and 3 secondary schools within 3 km, average score 3.34 of 5 (ranked against the other areas)",
-      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 56 min (door to door 63 min)"
+      "commuteCityMinutes": "TfGM and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 56 min (door to door 63 min)",
+      "greenSpace": "OpenStreetMap: 53.6% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)"
     }
   }
 ]

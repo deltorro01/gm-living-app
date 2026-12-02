@@ -52,7 +52,7 @@ To look at the finished build, including the area guide pages, run `npm run prev
 
 ## Data sources
 
-House prices, rents, safety, schools and commute times come from official open data. The other ratings (nightlife, cafés, culture, quietness, green space, value, cycling, driving) are hand-set estimates.
+House prices, rents, safety, schools and commute times come from official open data, and green space from OpenStreetMap. The other ratings (nightlife, cafés, culture, quietness, value, cycling, driving) are hand-set estimates.
 
 - **Map points (`lat`, `lng`):** Ordnance Survey Open Names, via postcodes.io. A few areas need a manual choice; these are listed in `scripts/data/fetch-locations.mjs`.
 - **House price (`averageHousePrice`):** the median price of standard sales within 1.5 km of the area's point over 12 months, from HM Land Registry Price Paid Data. Contains HM Land Registry data © Crown copyright and database right 2026, licensed under the Open Government Licence v3.0.
@@ -60,7 +60,7 @@ House prices, rents, safety, schools and commute times come from official open d
 - **Rent (`averageRent`):** the ONS Price Index of Private Rents gives an average rent for each borough only. Each borough's areas are scaled so they average the ONS figure; the differences between areas within a borough are still estimates.
 - **Schools (`schools`):** Ofsted's state-funded schools inspections and outcomes data. Each school is scored from its new report card if it has one, otherwise its older grade (Outstanding 4.5, Good 3.25, Requires improvement 2, Inadequate 1 on a 1 to 5 scale). Primary schools within 2 km and secondary schools within 3 km are averaged, weighted by pupil numbers, then ranked within the 86 areas like safety.
 - **Commute (`commuteCityMinutes`):** time on board buses, trams and trains to Piccadilly Gardens, averaged over departures between 07:30 and 08:30 on a weekday (1 December 2026), worked out by `commute.mjs` from the TfGM timetable (GTFS) together with trains from the national rail timetable (`timetable_full.zip` from the Rail Data Marketplace, converted by `cif-to-gtfs.mjs`). People are assumed to walk up to 1.2 km to a stop or station, so places further from a station (such as Shevington and Timperley) get a bus-based or bus-and-train time. Door-to-door times (including walking and waiting) are recorded in `dataSources`. Timetable data from Transport for Greater Manchester and the Rail Delivery Group.
-- **Green space:** not yet updated. `greenspace.mjs` measures OS Open Greenspace around each area, but that dataset leaves out open countryside, so on its own it rates rural villages lowest. It needs combining with OS Open Built Up Areas before it is used.
+- **Green space (`greenSpace`):** the share of land within 1.5 km of the area's point that is green or open countryside, worked out by `green-space-osm.mjs` from the Geofabrik Greater Manchester extract of OpenStreetMap. Green means parks, playing fields, woods, fields, heath, meadows, allotments and cemeteries. Open countryside means land with no mapped use and no building within 75 m, because many fields and moors around Greater Manchester have never been mapped. Water and built-up land don't count. The 1.5 km circle catches big parks just beyond 1 km, such as Sale Water Park and Pennington Flash. Areas are ranked like safety. Map data © OpenStreetMap contributors, Open Database Licence. (The older `greenspace.mjs`, which used OS Open Greenspace, is no longer used: it left out open countryside.)
 - Each area's `dataSources` field records the exact basis for its figures.
 
 To refresh the figures, download these into one folder outside the project: the Land Registry yearly files (`pp-YYYY.csv`), File 7 of the Indices of Deprivation, the ONS Price Index of Private Rents spreadsheet (unzip it into a subfolder), the Ofsted state-funded schools inspections CSV, the TfGM GTFS zip (unzipped) and the national rail timetable (`timetable_full.zip`, unzipped). Change the months or dates at the top of `house-prices.mjs` and `commute.mjs` if needed, then run:
@@ -71,7 +71,8 @@ To refresh the figures, download these into one folder outside the project: the 
 4. `node scripts/data/rents.mjs <unzipped rents spreadsheet folder>`
 5. `node scripts/data/schools.mjs <Ofsted CSV>`
 6. `node scripts/data/cif-to-gtfs.mjs <unzipped rail timetable> <rail output folder>`, then `node scripts/data/commute.mjs <unzipped TfGM GTFS folder> <rail output folder>`. Check the travel date (1 December 2026 by default) still has a normal number of trips in newer timetables, or set `travelDate` for Manchester in `city.mjs`.
-7. `node scripts/data/apply.mjs` to preview, then `node scripts/data/apply.mjs --write` to update `src/data/manchester/areas.json`.
+7. `node scripts/data/green-space-osm.mjs <unzipped Geofabrik Greater Manchester folder>`
+8. `node scripts/data/apply.mjs` to preview, then `node scripts/data/apply.mjs --write` to update `src/data/manchester/areas.json`.
 
 Whitworth is in Rossendale (Lancashire), just outside Greater Manchester, but is kept under Rochdale in the dataset because that is its post town.
 

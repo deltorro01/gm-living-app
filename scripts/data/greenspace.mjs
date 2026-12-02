@@ -1,3 +1,6 @@
+// NO LONGER USED: replaced by green-space-osm.mjs (OpenStreetMap, with open
+// countryside counted). Kept for reference.
+//
 // Green space around each area from Ordnance Survey Open Greenspace.
 //
 // Measures the share of land within RADIUS_M of each area's point that is
