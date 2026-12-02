@@ -65,7 +65,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Leeds areas average the ONS borough rent of £1148 (2026-09); differences between areas are estimates",
       "schools": "Ofsted grades of 14 primary schools within 2 km and 6 secondary schools within 3 km, average score 3.67 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus or train 0 min (door to door 0 min)",
-      "greenSpace": "OpenStreetMap: 6.9% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 12.4% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 184 bars and pubs, 134 cafés, 24 cultural venues; station: Leeds"
     }
   },
@@ -76,7 +76,7 @@
     "averageHousePrice": 240000,
     "nightlife": 2,
     "cafes": 4,
-    "greenSpace": 1,
+    "greenSpace": 2,
     "culture": 1,
     "quietness": 3,
     "schools": 4,
@@ -136,7 +136,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Leeds areas average the ONS borough rent of £1148 (2026-09); differences between areas are estimates",
       "schools": "Ofsted grades of 12 primary schools within 2 km and 5 secondary schools within 3 km, average score 3.54 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus or train 16 min (door to door 29 min)",
-      "greenSpace": "OpenStreetMap: 11.4% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 21.3% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 13 bars and pubs, 29 cafés, 2 cultural venues; station: Burley Park, Headingley"
     }
   },
@@ -147,7 +147,7 @@
     "averageHousePrice": 216000,
     "nightlife": 2,
     "cafes": 4,
-    "greenSpace": 3,
+    "greenSpace": 2,
     "culture": 3,
     "quietness": 3,
     "schools": 4,
@@ -206,7 +206,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Leeds areas average the ONS borough rent of £1148 (2026-09); differences between areas are estimates",
       "schools": "Ofsted grades of 9 primary schools within 2 km and 4 secondary schools within 3 km, average score 3.52 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus or train 12 min (door to door 26 min)",
-      "greenSpace": "OpenStreetMap: 20.3% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 22.3% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 15 bars and pubs, 41 cafés, 10 cultural venues; station: Burley Park"
     }
   },
@@ -238,7 +238,7 @@
     "terraces": 2,
     "semis": 4,
     "detached": 1,
-    "value": 1,
+    "value": 2,
     "BuyURL": "https://www.rightmove.co.uk/property-for-sale/LS7.html",
     "RentURL": "https://www.rightmove.co.uk/property-to-rent/LS7.html",
     "homeTypes": {
@@ -274,7 +274,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Leeds areas average the ONS borough rent of £1148 (2026-09); differences between areas are estimates",
       "schools": "Ofsted grades of 14 primary schools within 2 km and 6 secondary schools within 3 km, average score 3.64 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus or train 18 min (door to door 30 min)",
-      "greenSpace": "OpenStreetMap: 10.2% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 18.3% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 9 bars and pubs, 14 cafés, 2 cultural venues"
     }
   },
@@ -285,7 +285,7 @@
     "averageHousePrice": 381000,
     "nightlife": 1,
     "cafes": 2,
-    "greenSpace": 4,
+    "greenSpace": 3,
     "culture": 1,
     "quietness": 4,
     "schools": 4,
@@ -306,7 +306,7 @@
     "terraces": 1,
     "semis": 4,
     "detached": 2,
-    "value": 3,
+    "value": 2,
     "BuyURL": "https://www.rightmove.co.uk/property-for-sale/LS8.html",
     "RentURL": "https://www.rightmove.co.uk/property-to-rent/LS8.html",
     "homeTypes": {
@@ -342,7 +342,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Leeds areas average the ONS borough rent of £1148 (2026-09); differences between areas are estimates",
       "schools": "Ofsted grades of 9 primary schools within 2 km and 4 secondary schools within 3 km, average score 3.84 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus or train 29 min (door to door 42 min)",
-      "greenSpace": "OpenStreetMap: 41.1% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 44.3% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 4 bars and pubs, 5 cafés, 0 cultural venues"
     }
   },
@@ -410,7 +410,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Leeds areas average the ONS borough rent of £1148 (2026-09); differences between areas are estimates",
       "schools": "Ofsted grades of 9 primary schools within 2 km and 6 secondary schools within 3 km, average score 3.4 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus or train 23 min (door to door 40 min)",
-      "greenSpace": "OpenStreetMap: 20.1% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 30.3% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 10 bars and pubs, 9 cafés, 0 cultural venues"
     }
   },
@@ -421,7 +421,7 @@
     "averageHousePrice": 239000,
     "nightlife": 1,
     "cafes": 2,
-    "greenSpace": 4,
+    "greenSpace": 3,
     "culture": 1,
     "quietness": 4,
     "schools": 3,
@@ -442,7 +442,7 @@
     "terraces": 3,
     "semis": 5,
     "detached": 1,
-    "value": 4,
+    "value": 3,
     "BuyURL": "https://www.rightmove.co.uk/property-for-sale/LS5.html",
     "RentURL": "https://www.rightmove.co.uk/property-to-rent/LS5.html",
     "homeTypes": {
@@ -481,7 +481,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Leeds areas average the ONS borough rent of £1148 (2026-09); differences between areas are estimates",
       "schools": "Ofsted grades of 13 primary schools within 2 km and 3 secondary schools within 3 km, average score 3.4 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus or train 20 min (door to door 31 min)",
-      "greenSpace": "OpenStreetMap: 39.2% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 36% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 7 bars and pubs, 8 cafés, 1 cultural venues; station: Headingley, Kirkstall Forge"
     }
   },
@@ -551,7 +551,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Leeds areas average the ONS borough rent of £1148 (2026-09); differences between areas are estimates",
       "schools": "Ofsted grades of 8 primary schools within 2 km and 2 secondary schools within 3 km, average score 3.5 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus or train 32 min (door to door 43 min)",
-      "greenSpace": "OpenStreetMap: 29% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 45.5% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 15 bars and pubs, 17 cafés, 3 cultural venues; station: Horsforth"
     }
   },
@@ -562,7 +562,7 @@
     "averageHousePrice": 330000,
     "nightlife": 1,
     "cafes": 2,
-    "greenSpace": 4,
+    "greenSpace": 3,
     "culture": 1,
     "quietness": 3,
     "schools": 4,
@@ -583,7 +583,7 @@
     "terraces": 0,
     "semis": 4,
     "detached": 2,
-    "value": 3,
+    "value": 2,
     "BuyURL": "https://www.rightmove.co.uk/property-for-sale/LS17.html",
     "RentURL": "https://www.rightmove.co.uk/property-to-rent/LS17.html",
     "homeTypes": {
@@ -619,7 +619,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Leeds areas average the ONS borough rent of £1148 (2026-09); differences between areas are estimates",
       "schools": "Ofsted grades of 12 primary schools within 2 km and 4 secondary schools within 3 km, average score 3.63 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus or train 27 min (door to door 43 min)",
-      "greenSpace": "OpenStreetMap: 30% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 27.7% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 3 bars and pubs, 4 cafés, 1 cultural venues"
     }
   },
@@ -630,7 +630,7 @@
     "averageHousePrice": 333000,
     "nightlife": 1,
     "cafes": 2,
-    "greenSpace": 2,
+    "greenSpace": 1,
     "culture": 1,
     "quietness": 3,
     "schools": 4,
@@ -651,7 +651,7 @@
     "terraces": 2,
     "semis": 4,
     "detached": 1,
-    "value": 2,
+    "value": 3,
     "BuyURL": "https://www.rightmove.co.uk/property-for-sale/LS17.html",
     "RentURL": "https://www.rightmove.co.uk/property-to-rent/LS17.html",
     "homeTypes": {
@@ -687,7 +687,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Leeds areas average the ONS borough rent of £1148 (2026-09); differences between areas are estimates",
       "schools": "Ofsted grades of 14 primary schools within 2 km and 5 secondary schools within 3 km, average score 3.7 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus or train 22 min (door to door 34 min)",
-      "greenSpace": "OpenStreetMap: 13.6% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 17.7% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 2 bars and pubs, 9 cafés, 1 cultural venues"
     }
   },
@@ -755,7 +755,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Leeds areas average the ONS borough rent of £1148 (2026-09); differences between areas are estimates",
       "schools": "Ofsted grades of 5 primary schools within 2 km and 1 secondary schools within 3 km, average score 3.85 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus or train 35 min (door to door 57 min)",
-      "greenSpace": "OpenStreetMap: 38.4% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 56.8% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 19 bars and pubs, 27 cafés, 5 cultural venues"
     }
   },
@@ -825,7 +825,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Leeds areas average the ONS borough rent of £1148 (2026-09); differences between areas are estimates",
       "schools": "Ofsted grades of 6 primary schools within 2 km and 3 secondary schools within 3 km, average score 3.29 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus or train 19 min (door to door 35 min)",
-      "greenSpace": "OpenStreetMap: 27.2% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 49% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 10 bars and pubs, 15 cafés, 2 cultural venues; station: Guiseley"
     }
   },
@@ -893,7 +893,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Leeds areas average the ONS borough rent of £1148 (2026-09); differences between areas are estimates",
       "schools": "Ofsted grades of 6 primary schools within 2 km and 2 secondary schools within 3 km, average score 3.01 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus or train 34 min (door to door 50 min)",
-      "greenSpace": "OpenStreetMap: 25% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 44.6% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 15 bars and pubs, 5 cafés, 2 cultural venues"
     }
   },
@@ -961,7 +961,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Leeds areas average the ONS borough rent of £1148 (2026-09); differences between areas are estimates",
       "schools": "Ofsted grades of 4 primary schools within 2 km and 1 secondary schools within 3 km, average score 3.43 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus or train 57 min (door to door 67 min)",
-      "greenSpace": "OpenStreetMap: 42.9% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 54.4% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 11 bars and pubs, 11 cafés, 2 cultural venues"
     }
   },
@@ -972,7 +972,7 @@
     "averageHousePrice": 465000,
     "nightlife": 1,
     "cafes": 2,
-    "greenSpace": 5,
+    "greenSpace": 4,
     "culture": 1,
     "quietness": 4,
     "schools": 4,
@@ -1029,7 +1029,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Leeds areas average the ONS borough rent of £1148 (2026-09); differences between areas are estimates",
       "schools": "Ofsted grades of 5 primary schools within 2 km and 1 secondary schools within 3 km, average score 3.87 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus or train 59 min (door to door 82 min)",
-      "greenSpace": "OpenStreetMap: 49.9% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 65.7% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 6 bars and pubs, 5 cafés, 1 cultural venues"
     }
   },
@@ -1040,7 +1040,7 @@
     "averageHousePrice": 280000,
     "nightlife": 2,
     "cafes": 2,
-    "greenSpace": 3,
+    "greenSpace": 4,
     "culture": 1,
     "quietness": 3,
     "schools": 5,
@@ -1100,7 +1100,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Leeds areas average the ONS borough rent of £1148 (2026-09); differences between areas are estimates",
       "schools": "Ofsted grades of 6 primary schools within 2 km and 1 secondary schools within 3 km, average score 4.02 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus or train 22 min (door to door 39 min)",
-      "greenSpace": "OpenStreetMap: 29.7% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 52.4% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 12 bars and pubs, 7 cafés, 1 cultural venues; station: Garforth, East Garforth"
     }
   },
@@ -1111,7 +1111,7 @@
     "averageHousePrice": 274000,
     "nightlife": 1,
     "cafes": 2,
-    "greenSpace": 5,
+    "greenSpace": 4,
     "culture": 2,
     "quietness": 3,
     "schools": 5,
@@ -1168,7 +1168,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Leeds areas average the ONS borough rent of £1148 (2026-09); differences between areas are estimates",
       "schools": "Ofsted grades of 7 primary schools within 2 km and 1 secondary schools within 3 km, average score 3.96 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus or train 30 min (door to door 37 min)",
-      "greenSpace": "OpenStreetMap: 50.5% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 61.1% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 6 bars and pubs, 3 cafés, 2 cultural venues"
     }
   },
@@ -1179,7 +1179,7 @@
     "averageHousePrice": 209000,
     "nightlife": 3,
     "cafes": 2,
-    "greenSpace": 2,
+    "greenSpace": 3,
     "culture": 1,
     "quietness": 3,
     "schools": 4,
@@ -1238,7 +1238,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Leeds areas average the ONS borough rent of £1148 (2026-09); differences between areas are estimates",
       "schools": "Ofsted grades of 6 primary schools within 2 km and 3 secondary schools within 3 km, average score 3.57 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus or train 19 min (door to door 42 min)",
-      "greenSpace": "OpenStreetMap: 13.8% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 30% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 30 bars and pubs, 16 cafés, 1 cultural venues; station: Morley"
     }
   },
@@ -1249,7 +1249,7 @@
     "averageHousePrice": 223000,
     "nightlife": 3,
     "cafes": 3,
-    "greenSpace": 2,
+    "greenSpace": 3,
     "culture": 1,
     "quietness": 3,
     "schools": 3,
@@ -1308,7 +1308,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Leeds areas average the ONS borough rent of £1148 (2026-09); differences between areas are estimates",
       "schools": "Ofsted grades of 12 primary schools within 2 km and 3 secondary schools within 3 km, average score 3.11 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus or train 29 min (door to door 40 min)",
-      "greenSpace": "OpenStreetMap: 14.2% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 28.4% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 24 bars and pubs, 20 cafés, 1 cultural venues; station: New Pudsey"
     }
   },
@@ -1378,7 +1378,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Leeds areas average the ONS borough rent of £1148 (2026-09); differences between areas are estimates",
       "schools": "Ofsted grades of 14 primary schools within 2 km and 2 secondary schools within 3 km, average score 3.64 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus or train 9 min (door to door 20 min)",
-      "greenSpace": "OpenStreetMap: 23.5% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 27.5% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 13 bars and pubs, 17 cafés, 4 cultural venues; station: Burley Park"
     }
   },
@@ -1448,7 +1448,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Leeds areas average the ONS borough rent of £1148 (2026-09); differences between areas are estimates",
       "schools": "Ofsted grades of 13 primary schools within 2 km and 4 secondary schools within 3 km, average score 3.2 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus or train 14 min (door to door 33 min)",
-      "greenSpace": "OpenStreetMap: 14.8% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 21.5% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 11 bars and pubs, 7 cafés, 1 cultural venues; station: Bramley"
     }
   },
@@ -1518,7 +1518,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Leeds areas average the ONS borough rent of £1148 (2026-09); differences between areas are estimates",
       "schools": "Ofsted grades of 10 primary schools within 2 km and 2 secondary schools within 3 km, average score 3.6 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus or train 19 min (door to door 30 min)",
-      "greenSpace": "OpenStreetMap: 18% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 27.7% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 7 bars and pubs, 8 cafés, 1 cultural venues; station: Cottingley"
     }
   },
@@ -1529,7 +1529,7 @@
     "averageHousePrice": 245000,
     "nightlife": 1,
     "cafes": 2,
-    "greenSpace": 3,
+    "greenSpace": 2,
     "culture": 1,
     "quietness": 3,
     "schools": 3,
@@ -1550,7 +1550,7 @@
     "terraces": 2,
     "semis": 5,
     "detached": 1,
-    "value": 2,
+    "value": 1,
     "BuyURL": "https://www.rightmove.co.uk/property-for-sale/LS15.html",
     "RentURL": "https://www.rightmove.co.uk/property-to-rent/LS15.html",
     "homeTypes": {
@@ -1588,7 +1588,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Leeds areas average the ONS borough rent of £1148 (2026-09); differences between areas are estimates",
       "schools": "Ofsted grades of 12 primary schools within 2 km and 6 secondary schools within 3 km, average score 3.07 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus or train 14 min (door to door 28 min)",
-      "greenSpace": "OpenStreetMap: 19.7% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 22.8% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 9 bars and pubs, 11 cafés, 1 cultural venues; station: Cross Gates"
     }
   },
@@ -1599,7 +1599,7 @@
     "averageHousePrice": 160000,
     "nightlife": 1,
     "cafes": 3,
-    "greenSpace": 3,
+    "greenSpace": 1,
     "culture": 2,
     "quietness": 3,
     "schools": 3,
@@ -1656,7 +1656,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Leeds areas average the ONS borough rent of £1148 (2026-09); differences between areas are estimates",
       "schools": "Ofsted grades of 19 primary schools within 2 km and 10 secondary schools within 3 km, average score 3.48 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus or train 16 min (door to door 26 min)",
-      "greenSpace": "OpenStreetMap: 17.6% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 15.9% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 6 bars and pubs, 26 cafés, 3 cultural venues"
     }
   },
@@ -1727,7 +1727,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Bradford areas average the ONS borough rent of £739 (2026-09); differences between areas are estimates",
       "schools": "Ofsted grades of 17 primary schools within 2 km and 13 secondary schools within 3 km, average score 3.38 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus or train 21 min (door to door 40 min)",
-      "greenSpace": "OpenStreetMap: 4.2% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 12% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 49 bars and pubs, 25 cafés, 19 cultural venues; station: Bradford Forster Square, Bradford Interchange"
     }
   },
@@ -1798,7 +1798,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Bradford areas average the ONS borough rent of £739 (2026-09); differences between areas are estimates",
       "schools": "Ofsted grades of 7 primary schools within 2 km and 6 secondary schools within 3 km, average score 3.19 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus or train 24 min (door to door 36 min)",
-      "greenSpace": "OpenStreetMap: 28.1% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 44.4% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 18 bars and pubs, 23 cafés, 4 cultural venues; station: Shipley, Saltaire"
     }
   },
@@ -1869,7 +1869,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Bradford areas average the ONS borough rent of £739 (2026-09); differences between areas are estimates",
       "schools": "Ofsted grades of 9 primary schools within 2 km and 7 secondary schools within 3 km, average score 3.06 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus or train 16 min (door to door 35 min)",
-      "greenSpace": "OpenStreetMap: 20% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 34.5% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 22 bars and pubs, 26 cafés, 4 cultural venues; station: Shipley, Saltaire"
     }
   },
@@ -1901,7 +1901,7 @@
     "terraces": 2,
     "semis": 4,
     "detached": 2,
-    "value": 2,
+    "value": 3,
     "BuyURL": "https://www.rightmove.co.uk/property-for-sale/BD17.html",
     "RentURL": "https://www.rightmove.co.uk/property-to-rent/BD17.html",
     "homeTypes": {
@@ -1939,7 +1939,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Bradford areas average the ONS borough rent of £739 (2026-09); differences between areas are estimates",
       "schools": "Ofsted grades of 4 primary schools within 2 km and 2 secondary schools within 3 km, average score 3.14 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus or train 37 min (door to door 57 min)",
-      "greenSpace": "OpenStreetMap: 33.1% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 52.6% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 5 bars and pubs, 0 cafés, 1 cultural venues; station: Baildon"
     }
   },
@@ -2010,7 +2010,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Bradford areas average the ONS borough rent of £739 (2026-09); differences between areas are estimates",
       "schools": "Ofsted grades of 4 primary schools within 2 km and 4 secondary schools within 3 km, average score 3.16 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus or train 26 min (door to door 42 min)",
-      "greenSpace": "OpenStreetMap: 30.1% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 51.5% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 18 bars and pubs, 11 cafés, 2 cultural venues; station: Bingley, Crossflatts"
     }
   },
@@ -2080,7 +2080,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Bradford areas average the ONS borough rent of £739 (2026-09); differences between areas are estimates",
       "schools": "Ofsted grades of 4 primary schools within 2 km and 1 secondary schools within 3 km, average score 3.88 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus or train 30 min (door to door 45 min)",
-      "greenSpace": "OpenStreetMap: 34.3% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 50.2% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 16 bars and pubs, 17 cafés, 10 cultural venues; station: Ilkley"
     }
   },
@@ -2150,7 +2150,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Bradford areas average the ONS borough rent of £739 (2026-09); differences between areas are estimates",
       "schools": "Ofsted grades of 3 primary schools within 2 km and 2 secondary schools within 4 km, average score 4.5 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus or train 25 min (door to door 49 min)",
-      "greenSpace": "OpenStreetMap: 48.1% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 71.9% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 4 bars and pubs, 3 cafés, 1 cultural venues; station: Burley-in-Wharfedale"
     }
   },
@@ -2182,7 +2182,7 @@
     "terraces": 4,
     "semis": 3,
     "detached": 1,
-    "value": 4,
+    "value": 5,
     "BuyURL": "https://www.rightmove.co.uk/property-for-sale/BD21.html",
     "RentURL": "https://www.rightmove.co.uk/property-to-rent/BD21.html",
     "homeTypes": {
@@ -2221,7 +2221,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Bradford areas average the ONS borough rent of £739 (2026-09); differences between areas are estimates",
       "schools": "Ofsted grades of 10 primary schools within 2 km and 3 secondary schools within 3 km, average score 2.8 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus or train 31 min (door to door 53 min)",
-      "greenSpace": "OpenStreetMap: 17.6% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 27.2% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 21 bars and pubs, 13 cafés, 5 cultural venues; station: Ingrow (West), Keighley"
     }
   },
@@ -2232,7 +2232,7 @@
     "averageHousePrice": 225000,
     "nightlife": 1,
     "cafes": 2,
-    "greenSpace": 3,
+    "greenSpace": 4,
     "culture": 1,
     "quietness": 4,
     "schools": 1,
@@ -2253,7 +2253,7 @@
     "terraces": 4,
     "semis": 3,
     "detached": 2,
-    "value": 3,
+    "value": 4,
     "BuyURL": "https://www.rightmove.co.uk/property-for-sale/BD22.html",
     "RentURL": "https://www.rightmove.co.uk/property-to-rent/BD22.html",
     "homeTypes": {
@@ -2292,7 +2292,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Bradford areas average the ONS borough rent of £739 (2026-09); differences between areas are estimates",
       "schools": "Ofsted grades of 6 primary schools within 3 km and 1 secondary schools within 4 km, average score 2.63 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus or train 84 min (door to door 101 min)",
-      "greenSpace": "OpenStreetMap: 21.1% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 66.9% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 9 bars and pubs, 8 cafés, 1 cultural venues; station: Haworth, Oakworth"
     }
   },
@@ -2303,7 +2303,7 @@
     "averageHousePrice": 201000,
     "nightlife": 1,
     "cafes": 2,
-    "greenSpace": 3,
+    "greenSpace": 5,
     "culture": 1,
     "quietness": 5,
     "schools": 1,
@@ -2360,7 +2360,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Bradford areas average the ONS borough rent of £739 (2026-09); differences between areas are estimates",
       "schools": "Ofsted grades of 3 primary schools within 2 km and 2 secondary schools within 3 km, average score 2.52 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus or train 67 min (door to door 80 min)",
-      "greenSpace": "OpenStreetMap: 21.3% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 81.7% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 5 bars and pubs, 1 cafés, 1 cultural venues"
     }
   },
@@ -2371,7 +2371,7 @@
     "averageHousePrice": 202000,
     "nightlife": 1,
     "cafes": 2,
-    "greenSpace": 3,
+    "greenSpace": 5,
     "culture": 1,
     "quietness": 4,
     "schools": 3,
@@ -2428,7 +2428,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Bradford areas average the ONS borough rent of £739 (2026-09); differences between areas are estimates",
       "schools": "Ofsted grades of 4 primary schools within 2 km and 3 secondary schools within 3 km, average score 3.4 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus or train 68 min (door to door 81 min)",
-      "greenSpace": "OpenStreetMap: 27.8% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 66.9% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 6 bars and pubs, 1 cafés, 0 cultural venues"
     }
   },
@@ -2496,7 +2496,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Bradford areas average the ONS borough rent of £739 (2026-09); differences between areas are estimates",
       "schools": "Ofsted grades of 10 primary schools within 2 km and 2 secondary schools within 3 km, average score 3.22 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus or train 40 min (door to door 58 min)",
-      "greenSpace": "OpenStreetMap: 18.1% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 32.4% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 10 bars and pubs, 0 cafés, 2 cultural venues"
     }
   },
@@ -2564,7 +2564,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Bradford areas average the ONS borough rent of £739 (2026-09); differences between areas are estimates",
       "schools": "Ofsted grades of 16 primary schools within 2 km and 10 secondary schools within 3 km, average score 3.19 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus or train 45 min (door to door 63 min)",
-      "greenSpace": "OpenStreetMap: 22.6% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 36.2% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 2 bars and pubs, 1 cafés, 0 cultural venues"
     }
   },
@@ -2575,7 +2575,7 @@
     "averageHousePrice": 160000,
     "nightlife": 1,
     "cafes": 2,
-    "greenSpace": 2,
+    "greenSpace": 1,
     "culture": 1,
     "quietness": 4,
     "schools": 3,
@@ -2632,7 +2632,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Bradford areas average the ONS borough rent of £739 (2026-09); differences between areas are estimates",
       "schools": "Ofsted grades of 14 primary schools within 2 km and 7 secondary schools within 3 km, average score 3.03 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus or train 56 min (door to door 69 min)",
-      "greenSpace": "OpenStreetMap: 14.2% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 17.1% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 10 bars and pubs, 2 cafés, 1 cultural venues"
     }
   },
@@ -2703,7 +2703,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Wakefield areas average the ONS borough rent of £810 (2026-09); differences between areas are estimates",
       "schools": "Ofsted grades of 11 primary schools within 2 km and 4 secondary schools within 3 km, average score 3.27 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus or train 26 min (door to door 37 min)",
-      "greenSpace": "OpenStreetMap: 8.4% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 19.9% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 61 bars and pubs, 44 cafés, 8 cultural venues; station: Wakefield Kirkgate, Wakefield Westgate"
     }
   },
@@ -2714,7 +2714,7 @@
     "averageHousePrice": 235000,
     "nightlife": 1,
     "cafes": 2,
-    "greenSpace": 5,
+    "greenSpace": 4,
     "culture": 1,
     "quietness": 4,
     "schools": 2,
@@ -2773,7 +2773,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Wakefield areas average the ONS borough rent of £810 (2026-09); differences between areas are estimates",
       "schools": "Ofsted grades of 3 primary schools within 2 km and 3 secondary schools within 3 km, average score 2.76 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus or train 31 min (door to door 48 min)",
-      "greenSpace": "OpenStreetMap: 43.8% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 50.7% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 4 bars and pubs, 3 cafés, 1 cultural venues; station: Sandal and Agbrigg"
     }
   },
@@ -2784,7 +2784,7 @@
     "averageHousePrice": 226000,
     "nightlife": 1,
     "cafes": 2,
-    "greenSpace": 4,
+    "greenSpace": 3,
     "culture": 1,
     "quietness": 4,
     "schools": 3,
@@ -2805,7 +2805,7 @@
     "terraces": 2,
     "semis": 4,
     "detached": 3,
-    "value": 5,
+    "value": 4,
     "BuyURL": "https://www.rightmove.co.uk/property-for-sale/WF1.html",
     "RentURL": "https://www.rightmove.co.uk/property-to-rent/WF1.html",
     "homeTypes": {
@@ -2843,7 +2843,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Wakefield areas average the ONS borough rent of £810 (2026-09); differences between areas are estimates",
       "schools": "Ofsted grades of 5 primary schools within 2 km and 2 secondary schools within 3 km, average score 3.47 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus or train 30 min (door to door 49 min)",
-      "greenSpace": "OpenStreetMap: 36% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 44.5% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 9 bars and pubs, 2 cafés, 0 cultural venues; station: Outwood"
     }
   },
@@ -2911,7 +2911,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Wakefield areas average the ONS borough rent of £810 (2026-09); differences between areas are estimates",
       "schools": "Ofsted grades of 8 primary schools within 2 km and 2 secondary schools within 3 km, average score 3.28 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus or train 47 min (door to door 58 min)",
-      "greenSpace": "OpenStreetMap: 21.6% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 41.7% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 14 bars and pubs, 9 cafés, 0 cultural venues"
     }
   },
@@ -2979,7 +2979,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Wakefield areas average the ONS borough rent of £810 (2026-09); differences between areas are estimates",
       "schools": "Ofsted grades of 7 primary schools within 2 km and 3 secondary schools within 3 km, average score 3.1 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus or train 44 min (door to door 57 min)",
-      "greenSpace": "OpenStreetMap: 32.8% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 53.3% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 12 bars and pubs, 7 cafés, 1 cultural venues"
     }
   },
@@ -3049,7 +3049,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Wakefield areas average the ONS borough rent of £810 (2026-09); differences between areas are estimates",
       "schools": "Ofsted grades of 8 primary schools within 2 km and 1 secondary schools within 3 km, average score 3.27 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus or train 38 min (door to door 50 min)",
-      "greenSpace": "OpenStreetMap: 24.3% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 41.2% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 10 bars and pubs, 7 cafés, 1 cultural venues; station: Normanton"
     }
   },
@@ -3119,7 +3119,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Wakefield areas average the ONS borough rent of £810 (2026-09); differences between areas are estimates",
       "schools": "Ofsted grades of 7 primary schools within 2 km and 2 secondary schools within 3 km, average score 3 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus or train 27 min (door to door 49 min)",
-      "greenSpace": "OpenStreetMap: 18.5% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 38.2% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 20 bars and pubs, 28 cafés, 2 cultural venues; station: Castleford"
     }
   },
@@ -3191,7 +3191,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Wakefield areas average the ONS borough rent of £810 (2026-09); differences between areas are estimates",
       "schools": "Ofsted grades of 9 primary schools within 2 km and 2 secondary schools within 3 km, average score 3.46 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus or train 50 min (door to door 66 min)",
-      "greenSpace": "OpenStreetMap: 17.6% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 25.1% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 39 bars and pubs, 29 cafés, 3 cultural venues; station: Pontefract Tanshelf, Pontefract Baghill, Pontefract Monkhill"
     }
   },
@@ -3259,7 +3259,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Wakefield areas average the ONS borough rent of £810 (2026-09); differences between areas are estimates",
       "schools": "Ofsted grades of 3 primary schools within 2 km and 1 secondary schools within 3 km, average score 3.51 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus or train 54 min (door to door 70 min)",
-      "greenSpace": "OpenStreetMap: 34.4% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 66.5% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 10 bars and pubs, 6 cafés, 1 cultural venues"
     }
   },
@@ -3270,7 +3270,7 @@
     "averageHousePrice": 135000,
     "nightlife": 3,
     "cafes": 4,
-    "greenSpace": 1,
+    "greenSpace": 2,
     "culture": 2,
     "quietness": 2,
     "schools": 3,
@@ -3329,7 +3329,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Kirklees areas average the ONS borough rent of £784 (2026-09); differences between areas are estimates",
       "schools": "Ofsted grades of 9 primary schools within 2 km and 5 secondary schools within 3 km, average score 3.24 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus or train 22 min (door to door 33 min)",
-      "greenSpace": "OpenStreetMap: 9.1% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 21.8% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 40 bars and pubs, 31 cafés, 4 cultural venues; station: Huddersfield"
     }
   },
@@ -3340,7 +3340,7 @@
     "averageHousePrice": 225000,
     "nightlife": 1,
     "cafes": 2,
-    "greenSpace": 1,
+    "greenSpace": 3,
     "culture": 1,
     "quietness": 4,
     "schools": 3,
@@ -3397,7 +3397,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Kirklees areas average the ONS borough rent of £784 (2026-09); differences between areas are estimates",
       "schools": "Ofsted grades of 6 primary schools within 2 km and 1 secondary schools within 3 km, average score 3.15 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus or train 43 min (door to door 58 min)",
-      "greenSpace": "OpenStreetMap: 12.6% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 28.8% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 9 bars and pubs, 4 cafés, 1 cultural venues"
     }
   },
@@ -3408,7 +3408,7 @@
     "averageHousePrice": 185000,
     "nightlife": 1,
     "cafes": 2,
-    "greenSpace": 4,
+    "greenSpace": 3,
     "culture": 1,
     "quietness": 5,
     "schools": 2,
@@ -3465,7 +3465,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Kirklees areas average the ONS borough rent of £784 (2026-09); differences between areas are estimates",
       "schools": "Ofsted grades of 4 primary schools within 2 km and 3 secondary schools within 3 km, average score 2.89 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus or train 51 min (door to door 68 min)",
-      "greenSpace": "OpenStreetMap: 35.4% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 47.8% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 4 bars and pubs, 3 cafés, 1 cultural venues"
     }
   },
@@ -3476,7 +3476,7 @@
     "averageHousePrice": 270000,
     "nightlife": 1,
     "cafes": 2,
-    "greenSpace": 5,
+    "greenSpace": 4,
     "culture": 1,
     "quietness": 4,
     "schools": 4,
@@ -3535,7 +3535,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Kirklees areas average the ONS borough rent of £784 (2026-09); differences between areas are estimates",
       "schools": "Ofsted grades of 5 primary schools within 2 km and 3 secondary schools within 3 km, average score 3.54 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus or train 55 min (door to door 71 min)",
-      "greenSpace": "OpenStreetMap: 48.5% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 63.2% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 6 bars and pubs, 2 cafés, 2 cultural venues; station: Honley"
     }
   },
@@ -3546,7 +3546,7 @@
     "averageHousePrice": 268000,
     "nightlife": 2,
     "cafes": 2,
-    "greenSpace": 5,
+    "greenSpace": 4,
     "culture": 1,
     "quietness": 3,
     "schools": 4,
@@ -3603,7 +3603,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Kirklees areas average the ONS borough rent of £784 (2026-09); differences between areas are estimates",
       "schools": "Ofsted grades of 6 primary schools within 2 km and 1 secondary schools within 3 km, average score 3.94 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus or train 68 min (door to door 81 min)",
-      "greenSpace": "OpenStreetMap: 60.6% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 64.8% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 17 bars and pubs, 10 cafés, 2 cultural venues"
     }
   },
@@ -3673,7 +3673,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Kirklees areas average the ONS borough rent of £784 (2026-09); differences between areas are estimates",
       "schools": "Ofsted grades of 5 primary schools within 4 km and 1 secondary schools within 6 km, average score 2.91 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus or train 44 min (door to door 66 min)",
-      "greenSpace": "OpenStreetMap: 58.9% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 76.7% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 6 bars and pubs, 7 cafés, 2 cultural venues; station: Marsden"
     }
   },
@@ -3684,7 +3684,7 @@
     "averageHousePrice": 240000,
     "nightlife": 1,
     "cafes": 2,
-    "greenSpace": 4,
+    "greenSpace": 3,
     "culture": 1,
     "quietness": 4,
     "schools": 3,
@@ -3743,7 +3743,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Kirklees areas average the ONS borough rent of £784 (2026-09); differences between areas are estimates",
       "schools": "Ofsted grades of 6 primary schools within 2 km and 2 secondary schools within 3 km, average score 3.26 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus or train 30 min (door to door 51 min)",
-      "greenSpace": "OpenStreetMap: 30.5% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 45.9% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 6 bars and pubs, 3 cafés, 1 cultural venues; station: Mirfield"
     }
   },
@@ -3813,7 +3813,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Kirklees areas average the ONS borough rent of £784 (2026-09); differences between areas are estimates",
       "schools": "Ofsted grades of 18 primary schools within 2 km and 3 secondary schools within 3 km, average score 2.94 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus or train 17 min (door to door 36 min)",
-      "greenSpace": "OpenStreetMap: 22.8% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 28% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 10 bars and pubs, 6 cafés, 2 cultural venues; station: Dewsbury"
     }
   },
@@ -3883,7 +3883,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Kirklees areas average the ONS borough rent of £784 (2026-09); differences between areas are estimates",
       "schools": "Ofsted grades of 14 primary schools within 2 km and 7 secondary schools within 3 km, average score 3.16 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus or train 31 min (door to door 51 min)",
-      "greenSpace": "OpenStreetMap: 20% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 36% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 11 bars and pubs, 2 cafés, 1 cultural venues; station: Batley"
     }
   },
@@ -3894,7 +3894,7 @@
     "averageHousePrice": 205000,
     "nightlife": 2,
     "cafes": 2,
-    "greenSpace": 3,
+    "greenSpace": 4,
     "culture": 1,
     "quietness": 4,
     "schools": 2,
@@ -3951,7 +3951,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Kirklees areas average the ONS borough rent of £784 (2026-09); differences between areas are estimates",
       "schools": "Ofsted grades of 6 primary schools within 2 km and 2 secondary schools within 3 km, average score 2.87 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus or train 62 min (door to door 71 min)",
-      "greenSpace": "OpenStreetMap: 28.9% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 53.7% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 12 bars and pubs, 1 cafés, 1 cultural venues"
     }
   },
@@ -4021,7 +4021,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Calderdale areas average the ONS borough rent of £760 (2026-09); differences between areas are estimates",
       "schools": "Ofsted grades of 12 primary schools within 2 km and 3 secondary schools within 3 km, average score 3.15 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus or train 37 min (door to door 57 min)",
-      "greenSpace": "OpenStreetMap: 17.3% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 37% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 53 bars and pubs, 28 cafés, 8 cultural venues; station: Halifax"
     }
   },
@@ -4091,7 +4091,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Calderdale areas average the ONS borough rent of £760 (2026-09); differences between areas are estimates",
       "schools": "Ofsted grades of 8 primary schools within 2 km and 4 secondary schools within 3 km, average score 3.25 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus or train 43 min (door to door 60 min)",
-      "greenSpace": "OpenStreetMap: 27% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 44.6% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 18 bars and pubs, 6 cafés, 1 cultural venues; station: Sowerby Bridge"
     }
   },
@@ -4102,7 +4102,7 @@
     "averageHousePrice": 265000,
     "nightlife": 1,
     "cafes": 1,
-    "greenSpace": 3,
+    "greenSpace": 5,
     "culture": 1,
     "quietness": 4,
     "schools": 3,
@@ -4159,7 +4159,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Calderdale areas average the ONS borough rent of £760 (2026-09); differences between areas are estimates",
       "schools": "Ofsted grades of 3 primary schools within 2 km and 1 secondary schools within 4 km, average score 3.25 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus or train 84 min (door to door 104 min)",
-      "greenSpace": "OpenStreetMap: 24.1% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 67% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 7 bars and pubs, 0 cafés, 0 cultural venues"
     }
   },
@@ -4170,7 +4170,7 @@
     "averageHousePrice": 250000,
     "nightlife": 2,
     "cafes": 3,
-    "greenSpace": 4,
+    "greenSpace": 5,
     "culture": 2,
     "quietness": 3,
     "schools": 3,
@@ -4229,7 +4229,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Calderdale areas average the ONS borough rent of £760 (2026-09); differences between areas are estimates",
       "schools": "Ofsted grades of 5 primary schools within 2 km and 1 secondary schools within 3 km, average score 3.39 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus or train 51 min (door to door 71 min)",
-      "greenSpace": "OpenStreetMap: 35.2% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 67.2% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 16 bars and pubs, 21 cafés, 5 cultural venues; station: Hebden Bridge"
     }
   },
@@ -4299,7 +4299,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Calderdale areas average the ONS borough rent of £760 (2026-09); differences between areas are estimates",
       "schools": "Ofsted grades of 6 primary schools within 2 km and 1 secondary schools within 3 km, average score 3.25 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus or train 61 min (door to door 78 min)",
-      "greenSpace": "OpenStreetMap: 36.2% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 58.5% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 18 bars and pubs, 11 cafés, 3 cultural venues; station: Todmorden"
     }
   },
@@ -4310,7 +4310,7 @@
     "averageHousePrice": 178000,
     "nightlife": 1,
     "cafes": 2,
-    "greenSpace": 3,
+    "greenSpace": 4,
     "culture": 1,
     "quietness": 3,
     "schools": 3,
@@ -4367,7 +4367,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Calderdale areas average the ONS borough rent of £760 (2026-09); differences between areas are estimates",
       "schools": "Ofsted grades of 5 primary schools within 2 km and 2 secondary schools within 3 km, average score 3.15 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus or train 54 min (door to door 66 min)",
-      "greenSpace": "OpenStreetMap: 24.6% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 50.3% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 8 bars and pubs, 6 cafés, 2 cultural venues"
     }
   },
@@ -4378,7 +4378,7 @@
     "averageHousePrice": 190000,
     "nightlife": 2,
     "cafes": 3,
-    "greenSpace": 4,
+    "greenSpace": 3,
     "culture": 1,
     "quietness": 3,
     "schools": 3,
@@ -4437,7 +4437,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Calderdale areas average the ONS borough rent of £760 (2026-09); differences between areas are estimates",
       "schools": "Ofsted grades of 9 primary schools within 2 km and 4 secondary schools within 3 km, average score 3.21 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus or train 39 min (door to door 66 min)",
-      "greenSpace": "OpenStreetMap: 31.7% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 39.8% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 23 bars and pubs, 17 cafés, 1 cultural venues; station: Brighouse"
     }
   },
@@ -4448,7 +4448,7 @@
     "averageHousePrice": 260000,
     "nightlife": 1,
     "cafes": 1,
-    "greenSpace": 4,
+    "greenSpace": 5,
     "culture": 1,
     "quietness": 4,
     "schools": 3,
@@ -4505,7 +4505,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Calderdale areas average the ONS borough rent of £760 (2026-09); differences between areas are estimates",
       "schools": "Ofsted grades of 6 primary schools within 2 km and 2 secondary schools within 3 km, average score 2.97 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus or train 68 min (door to door 81 min)",
-      "greenSpace": "OpenStreetMap: 35.1% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 69.4% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 5 bars and pubs, 0 cafés, 1 cultural venues"
     }
   }

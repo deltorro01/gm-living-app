@@ -37,6 +37,10 @@ const SETTINGS = {
     travelDate: "20261215",
     // Wikipedia article titles use the county, e.g. "Allerton, Merseyside"; Halton is in Cheshire.
     wikiCounties: ["Merseyside", "Cheshire"],
+    // green-space-osm.mjs: don't count unbuilt land with no mapped use as open
+    // countryside here. The sea and the Mersey estuary are blank in the map data
+    // too, so it would count them as green (Birkenhead and the city centre).
+    openCountryside: false,
     // Rightmove links search the area's main postcode district, worked out from
     // nearby postcodes; these are set by hand where the area's centre point sits
     // near a boundary and the nearest district isn't the one the area is known by.

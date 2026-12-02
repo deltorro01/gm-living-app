@@ -13,7 +13,7 @@
 // about the same in both cities. Measures:
 //   safety      crime decile (IoD 2025)           schools     Ofsted score
 //   nightlife   bars, pubs, clubs (OSM)            cafes       cafés (OSM)
-//   culture     museums, theatres etc. (OSM)       greenSpace  % green land (OSM)
+//   culture     museums, theatres etc. (OSM)       greenSpace  % green or open land (greenspace.json)
 //   quietness   fewest amenities + main roads      cycling     km of cycle paths
 //   driving     nearest motorway junction          value       quality for the price
 //   apartments / terraces / semis / detached: share of sales by type of home
@@ -22,7 +22,7 @@
 // (Run the other scripts first; this one only combines their results.)
 
 import { readFile, writeFile, mkdir } from "node:fs/promises";
-import { CITY, AREAS_FILE, SETTINGS_FOR_CITY, readOut } from "./city.mjs";
+import { CITY, AREAS_FILE, SETTINGS_FOR_CITY, readOut, optionalOut } from "./city.mjs";
 import { distanceKm } from "./geo.mjs";
 
 if (CITY === "manchester") throw new Error("Manchester's dataset is maintained with apply.mjs, not built from scratch");
@@ -38,6 +38,15 @@ const commute = byArea(await readOut("commute.json"));
 const safety = byArea(await readOut("safety.json"));
 const schools = byArea(await readOut("schools.json"));
 const osm = byArea(await readOut("osm-ratings.json"));
+// Green space: green-space-osm.mjs (green or open countryside within 1.5 km) when
+// it has been run for this city, otherwise the 1 km green share from osm-ratings.
+const greenFile = await optionalOut("greenspace.json");
+const greenCalc = greenFile && byArea(greenFile);
+const greenMeasure = (n) => (greenCalc ? greenCalc[n].score : osm[n].greenShare);
+const greenNote = (n) =>
+  greenCalc
+    ? greenCalc[n].note
+    : `OpenStreetMap: ${osm[n].greenShare}% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)`;
 
 const names = locations.map((l) => l.area);
 
@@ -83,7 +92,7 @@ const quietMeasure = (n) => -(amenityRank(n) + roadRank(n));
 const r = {
   safety: rankShare((n) => safety[n].crimeDecile),
   schools: rankShare((n) => schools[n].score),
-  green: rankShare((n) => osm[n].greenShare),
+  green: rankShare(greenMeasure),
   commute: rankShare((n) => -valueCommute(n)),
   price: rankShare((n) => price[n].medianPrice),
 };
@@ -95,7 +104,7 @@ const R = {
   nightlife: ratings("nightlife", (n) => osm[n].nightlife),
   cafes: ratings("cafes", (n) => osm[n].cafes),
   culture: ratings("culture", (n) => osm[n].culture),
-  greenSpace: ratings("greenSpace", (n) => osm[n].greenShare),
+  greenSpace: ratings("greenSpace", greenMeasure),
   quietness: ratings("quietness", quietMeasure),
   cycling: ratings("cycling", (n) => osm[n].cycleKm),
   driving: ratings("driving", (n) => -(osm[n].motorwayKm ?? 99)),
@@ -162,7 +171,7 @@ const areas = locations.map((l) => {
       averageRent: `Estimated from local house prices (like for like) so the ${l.borough} areas average the ONS borough rent of £${rent[n].boroughOfficial} (${rent[n].month}); differences between areas are estimates`,
       schools: `Ofsted grades of ${s.primarySchools} primary schools within ${s.primaryKm} km and ${s.secondarySchools} secondary schools within ${s.secondaryKm} km, average score ${s.score} of 5 (ranked against the other areas)`,
       commuteCityMinutes: `${commuteFrom}, weekday 07:30-08:30, average time on board ${commuteModes} ${c.onBoardMinutes} min (door to door ${c.doorToDoorMinutes} min)`,
-      greenSpace: `OpenStreetMap: ${osm[n].greenShare}% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)`,
+      greenSpace: greenNote(n),
       lifestyle: `OpenStreetMap within 1 km: ${osm[n].nightlife} bars and pubs, ${osm[n].cafes} cafés, ${osm[n].culture} cultural venues${osm[n].station ? `; station: ${osm[n].stationNames.join(", ")}` : ""}`,
     },
   };

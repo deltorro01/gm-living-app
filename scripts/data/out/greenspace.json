@@ -1,5 +1,5 @@
 {
-  "source": "OpenStreetMap (Geofabrik extract), green-space-osm.mjs",
+  "source": "OpenStreetMap (Geofabrik extracts), green-space-osm.mjs",
   "radiusM": 1500,
   "results": [
     {
