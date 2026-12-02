@@ -61,7 +61,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Liverpool areas average the ONS borough rent of £919 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 8 primary schools within 2 km and 6 secondary schools within 3 km, average score 3.11 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and national rail timetables, weekday 07:30-08:30, average time on board bus, train or ferry 0 min (door to door 0 min)",
-      "greenSpace": "OpenStreetMap: 3.8% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 4.9% of land within 1.5 km is green (parks, playing fields, woods, fields, heath, beaches) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 279 bars and pubs, 119 cafés, 25 cultural venues; station: Liverpool Lime Street, Liverpool James Street, Moorfields, Liverpool Central"
     }
   },
@@ -128,7 +128,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Liverpool areas average the ONS borough rent of £919 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 11 primary schools within 2 km and 7 secondary schools within 3 km, average score 3.37 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and national rail timetables, weekday 07:30-08:30, average time on board bus, train or ferry 2 min (door to door 15 min)",
-      "greenSpace": "OpenStreetMap: 3.9% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 4.3% of land within 1.5 km is green (parks, playing fields, woods, fields, heath, beaches) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 167 bars and pubs, 64 cafés, 11 cultural venues; station: Brunswick, Liverpool Lime Street, Liverpool James Street, Moorfields, Liverpool Central"
     }
   },
@@ -139,7 +139,7 @@
     "averageHousePrice": 146000,
     "nightlife": 4,
     "cafes": 5,
-    "greenSpace": 2,
+    "greenSpace": 1,
     "culture": 3,
     "quietness": 1,
     "schools": 3,
@@ -195,7 +195,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Liverpool areas average the ONS borough rent of £919 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 14 primary schools within 2 km and 10 secondary schools within 3 km, average score 3.2 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and national rail timetables, weekday 07:30-08:30, average time on board bus, train or ferry 6 min (door to door 13 min)",
-      "greenSpace": "OpenStreetMap: 7.3% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 6.9% of land within 1.5 km is green (parks, playing fields, woods, fields, heath, beaches) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 184 bars and pubs, 72 cafés, 17 cultural venues; station: Edge Hill, Liverpool Lime Street, Liverpool James Street, Moorfields, Liverpool Central"
     }
   },
@@ -258,7 +258,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Liverpool areas average the ONS borough rent of £919 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 11 primary schools within 2 km and 7 secondary schools within 3 km, average score 3.34 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and national rail timetables, weekday 07:30-08:30, average time on board bus, train or ferry 9 min (door to door 20 min)",
-      "greenSpace": "OpenStreetMap: 5.9% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 7.9% of land within 1.5 km is green (parks, playing fields, woods, fields, heath, beaches) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 16 bars and pubs, 5 cafés, 1 cultural venues; station: Brunswick"
     }
   },
@@ -324,7 +324,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Liverpool areas average the ONS borough rent of £919 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 7 primary schools within 2 km and 6 secondary schools within 3 km, average score 3.44 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and national rail timetables, weekday 07:30-08:30, average time on board bus, train or ferry 13 min (door to door 30 min)",
-      "greenSpace": "OpenStreetMap: 19.6% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 22.1% of land within 1.5 km is green (parks, playing fields, woods, fields, heath, beaches) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 1 bars and pubs, 5 cafés, 1 cultural venues; station: Cressington, Aigburth, Mossley Hill, West Allerton"
     }
   },
@@ -335,7 +335,7 @@
     "averageHousePrice": 301000,
     "nightlife": 2,
     "cafes": 2,
-    "greenSpace": 4,
+    "greenSpace": 3,
     "culture": 2,
     "quietness": 4,
     "schools": 4,
@@ -388,7 +388,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Liverpool areas average the ONS borough rent of £919 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 10 primary schools within 2 km and 12 secondary schools within 3 km, average score 3.4 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and national rail timetables, weekday 07:30-08:30, average time on board bus, train or ferry 14 min (door to door 25 min)",
-      "greenSpace": "OpenStreetMap: 25.8% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 28% of land within 1.5 km is green (parks, playing fields, woods, fields, heath, beaches) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 9 bars and pubs, 3 cafés, 2 cultural venues; station: Mossley Hill, West Allerton"
     }
   },
@@ -399,7 +399,7 @@
     "averageHousePrice": 320000,
     "nightlife": 1,
     "cafes": 1,
-    "greenSpace": 5,
+    "greenSpace": 4,
     "culture": 1,
     "quietness": 5,
     "schools": 4,
@@ -452,7 +452,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Liverpool areas average the ONS borough rent of £919 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 8 primary schools within 2 km and 6 secondary schools within 3 km, average score 3.32 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and national rail timetables, weekday 07:30-08:30, average time on board bus, train or ferry 22 min (door to door 36 min)",
-      "greenSpace": "OpenStreetMap: 42% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 40.7% of land within 1.5 km is green (parks, playing fields, woods, fields, heath, beaches) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 2 bars and pubs, 0 cafés, 0 cultural venues; station: West Allerton, Liverpool South Parkway"
     }
   },
@@ -513,7 +513,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Liverpool areas average the ONS borough rent of £919 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 6 primary schools within 2 km and 6 secondary schools within 3 km, average score 3.03 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and national rail timetables, weekday 07:30-08:30, average time on board bus, train or ferry 33 min (door to door 44 min)",
-      "greenSpace": "OpenStreetMap: 29.6% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 36% of land within 1.5 km is green (parks, playing fields, woods, fields, heath, beaches) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 8 bars and pubs, 1 cafés, 2 cultural venues"
     }
   },
@@ -538,7 +538,7 @@
     "terraces": 2,
     "semis": 4,
     "detached": 3,
-    "value": 2,
+    "value": 1,
     "BuyURL": "https://www.rightmove.co.uk/property-for-sale/L16.html",
     "RentURL": "https://www.rightmove.co.uk/property-to-rent/L16.html",
     "homeTypes": {
@@ -576,7 +576,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Liverpool areas average the ONS borough rent of £919 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 12 primary schools within 2 km and 8 secondary schools within 3 km, average score 2.99 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and national rail timetables, weekday 07:30-08:30, average time on board bus, train or ferry 30 min (door to door 48 min)",
-      "greenSpace": "OpenStreetMap: 23.6% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 21.3% of land within 1.5 km is green (parks, playing fields, woods, fields, heath, beaches) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 1 bars and pubs, 3 cafés, 0 cultural venues; station: Broad Green"
     }
   },
@@ -639,7 +639,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Liverpool areas average the ONS borough rent of £919 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 22 primary schools within 2 km and 12 secondary schools within 3 km, average score 3.2 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and national rail timetables, weekday 07:30-08:30, average time on board bus, train or ferry 16 min (door to door 31 min)",
-      "greenSpace": "OpenStreetMap: 22.3% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 18.1% of land within 1.5 km is green (parks, playing fields, woods, fields, heath, beaches) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 20 bars and pubs, 8 cafés, 1 cultural venues; station: Wavertree Technology Park"
     }
   },
@@ -650,7 +650,7 @@
     "averageHousePrice": 230000,
     "nightlife": 2,
     "cafes": 2,
-    "greenSpace": 3,
+    "greenSpace": 2,
     "culture": 1,
     "quietness": 3,
     "schools": 3,
@@ -703,7 +703,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Liverpool areas average the ONS borough rent of £919 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 6 primary schools within 2 km and 3 secondary schools within 3 km, average score 3.26 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and national rail timetables, weekday 07:30-08:30, average time on board bus, train or ferry 20 min (door to door 28 min)",
-      "greenSpace": "OpenStreetMap: 15.6% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 13.4% of land within 1.5 km is green (parks, playing fields, woods, fields, heath, beaches) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 9 bars and pubs, 8 cafés, 1 cultural venues; station: Cressington, Liverpool South Parkway"
     }
   },
@@ -764,7 +764,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Liverpool areas average the ONS borough rent of £919 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 4 primary schools within 2 km and 2 secondary schools within 3 km, average score 3.11 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and national rail timetables, weekday 07:30-08:30, average time on board bus, train or ferry 31 min (door to door 42 min)",
-      "greenSpace": "OpenStreetMap: 17.2% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 24.3% of land within 1.5 km is green (parks, playing fields, woods, fields, heath, beaches) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 4 bars and pubs, 5 cafés, 0 cultural venues"
     }
   },
@@ -775,7 +775,7 @@
     "averageHousePrice": 195000,
     "nightlife": 1,
     "cafes": 2,
-    "greenSpace": 5,
+    "greenSpace": 4,
     "culture": 1,
     "quietness": 5,
     "schools": 3,
@@ -825,7 +825,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Liverpool areas average the ONS borough rent of £919 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 13 primary schools within 2 km and 7 secondary schools within 3 km, average score 3.07 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and national rail timetables, weekday 07:30-08:30, average time on board bus, train or ferry 37 min (door to door 56 min)",
-      "greenSpace": "OpenStreetMap: 57.7% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 44.5% of land within 1.5 km is green (parks, playing fields, woods, fields, heath, beaches) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 1 bars and pubs, 2 cafés, 0 cultural venues"
     }
   },
@@ -889,7 +889,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Liverpool areas average the ONS borough rent of £919 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 20 primary schools within 2 km and 11 secondary schools within 3 km, average score 3 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and national rail timetables, weekday 07:30-08:30, average time on board bus, train or ferry 22 min (door to door 34 min)",
-      "greenSpace": "OpenStreetMap: 6.6% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 12.8% of land within 1.5 km is green (parks, playing fields, woods, fields, heath, beaches) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 9 bars and pubs, 9 cafés, 1 cultural venues; station: Wavertree Technology Park, Broad Green"
     }
   },
@@ -952,7 +952,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Liverpool areas average the ONS borough rent of £919 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 21 primary schools within 2 km and 12 secondary schools within 3 km, average score 3.09 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and national rail timetables, weekday 07:30-08:30, average time on board bus, train or ferry 11 min (door to door 21 min)",
-      "greenSpace": "OpenStreetMap: 18.1% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 18.1% of land within 1.5 km is green (parks, playing fields, woods, fields, heath, beaches) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 14 bars and pubs, 7 cafés, 2 cultural venues; station: Edge Hill"
     }
   },
@@ -963,7 +963,7 @@
     "averageHousePrice": 135000,
     "nightlife": 2,
     "cafes": 2,
-    "greenSpace": 4,
+    "greenSpace": 3,
     "culture": 1,
     "quietness": 3,
     "schools": 3,
@@ -1013,7 +1013,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Liverpool areas average the ONS borough rent of £919 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 22 primary schools within 2 km and 7 secondary schools within 3 km, average score 2.96 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and national rail timetables, weekday 07:30-08:30, average time on board bus, train or ferry 24 min (door to door 34 min)",
-      "greenSpace": "OpenStreetMap: 30.6% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 20.9% of land within 1.5 km is green (parks, playing fields, woods, fields, heath, beaches) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 13 bars and pubs, 2 cafés, 1 cultural venues"
     }
   },
@@ -1080,7 +1080,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Liverpool areas average the ONS borough rent of £919 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 14 primary schools within 2 km and 6 secondary schools within 3 km, average score 2.91 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and national rail timetables, weekday 07:30-08:30, average time on board bus, train or ferry 15 min (door to door 32 min)",
-      "greenSpace": "OpenStreetMap: 13.9% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 19.5% of land within 1.5 km is green (parks, playing fields, woods, fields, heath, beaches) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 18 bars and pubs, 4 cafés, 1 cultural venues; station: Bootle New Strand, Bootle Oriel Road, Kirkdale, Bank Hall, Walton"
     }
   },
@@ -1143,7 +1143,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Liverpool areas average the ONS borough rent of £919 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 12 primary schools within 2 km and 6 secondary schools within 3 km, average score 2.74 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and national rail timetables, weekday 07:30-08:30, average time on board bus, train or ferry 31 min (door to door 51 min)",
-      "greenSpace": "OpenStreetMap: 34.6% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 29.3% of land within 1.5 km is green (parks, playing fields, woods, fields, heath, beaches) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 0 bars and pubs, 5 cafés, 0 cultural venues; station: Fazakerley"
     }
   },
@@ -1209,7 +1209,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Wirral areas average the ONS borough rent of £865 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 5 primary schools within 2 km and 5 secondary schools within 3 km, average score 2.89 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and national rail timetables, weekday 07:30-08:30, average time on board bus, train or ferry 3 min (door to door 16 min)",
-      "greenSpace": "OpenStreetMap: 5.6% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 5.8% of land within 1.5 km is green (parks, playing fields, woods, fields, heath, beaches) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 23 bars and pubs, 13 cafés, 7 cultural venues; station: Birkenhead Central, Green Lane, Hamilton Square, Conway Park"
     }
   },
@@ -1270,7 +1270,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Wirral areas average the ONS borough rent of £865 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 12 primary schools within 2 km and 5 secondary schools within 3 km, average score 3.22 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and national rail timetables, weekday 07:30-08:30, average time on board bus, train or ferry 28 min (door to door 40 min)",
-      "greenSpace": "OpenStreetMap: 19.1% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 18.1% of land within 1.5 km is green (parks, playing fields, woods, fields, heath, beaches) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 5 bars and pubs, 2 cafés, 1 cultural venues"
     }
   },
@@ -1331,7 +1331,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Wirral areas average the ONS borough rent of £865 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 9 primary schools within 2 km and 8 secondary schools within 3 km, average score 3.32 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and national rail timetables, weekday 07:30-08:30, average time on board bus, train or ferry 21 min (door to door 37 min)",
-      "greenSpace": "OpenStreetMap: 34% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 35.4% of land within 1.5 km is green (parks, playing fields, woods, fields, heath, beaches) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 5 bars and pubs, 1 cafés, 0 cultural venues"
     }
   },
@@ -1342,7 +1342,7 @@
     "averageHousePrice": 170000,
     "nightlife": 1,
     "cafes": 2,
-    "greenSpace": 3,
+    "greenSpace": 2,
     "culture": 1,
     "quietness": 3,
     "schools": 4,
@@ -1395,7 +1395,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Wirral areas average the ONS borough rent of £865 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 10 primary schools within 2 km and 6 secondary schools within 3 km, average score 3.33 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and national rail timetables, weekday 07:30-08:30, average time on board bus, train or ferry 11 min (door to door 27 min)",
-      "greenSpace": "OpenStreetMap: 14.5% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 11.9% of land within 1.5 km is green (parks, playing fields, woods, fields, heath, beaches) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 7 bars and pubs, 5 cafés, 0 cultural venues; station: Green Lane, Rock Ferry"
     }
   },
@@ -1406,7 +1406,7 @@
     "averageHousePrice": 243000,
     "nightlife": 1,
     "cafes": 2,
-    "greenSpace": 3,
+    "greenSpace": 4,
     "culture": 1,
     "quietness": 4,
     "schools": 4,
@@ -1460,7 +1460,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Wirral areas average the ONS borough rent of £865 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 6 primary schools within 2 km and 2 secondary schools within 3 km, average score 3.32 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and national rail timetables, weekday 07:30-08:30, average time on board bus, train or ferry 37 min (door to door 46 min)",
-      "greenSpace": "OpenStreetMap: 16.9% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 31.5% of land within 1.5 km is green (parks, playing fields, woods, fields, heath, beaches) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 2 bars and pubs, 4 cafés, 1 cultural venues; station: Bromborough Rake, Spital, Bromborough"
     }
   },
@@ -1525,7 +1525,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Wirral areas average the ONS borough rent of £865 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 6 primary schools within 2 km and 3 secondary schools within 3 km, average score 3.54 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and national rail timetables, weekday 07:30-08:30, average time on board bus, train or ferry 35 min (door to door 46 min)",
-      "greenSpace": "OpenStreetMap: 14.8% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 28.7% of land within 1.5 km is green (parks, playing fields, woods, fields, heath, beaches) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 2 bars and pubs, 5 cafés, 2 cultural venues; station: Bromborough Rake, Spital, Bromborough"
     }
   },
@@ -1536,7 +1536,7 @@
     "averageHousePrice": 230000,
     "nightlife": 1,
     "cafes": 2,
-    "greenSpace": 5,
+    "greenSpace": 4,
     "culture": 1,
     "quietness": 4,
     "schools": 3,
@@ -1586,7 +1586,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Wirral areas average the ONS borough rent of £865 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 6 primary schools within 2 km and 1 secondary schools within 3 km, average score 3.21 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and national rail timetables, weekday 07:30-08:30, average time on board bus, train or ferry 42 min (door to door 59 min)",
-      "greenSpace": "OpenStreetMap: 45% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 38.7% of land within 1.5 km is green (parks, playing fields, woods, fields, heath, beaches) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 1 bars and pubs, 1 cafés, 2 cultural venues"
     }
   },
@@ -1597,7 +1597,7 @@
     "averageHousePrice": 235000,
     "nightlife": 1,
     "cafes": 2,
-    "greenSpace": 3,
+    "greenSpace": 4,
     "culture": 1,
     "quietness": 3,
     "schools": 2,
@@ -1650,7 +1650,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Wirral areas average the ONS borough rent of £865 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 8 primary schools within 2 km and 4 secondary schools within 3 km, average score 2.81 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and national rail timetables, weekday 07:30-08:30, average time on board bus, train or ferry 23 min (door to door 36 min)",
-      "greenSpace": "OpenStreetMap: 20% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 32.6% of land within 1.5 km is green (parks, playing fields, woods, fields, heath, beaches) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 5 bars and pubs, 6 cafés, 1 cultural venues; station: Wallasey Village, Wallasey Grove Road"
     }
   },
@@ -1713,7 +1713,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Wirral areas average the ONS borough rent of £865 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 6 primary schools within 2 km and 4 secondary schools within 3 km, average score 2.8 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and national rail timetables, weekday 07:30-08:30, average time on board bus, train or ferry 31 min (door to door 40 min)",
-      "greenSpace": "OpenStreetMap: 21.3% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 17.1% of land within 1.5 km is green (parks, playing fields, woods, fields, heath, beaches) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 17 bars and pubs, 13 cafés, 4 cultural venues; station: New Brighton"
     }
   },
@@ -1777,7 +1777,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Wirral areas average the ONS borough rent of £865 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 10 primary schools within 2 km and 1 secondary schools within 3 km, average score 3.72 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and national rail timetables, weekday 07:30-08:30, average time on board bus, train or ferry 26 min (door to door 41 min)",
-      "greenSpace": "OpenStreetMap: 6.4% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 11.7% of land within 1.5 km is green (parks, playing fields, woods, fields, heath, beaches) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 6 bars and pubs, 4 cafés, 1 cultural venues; station: Leasowe, Moreton"
     }
   },
@@ -1840,7 +1840,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Wirral areas average the ONS borough rent of £865 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 13 primary schools within 2 km and 3 secondary schools within 3 km, average score 3.32 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and national rail timetables, weekday 07:30-08:30, average time on board bus, train or ferry 35 min (door to door 47 min)",
-      "greenSpace": "OpenStreetMap: 15% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 19.5% of land within 1.5 km is green (parks, playing fields, woods, fields, heath, beaches) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 6 bars and pubs, 5 cafés, 0 cultural venues; station: Upton"
     }
   },
@@ -1851,7 +1851,7 @@
     "averageHousePrice": 266000,
     "nightlife": 1,
     "cafes": 1,
-    "greenSpace": 4,
+    "greenSpace": 5,
     "culture": 1,
     "quietness": 5,
     "schools": 4,
@@ -1901,7 +1901,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Wirral areas average the ONS borough rent of £865 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 6 primary schools within 2 km and 3 secondary schools within 3 km, average score 3.27 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and national rail timetables, weekday 07:30-08:30, average time on board bus, train or ferry 43 min (door to door 54 min)",
-      "greenSpace": "OpenStreetMap: 33.2% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 48.3% of land within 1.5 km is green (parks, playing fields, woods, fields, heath, beaches) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 4 bars and pubs, 0 cafés, 1 cultural venues"
     }
   },
@@ -1966,7 +1966,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Wirral areas average the ONS borough rent of £865 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 3 primary schools within 2 km and 2 secondary schools within 3 km, average score 2.98 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and national rail timetables, weekday 07:30-08:30, average time on board bus, train or ferry 27 min (door to door 41 min)",
-      "greenSpace": "OpenStreetMap: 50.9% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 64.8% of land within 1.5 km is green (parks, playing fields, woods, fields, heath, beaches) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 8 bars and pubs, 14 cafés, 0 cultural venues; station: Meols, Manor Road, Hoylake"
     }
   },
@@ -2029,7 +2029,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Wirral areas average the ONS borough rent of £865 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 4 primary schools within 2 km and 2 secondary schools within 3 km, average score 3.25 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and national rail timetables, weekday 07:30-08:30, average time on board bus, train or ferry 28 min (door to door 41 min)",
-      "greenSpace": "OpenStreetMap: 26% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 31.7% of land within 1.5 km is green (parks, playing fields, woods, fields, heath, beaches) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 10 bars and pubs, 11 cafés, 2 cultural venues; station: West Kirby"
     }
   },
@@ -2054,7 +2054,7 @@
     "terraces": 2,
     "semis": 3,
     "detached": 5,
-    "value": 1,
+    "value": 2,
     "BuyURL": "https://www.rightmove.co.uk/property-for-sale/CH60.html",
     "RentURL": "https://www.rightmove.co.uk/property-to-rent/CH60.html",
     "homeTypes": {
@@ -2092,7 +2092,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Wirral areas average the ONS borough rent of £865 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 6 primary schools within 2 km and 1 secondary schools within 3 km, average score 3.23 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and national rail timetables, weekday 07:30-08:30, average time on board bus, train or ferry 46 min (door to door 60 min)",
-      "greenSpace": "OpenStreetMap: 15.6% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 26.7% of land within 1.5 km is green (parks, playing fields, woods, fields, heath, beaches) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 12 bars and pubs, 11 cafés, 1 cultural venues; station: Heswall"
     }
   },
@@ -2103,7 +2103,7 @@
     "averageHousePrice": 132000,
     "nightlife": 2,
     "cafes": 2,
-    "greenSpace": 2,
+    "greenSpace": 3,
     "culture": 1,
     "quietness": 3,
     "schools": 3,
@@ -2157,7 +2157,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Sefton areas average the ONS borough rent of £942 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 16 primary schools within 2 km and 6 secondary schools within 3 km, average score 2.94 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and national rail timetables, weekday 07:30-08:30, average time on board bus, train or ferry 18 min (door to door 26 min)",
-      "greenSpace": "OpenStreetMap: 10.6% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 13.5% of land within 1.5 km is green (parks, playing fields, woods, fields, heath, beaches) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 12 bars and pubs, 6 cafés, 1 cultural venues; station: Seaforth & Litherland, Bootle New Strand, Bootle Oriel Road"
     }
   },
@@ -2182,7 +2182,7 @@
     "terraces": 4,
     "semis": 3,
     "detached": 1,
-    "value": 5,
+    "value": 4,
     "BuyURL": "https://www.rightmove.co.uk/property-for-sale/L21.html",
     "RentURL": "https://www.rightmove.co.uk/property-to-rent/L21.html",
     "homeTypes": {
@@ -2220,7 +2220,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Sefton areas average the ONS borough rent of £942 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 14 primary schools within 2 km and 5 secondary schools within 3 km, average score 3.14 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and national rail timetables, weekday 07:30-08:30, average time on board bus, train or ferry 26 min (door to door 40 min)",
-      "greenSpace": "OpenStreetMap: 19.7% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 22% of land within 1.5 km is green (parks, playing fields, woods, fields, heath, beaches) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 4 bars and pubs, 0 cafés, 0 cultural venues; station: Seaforth & Litherland"
     }
   },
@@ -2284,7 +2284,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Sefton areas average the ONS borough rent of £942 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 9 primary schools within 2 km and 3 secondary schools within 3 km, average score 2.97 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and national rail timetables, weekday 07:30-08:30, average time on board bus, train or ferry 29 min (door to door 44 min)",
-      "greenSpace": "OpenStreetMap: 29.2% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 34.5% of land within 1.5 km is green (parks, playing fields, woods, fields, heath, beaches) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 16 bars and pubs, 6 cafés, 2 cultural venues; station: Waterloo, Blundellsands & Crosby"
     }
   },
@@ -2309,7 +2309,7 @@
     "terraces": 4,
     "semis": 3,
     "detached": 1,
-    "value": 4,
+    "value": 3,
     "BuyURL": "https://www.rightmove.co.uk/property-for-sale/L23.html",
     "RentURL": "https://www.rightmove.co.uk/property-to-rent/L23.html",
     "homeTypes": {
@@ -2347,7 +2347,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Sefton areas average the ONS borough rent of £942 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 12 primary schools within 2 km and 5 secondary schools within 3 km, average score 3.06 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and national rail timetables, weekday 07:30-08:30, average time on board bus, train or ferry 34 min (door to door 44 min)",
-      "greenSpace": "OpenStreetMap: 28.2% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 30% of land within 1.5 km is green (parks, playing fields, woods, fields, heath, beaches) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 15 bars and pubs, 6 cafés, 2 cultural venues; station: Waterloo"
     }
   },
@@ -2411,7 +2411,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Sefton areas average the ONS borough rent of £942 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 9 primary schools within 2 km and 3 secondary schools within 3 km, average score 2.99 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and national rail timetables, weekday 07:30-08:30, average time on board bus, train or ferry 39 min (door to door 48 min)",
-      "greenSpace": "OpenStreetMap: 17.5% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 24.8% of land within 1.5 km is green (parks, playing fields, woods, fields, heath, beaches) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 4 bars and pubs, 2 cafés, 0 cultural venues; station: Maghull, Maghull North"
     }
   },
@@ -2422,7 +2422,7 @@
     "averageHousePrice": 315000,
     "nightlife": 1,
     "cafes": 2,
-    "greenSpace": 2,
+    "greenSpace": 3,
     "culture": 2,
     "quietness": 4,
     "schools": 4,
@@ -2475,7 +2475,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Sefton areas average the ONS borough rent of £942 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 7 primary schools within 2 km and 2 secondary schools within 3 km, average score 3.34 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and national rail timetables, weekday 07:30-08:30, average time on board bus, train or ferry 34 min (door to door 59 min)",
-      "greenSpace": "OpenStreetMap: 7.1% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 13.5% of land within 1.5 km is green (parks, playing fields, woods, fields, heath, beaches) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 8 bars and pubs, 5 cafés, 2 cultural venues; station: Formby, Freshfield"
     }
   },
@@ -2486,7 +2486,7 @@
     "averageHousePrice": 290000,
     "nightlife": 2,
     "cafes": 2,
-    "greenSpace": 3,
+    "greenSpace": 4,
     "culture": 1,
     "quietness": 4,
     "schools": 4,
@@ -2538,7 +2538,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Sefton areas average the ONS borough rent of £942 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 3 primary schools within 2 km and 2 secondary schools within 3 km, average score 3.36 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and national rail timetables, weekday 07:30-08:30, average time on board bus, train or ferry 41 min (door to door 59 min)",
-      "greenSpace": "OpenStreetMap: 23.4% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 40.1% of land within 1.5 km is green (parks, playing fields, woods, fields, heath, beaches) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 11 bars and pubs, 4 cafés, 0 cultural venues; station: Ainsdale"
     }
   },
@@ -2549,7 +2549,7 @@
     "averageHousePrice": 242000,
     "nightlife": 1,
     "cafes": 2,
-    "greenSpace": 1,
+    "greenSpace": 3,
     "culture": 1,
     "quietness": 3,
     "schools": 3,
@@ -2602,7 +2602,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Sefton areas average the ONS borough rent of £942 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 5 primary schools within 2 km and 4 secondary schools within 3 km, average score 3.19 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and national rail timetables, weekday 07:30-08:30, average time on board bus, train or ferry 46 min (door to door 74 min)",
-      "greenSpace": "OpenStreetMap: 2.9% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 14.2% of land within 1.5 km is green (parks, playing fields, woods, fields, heath, beaches) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 5 bars and pubs, 4 cafés, 0 cultural venues; station: Birkdale, Hillside"
     }
   },
@@ -2668,7 +2668,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Sefton areas average the ONS borough rent of £942 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 6 primary schools within 2 km and 2 secondary schools within 3 km, average score 3.1 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and national rail timetables, weekday 07:30-08:30, average time on board bus, train or ferry 50 min (door to door 74 min)",
-      "greenSpace": "OpenStreetMap: 13.8% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 16.6% of land within 1.5 km is green (parks, playing fields, woods, fields, heath, beaches) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 37 bars and pubs, 50 cafés, 7 cultural venues; station: Southport, Southport Princes Park, Southport Marine Parade, Birkdale"
     }
   },
@@ -2693,7 +2693,7 @@
     "terraces": 4,
     "semis": 3,
     "detached": 2,
-    "value": 4,
+    "value": 5,
     "BuyURL": "https://www.rightmove.co.uk/property-for-sale/L36.html",
     "RentURL": "https://www.rightmove.co.uk/property-to-rent/L36.html",
     "homeTypes": {
@@ -2732,7 +2732,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Knowsley areas average the ONS borough rent of £863 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 11 primary schools within 2 km and 2 secondary schools within 3 km, average score 2.98 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and national rail timetables, weekday 07:30-08:30, average time on board bus, train or ferry 20 min (door to door 46 min)",
-      "greenSpace": "OpenStreetMap: 18.4% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 22.6% of land within 1.5 km is green (parks, playing fields, woods, fields, heath, beaches) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 6 bars and pubs, 7 cafés, 1 cultural venues; station: Huyton, Roby"
     }
   },
@@ -2796,7 +2796,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Knowsley areas average the ONS borough rent of £863 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 9 primary schools within 2 km and 3 secondary schools within 3 km, average score 3.03 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and national rail timetables, weekday 07:30-08:30, average time on board bus, train or ferry 26 min (door to door 51 min)",
-      "greenSpace": "OpenStreetMap: 25.1% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 35.7% of land within 1.5 km is green (parks, playing fields, woods, fields, heath, beaches) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 15 bars and pubs, 8 cafés, 2 cultural venues; station: Prescot, Knowsley Safari Park Train Station"
     }
   },
@@ -2860,7 +2860,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Knowsley areas average the ONS borough rent of £863 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 12 primary schools within 2 km and 3 secondary schools within 3 km, average score 2.98 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and national rail timetables, weekday 07:30-08:30, average time on board bus, train or ferry 23 min (door to door 49 min)",
-      "greenSpace": "OpenStreetMap: 36.4% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 38% of land within 1.5 km is green (parks, playing fields, woods, fields, heath, beaches) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 2 bars and pubs, 6 cafés, 1 cultural venues; station: Whiston, Prescot"
     }
   },
@@ -2871,7 +2871,7 @@
     "averageHousePrice": 240000,
     "nightlife": 1,
     "cafes": 1,
-    "greenSpace": 4,
+    "greenSpace": 3,
     "culture": 1,
     "quietness": 4,
     "schools": 3,
@@ -2924,7 +2924,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Knowsley areas average the ONS borough rent of £863 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 7 primary schools within 2 km and 2 secondary schools within 3 km, average score 3.07 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and national rail timetables, weekday 07:30-08:30, average time on board bus, train or ferry 36 min (door to door 55 min)",
-      "greenSpace": "OpenStreetMap: 25.1% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 25.5% of land within 1.5 km is green (parks, playing fields, woods, fields, heath, beaches) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 2 bars and pubs, 0 cafés, 1 cultural venues; station: Hunts Cross, Halewood"
     }
   },
@@ -2988,7 +2988,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Knowsley areas average the ONS borough rent of £863 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 11 primary schools within 2 km and 3 secondary schools within 3 km, average score 2.88 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and national rail timetables, weekday 07:30-08:30, average time on board bus, train or ferry 21 min (door to door 37 min)",
-      "greenSpace": "OpenStreetMap: 23.6% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 22.1% of land within 1.5 km is green (parks, playing fields, woods, fields, heath, beaches) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 4 bars and pubs, 0 cafés, 1 cultural venues; station: Kirkby, Headbolt Lane"
     }
   },
@@ -3051,7 +3051,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the St Helens areas average the ONS borough rent of £817 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 9 primary schools within 2 km and 4 secondary schools within 3 km, average score 2.82 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and national rail timetables, weekday 07:30-08:30, average time on board bus, train or ferry 36 min (door to door 60 min)",
-      "greenSpace": "OpenStreetMap: 15.9% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 18.2% of land within 1.5 km is green (parks, playing fields, woods, fields, heath, beaches) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 37 bars and pubs, 17 cafés, 7 cultural venues; station: St Helens Central"
     }
   },
@@ -3062,7 +3062,7 @@
     "averageHousePrice": 220000,
     "nightlife": 1,
     "cafes": 2,
-    "greenSpace": 4,
+    "greenSpace": 5,
     "culture": 1,
     "quietness": 4,
     "schools": 2,
@@ -3076,7 +3076,7 @@
     "terraces": 3,
     "semis": 4,
     "detached": 2,
-    "value": 3,
+    "value": 4,
     "BuyURL": "https://www.rightmove.co.uk/property-for-sale/WA10.html",
     "RentURL": "https://www.rightmove.co.uk/property-to-rent/WA10.html",
     "homeTypes": {
@@ -3112,7 +3112,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the St Helens areas average the ONS borough rent of £817 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 7 primary schools within 2 km and 2 secondary schools within 3 km, average score 2.85 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and national rail timetables, weekday 07:30-08:30, average time on board bus, train or ferry 60 min (door to door 80 min)",
-      "greenSpace": "OpenStreetMap: 29% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 49% of land within 1.5 km is green (parks, playing fields, woods, fields, heath, beaches) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 3 bars and pubs, 1 cafés, 2 cultural venues"
     }
   },
@@ -3175,7 +3175,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the St Helens areas average the ONS borough rent of £817 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 7 primary schools within 2 km and 3 secondary schools within 3 km, average score 3.28 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and national rail timetables, weekday 07:30-08:30, average time on board bus, train or ferry 35 min (door to door 59 min)",
-      "greenSpace": "OpenStreetMap: 40.5% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 54.6% of land within 1.5 km is green (parks, playing fields, woods, fields, heath, beaches) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 6 bars and pubs, 0 cafés, 2 cultural venues; station: Rainhill"
     }
   },
@@ -3236,7 +3236,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the St Helens areas average the ONS borough rent of £817 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 5 primary schools within 2 km and 5 secondary schools within 3 km, average score 3.48 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and national rail timetables, weekday 07:30-08:30, average time on board bus, train or ferry 55 min (door to door 70 min)",
-      "greenSpace": "OpenStreetMap: 34.7% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 48.1% of land within 1.5 km is green (parks, playing fields, woods, fields, heath, beaches) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 0 bars and pubs, 1 cafés, 1 cultural venues"
     }
   },
@@ -3247,7 +3247,7 @@
     "averageHousePrice": 196000,
     "nightlife": 1,
     "cafes": 2,
-    "greenSpace": 4,
+    "greenSpace": 5,
     "culture": 1,
     "quietness": 4,
     "schools": 2,
@@ -3299,7 +3299,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the St Helens areas average the ONS borough rent of £817 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 9 primary schools within 2 km and 2 secondary schools within 3 km, average score 2.78 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and national rail timetables, weekday 07:30-08:30, average time on board bus, train or ferry 47 min (door to door 64 min)",
-      "greenSpace": "OpenStreetMap: 35% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 53.6% of land within 1.5 km is green (parks, playing fields, woods, fields, heath, beaches) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 3 bars and pubs, 1 cafés, 1 cultural venues; station: Earlestown"
     }
   },
@@ -3360,7 +3360,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the St Helens areas average the ONS borough rent of £817 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 4 primary schools within 2 km and 3 secondary schools within 4 km, average score 3.19 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and national rail timetables, weekday 07:30-08:30, average time on board bus, train or ferry 69 min (door to door 84 min)",
-      "greenSpace": "OpenStreetMap: 61.4% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 78.7% of land within 1.5 km is green (parks, playing fields, woods, fields, heath, beaches) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 6 bars and pubs, 1 cafés, 2 cultural venues"
     }
   },
@@ -3421,7 +3421,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Halton areas average the ONS borough rent of £756 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 8 primary schools within 2 km and 3 secondary schools within 3 km, average score 3.62 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and national rail timetables, weekday 07:30-08:30, average time on board bus, train or ferry 46 min (door to door 59 min)",
-      "greenSpace": "OpenStreetMap: 13.9% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 14.9% of land within 1.5 km is green (parks, playing fields, woods, fields, heath, beaches) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 15 bars and pubs, 10 cafés, 2 cultural venues"
     }
   },
@@ -3432,7 +3432,7 @@
     "averageHousePrice": 159000,
     "nightlife": 2,
     "cafes": 3,
-    "greenSpace": 3,
+    "greenSpace": 2,
     "culture": 2,
     "quietness": 3,
     "schools": 3,
@@ -3484,7 +3484,7 @@
       "averageRent": "Estimated from local house prices (like for like) so the Halton areas average the ONS borough rent of £756 (2026-10); differences between areas are estimates",
       "schools": "Ofsted grades of 9 primary schools within 2 km and 3 secondary schools within 3 km, average score 2.98 of 5 (ranked against the other areas)",
       "commuteCityMinutes": "Bus Open Data and national rail timetables, weekday 07:30-08:30, average time on board bus, train or ferry 24 min (door to door 49 min)",
-      "greenSpace": "OpenStreetMap: 10.6% of land within 1 km is green (parks, playing fields, woods, fields, heath, beaches)",
+      "greenSpace": "OpenStreetMap: 12.2% of land within 1.5 km is green (parks, playing fields, woods, fields, heath, beaches) (ranked against the other areas)",
       "lifestyle": "OpenStreetMap within 1 km: 16 bars and pubs, 9 cafés, 3 cultural venues; station: Runcorn"
     }
   }

@@ -84,11 +84,12 @@ Unlike Manchester, every Liverpool figure is calculated; none are hand-set:
 
 - **House prices, safety, rents, schools:** the same sources as Manchester. Rents start from the ONS borough average, and the differences between areas are estimated from local house prices.
 - **Commute:** buses and ferries from the Bus Open Data Service timetable (GTFS) and trains from the national rail timetable (`timetable_full.zip` from the Rail Data Marketplace, converted by `cif-to-gtfs.mjs`), to Church Street / Liverpool ONE.
-- **Green space, nightlife, cafés, culture, quietness, cycling, driving, train station:** counted from OpenStreetMap by `osm-ratings.mjs`, using the free Geofabrik shapefile extracts for Merseyside and Cheshire. © OpenStreetMap contributors, Open Database Licence.
+- **Nightlife, cafés, culture, quietness, cycling, driving, train station:** counted from OpenStreetMap by `osm-ratings.mjs`, using the free Geofabrik shapefile extracts for Merseyside and Cheshire. © OpenStreetMap contributors, Open Database Licence.
+- **Green space:** mapped green land within 1.5 km, from `green-space-osm.mjs` with the same Merseyside and Cheshire extracts. Unlike Manchester and Leeds, unmapped unbuilt land is **not** counted as countryside (`openCountryside: false` in `city.mjs`), because the sea and the Mersey estuary are blank in the map data too and would count as green. Geofabrik's files are at `download.geofabrik.de/europe/united-kingdom/england/<county>/<county>-latest-free.shp.zip`.
 - **1 to 5 ratings:** areas are put in order by each measure, then given the same spread of ratings Manchester has, so a rating means roughly the same in both cities.
 - **Rightmove links:** each area's main postcode district (for example L7), because place names alone can open the wrong town.
 
-To refresh: run `house-prices.mjs`, `safety.mjs`, `rents.mjs` and `schools.mjs` as above with `--city=liverpool`, then `cif-to-gtfs.mjs <unzipped rail timetable> <output folder> --city=liverpool`, `commute.mjs <bus GTFS folder> <rail GTFS folder> --city=liverpool`, `osm-ratings.mjs <extract folders> --city=liverpool`, and finally `build-city.mjs --city=liverpool`, which writes `src/data/liverpool/areas.json`.
+To refresh: run `house-prices.mjs`, `safety.mjs`, `rents.mjs` and `schools.mjs` as above with `--city=liverpool`, then `cif-to-gtfs.mjs <unzipped rail timetable> <output folder> --city=liverpool`, `commute.mjs <bus GTFS folder> <rail GTFS folder> --city=liverpool`, `osm-ratings.mjs <extract folders> --city=liverpool`, `green-space-osm.mjs <extract folders> --city=liverpool`, and finally `build-city.mjs --city=liverpool` followed by `add-guide-extras.mjs --city=liverpool`, which writes `src/data/liverpool/areas.json`.
 
 ### West Yorkshire (Leeds)
 
@@ -102,7 +103,7 @@ Built the same way as Liverpool, with `--city=leeds`. Every figure is calculated
 - **House prices** read sales in West Yorkshire and the neighbouring counties, for the same reason.
 - **Map points:** the five town and city centres, Saltaire, Roundhay and Sowerby Bridge are set from a postcode (see `area-list.json`). Ordnance Survey has no point for Saltaire, and its points for Roundhay and Sowerby Bridge are 1.4 km and 1.9 km from their centres.
 
-To refresh: `house-prices.mjs`, `safety.mjs`, `rents.mjs` and `schools.mjs` with `--city=leeds`; then `cif-to-gtfs.mjs <unzipped rail timetable> <rail output folder> --city=leeds`; `commute.mjs <Yorkshire bus GTFS folder> <rail output folder> --city=leeds`; `osm-ratings.mjs <west-yorkshire> <north-yorkshire> <greater-manchester extract folders> --city=leeds`; and `build-city.mjs --city=leeds`. Check that 15 December 2026 (`travelDate`) still has a normal number of bus trips in a newer timetable, or pick a new date.
+To refresh: `house-prices.mjs`, `safety.mjs`, `rents.mjs` and `schools.mjs` with `--city=leeds`; then `cif-to-gtfs.mjs <unzipped rail timetable> <rail output folder> --city=leeds`; `commute.mjs <Yorkshire bus GTFS folder> <rail output folder> --city=leeds`; `osm-ratings.mjs <west-yorkshire> <north-yorkshire> <greater-manchester extract folders> --city=leeds`; `green-space-osm.mjs` with the same three folders and `--city=leeds` (green space works as for Manchester, counting unbuilt countryside); then `build-city.mjs --city=leeds` and `add-guide-extras.mjs --city=leeds`. Check that 15 December 2026 (`travelDate`) still has a normal number of bus trips in a newer timetable, or pick a new date.
 
 ## Adding a city
 
@@ -120,7 +121,7 @@ These are the steps that worked for Liverpool and Leeds. Each city takes a few s
    - `workLocations`: if commuters go to several centres.
 3. **Official data** (England-wide files, so one download serves every city): `house-prices.mjs` (run first: it builds the postcode cache the others use), `safety.mjs`, `rents.mjs` and `schools.mjs`, each with `--city=<city>`. Check the results for anything odd.
 4. **Commute:** convert the national rail timetable with `cif-to-gtfs.mjs`, get the region's bus GTFS, check the travel date has a normal number of trips, then run `commute.mjs <bus folder> <rail folder> --city=<city>`.
-5. **OpenStreetMap:** download the Geofabrik "free" shapefile extracts for the county and any neighbours, unzip each into its own folder, and run `osm-ratings.mjs`.
+5. **OpenStreetMap:** download the Geofabrik "free" shapefile extracts for the county and any neighbours, unzip each into its own folder, and run `osm-ratings.mjs` and `green-space-osm.mjs`. If the city is on the coast, set `openCountryside: false` for it in `city.mjs` (see Liverpool).
 6. **Check the map points:** compare each point with OpenStreetMap's marker for the same place. A point far from where people would call the centre will skew the pub, café and station counts. Move such points to a postcode in `area-list.json` and re-run steps 1, 3, 4 and 5.
 7. **Build the dataset:** `node scripts/data/build-city.mjs --city=<city>` writes `src/data/<city>/areas.json`. Then run `node scripts/data/add-guide-extras.mjs --city=<city>`, which adds the area guides' home types and walking-distance counts (build-city rebuilds the file, so this step is always needed after it). Check the Rightmove postcode districts, especially for city centres.
 8. **Photos:** follow "Area photos" below with `--city=<city>` (this works before `areas.json` exists). Tidy any odd photo descriptions in `areaPhotos.json`, but never remove a credit.

@@ -1,0 +1,391 @@
+{
+  "source": "OpenStreetMap (Geofabrik extracts), green-space-osm.mjs",
+  "radiusM": 1500,
+  "results": [
+    {
+      "area": "Liverpool City Centre",
+      "score": 4.9,
+      "greenShare": 4.9,
+      "openShare": 0,
+      "note": "OpenStreetMap: 4.9% of land within 1.5 km is green (parks, playing fields, woods, fields, heath, beaches) (ranked against the other areas)"
+    },
+    {
+      "area": "Baltic Triangle",
+      "score": 4.3,
+      "greenShare": 4.3,
+      "openShare": 0,
+      "note": "OpenStreetMap: 4.3% of land within 1.5 km is green (parks, playing fields, woods, fields, heath, beaches) (ranked against the other areas)"
+    },
+    {
+      "area": "Georgian Quarter",
+      "score": 6.9,
+      "greenShare": 6.9,
+      "openShare": 0,
+      "note": "OpenStreetMap: 6.9% of land within 1.5 km is green (parks, playing fields, woods, fields, heath, beaches) (ranked against the other areas)"
+    },
+    {
+      "area": "Toxteth",
+      "score": 7.9,
+      "greenShare": 7.9,
+      "openShare": 0,
+      "note": "OpenStreetMap: 7.9% of land within 1.5 km is green (parks, playing fields, woods, fields, heath, beaches) (ranked against the other areas)"
+    },
+    {
+      "area": "Aigburth",
+      "score": 22.1,
+      "greenShare": 22.1,
+      "openShare": 0,
+      "note": "OpenStreetMap: 22.1% of land within 1.5 km is green (parks, playing fields, woods, fields, heath, beaches) (ranked against the other areas)"
+    },
+    {
+      "area": "Mossley Hill",
+      "score": 28,
+      "greenShare": 28,
+      "openShare": 0,
+      "note": "OpenStreetMap: 28% of land within 1.5 km is green (parks, playing fields, woods, fields, heath, beaches) (ranked against the other areas)"
+    },
+    {
+      "area": "Allerton",
+      "score": 40.7,
+      "greenShare": 40.7,
+      "openShare": 0,
+      "note": "OpenStreetMap: 40.7% of land within 1.5 km is green (parks, playing fields, woods, fields, heath, beaches) (ranked against the other areas)"
+    },
+    {
+      "area": "Woolton",
+      "score": 36,
+      "greenShare": 36,
+      "openShare": 0,
+      "note": "OpenStreetMap: 36% of land within 1.5 km is green (parks, playing fields, woods, fields, heath, beaches) (ranked against the other areas)"
+    },
+    {
+      "area": "Childwall",
+      "score": 21.3,
+      "greenShare": 21.3,
+      "openShare": 0,
+      "note": "OpenStreetMap: 21.3% of land within 1.5 km is green (parks, playing fields, woods, fields, heath, beaches) (ranked against the other areas)"
+    },
+    {
+      "area": "Wavertree",
+      "score": 18.1,
+      "greenShare": 18.1,
+      "openShare": 0,
+      "note": "OpenStreetMap: 18.1% of land within 1.5 km is green (parks, playing fields, woods, fields, heath, beaches) (ranked against the other areas)"
+    },
+    {
+      "area": "Garston",
+      "score": 13.4,
+      "greenShare": 13.4,
+      "openShare": 0,
+      "note": "OpenStreetMap: 13.4% of land within 1.5 km is green (parks, playing fields, woods, fields, heath, beaches) (ranked against the other areas)"
+    },
+    {
+      "area": "Speke",
+      "score": 24.3,
+      "greenShare": 24.3,
+      "openShare": 0,
+      "note": "OpenStreetMap: 24.3% of land within 1.5 km is green (parks, playing fields, woods, fields, heath, beaches) (ranked against the other areas)"
+    },
+    {
+      "area": "West Derby",
+      "score": 44.5,
+      "greenShare": 44.5,
+      "openShare": 0,
+      "note": "OpenStreetMap: 44.5% of land within 1.5 km is green (parks, playing fields, woods, fields, heath, beaches) (ranked against the other areas)"
+    },
+    {
+      "area": "Old Swan",
+      "score": 12.8,
+      "greenShare": 12.8,
+      "openShare": 0,
+      "note": "OpenStreetMap: 12.8% of land within 1.5 km is green (parks, playing fields, woods, fields, heath, beaches) (ranked against the other areas)"
+    },
+    {
+      "area": "Kensington",
+      "score": 18.1,
+      "greenShare": 18.1,
+      "openShare": 0,
+      "note": "OpenStreetMap: 18.1% of land within 1.5 km is green (parks, playing fields, woods, fields, heath, beaches) (ranked against the other areas)"
+    },
+    {
+      "area": "Anfield",
+      "score": 20.9,
+      "greenShare": 20.9,
+      "openShare": 0,
+      "note": "OpenStreetMap: 20.9% of land within 1.5 km is green (parks, playing fields, woods, fields, heath, beaches) (ranked against the other areas)"
+    },
+    {
+      "area": "Walton",
+      "score": 19.5,
+      "greenShare": 19.5,
+      "openShare": 0,
+      "note": "OpenStreetMap: 19.5% of land within 1.5 km is green (parks, playing fields, woods, fields, heath, beaches) (ranked against the other areas)"
+    },
+    {
+      "area": "Fazakerley",
+      "score": 29.3,
+      "greenShare": 29.3,
+      "openShare": 0,
+      "note": "OpenStreetMap: 29.3% of land within 1.5 km is green (parks, playing fields, woods, fields, heath, beaches) (ranked against the other areas)"
+    },
+    {
+      "area": "Birkenhead",
+      "score": 5.8,
+      "greenShare": 5.8,
+      "openShare": 0,
+      "note": "OpenStreetMap: 5.8% of land within 1.5 km is green (parks, playing fields, woods, fields, heath, beaches) (ranked against the other areas)"
+    },
+    {
+      "area": "Oxton",
+      "score": 18.1,
+      "greenShare": 18.1,
+      "openShare": 0,
+      "note": "OpenStreetMap: 18.1% of land within 1.5 km is green (parks, playing fields, woods, fields, heath, beaches) (ranked against the other areas)"
+    },
+    {
+      "area": "Prenton",
+      "score": 35.4,
+      "greenShare": 35.4,
+      "openShare": 0,
+      "note": "OpenStreetMap: 35.4% of land within 1.5 km is green (parks, playing fields, woods, fields, heath, beaches) (ranked against the other areas)"
+    },
+    {
+      "area": "Rock Ferry",
+      "score": 11.9,
+      "greenShare": 11.9,
+      "openShare": 0,
+      "note": "OpenStreetMap: 11.9% of land within 1.5 km is green (parks, playing fields, woods, fields, heath, beaches) (ranked against the other areas)"
+    },
+    {
+      "area": "Bebington",
+      "score": 31.5,
+      "greenShare": 31.5,
+      "openShare": 0,
+      "note": "OpenStreetMap: 31.5% of land within 1.5 km is green (parks, playing fields, woods, fields, heath, beaches) (ranked against the other areas)"
+    },
+    {
+      "area": "Bromborough",
+      "score": 28.7,
+      "greenShare": 28.7,
+      "openShare": 0,
+      "note": "OpenStreetMap: 28.7% of land within 1.5 km is green (parks, playing fields, woods, fields, heath, beaches) (ranked against the other areas)"
+    },
+    {
+      "area": "Eastham",
+      "score": 38.7,
+      "greenShare": 38.7,
+      "openShare": 0,
+      "note": "OpenStreetMap: 38.7% of land within 1.5 km is green (parks, playing fields, woods, fields, heath, beaches) (ranked against the other areas)"
+    },
+    {
+      "area": "Wallasey",
+      "score": 32.6,
+      "greenShare": 32.6,
+      "openShare": 0,
+      "note": "OpenStreetMap: 32.6% of land within 1.5 km is green (parks, playing fields, woods, fields, heath, beaches) (ranked against the other areas)"
+    },
+    {
+      "area": "New Brighton",
+      "score": 17.1,
+      "greenShare": 17.1,
+      "openShare": 0,
+      "note": "OpenStreetMap: 17.1% of land within 1.5 km is green (parks, playing fields, woods, fields, heath, beaches) (ranked against the other areas)"
+    },
+    {
+      "area": "Moreton",
+      "score": 11.7,
+      "greenShare": 11.7,
+      "openShare": 0,
+      "note": "OpenStreetMap: 11.7% of land within 1.5 km is green (parks, playing fields, woods, fields, heath, beaches) (ranked against the other areas)"
+    },
+    {
+      "area": "Upton",
+      "score": 19.5,
+      "greenShare": 19.5,
+      "openShare": 0,
+      "note": "OpenStreetMap: 19.5% of land within 1.5 km is green (parks, playing fields, woods, fields, heath, beaches) (ranked against the other areas)"
+    },
+    {
+      "area": "Greasby",
+      "score": 48.3,
+      "greenShare": 48.3,
+      "openShare": 0,
+      "note": "OpenStreetMap: 48.3% of land within 1.5 km is green (parks, playing fields, woods, fields, heath, beaches) (ranked against the other areas)"
+    },
+    {
+      "area": "Hoylake",
+      "score": 64.8,
+      "greenShare": 64.8,
+      "openShare": 0,
+      "note": "OpenStreetMap: 64.8% of land within 1.5 km is green (parks, playing fields, woods, fields, heath, beaches) (ranked against the other areas)"
+    },
+    {
+      "area": "West Kirby",
+      "score": 31.7,
+      "greenShare": 31.7,
+      "openShare": 0,
+      "note": "OpenStreetMap: 31.7% of land within 1.5 km is green (parks, playing fields, woods, fields, heath, beaches) (ranked against the other areas)"
+    },
+    {
+      "area": "Heswall",
+      "score": 26.7,
+      "greenShare": 26.7,
+      "openShare": 0,
+      "note": "OpenStreetMap: 26.7% of land within 1.5 km is green (parks, playing fields, woods, fields, heath, beaches) (ranked against the other areas)"
+    },
+    {
+      "area": "Bootle",
+      "score": 13.5,
+      "greenShare": 13.5,
+      "openShare": 0,
+      "note": "OpenStreetMap: 13.5% of land within 1.5 km is green (parks, playing fields, woods, fields, heath, beaches) (ranked against the other areas)"
+    },
+    {
+      "area": "Litherland",
+      "score": 22,
+      "greenShare": 22,
+      "openShare": 0,
+      "note": "OpenStreetMap: 22% of land within 1.5 km is green (parks, playing fields, woods, fields, heath, beaches) (ranked against the other areas)"
+    },
+    {
+      "area": "Waterloo",
+      "score": 34.5,
+      "greenShare": 34.5,
+      "openShare": 0,
+      "note": "OpenStreetMap: 34.5% of land within 1.5 km is green (parks, playing fields, woods, fields, heath, beaches) (ranked against the other areas)"
+    },
+    {
+      "area": "Crosby",
+      "score": 30,
+      "greenShare": 30,
+      "openShare": 0,
+      "note": "OpenStreetMap: 30% of land within 1.5 km is green (parks, playing fields, woods, fields, heath, beaches) (ranked against the other areas)"
+    },
+    {
+      "area": "Maghull",
+      "score": 24.8,
+      "greenShare": 24.8,
+      "openShare": 0,
+      "note": "OpenStreetMap: 24.8% of land within 1.5 km is green (parks, playing fields, woods, fields, heath, beaches) (ranked against the other areas)"
+    },
+    {
+      "area": "Formby",
+      "score": 13.5,
+      "greenShare": 13.5,
+      "openShare": 0,
+      "note": "OpenStreetMap: 13.5% of land within 1.5 km is green (parks, playing fields, woods, fields, heath, beaches) (ranked against the other areas)"
+    },
+    {
+      "area": "Ainsdale",
+      "score": 40.1,
+      "greenShare": 40.1,
+      "openShare": 0,
+      "note": "OpenStreetMap: 40.1% of land within 1.5 km is green (parks, playing fields, woods, fields, heath, beaches) (ranked against the other areas)"
+    },
+    {
+      "area": "Birkdale",
+      "score": 14.2,
+      "greenShare": 14.2,
+      "openShare": 0,
+      "note": "OpenStreetMap: 14.2% of land within 1.5 km is green (parks, playing fields, woods, fields, heath, beaches) (ranked against the other areas)"
+    },
+    {
+      "area": "Southport",
+      "score": 16.6,
+      "greenShare": 16.6,
+      "openShare": 0,
+      "note": "OpenStreetMap: 16.6% of land within 1.5 km is green (parks, playing fields, woods, fields, heath, beaches) (ranked against the other areas)"
+    },
+    {
+      "area": "Huyton",
+      "score": 22.6,
+      "greenShare": 22.6,
+      "openShare": 0,
+      "note": "OpenStreetMap: 22.6% of land within 1.5 km is green (parks, playing fields, woods, fields, heath, beaches) (ranked against the other areas)"
+    },
+    {
+      "area": "Prescot",
+      "score": 35.7,
+      "greenShare": 35.7,
+      "openShare": 0,
+      "note": "OpenStreetMap: 35.7% of land within 1.5 km is green (parks, playing fields, woods, fields, heath, beaches) (ranked against the other areas)"
+    },
+    {
+      "area": "Whiston",
+      "score": 38,
+      "greenShare": 38,
+      "openShare": 0,
+      "note": "OpenStreetMap: 38% of land within 1.5 km is green (parks, playing fields, woods, fields, heath, beaches) (ranked against the other areas)"
+    },
+    {
+      "area": "Halewood",
+      "score": 25.5,
+      "greenShare": 25.5,
+      "openShare": 0,
+      "note": "OpenStreetMap: 25.5% of land within 1.5 km is green (parks, playing fields, woods, fields, heath, beaches) (ranked against the other areas)"
+    },
+    {
+      "area": "Kirkby",
+      "score": 22.1,
+      "greenShare": 22.1,
+      "openShare": 0,
+      "note": "OpenStreetMap: 22.1% of land within 1.5 km is green (parks, playing fields, woods, fields, heath, beaches) (ranked against the other areas)"
+    },
+    {
+      "area": "St Helens",
+      "score": 18.2,
+      "greenShare": 18.2,
+      "openShare": 0,
+      "note": "OpenStreetMap: 18.2% of land within 1.5 km is green (parks, playing fields, woods, fields, heath, beaches) (ranked against the other areas)"
+    },
+    {
+      "area": "Eccleston",
+      "score": 49,
+      "greenShare": 49,
+      "openShare": 0,
+      "note": "OpenStreetMap: 49% of land within 1.5 km is green (parks, playing fields, woods, fields, heath, beaches) (ranked against the other areas)"
+    },
+    {
+      "area": "Rainhill",
+      "score": 54.6,
+      "greenShare": 54.6,
+      "openShare": 0,
+      "note": "OpenStreetMap: 54.6% of land within 1.5 km is green (parks, playing fields, woods, fields, heath, beaches) (ranked against the other areas)"
+    },
+    {
+      "area": "Haydock",
+      "score": 48.1,
+      "greenShare": 48.1,
+      "openShare": 0,
+      "note": "OpenStreetMap: 48.1% of land within 1.5 km is green (parks, playing fields, woods, fields, heath, beaches) (ranked against the other areas)"
+    },
+    {
+      "area": "Newton-le-Willows",
+      "score": 53.6,
+      "greenShare": 53.6,
+      "openShare": 0,
+      "note": "OpenStreetMap: 53.6% of land within 1.5 km is green (parks, playing fields, woods, fields, heath, beaches) (ranked against the other areas)"
+    },
+    {
+      "area": "Billinge",
+      "score": 78.7,
+      "greenShare": 78.7,
+      "openShare": 0,
+      "note": "OpenStreetMap: 78.7% of land within 1.5 km is green (parks, playing fields, woods, fields, heath, beaches) (ranked against the other areas)"
+    },
+    {
+      "area": "Widnes",
+      "score": 14.9,
+      "greenShare": 14.9,
+      "openShare": 0,
+      "note": "OpenStreetMap: 14.9% of land within 1.5 km is green (parks, playing fields, woods, fields, heath, beaches) (ranked against the other areas)"
+    },
+    {
+      "area": "Runcorn",
+      "score": 12.2,
+      "greenShare": 12.2,
+      "openShare": 0,
+      "note": "OpenStreetMap: 12.2% of land within 1.5 km is green (parks, playing fields, woods, fields, heath, beaches) (ranked against the other areas)"
+    }
+  ]
+}
