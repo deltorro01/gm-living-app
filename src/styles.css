@@ -1283,6 +1283,150 @@ hr,
   }
 }
 
+/* ---- Header search (src/SiteHeader.jsx, public/search.js) ---- */
+
+.site-search {
+  position: relative;
+  flex: 1 1 260px;
+  max-width: 420px;
+  display: flex;
+  align-items: center;
+}
+
+.site-search-input {
+  width: 100%;
+  min-width: 0;
+  padding: 9px 44px 9px 16px;
+  font: inherit;
+  font-size: 15px;
+  color: var(--text);
+  background: #fff;
+  border: 1px solid var(--border-strong);
+  border-radius: 999px;
+  appearance: none;
+}
+
+.site-search-input::-webkit-search-cancel-button {
+  display: none;
+}
+
+.site-search-input:focus {
+  outline: 3px solid rgba(134, 59, 255, 0.25);
+  outline-offset: 1px;
+  border-color: #863bff;
+}
+
+.site-search-btn {
+  position: absolute;
+  right: 4px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  padding: 0;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--text-soft);
+  cursor: pointer;
+}
+
+.site-search-btn:hover,
+.site-search-btn:focus-visible {
+  background: rgba(134, 59, 255, 0.08);
+  color: #6d28d9;
+}
+
+.site-search-results {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: calc(100% + 8px);
+  z-index: 60;
+  margin: 0;
+  padding: 6px;
+  list-style: none;
+  background: #fff;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-lg);
+  max-height: 70vh;
+  overflow-y: auto;
+}
+
+.site-search-results a {
+  display: grid;
+  gap: 2px;
+  padding: 9px 12px;
+  border-radius: var(--radius-sm);
+  color: var(--text);
+  text-decoration: none;
+}
+
+.site-search-results a:hover,
+.site-search-results [aria-selected="true"] a {
+  background: rgba(134, 59, 255, 0.08);
+}
+
+.site-search-name {
+  font-weight: 700;
+}
+
+.site-search-detail {
+  font-size: 13px;
+  color: var(--text-soft);
+}
+
+.site-search-empty {
+  padding: 10px 12px;
+  font-size: 14px;
+  color: var(--text-soft);
+}
+
+/* The full site name and the search box don't fit side by side below this width. */
+@media (max-width: 1100px) {
+  .site-title-full {
+    display: none;
+  }
+
+  .site-title-short {
+    display: inline;
+  }
+}
+
+@media (max-width: 720px) {
+  .site-header {
+    flex-wrap: wrap;
+  }
+
+  /* Name and menu share the first row; search gets its own row below. */
+  .site-brand {
+    flex: 1 1 0;
+  }
+
+  .site-search {
+    order: 3;
+    flex: 1 1 100%;
+    max-width: none;
+  }
+}
+
+/* ---- All areas page (/areas) ---- */
+
+.all-areas-city {
+  margin-top: 24px;
+}
+
+.all-areas-city h2 a {
+  color: inherit;
+}
+
+.all-areas-borough h3 {
+  margin-top: 16px;
+  font-size: 1rem;
+}
+
 /* ---- Site footer ---- */
 
 .site-footer {

@@ -12,6 +12,8 @@ export { default as AreaPage, areaDescription } from "./AreaPage.jsx";
 export { areaSlug, areaPath, SITE_URL } from "./slug.js";
 export { default as PrivacyPage } from "./PrivacyPage.jsx";
 export { default as HomePage } from "./HomePage.jsx";
+export { default as AllAreasPage } from "./AllAreasPage.jsx";
+export { buildSearchIndex } from "./searchIndex.js";
 export { CONTACT_IS_PLACEHOLDER } from "./site.js";
 export { CITIES } from "./cities.js";
 
