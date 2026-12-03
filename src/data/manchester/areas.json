@@ -50,6 +50,22 @@
         "Bolton"
       ]
     },
+    "census": {
+      "youngAdults": 22.5,
+      "children": 22.7,
+      "over65": 11.9,
+      "familiesWithKids": 33.6,
+      "livingAlone": 37.2,
+      "owned": 36.7,
+      "privateRented": 28.9,
+      "socialRented": 33.8,
+      "workFromHome": 16.9,
+      "publicTransport": 9,
+      "car": 54.3,
+      "walkOrCycle": 14,
+      "students": 11.8,
+      "retired": 14
+    },
     "lat": 53.57771,
     "lng": -2.43104,
     "dataSources": {
@@ -109,6 +125,22 @@
       "cafes": 9,
       "culturalVenues": 2,
       "stations": []
+    },
+    "census": {
+      "youngAdults": 17.2,
+      "children": 15.4,
+      "over65": 21.1,
+      "familiesWithKids": 25.6,
+      "livingAlone": 31.6,
+      "owned": 68.7,
+      "privateRented": 17,
+      "socialRented": 14.2,
+      "workFromHome": 28.8,
+      "publicTransport": 3.8,
+      "car": 57.4,
+      "walkOrCycle": 8,
+      "students": 4.8,
+      "retired": 25
     },
     "lat": 53.59969,
     "lng": -2.54591,
@@ -173,6 +205,22 @@
         "Farnworth"
       ]
     },
+    "census": {
+      "youngAdults": 20.7,
+      "children": 18.6,
+      "over65": 16.5,
+      "familiesWithKids": 29.3,
+      "livingAlone": 34.9,
+      "owned": 60.9,
+      "privateRented": 19.3,
+      "socialRented": 19.5,
+      "workFromHome": 24.1,
+      "publicTransport": 6,
+      "car": 59.8,
+      "walkOrCycle": 7.6,
+      "students": 5.4,
+      "retired": 19.4
+    },
     "lat": 53.53955,
     "lng": -2.3749,
     "dataSources": {
@@ -235,6 +283,22 @@
         "Westhoughton",
         "Daisy Hill"
       ]
+    },
+    "census": {
+      "youngAdults": 16.9,
+      "children": 17.2,
+      "over65": 19.4,
+      "familiesWithKids": 29.1,
+      "livingAlone": 28.2,
+      "owned": 74.5,
+      "privateRented": 13.1,
+      "socialRented": 12.3,
+      "workFromHome": 28.8,
+      "publicTransport": 3.5,
+      "car": 60.5,
+      "walkOrCycle": 5.4,
+      "students": 5.1,
+      "retired": 23.7
     },
     "lat": 53.54891,
     "lng": -2.52274,
@@ -300,6 +364,22 @@
         "Kearsley"
       ]
     },
+    "census": {
+      "youngAdults": 20.7,
+      "children": 21,
+      "over65": 15.2,
+      "familiesWithKids": 32.4,
+      "livingAlone": 32.4,
+      "owned": 55.2,
+      "privateRented": 20.6,
+      "socialRented": 24.1,
+      "workFromHome": 19,
+      "publicTransport": 6.6,
+      "car": 60.5,
+      "walkOrCycle": 9.4,
+      "students": 7.2,
+      "retired": 18.4
+    },
     "lat": 53.5505,
     "lng": -2.39579,
     "dataSources": {
@@ -359,6 +439,22 @@
       "cafes": 3,
       "culturalVenues": 1,
       "stations": []
+    },
+    "census": {
+      "youngAdults": 16.2,
+      "children": 16.7,
+      "over65": 21.9,
+      "familiesWithKids": 27.3,
+      "livingAlone": 30.5,
+      "owned": 71.3,
+      "privateRented": 13.6,
+      "socialRented": 14.9,
+      "workFromHome": 23.4,
+      "publicTransport": 4.6,
+      "car": 64.2,
+      "walkOrCycle": 5.5,
+      "students": 5.5,
+      "retired": 26
     },
     "lat": 53.56123,
     "lng": -2.36896,
@@ -422,6 +518,22 @@
         "Blackrod"
       ]
     },
+    "census": {
+      "youngAdults": 15.5,
+      "children": 15.6,
+      "over65": 24.4,
+      "familiesWithKids": 26.3,
+      "livingAlone": 28.7,
+      "owned": 78.9,
+      "privateRented": 14.3,
+      "socialRented": 6.8,
+      "workFromHome": 29.6,
+      "publicTransport": 2.7,
+      "car": 61.4,
+      "walkOrCycle": 4.4,
+      "students": 4.4,
+      "retired": 29.3
+    },
     "lat": 53.59532,
     "lng": -2.58768,
     "dataSources": {
@@ -481,6 +593,22 @@
       "cafes": 4,
       "culturalVenues": 1,
       "stations": []
+    },
+    "census": {
+      "youngAdults": 18.9,
+      "children": 18.8,
+      "over65": 17,
+      "familiesWithKids": 29.9,
+      "livingAlone": 31.2,
+      "owned": 67.7,
+      "privateRented": 17.6,
+      "socialRented": 14.6,
+      "workFromHome": 36.8,
+      "publicTransport": 7.3,
+      "car": 46.7,
+      "walkOrCycle": 7,
+      "students": 6.5,
+      "retired": 20
     },
     "lat": 53.53361,
     "lng": -2.28586,
@@ -542,6 +670,22 @@
       "culturalVenues": 1,
       "stations": []
     },
+    "census": {
+      "youngAdults": 17.5,
+      "children": 18.1,
+      "over65": 19.3,
+      "familiesWithKids": 29.9,
+      "livingAlone": 30.1,
+      "owned": 70.3,
+      "privateRented": 14.5,
+      "socialRented": 15.1,
+      "workFromHome": 35.1,
+      "publicTransport": 6.9,
+      "car": 49.8,
+      "walkOrCycle": 6,
+      "students": 6.4,
+      "retired": 22.5
+    },
     "lat": 53.54787,
     "lng": -2.29352,
     "dataSources": {
@@ -601,6 +745,22 @@
       "cafes": 8,
       "culturalVenues": 3,
       "stations": []
+    },
+    "census": {
+      "youngAdults": 15,
+      "children": 16.2,
+      "over65": 19.7,
+      "familiesWithKids": 28,
+      "livingAlone": 30.1,
+      "owned": 74.6,
+      "privateRented": 15.9,
+      "socialRented": 9.4,
+      "workFromHome": 35.5,
+      "publicTransport": 3,
+      "car": 53.8,
+      "walkOrCycle": 6,
+      "students": 6.4,
+      "retired": 24.2
     },
     "lat": 53.64877,
     "lng": -2.31849,
@@ -662,6 +822,22 @@
       "culturalVenues": 1,
       "stations": []
     },
+    "census": {
+      "youngAdults": 20.3,
+      "children": 19.5,
+      "over65": 15.9,
+      "familiesWithKids": 30.4,
+      "livingAlone": 34.1,
+      "owned": 57.8,
+      "privateRented": 21.7,
+      "socialRented": 20.3,
+      "workFromHome": 25.3,
+      "publicTransport": 8,
+      "car": 56.1,
+      "walkOrCycle": 7.5,
+      "students": 6.4,
+      "retired": 19.1
+    },
     "lat": 53.5611,
     "lng": -2.32767,
     "dataSources": {
@@ -721,6 +897,22 @@
       "cafes": 0,
       "culturalVenues": 1,
       "stations": []
+    },
+    "census": {
+      "youngAdults": 14.6,
+      "children": 16,
+      "over65": 23.7,
+      "familiesWithKids": 28.2,
+      "livingAlone": 27.4,
+      "owned": 81.3,
+      "privateRented": 11.9,
+      "socialRented": 6.7,
+      "workFromHome": 31.4,
+      "publicTransport": 2.9,
+      "car": 58.7,
+      "walkOrCycle": 5.4,
+      "students": 5.5,
+      "retired": 28.8
     },
     "lat": 53.61214,
     "lng": -2.34026,
@@ -782,6 +974,22 @@
       "culturalVenues": 1,
       "stations": []
     },
+    "census": {
+      "youngAdults": 14.4,
+      "children": 15.8,
+      "over65": 26.2,
+      "familiesWithKids": 27.2,
+      "livingAlone": 28.3,
+      "owned": 80.9,
+      "privateRented": 8.4,
+      "socialRented": 10.6,
+      "workFromHome": 30.7,
+      "publicTransport": 3.3,
+      "car": 59.5,
+      "walkOrCycle": 4.6,
+      "students": 5.6,
+      "retired": 31.5
+    },
     "lat": 53.58799,
     "lng": -2.35791,
     "dataSources": {
@@ -841,6 +1049,22 @@
       "cafes": 3,
       "culturalVenues": 5,
       "stations": []
+    },
+    "census": {
+      "youngAdults": 20.6,
+      "children": 21.2,
+      "over65": 13.8,
+      "familiesWithKids": 33.1,
+      "livingAlone": 33.2,
+      "owned": 54.6,
+      "privateRented": 24.7,
+      "socialRented": 20.4,
+      "workFromHome": 22.8,
+      "publicTransport": 7.2,
+      "car": 53.5,
+      "walkOrCycle": 12.3,
+      "students": 8.1,
+      "retired": 16.7
     },
     "lat": 53.59269,
     "lng": -2.29877,
@@ -906,6 +1130,22 @@
         "Manchester Oxford Road",
         "Ardwick"
       ]
+    },
+    "census": {
+      "youngAdults": 55,
+      "children": 8.6,
+      "over65": 4.2,
+      "familiesWithKids": 11.6,
+      "livingAlone": 41.1,
+      "owned": 23.4,
+      "privateRented": 56.6,
+      "socialRented": 19.9,
+      "workFromHome": 47.3,
+      "publicTransport": 12.1,
+      "car": 19.3,
+      "walkOrCycle": 19.4,
+      "students": 24.5,
+      "retired": 4.2
     },
     "lat": 53.48116,
     "lng": -2.22787,
@@ -973,6 +1213,22 @@
         "Deansgate"
       ]
     },
+    "census": {
+      "youngAdults": 57.9,
+      "children": 6.9,
+      "over65": 4,
+      "familiesWithKids": 9.1,
+      "livingAlone": 42.8,
+      "owned": 22.4,
+      "privateRented": 59.5,
+      "socialRented": 18,
+      "workFromHome": 48.7,
+      "publicTransport": 11.6,
+      "car": 17.9,
+      "walkOrCycle": 19.9,
+      "students": 22.2,
+      "retired": 4
+    },
     "lat": 53.4835,
     "lng": -2.2353,
     "dataSources": {
@@ -1032,6 +1288,22 @@
       "cafes": 12,
       "culturalVenues": 1,
       "stations": []
+    },
+    "census": {
+      "youngAdults": 24.9,
+      "children": 17.2,
+      "over65": 11.8,
+      "familiesWithKids": 27.7,
+      "livingAlone": 33.9,
+      "owned": 55.4,
+      "privateRented": 27.6,
+      "socialRented": 16.9,
+      "workFromHome": 46.4,
+      "publicTransport": 8.5,
+      "car": 33.2,
+      "walkOrCycle": 10.1,
+      "students": 8.5,
+      "retired": 13.2
     },
     "lat": 53.43792,
     "lng": -2.26907,
@@ -1096,6 +1368,22 @@
         "Burnage"
       ]
     },
+    "census": {
+      "youngAdults": 30.9,
+      "children": 14.8,
+      "over65": 13.2,
+      "familiesWithKids": 22.7,
+      "livingAlone": 34.5,
+      "owned": 55.9,
+      "privateRented": 33.7,
+      "socialRented": 10.4,
+      "workFromHome": 46.8,
+      "publicTransport": 8.4,
+      "car": 34.8,
+      "walkOrCycle": 8.7,
+      "students": 9.7,
+      "retired": 14.8
+    },
     "lat": 53.41748,
     "lng": -2.23039,
     "dataSources": {
@@ -1159,6 +1447,22 @@
         "Burnage"
       ]
     },
+    "census": {
+      "youngAdults": 40.5,
+      "children": 13.5,
+      "over65": 9.1,
+      "familiesWithKids": 22.1,
+      "livingAlone": 32.8,
+      "owned": 40.2,
+      "privateRented": 39.7,
+      "socialRented": 19.9,
+      "workFromHome": 40.2,
+      "publicTransport": 12.4,
+      "car": 34.3,
+      "walkOrCycle": 11,
+      "students": 27.9,
+      "retired": 9.6
+    },
     "lat": 53.43153,
     "lng": -2.22867,
     "dataSources": {
@@ -1221,6 +1525,22 @@
         "Mauldeth Road"
       ]
     },
+    "census": {
+      "youngAdults": 41.4,
+      "children": 14.6,
+      "over65": 7,
+      "familiesWithKids": 26.3,
+      "livingAlone": 29,
+      "owned": 32.6,
+      "privateRented": 42.2,
+      "socialRented": 24.9,
+      "workFromHome": 31.4,
+      "publicTransport": 16.2,
+      "car": 34.4,
+      "walkOrCycle": 14.7,
+      "students": 40.1,
+      "retired": 7.4
+    },
     "lat": 53.44343,
     "lng": -2.22675,
     "dataSources": {
@@ -1280,6 +1600,22 @@
       "cafes": 5,
       "culturalVenues": 4,
       "stations": []
+    },
+    "census": {
+      "youngAdults": 17.2,
+      "children": 18.1,
+      "over65": 18.8,
+      "familiesWithKids": 30.8,
+      "livingAlone": 25.9,
+      "owned": 78.3,
+      "privateRented": 9.8,
+      "socialRented": 11.7,
+      "workFromHome": 29.8,
+      "publicTransport": 3.4,
+      "car": 60.8,
+      "walkOrCycle": 4.5,
+      "students": 5.2,
+      "retired": 23.6
     },
     "lat": 53.50003,
     "lng": -2.45908,
@@ -1341,6 +1677,22 @@
       "culturalVenues": 2,
       "stations": []
     },
+    "census": {
+      "youngAdults": 20.8,
+      "children": 23,
+      "over65": 13.1,
+      "familiesWithKids": 33.7,
+      "livingAlone": 34.3,
+      "owned": 37.4,
+      "privateRented": 22.8,
+      "socialRented": 39.6,
+      "workFromHome": 20.1,
+      "publicTransport": 18.5,
+      "car": 48.1,
+      "walkOrCycle": 10,
+      "students": 9.3,
+      "retired": 15.5
+    },
     "lat": 53.49639,
     "lng": -2.18677,
     "dataSources": {
@@ -1400,6 +1752,22 @@
       "cafes": 1,
       "culturalVenues": 2,
       "stations": []
+    },
+    "census": {
+      "youngAdults": 19.8,
+      "children": 26.8,
+      "over65": 9.5,
+      "familiesWithKids": 41.2,
+      "livingAlone": 30.6,
+      "owned": 37.6,
+      "privateRented": 29.9,
+      "socialRented": 32.2,
+      "workFromHome": 17.6,
+      "publicTransport": 21.2,
+      "car": 47.6,
+      "walkOrCycle": 9.8,
+      "students": 11.9,
+      "retired": 11.5
     },
     "lat": 53.50967,
     "lng": -2.21049,
@@ -1463,6 +1831,22 @@
         "Moston"
       ]
     },
+    "census": {
+      "youngAdults": 19,
+      "children": 24,
+      "over65": 12.6,
+      "familiesWithKids": 36.3,
+      "livingAlone": 32.2,
+      "owned": 41.6,
+      "privateRented": 23.4,
+      "socialRented": 34.6,
+      "workFromHome": 19.4,
+      "publicTransport": 18.6,
+      "car": 50.3,
+      "walkOrCycle": 8.4,
+      "students": 10.1,
+      "retired": 15.5
+    },
     "lat": 53.51367,
     "lng": -2.18633,
     "dataSources": {
@@ -1524,6 +1908,22 @@
       "stations": [
         "Levenshulme"
       ]
+    },
+    "census": {
+      "youngAdults": 24.5,
+      "children": 21.6,
+      "over65": 9.8,
+      "familiesWithKids": 36.3,
+      "livingAlone": 28,
+      "owned": 51.2,
+      "privateRented": 28.8,
+      "socialRented": 19.9,
+      "workFromHome": 30.5,
+      "publicTransport": 12.7,
+      "car": 44,
+      "walkOrCycle": 9.8,
+      "students": 16.2,
+      "retired": 11.6
     },
     "lat": 53.44194,
     "lng": -2.18503,
@@ -1587,6 +1987,22 @@
         "Burnage",
         "Mauldeth Road"
       ]
+    },
+    "census": {
+      "youngAdults": 27.2,
+      "children": 17.7,
+      "over65": 13.4,
+      "familiesWithKids": 29.5,
+      "livingAlone": 29.2,
+      "owned": 58.3,
+      "privateRented": 25.1,
+      "socialRented": 16.5,
+      "workFromHome": 39.3,
+      "publicTransport": 9,
+      "car": 40.4,
+      "walkOrCycle": 9.3,
+      "students": 17.7,
+      "retired": 15.7
     },
     "lat": 53.42621,
     "lng": -2.20368,
@@ -1653,6 +2069,22 @@
         "Ashburys"
       ]
     },
+    "census": {
+      "youngAdults": 21,
+      "children": 26.4,
+      "over65": 8.6,
+      "familiesWithKids": 41.9,
+      "livingAlone": 30,
+      "owned": 35,
+      "privateRented": 32,
+      "socialRented": 32.7,
+      "workFromHome": 19.1,
+      "publicTransport": 19.7,
+      "car": 46.1,
+      "walkOrCycle": 11.3,
+      "students": 12.4,
+      "retired": 10.3
+    },
     "lat": 53.46245,
     "lng": -2.18186,
     "dataSources": {
@@ -1712,6 +2144,22 @@
       "cafes": 1,
       "culturalVenues": 0,
       "stations": []
+    },
+    "census": {
+      "youngAdults": 21,
+      "children": 22.4,
+      "over65": 13.1,
+      "familiesWithKids": 35.8,
+      "livingAlone": 31.1,
+      "owned": 40.6,
+      "privateRented": 15.1,
+      "socialRented": 44.2,
+      "workFromHome": 21.5,
+      "publicTransport": 11.4,
+      "car": 50.1,
+      "walkOrCycle": 13.6,
+      "students": 7.2,
+      "retired": 15.4
     },
     "lat": 53.3891,
     "lng": -2.26584,
@@ -1773,6 +2221,22 @@
       "culturalVenues": 0,
       "stations": []
     },
+    "census": {
+      "youngAdults": 21.6,
+      "children": 23,
+      "over65": 11.9,
+      "familiesWithKids": 36.3,
+      "livingAlone": 31.6,
+      "owned": 36,
+      "privateRented": 15.4,
+      "socialRented": 48.4,
+      "workFromHome": 19.5,
+      "publicTransport": 12.2,
+      "car": 50.4,
+      "walkOrCycle": 14.3,
+      "students": 7.6,
+      "retired": 14
+    },
     "lat": 53.38954,
     "lng": -2.27129,
     "dataSources": {
@@ -1832,6 +2296,22 @@
       "cafes": 20,
       "culturalVenues": 6,
       "stations": []
+    },
+    "census": {
+      "youngAdults": 22.3,
+      "children": 26.7,
+      "over65": 8.8,
+      "familiesWithKids": 47,
+      "livingAlone": 27.9,
+      "owned": 42.7,
+      "privateRented": 22.4,
+      "socialRented": 34.2,
+      "workFromHome": 15.1,
+      "publicTransport": 10.8,
+      "car": 55.7,
+      "walkOrCycle": 12.7,
+      "students": 13.9,
+      "retired": 10.8
     },
     "lat": 53.54216,
     "lng": -2.11596,
@@ -1895,6 +2375,22 @@
         "Greenfield"
       ]
     },
+    "census": {
+      "youngAdults": 11.5,
+      "children": 14.8,
+      "over65": 26.7,
+      "familiesWithKids": 24.6,
+      "livingAlone": 32,
+      "owned": 77.9,
+      "privateRented": 13.4,
+      "socialRented": 8.7,
+      "workFromHome": 36.4,
+      "publicTransport": 3.5,
+      "car": 52.5,
+      "walkOrCycle": 5.9,
+      "students": 5.4,
+      "retired": 31.8
+    },
     "lat": 53.54861,
     "lng": -2.00532,
     "dataSources": {
@@ -1954,6 +2450,22 @@
       "cafes": 1,
       "culturalVenues": 2,
       "stations": []
+    },
+    "census": {
+      "youngAdults": 19.4,
+      "children": 19.1,
+      "over65": 17.6,
+      "familiesWithKids": 29.8,
+      "livingAlone": 32,
+      "owned": 60.4,
+      "privateRented": 18.8,
+      "socialRented": 20.6,
+      "workFromHome": 23.6,
+      "publicTransport": 10.7,
+      "car": 54.7,
+      "walkOrCycle": 8.2,
+      "students": 6.5,
+      "retired": 21.1
     },
     "lat": 53.5086,
     "lng": -2.16303,
@@ -2015,6 +2527,22 @@
       "culturalVenues": 1,
       "stations": []
     },
+    "census": {
+      "youngAdults": 16.6,
+      "children": 16.8,
+      "over65": 22.1,
+      "familiesWithKids": 27.6,
+      "livingAlone": 30.9,
+      "owned": 72.4,
+      "privateRented": 13.9,
+      "socialRented": 13.6,
+      "workFromHome": 22.4,
+      "publicTransport": 4.5,
+      "car": 61.8,
+      "walkOrCycle": 8.8,
+      "students": 5.6,
+      "retired": 26.4
+    },
     "lat": 53.56533,
     "lng": -2.12173,
     "dataSources": {
@@ -2074,6 +2602,22 @@
       "cafes": 3,
       "culturalVenues": 1,
       "stations": []
+    },
+    "census": {
+      "youngAdults": 20.5,
+      "children": 24.3,
+      "over65": 12.2,
+      "familiesWithKids": 40.8,
+      "livingAlone": 28.5,
+      "owned": 54,
+      "privateRented": 18,
+      "socialRented": 27.3,
+      "workFromHome": 18.9,
+      "publicTransport": 8.8,
+      "car": 57.6,
+      "walkOrCycle": 10.2,
+      "students": 11.8,
+      "retired": 15.3
     },
     "lat": 53.54442,
     "lng": -2.13835,
@@ -2135,6 +2679,22 @@
       "culturalVenues": 1,
       "stations": []
     },
+    "census": {
+      "youngAdults": 19.6,
+      "children": 23.8,
+      "over65": 14,
+      "familiesWithKids": 37.2,
+      "livingAlone": 29.1,
+      "owned": 57.7,
+      "privateRented": 19.7,
+      "socialRented": 22.4,
+      "workFromHome": 17.9,
+      "publicTransport": 8.3,
+      "car": 61.3,
+      "walkOrCycle": 8.3,
+      "students": 8.8,
+      "retired": 17.8
+    },
     "lat": 53.53799,
     "lng": -2.07248,
     "dataSources": {
@@ -2194,6 +2754,22 @@
       "cafes": 1,
       "culturalVenues": 1,
       "stations": []
+    },
+    "census": {
+      "youngAdults": 12.1,
+      "children": 14.4,
+      "over65": 25.9,
+      "familiesWithKids": 24.6,
+      "livingAlone": 32.5,
+      "owned": 76.6,
+      "privateRented": 15.3,
+      "socialRented": 8.1,
+      "workFromHome": 36.6,
+      "publicTransport": 2.6,
+      "car": 54.4,
+      "walkOrCycle": 4.9,
+      "students": 5.3,
+      "retired": 30.3
     },
     "lat": 53.56892,
     "lng": -2.02358,
@@ -2257,6 +2833,22 @@
         "Greenfield"
       ]
     },
+    "census": {
+      "youngAdults": 12.3,
+      "children": 15.2,
+      "over65": 24.8,
+      "familiesWithKids": 25.9,
+      "livingAlone": 29.6,
+      "owned": 80.4,
+      "privateRented": 13.5,
+      "socialRented": 6.1,
+      "workFromHome": 35.6,
+      "publicTransport": 3.5,
+      "car": 54.1,
+      "walkOrCycle": 5.4,
+      "students": 5.3,
+      "retired": 29.7
+    },
     "lat": 53.5331,
     "lng": -2.00509,
     "dataSources": {
@@ -2318,6 +2910,22 @@
       "stations": [
         "Rochdale"
       ]
+    },
+    "census": {
+      "youngAdults": 21.7,
+      "children": 24.3,
+      "over65": 10.6,
+      "familiesWithKids": 41.3,
+      "livingAlone": 29.9,
+      "owned": 47,
+      "privateRented": 27,
+      "socialRented": 25.6,
+      "workFromHome": 17.2,
+      "publicTransport": 8.3,
+      "car": 57,
+      "walkOrCycle": 11.7,
+      "students": 11.3,
+      "retired": 12.6
     },
     "lat": 53.61696,
     "lng": -2.15671,
@@ -2381,6 +2989,22 @@
         "Littleborough"
       ]
     },
+    "census": {
+      "youngAdults": 15.8,
+      "children": 16.1,
+      "over65": 22,
+      "familiesWithKids": 26.7,
+      "livingAlone": 30.4,
+      "owned": 75,
+      "privateRented": 18.6,
+      "socialRented": 6.5,
+      "workFromHome": 26,
+      "publicTransport": 4.4,
+      "car": 59.8,
+      "walkOrCycle": 7.9,
+      "students": 5.2,
+      "retired": 26.2
+    },
     "lat": 53.64386,
     "lng": -2.09638,
     "dataSources": {
@@ -2440,6 +3064,22 @@
       "cafes": 1,
       "culturalVenues": 1,
       "stations": []
+    },
+    "census": {
+      "youngAdults": 18.8,
+      "children": 20.3,
+      "over65": 16.6,
+      "familiesWithKids": 33,
+      "livingAlone": 29.8,
+      "owned": 63,
+      "privateRented": 18.3,
+      "socialRented": 18.6,
+      "workFromHome": 22.3,
+      "publicTransport": 6.2,
+      "car": 60,
+      "walkOrCycle": 8.1,
+      "students": 7.5,
+      "retired": 20.2
     },
     "lat": 53.61111,
     "lng": -2.11294,
@@ -2501,6 +3141,22 @@
       "culturalVenues": 1,
       "stations": []
     },
+    "census": {
+      "youngAdults": 16.9,
+      "children": 20.5,
+      "over65": 17.4,
+      "familiesWithKids": 32.5,
+      "livingAlone": 29.9,
+      "owned": 66.5,
+      "privateRented": 14.2,
+      "socialRented": 19.2,
+      "workFromHome": 22.2,
+      "publicTransport": 4.3,
+      "car": 63.2,
+      "walkOrCycle": 7.2,
+      "students": 6.1,
+      "retired": 21.9
+    },
     "lat": 53.64839,
     "lng": -2.1333,
     "dataSources": {
@@ -2560,6 +3216,22 @@
       "cafes": 0,
       "culturalVenues": 0,
       "stations": []
+    },
+    "census": {
+      "youngAdults": 17.2,
+      "children": 16.7,
+      "over65": 20.3,
+      "familiesWithKids": 26.3,
+      "livingAlone": 32.5,
+      "owned": 66.9,
+      "privateRented": 16.9,
+      "socialRented": 16.2,
+      "workFromHome": 21.1,
+      "publicTransport": 5.2,
+      "car": 66.3,
+      "walkOrCycle": 5.7,
+      "students": 4.4,
+      "retired": 24.2
     },
     "lat": 53.65981,
     "lng": -2.17453,
@@ -2621,6 +3293,22 @@
       "culturalVenues": 1,
       "stations": []
     },
+    "census": {
+      "youngAdults": 18.8,
+      "children": 19.7,
+      "over65": 17.4,
+      "familiesWithKids": 30.6,
+      "livingAlone": 32.5,
+      "owned": 57.4,
+      "privateRented": 19.2,
+      "socialRented": 23.2,
+      "workFromHome": 18.6,
+      "publicTransport": 6.2,
+      "car": 63.3,
+      "walkOrCycle": 8.9,
+      "students": 5.8,
+      "retired": 21.2
+    },
     "lat": 53.59367,
     "lng": -2.22064,
     "dataSources": {
@@ -2681,6 +3369,22 @@
       "culturalVenues": 1,
       "stations": []
     },
+    "census": {
+      "youngAdults": 19.1,
+      "children": 20.4,
+      "over65": 16.3,
+      "familiesWithKids": 31.5,
+      "livingAlone": 33,
+      "owned": 56.2,
+      "privateRented": 16,
+      "socialRented": 27.6,
+      "workFromHome": 21.1,
+      "publicTransport": 9.4,
+      "car": 58.6,
+      "walkOrCycle": 7.6,
+      "students": 6.5,
+      "retired": 19.9
+    },
     "lat": 53.55047,
     "lng": -2.19733,
     "dataSources": {
@@ -2740,6 +3444,22 @@
       "cafes": 11,
       "culturalVenues": 3,
       "stations": []
+    },
+    "census": {
+      "youngAdults": 40.5,
+      "children": 15.1,
+      "over65": 8.6,
+      "familiesWithKids": 21.6,
+      "livingAlone": 36.7,
+      "owned": 29.7,
+      "privateRented": 47.2,
+      "socialRented": 22.9,
+      "workFromHome": 35.4,
+      "publicTransport": 15,
+      "car": 32.8,
+      "walkOrCycle": 14,
+      "students": 12.4,
+      "retired": 9.4
     },
     "lat": 53.47385,
     "lng": -2.30176,
@@ -2803,6 +3523,22 @@
         "Patricroft"
       ]
     },
+    "census": {
+      "youngAdults": 22.2,
+      "children": 18.1,
+      "over65": 15.3,
+      "familiesWithKids": 28.1,
+      "livingAlone": 34.5,
+      "owned": 56.3,
+      "privateRented": 19.2,
+      "socialRented": 24.2,
+      "workFromHome": 32.2,
+      "publicTransport": 7.1,
+      "car": 48.1,
+      "walkOrCycle": 9.9,
+      "students": 6.2,
+      "retired": 18.1
+    },
     "lat": 53.49195,
     "lng": -2.35585,
     "dataSources": {
@@ -2862,6 +3598,22 @@
       "cafes": 1,
       "culturalVenues": 1,
       "stations": []
+    },
+    "census": {
+      "youngAdults": 17.6,
+      "children": 18.1,
+      "over65": 19.4,
+      "familiesWithKids": 30.7,
+      "livingAlone": 27.4,
+      "owned": 73.7,
+      "privateRented": 14.3,
+      "socialRented": 12,
+      "workFromHome": 38.3,
+      "publicTransport": 4.2,
+      "car": 50.8,
+      "walkOrCycle": 4.7,
+      "students": 5.8,
+      "retired": 23.8
     },
     "lat": 53.50484,
     "lng": -2.38664,
@@ -2926,6 +3678,22 @@
         "Patricroft"
       ]
     },
+    "census": {
+      "youngAdults": 24.9,
+      "children": 16.8,
+      "over65": 14.8,
+      "familiesWithKids": 25.6,
+      "livingAlone": 37.7,
+      "owned": 49.7,
+      "privateRented": 23.2,
+      "socialRented": 26.8,
+      "workFromHome": 30.5,
+      "publicTransport": 8.9,
+      "car": 45.3,
+      "walkOrCycle": 12.5,
+      "students": 6.4,
+      "retired": 16.8
+    },
     "lat": 53.48288,
     "lng": -2.33804,
     "dataSources": {
@@ -2985,6 +3753,22 @@
       "cafes": 4,
       "culturalVenues": 1,
       "stations": []
+    },
+    "census": {
+      "youngAdults": 18.2,
+      "children": 17.6,
+      "over65": 19.5,
+      "familiesWithKids": 31,
+      "livingAlone": 23.7,
+      "owned": 82.3,
+      "privateRented": 10.1,
+      "socialRented": 7.6,
+      "workFromHome": 36.9,
+      "publicTransport": 3.5,
+      "car": 54.2,
+      "walkOrCycle": 3.8,
+      "students": 5.3,
+      "retired": 24.4
     },
     "lat": 53.50327,
     "lng": -2.41106,
@@ -3047,6 +3831,22 @@
       "stations": [
         "Walkden"
       ]
+    },
+    "census": {
+      "youngAdults": 21.4,
+      "children": 19.4,
+      "over65": 16,
+      "familiesWithKids": 30.2,
+      "livingAlone": 30.9,
+      "owned": 60.7,
+      "privateRented": 18,
+      "socialRented": 21.1,
+      "workFromHome": 30.8,
+      "publicTransport": 6.4,
+      "car": 53.4,
+      "walkOrCycle": 7.1,
+      "students": 5.8,
+      "retired": 19.7
     },
     "lat": 53.52379,
     "lng": -2.39871,
@@ -3111,6 +3911,22 @@
         "Moorside"
       ]
     },
+    "census": {
+      "youngAdults": 20.2,
+      "children": 18.5,
+      "over65": 17.3,
+      "familiesWithKids": 30.1,
+      "livingAlone": 31.4,
+      "owned": 61.8,
+      "privateRented": 17.4,
+      "socialRented": 20.5,
+      "workFromHome": 29.1,
+      "publicTransport": 7.1,
+      "car": 52.7,
+      "walkOrCycle": 8.4,
+      "students": 6.2,
+      "retired": 20.9
+    },
     "lat": 53.51222,
     "lng": -2.34031,
     "dataSources": {
@@ -3174,6 +3990,22 @@
         "Clifton (Manchester)"
       ]
     },
+    "census": {
+      "youngAdults": 21.8,
+      "children": 18.2,
+      "over65": 15.9,
+      "familiesWithKids": 30.3,
+      "livingAlone": 31.6,
+      "owned": 59.9,
+      "privateRented": 17.9,
+      "socialRented": 21.9,
+      "workFromHome": 27.1,
+      "publicTransport": 7.5,
+      "car": 53.7,
+      "walkOrCycle": 8.9,
+      "students": 5.9,
+      "retired": 18.9
+    },
     "lat": 53.51316,
     "lng": -2.32342,
     "dataSources": {
@@ -3235,6 +4067,22 @@
       "stations": [
         "Heaton Chapel"
       ]
+    },
+    "census": {
+      "youngAdults": 17.7,
+      "children": 19.5,
+      "over65": 16,
+      "familiesWithKids": 31.4,
+      "livingAlone": 31.9,
+      "owned": 65.5,
+      "privateRented": 16.5,
+      "socialRented": 17.9,
+      "workFromHome": 38.2,
+      "publicTransport": 7.5,
+      "car": 44.5,
+      "walkOrCycle": 7.9,
+      "students": 7.2,
+      "retired": 19.6
     },
     "lat": 53.42273,
     "lng": -2.18428,
@@ -3298,6 +4146,22 @@
         "Bramhall"
       ]
     },
+    "census": {
+      "youngAdults": 10.4,
+      "children": 17.3,
+      "over65": 27.5,
+      "familiesWithKids": 30.1,
+      "livingAlone": 24.5,
+      "owned": 90,
+      "privateRented": 7.6,
+      "socialRented": 2.4,
+      "workFromHome": 49,
+      "publicTransport": 2.4,
+      "car": 43,
+      "walkOrCycle": 4.4,
+      "students": 5.4,
+      "retired": 33.3
+    },
     "lat": 53.36301,
     "lng": -2.16228,
     "dataSources": {
@@ -3357,6 +4221,22 @@
       "cafes": 1,
       "culturalVenues": 1,
       "stations": []
+    },
+    "census": {
+      "youngAdults": 17.2,
+      "children": 18.2,
+      "over65": 18.7,
+      "familiesWithKids": 29.7,
+      "livingAlone": 31.2,
+      "owned": 74.6,
+      "privateRented": 13.9,
+      "socialRented": 11.4,
+      "workFromHome": 37.7,
+      "publicTransport": 3.8,
+      "car": 49.5,
+      "walkOrCycle": 7.4,
+      "students": 5.9,
+      "retired": 22.4
     },
     "lat": 53.39202,
     "lng": -2.20039,
@@ -3421,6 +4301,22 @@
         "Rose Hill Marple"
       ]
     },
+    "census": {
+      "youngAdults": 11.9,
+      "children": 16.6,
+      "over65": 27.2,
+      "familiesWithKids": 27.2,
+      "livingAlone": 27.8,
+      "owned": 83.4,
+      "privateRented": 8.8,
+      "socialRented": 7.7,
+      "workFromHome": 42.6,
+      "publicTransport": 3.4,
+      "car": 46.5,
+      "walkOrCycle": 6.3,
+      "students": 4.4,
+      "retired": 32.8
+    },
     "lat": 53.39713,
     "lng": -2.06338,
     "dataSources": {
@@ -3483,6 +4379,22 @@
         "Stockport"
       ]
     },
+    "census": {
+      "youngAdults": 23.4,
+      "children": 18.1,
+      "over65": 13.8,
+      "familiesWithKids": 27.4,
+      "livingAlone": 38.1,
+      "owned": 53,
+      "privateRented": 24.7,
+      "socialRented": 22.1,
+      "workFromHome": 30.7,
+      "publicTransport": 9.4,
+      "car": 46.7,
+      "walkOrCycle": 11.1,
+      "students": 5.3,
+      "retired": 16.1
+    },
     "lat": 53.40802,
     "lng": -2.15896,
     "dataSources": {
@@ -3544,6 +4456,22 @@
       "stations": [
         "Broadbottom"
       ]
+    },
+    "census": {
+      "youngAdults": 19,
+      "children": 22.2,
+      "over65": 15.6,
+      "familiesWithKids": 32.8,
+      "livingAlone": 30,
+      "owned": 49.7,
+      "privateRented": 11.6,
+      "socialRented": 38.6,
+      "workFromHome": 24.7,
+      "publicTransport": 8.8,
+      "car": 57.5,
+      "walkOrCycle": 7.2,
+      "students": 5.2,
+      "retired": 19.5
     },
     "lat": 53.44095,
     "lng": -2.01103,
@@ -3609,6 +4537,22 @@
         "Godley"
       ]
     },
+    "census": {
+      "youngAdults": 18.7,
+      "children": 20.9,
+      "over65": 16.6,
+      "familiesWithKids": 30.9,
+      "livingAlone": 30.4,
+      "owned": 58.9,
+      "privateRented": 10.9,
+      "socialRented": 30,
+      "workFromHome": 27,
+      "publicTransport": 7.3,
+      "car": 58.3,
+      "walkOrCycle": 5.7,
+      "students": 5,
+      "retired": 20.8
+    },
     "lat": 53.4486,
     "lng": -2.02812,
     "dataSources": {
@@ -3670,6 +4614,22 @@
       "stations": [
         "Guide Bridge"
       ]
+    },
+    "census": {
+      "youngAdults": 20.6,
+      "children": 19.8,
+      "over65": 14.9,
+      "familiesWithKids": 30.4,
+      "livingAlone": 35.1,
+      "owned": 54.5,
+      "privateRented": 19.1,
+      "socialRented": 26.4,
+      "workFromHome": 24.2,
+      "publicTransport": 9.5,
+      "car": 54.4,
+      "walkOrCycle": 9.7,
+      "students": 6.6,
+      "retired": 18.1
     },
     "lat": 53.47789,
     "lng": -2.11248,
@@ -3733,6 +4693,22 @@
         "Ashton-Under-Lyne"
       ]
     },
+    "census": {
+      "youngAdults": 20.3,
+      "children": 20.7,
+      "over65": 15,
+      "familiesWithKids": 31.6,
+      "livingAlone": 35.3,
+      "owned": 49,
+      "privateRented": 22.2,
+      "socialRented": 28.6,
+      "workFromHome": 20,
+      "publicTransport": 9.6,
+      "car": 53.9,
+      "walkOrCycle": 13.3,
+      "students": 6.9,
+      "retired": 18.4
+    },
     "lat": 53.49033,
     "lng": -2.0938,
     "dataSources": {
@@ -3794,6 +4770,22 @@
       "stations": [
         "Stalybridge"
       ]
+    },
+    "census": {
+      "youngAdults": 18.6,
+      "children": 17.6,
+      "over65": 18.9,
+      "familiesWithKids": 28,
+      "livingAlone": 32.8,
+      "owned": 61.9,
+      "privateRented": 17.9,
+      "socialRented": 20,
+      "workFromHome": 24.2,
+      "publicTransport": 5.7,
+      "car": 58.2,
+      "walkOrCycle": 9.5,
+      "students": 5.4,
+      "retired": 22.9
     },
     "lat": 53.48386,
     "lng": -2.05649,
@@ -3860,6 +4852,22 @@
         "Hyde North"
       ]
     },
+    "census": {
+      "youngAdults": 19.3,
+      "children": 18.6,
+      "over65": 17.3,
+      "familiesWithKids": 30,
+      "livingAlone": 32.8,
+      "owned": 62.8,
+      "privateRented": 17.3,
+      "socialRented": 19.9,
+      "workFromHome": 25.2,
+      "publicTransport": 7,
+      "car": 57.6,
+      "walkOrCycle": 7.8,
+      "students": 6.1,
+      "retired": 21.1
+    },
     "lat": 53.45131,
     "lng": -2.07981,
     "dataSources": {
@@ -3923,6 +4931,22 @@
         "Hyde North"
       ]
     },
+    "census": {
+      "youngAdults": 20.2,
+      "children": 18.6,
+      "over65": 16,
+      "familiesWithKids": 29,
+      "livingAlone": 35.3,
+      "owned": 53.9,
+      "privateRented": 20,
+      "socialRented": 26.1,
+      "workFromHome": 21.6,
+      "publicTransport": 7.6,
+      "car": 56.5,
+      "walkOrCycle": 11.6,
+      "students": 5.7,
+      "retired": 19.3
+    },
     "lat": 53.47702,
     "lng": -2.08193,
     "dataSources": {
@@ -3984,6 +5008,22 @@
       "stations": [
         "Fairfield"
       ]
+    },
+    "census": {
+      "youngAdults": 19.4,
+      "children": 18.7,
+      "over65": 16.3,
+      "familiesWithKids": 30.6,
+      "livingAlone": 29.5,
+      "owned": 67,
+      "privateRented": 20.1,
+      "socialRented": 12.7,
+      "workFromHome": 25.9,
+      "publicTransport": 10.7,
+      "car": 53.9,
+      "walkOrCycle": 7.4,
+      "students": 6.6,
+      "retired": 19.9
     },
     "lat": 53.48078,
     "lng": -2.14474,
@@ -4047,6 +5087,22 @@
         "Mossley (Manchester)"
       ]
     },
+    "census": {
+      "youngAdults": 16.8,
+      "children": 17.8,
+      "over65": 18.2,
+      "familiesWithKids": 29.2,
+      "livingAlone": 31.1,
+      "owned": 70.5,
+      "privateRented": 17.3,
+      "socialRented": 12.1,
+      "workFromHome": 29.6,
+      "publicTransport": 5.7,
+      "car": 57.8,
+      "walkOrCycle": 5.2,
+      "students": 5.5,
+      "retired": 21.9
+    },
     "lat": 53.51818,
     "lng": -2.04625,
     "dataSources": {
@@ -4109,6 +5165,22 @@
         "Guide Bridge",
         "Fairfield"
       ]
+    },
+    "census": {
+      "youngAdults": 19.6,
+      "children": 18.6,
+      "over65": 17.4,
+      "familiesWithKids": 29.9,
+      "livingAlone": 32.6,
+      "owned": 62.9,
+      "privateRented": 18.9,
+      "socialRented": 18.1,
+      "workFromHome": 26.2,
+      "publicTransport": 8.5,
+      "car": 55.4,
+      "walkOrCycle": 8,
+      "students": 5.9,
+      "retired": 21.2
     },
     "lat": 53.47211,
     "lng": -2.12449,
@@ -4174,6 +5246,22 @@
         "Hale"
       ]
     },
+    "census": {
+      "youngAdults": 16.2,
+      "children": 19.4,
+      "over65": 17.7,
+      "familiesWithKids": 32.3,
+      "livingAlone": 29.9,
+      "owned": 72.5,
+      "privateRented": 20.1,
+      "socialRented": 7.4,
+      "workFromHome": 50,
+      "publicTransport": 3.6,
+      "car": 37.2,
+      "walkOrCycle": 8,
+      "students": 6.1,
+      "retired": 21.3
+    },
     "lat": 53.38809,
     "lng": -2.35146,
     "dataSources": {
@@ -4233,6 +5321,22 @@
       "cafes": 19,
       "culturalVenues": 4,
       "stations": []
+    },
+    "census": {
+      "youngAdults": 14.8,
+      "children": 19.3,
+      "over65": 19.2,
+      "familiesWithKids": 31.8,
+      "livingAlone": 30.6,
+      "owned": 73.6,
+      "privateRented": 18.4,
+      "socialRented": 8,
+      "workFromHome": 46.6,
+      "publicTransport": 5,
+      "car": 40.1,
+      "walkOrCycle": 6.9,
+      "students": 5.4,
+      "retired": 23.9
     },
     "lat": 53.42522,
     "lng": -2.32282,
@@ -4295,6 +5399,22 @@
       "stations": [
         "Trafford Park"
       ]
+    },
+    "census": {
+      "youngAdults": 19.7,
+      "children": 19.4,
+      "over65": 13.2,
+      "familiesWithKids": 31,
+      "livingAlone": 32,
+      "owned": 64.6,
+      "privateRented": 18.8,
+      "socialRented": 16.6,
+      "workFromHome": 38.3,
+      "publicTransport": 7.6,
+      "car": 42.2,
+      "walkOrCycle": 9.7,
+      "students": 6.9,
+      "retired": 16.3
     },
     "lat": 53.44609,
     "lng": -2.30742,
@@ -4359,6 +5479,22 @@
         "Chassen Road"
       ]
     },
+    "census": {
+      "youngAdults": 15,
+      "children": 16.9,
+      "over65": 21.4,
+      "familiesWithKids": 28.9,
+      "livingAlone": 29.4,
+      "owned": 76.8,
+      "privateRented": 11.6,
+      "socialRented": 11.6,
+      "workFromHome": 37.3,
+      "publicTransport": 4.1,
+      "car": 48.9,
+      "walkOrCycle": 8,
+      "students": 5.5,
+      "retired": 26
+    },
     "lat": 53.45762,
     "lng": -2.35776,
     "dataSources": {
@@ -4420,6 +5556,22 @@
       "stations": [
         "Navigation Road"
       ]
+    },
+    "census": {
+      "youngAdults": 14.5,
+      "children": 19.8,
+      "over65": 18.9,
+      "familiesWithKids": 33.2,
+      "livingAlone": 29.3,
+      "owned": 73.3,
+      "privateRented": 13.1,
+      "socialRented": 13.5,
+      "workFromHome": 42.4,
+      "publicTransport": 3.9,
+      "car": 44.8,
+      "walkOrCycle": 7.2,
+      "students": 6.1,
+      "retired": 23.5
     },
     "lat": 53.39432,
     "lng": -2.32463,
@@ -4484,6 +5636,22 @@
         "Altrincham"
       ]
     },
+    "census": {
+      "youngAdults": 13,
+      "children": 19.5,
+      "over65": 20.4,
+      "familiesWithKids": 33.1,
+      "livingAlone": 28.4,
+      "owned": 77.4,
+      "privateRented": 16.2,
+      "socialRented": 6.4,
+      "workFromHome": 50.8,
+      "publicTransport": 3.1,
+      "car": 37.8,
+      "walkOrCycle": 7.1,
+      "students": 6.6,
+      "retired": 24.5
+    },
     "lat": 53.38,
     "lng": -2.34018,
     "dataSources": {
@@ -4544,6 +5712,22 @@
       "culturalVenues": 0,
       "stations": []
     },
+    "census": {
+      "youngAdults": 12.7,
+      "children": 20.1,
+      "over65": 20.8,
+      "familiesWithKids": 36.3,
+      "livingAlone": 23.8,
+      "owned": 78.1,
+      "privateRented": 12.6,
+      "socialRented": 9.1,
+      "workFromHome": 43.5,
+      "publicTransport": 3,
+      "car": 46.4,
+      "walkOrCycle": 5.6,
+      "students": 7.6,
+      "retired": 24.2
+    },
     "lat": 53.36694,
     "lng": -2.31394,
     "dataSources": {
@@ -4603,6 +5787,22 @@
       "cafes": 2,
       "culturalVenues": 1,
       "stations": []
+    },
+    "census": {
+      "youngAdults": 18.5,
+      "children": 21.2,
+      "over65": 16.4,
+      "familiesWithKids": 32.8,
+      "livingAlone": 30,
+      "owned": 56.9,
+      "privateRented": 14.2,
+      "socialRented": 28.7,
+      "workFromHome": 25.5,
+      "publicTransport": 7.3,
+      "car": 57,
+      "walkOrCycle": 8.4,
+      "students": 5.9,
+      "retired": 19.5
     },
     "lat": 53.419,
     "lng": -2.42769,
@@ -4665,6 +5865,22 @@
       "stations": [
         "Flixton"
       ]
+    },
+    "census": {
+      "youngAdults": 14.1,
+      "children": 16.6,
+      "over65": 23.1,
+      "familiesWithKids": 26.5,
+      "livingAlone": 33.4,
+      "owned": 73.8,
+      "privateRented": 9.2,
+      "socialRented": 16.9,
+      "workFromHome": 34.4,
+      "publicTransport": 4.2,
+      "car": 53.6,
+      "walkOrCycle": 6.4,
+      "students": 5.2,
+      "retired": 27.8
     },
     "lat": 53.43352,
     "lng": -2.38537,
@@ -4730,6 +5946,22 @@
         "Ince (Manchester)"
       ]
     },
+    "census": {
+      "youngAdults": 21,
+      "children": 16.5,
+      "over65": 17.2,
+      "familiesWithKids": 25.3,
+      "livingAlone": 37.4,
+      "owned": 54.4,
+      "privateRented": 23.2,
+      "socialRented": 22,
+      "workFromHome": 19,
+      "publicTransport": 5.6,
+      "car": 57.3,
+      "walkOrCycle": 15.5,
+      "students": 5.7,
+      "retired": 20.5
+    },
     "lat": 53.54554,
     "lng": -2.62969,
     "dataSources": {
@@ -4789,6 +6021,22 @@
       "cafes": 4,
       "culturalVenues": 1,
       "stations": []
+    },
+    "census": {
+      "youngAdults": 18,
+      "children": 16.2,
+      "over65": 20.4,
+      "familiesWithKids": 27.9,
+      "livingAlone": 26.6,
+      "owned": 81.8,
+      "privateRented": 10.1,
+      "socialRented": 8,
+      "workFromHome": 29.2,
+      "publicTransport": 2,
+      "car": 63.7,
+      "walkOrCycle": 4,
+      "students": 5,
+      "retired": 25.8
     },
     "lat": 53.58649,
     "lng": -2.66408,
@@ -4852,6 +6100,22 @@
         "Gathurst"
       ]
     },
+    "census": {
+      "youngAdults": 14.4,
+      "children": 15.4,
+      "over65": 25.8,
+      "familiesWithKids": 25.7,
+      "livingAlone": 27.7,
+      "owned": 84.5,
+      "privateRented": 10,
+      "socialRented": 5.3,
+      "workFromHome": 26.9,
+      "publicTransport": 2.5,
+      "car": 65.5,
+      "walkOrCycle": 3.7,
+      "students": 4.9,
+      "retired": 31.2
+    },
     "lat": 53.57281,
     "lng": -2.69254,
     "dataSources": {
@@ -4913,6 +6177,22 @@
       "stations": [
         "Hindley"
       ]
+    },
+    "census": {
+      "youngAdults": 19.3,
+      "children": 18.4,
+      "over65": 16.9,
+      "familiesWithKids": 30,
+      "livingAlone": 31.9,
+      "owned": 58.4,
+      "privateRented": 18.1,
+      "socialRented": 23.1,
+      "workFromHome": 17.5,
+      "publicTransport": 6,
+      "car": 64.9,
+      "walkOrCycle": 9.3,
+      "students": 5.8,
+      "retired": 20.4
     },
     "lat": 53.53382,
     "lng": -2.58111,
@@ -4976,6 +6256,22 @@
         "Atherton"
       ]
     },
+    "census": {
+      "youngAdults": 19,
+      "children": 17.8,
+      "over65": 19,
+      "familiesWithKids": 28.1,
+      "livingAlone": 33.5,
+      "owned": 60.5,
+      "privateRented": 16.6,
+      "socialRented": 22.4,
+      "workFromHome": 22.2,
+      "publicTransport": 5.5,
+      "car": 62.6,
+      "walkOrCycle": 7.8,
+      "students": 5.1,
+      "retired": 22.4
+    },
     "lat": 53.52551,
     "lng": -2.48723,
     "dataSources": {
@@ -5035,6 +6331,22 @@
       "cafes": 12,
       "culturalVenues": 3,
       "stations": []
+    },
+    "census": {
+      "youngAdults": 19.8,
+      "children": 16.8,
+      "over65": 18,
+      "familiesWithKids": 26.7,
+      "livingAlone": 35.9,
+      "owned": 58.2,
+      "privateRented": 25.3,
+      "socialRented": 16.3,
+      "workFromHome": 19.2,
+      "publicTransport": 5.5,
+      "car": 61.2,
+      "walkOrCycle": 11.5,
+      "students": 5.2,
+      "retired": 21.2
     },
     "lat": 53.49735,
     "lng": -2.51883,
@@ -5096,6 +6408,22 @@
       "culturalVenues": 1,
       "stations": []
     },
+    "census": {
+      "youngAdults": 18.4,
+      "children": 16.8,
+      "over65": 20.2,
+      "familiesWithKids": 27.9,
+      "livingAlone": 29.9,
+      "owned": 69.3,
+      "privateRented": 14.7,
+      "socialRented": 15.8,
+      "workFromHome": 23.3,
+      "publicTransport": 3.5,
+      "car": 64.2,
+      "walkOrCycle": 7.5,
+      "students": 5.1,
+      "retired": 23.8
+    },
     "lat": 53.47533,
     "lng": -2.59769,
     "dataSources": {
@@ -5155,6 +6483,22 @@
       "cafes": 2,
       "culturalVenues": 0,
       "stations": []
+    },
+    "census": {
+      "youngAdults": 17.7,
+      "children": 16.6,
+      "over65": 20.8,
+      "familiesWithKids": 27.9,
+      "livingAlone": 28.4,
+      "owned": 74.8,
+      "privateRented": 12.5,
+      "socialRented": 12.5,
+      "workFromHome": 26.5,
+      "publicTransport": 2.9,
+      "car": 62.7,
+      "walkOrCycle": 6.4,
+      "students": 5.2,
+      "retired": 24.9
     },
     "lat": 53.47812,
     "lng": -2.5759,
@@ -5216,6 +6560,22 @@
       "culturalVenues": 1,
       "stations": []
     },
+    "census": {
+      "youngAdults": 16.2,
+      "children": 15.4,
+      "over65": 24.1,
+      "familiesWithKids": 25.9,
+      "livingAlone": 29,
+      "owned": 74.6,
+      "privateRented": 13.6,
+      "socialRented": 11.5,
+      "workFromHome": 22.8,
+      "publicTransport": 3.9,
+      "car": 64,
+      "walkOrCycle": 7.5,
+      "students": 5.3,
+      "retired": 28.3
+    },
     "lat": 53.48858,
     "lng": -2.63851,
     "dataSources": {
@@ -5275,6 +6635,22 @@
       "cafes": 1,
       "culturalVenues": 2,
       "stations": []
+    },
+    "census": {
+      "youngAdults": 18.6,
+      "children": 18,
+      "over65": 18.3,
+      "familiesWithKids": 29.8,
+      "livingAlone": 29.4,
+      "owned": 69.2,
+      "privateRented": 13.5,
+      "socialRented": 17,
+      "workFromHome": 27,
+      "publicTransport": 4.6,
+      "car": 61.1,
+      "walkOrCycle": 5.6,
+      "students": 5,
+      "retired": 22.5
     },
     "lat": 53.51399,
     "lng": -2.46725,

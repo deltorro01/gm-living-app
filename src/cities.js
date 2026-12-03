@@ -16,6 +16,7 @@ export const CITIES = {
     transitModesPlural: "buses, trams or trains", // "time spent on buses, trams or trains"
     mapCenter: [53.48, -2.24],
     hasTram: true,
+    subreddit: "manchester", // "See what locals say" links on the area guides
     // Photo on the home page's city card (credited there).
     homePhoto: {
       src: "/images/areas/salford-quays.jpg",
@@ -42,6 +43,7 @@ export const CITIES = {
     transitModesPlural: "buses, trains or ferries",
     mapCenter: [53.42, -2.95],
     hasTram: false, // hides the "With a tram stop" filter
+    subreddit: "Liverpool", // "See what locals say" links on the area guides
     homePhoto: {
       src: "/images/liverpool.jpg",
       width: 1280,
@@ -66,6 +68,7 @@ export const CITIES = {
     transitModesPlural: "buses or trains",
     mapCenter: [53.75, -1.7],
     hasTram: false, // hides the "With a tram stop" filter
+    subreddit: "Leeds", // "See what locals say" links on the area guides
     // "Where do you work?" (see src/workLocation.js). The first is the default
     // and matches centreLabel. Journey times are in each area's commuteMinutes.
     workLocations: [

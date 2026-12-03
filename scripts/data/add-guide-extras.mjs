@@ -11,6 +11,9 @@
 //              where the area's own `train` field is true, so the guide never
 //              lists stations for an area marked as having none. Names come
 //              from stations.json (national rail timetable) if it exists.
+//   census     "who lives here" shares (%) from census.json (census.mjs), when
+//              it has been run for the city: age mix, households, tenure,
+//              students, retired and travel to work (2021 Census).
 //
 // Usage: node scripts/data/add-guide-extras.mjs --city=liverpool
 // Run house-prices.mjs and osm-ratings.mjs for the city first.
@@ -28,6 +31,8 @@ const osm = byArea(osmFile);
 // has been run for this city; otherwise OpenStreetMap's stations.
 const stationsFile = await optionalOut("stations.json");
 const railStations = stationsFile && byArea(stationsFile);
+const censusFile = await optionalOut("census.json");
+const census = censusFile && byArea(censusFile);
 
 const TYPES = [
   ["flat", "F"],
@@ -52,11 +57,17 @@ const updated = areas.map((a) => {
     culturalVenues: o.culture,
     stations: a.train ? (railStations ? railStations[a.area].stationNames : o.stationNames) : [],
   };
+  let people = null;
+  if (census) {
+    if (!census[a.area]) throw new Error(`No Census figures for ${a.area}`);
+    const { area, neighbourhoods, population, ...shares } = census[a.area];
+    people = shares;
+  }
   // Keep the existing key order; put the new fields just before the map point.
   const out = {};
   for (const [key, value] of Object.entries(a)) {
-    if (key === "homeTypes" || key === "nearby") continue;
-    if (key === "lat") Object.assign(out, { homeTypes, nearby });
+    if (key === "homeTypes" || key === "nearby" || key === "census") continue;
+    if (key === "lat") Object.assign(out, { homeTypes, nearby }, people ? { census: people } : {});
     out[key] = value;
   }
   return out;

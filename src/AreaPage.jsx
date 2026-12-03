@@ -7,7 +7,7 @@ import SiteHeader from "./SiteHeader.jsx";
 import { workLocationsFor } from "./workLocation.js";
 import SiteFooter from "./SiteFooter.jsx";
 import { isInCentre, commuteShort } from "./commuteText.js";
-import { areaHighlights, areaComparisons } from "./areaSummary.js";
+import { areaHighlights, areaComparisons, areaTags, whoLivesHere } from "./areaSummary.js";
 
 const HOME_TYPES = [
   ["flat", "Flats"],
@@ -141,6 +141,13 @@ export function plainSources(area, city) {
     ]);
   }
 
+  if (area.census) {
+    out.push([
+      "Who lives here",
+      "The 2021 Census (Office for National Statistics), adding together the neighbourhoods within about a mile of the centre. The character tags at the top of the page are worked out from these figures and the others on this page.",
+    ]);
+  }
+
   if (ds.lifestyle) {
     out.push([
       "Other ratings",
@@ -209,6 +216,13 @@ export default function AreaPage({ area, areas, photo, city }) {
     ?.map((w) => [w, area.commuteMinutes?.[w.id]])
     .filter(([, minutes]) => minutes != null);
   const { goodFor, worthKnowing } = areaHighlights(area);
+  const tags = areaTags(area, areas);
+  const people = whoLivesHere(area, areas);
+  // "See what locals say": plain links to outside sites (nothing loads from them here).
+  const redditUrl = city.subreddit
+    ? `https://www.reddit.com/r/${city.subreddit}/search/?q=${encodeURIComponent(`"${area.area}"`)}&restrict_sr=1`
+    : null;
+  const mapsUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${area.area}, ${area.borough}`)}`;
   const comparisons = areaComparisons(area, areas, city, workLocations?.[0]?.name);
   const homeTypes = area.homeTypes && HOME_TYPES.filter(([key]) => area.homeTypes[key]?.share > 0);
   const near = area.nearby;
@@ -231,6 +245,15 @@ export default function AreaPage({ area, areas, photo, city }) {
           )}
           <div className="eyebrow">Area guide · {area.borough}</div>
           <h1>Living in {area.area}</h1>
+          {tags.length > 0 && (
+            <ul className="tag-row area-tags" aria-label="What it's like">
+              {tags.map((t) => (
+                <li key={t} className="tag">
+                  {t}
+                </li>
+              ))}
+            </ul>
+          )}
           <p className="intro-text">
             {area.area} is in {area.borough}, {commuteSentence(area, city)}. Typical rent is {money(area.averageRent)} a month,
             and homes sold for a median of {money(area.averageHousePrice)} over the last year.
@@ -331,6 +354,39 @@ export default function AreaPage({ area, areas, photo, city }) {
           </div>
         </div>
 
+        {people && (
+          <div className="panel section-gap">
+            <h2>Who lives here</h2>
+            <p className="intro-text">{people.summary}</p>
+            <p className="muted">{`From the 2021 Census, for the neighbourhoods within about a mile. In brackets: the typical area in ${city.regionInSentence ?? city.region}.`}</p>
+            <div className="fact-grid">
+              {people.people.map((f) => (
+                <div className="fact" key={f.key}>
+                  <span className="fact-label">{f.label}</span>
+                  <strong>
+                    {Math.round(f.value)}% <span className="fact-typical">({Math.round(f.typical)}%)</span>
+                  </strong>
+                </div>
+              ))}
+            </div>
+            <h3 className="spaced-top">Getting to work</h3>
+            <div className="fact-grid">
+              {people.travel.map((f) => (
+                <div className="fact" key={f.key}>
+                  <span className="fact-label">{f.label}</span>
+                  <strong>
+                    {Math.round(f.value)}% <span className="fact-typical">({Math.round(f.typical)}%)</span>
+                  </strong>
+                </div>
+              ))}
+            </div>
+            <p className="muted compact spaced-top">
+              The Census was taken in March 2021, during a lockdown, so far more people were working from home than
+              usual.
+            </p>
+          </div>
+        )}
+
         {(homeTypes?.length > 0 || near) && (
           <div className="panel section-gap">
             {homeTypes?.length > 0 && (
@@ -412,6 +468,21 @@ export default function AreaPage({ area, areas, photo, city }) {
                 ? "* Estimate. Safety and schools are based on official data, and green space on OpenStreetMap."
                 : "* Estimate. Safety and schools are based on official data."}
           </p>
+        </div>
+
+        <div className="panel section-gap">
+          <h2>See what locals say</h2>
+          <p className="muted">These open other websites in a new tab, where people share their own views of {area.area}.</p>
+          <div className="local-links">
+            {redditUrl && (
+              <a href={redditUrl} target="_blank" rel="noopener noreferrer" className="btn btn-secondary">
+                Search r/{city.subreddit} for {area.area}
+              </a>
+            )}
+            <a href={mapsUrl} target="_blank" rel="noopener noreferrer" className="btn btn-secondary">
+              See {area.area} on Google Maps
+            </a>
+          </div>
         </div>
 
         <div className="panel section-gap">
