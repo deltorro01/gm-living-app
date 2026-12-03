@@ -1761,3 +1761,33 @@ hr,
     font-size: 14px;
   }
 }
+
+/* Area guide: character tags, "who lives here" and local links */
+.area-tags {
+  list-style: none;
+  padding: 0;
+  margin: 10px 0 4px;
+}
+
+.area-tags .tag {
+  background: rgba(134, 59, 255, 0.08);
+  color: #5b21b6;
+  border-color: rgba(134, 59, 255, 0.18);
+}
+
+.fact-typical {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text-soft);
+}
+
+.local-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.local-links .btn {
+  text-decoration: none;
+}
