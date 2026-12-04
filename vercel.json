@@ -1,5 +1,12 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
+  "trailingSlash": false,
+  "redirects": [
+    { "source": "/manchester.html", "destination": "/manchester", "permanent": true },
+    { "source": "/liverpool.html", "destination": "/liverpool", "permanent": true },
+    { "source": "/leeds.html", "destination": "/leeds", "permanent": true },
+    { "source": "/index.html", "destination": "/", "permanent": true }
+  ],
   "rewrites": [
     {
       "source": "/manchester",

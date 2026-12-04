@@ -170,12 +170,17 @@ export function commuteSentence(area, city) {
     : `about ${area.commuteCityMinutes} minutes from ${city.centreLabel} by ${city.transitModes}`;
 }
 
+// The search-result description: kept under about 160 characters so Google
+// shows it in full.
 export function areaDescription(area, city) {
-  return (
-    `Living in ${area.area} (${area.borough}): typical rent ${money(area.averageRent)} a month, ` +
-    `homes selling for about ${money(area.averageHousePrice)}, ${commuteSentence(area, city)}. ` +
-    `Compare safety, schools, green space and more.`
-  );
+  const commute = isInCentre(area.commuteCityMinutes)
+    ? `in ${city.centreLabel}`
+    : `${area.commuteCityMinutes} min to ${city.centreLabel}`;
+  const facts =
+    `${area.area}, ${area.borough}: rent about ${money(area.averageRent)} a month, ` +
+    `homes about ${money(area.averageHousePrice)}, ${commute}.`;
+  const more = " Compare safety, schools and green space.";
+  return facts.length + more.length <= 160 ? facts + more : facts;
 }
 
 export function PhotoCredit({ photo }) {
