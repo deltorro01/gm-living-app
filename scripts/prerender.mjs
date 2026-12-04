@@ -6,7 +6,8 @@
 //      temporary folder.
 //   2. Writes the home page (dist/index.html) as the city chooser
 //      (src/HomePage.jsx), a plain page with no app JavaScript.
-//   3. For each city in src/cities.js: renders <App /> with its default
+//   3. For each city in src/cities.js (and, after its area guides, its
+//      "best areas" lists and comparison pages; see src/guides.js): renders <App /> with its default
 //      settings into <div id="root"> of the city's finder page (e.g.
 //      dist/manchester.html), keeping the fallback text after it and turning
 //      the area names in it into links; then writes a static guide page for
@@ -16,7 +17,7 @@
 //   4. Writes the privacy notice, the all-areas page (/areas), the header
 //      search list (dist/search-index.json), the "page not found" page
 //      (dist/404.html) and dist/sitemap.xml (home page, each city page, /areas
-//      and every area page).
+//      every area page, the "best areas" lists and the comparison pages).
 //   5. Deletes the temporary folder.
 //
 // On the finder pages, src/main.jsx replaces everything inside #root with the
@@ -124,7 +125,7 @@ const jsonLdTag = (data) => `  <script type="application/ld+json">${JSON.stringi
 
 // With noindex (the 404 page): no canonical link, no share URL, no breadcrumb,
 // and search engines are asked not to list it.
-function staticPageHtml(template, ssr, bodyHtml, { path, title, description, crumbs, photo, noindex = false }) {
+function staticPageHtml(template, ssr, bodyHtml, { path, title, description, crumbs, photo, noindex = false, jsonLd }) {
   const url = `${ssr.SITE_URL}${path}`;
 
   let html = template;
@@ -153,6 +154,7 @@ function staticPageHtml(template, ssr, bodyHtml, { path, title, description, cru
     html = replaceOnce(html, /\s*<meta property="og:url" content="[^"]*"\s*\/>/, "", "og:url");
   } else {
     html = html.replace("</head>", jsonLdTag(breadcrumbJson(ssr, crumbs)));
+    if (jsonLd) html = html.replace("</head>", jsonLdTag(jsonLd));
   }
 
   const { start, end } = rootSpan(html, "page template");
@@ -164,7 +166,10 @@ function sitemap(ssr, today) {
   for (const city of Object.values(ssr.CITIES)) {
     urls.push({ loc: `${ssr.SITE_URL}${city.path}`, priority: "0.9" });
     if (city === Object.values(ssr.CITIES)[0]) urls.push({ loc: `${ssr.SITE_URL}/areas`, priority: "0.6" });
-    for (const a of ssr.cityData[city.id].areas) urls.push({ loc: `${ssr.SITE_URL}${ssr.areaPath(a.area, city)}`, priority: "0.7" });
+    const areas = ssr.cityData[city.id].areas;
+    for (const list of [...ssr.guides.BEST_LISTS, ssr.guides.CHEAPEST_LIST]) urls.push({ loc: `${ssr.SITE_URL}${ssr.guides.listPath(list, city)}`, priority: "0.8" });
+    for (const a of areas) urls.push({ loc: `${ssr.SITE_URL}${ssr.areaPath(a.area, city)}`, priority: "0.7" });
+    for (const [a, b] of ssr.guides.comparePairs(areas)) urls.push({ loc: `${ssr.SITE_URL}${ssr.guides.comparePath(a, b, city)}`, priority: "0.5" });
   }
   return (
     '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
@@ -258,6 +263,86 @@ try {
     }
     console.log(`wrote ${areas.length} area pages to dist${city.path}/<area>/index.html`);
     pageCount += 1 + areas.length;
+
+    // 3b. "Best areas" lists, e.g. /manchester/best-areas-for-families
+    const { guides } = ssr;
+    const slugs = new Set(areas.map((a) => ssr.areaSlug(a.area)));
+    for (const s of [...guides.ALL_LIST_SLUGS, "compare"]) {
+      if (slugs.has(s)) throw new Error(`${city.id}: an area guide would clash with /${city.id}/${s}`);
+    }
+    const inDist = (path) => resolve(dist, path.replace(/^\//, ""));
+    for (const list of [...guides.BEST_LISTS, guides.CHEAPEST_LIST]) {
+      const cheapest = list === guides.CHEAPEST_LIST;
+      const ranked = cheapest ? guides.cheapestNearCentre(city, areas) : guides.bestAreas(list, city, areas);
+      const path = guides.listPath(list, city);
+      const heading = guides.listHeading(list, city);
+      const body = renderToStaticMarkup(React.createElement(ssr.BestAreasPage, { list, city, areas, ranked, photos }));
+      // Titles and descriptions are kept short enough for Google to show in full.
+      const fullTitle = `Best Areas to Live in ${guides.guideName(city)} for ${list.whoTitle}`;
+      const describe = (n) => {
+        const top = ranked.slice(0, n).map((a) => a.area).join(", ");
+        return cheapest
+          ? `The ${city.region} areas with the lowest rents within ${list.minutes} minutes of ${city.centreLabel}, including ${top}.`
+          : `The top 10 areas in ${city.region} for ${list.who}, ranked on cost, commute, safety and schools: ${top} and more.`;
+      };
+      const description = [3, 2, 1].map(describe).find((d) => d.length <= 160) ?? describe(1);
+      await mkdir(inDist(path), { recursive: true });
+      await writeFile(
+        resolve(inDist(path), "index.html"),
+        staticPageHtml(template, ssr, body, {
+          path,
+          title: cheapest
+            ? `Cheapest Areas to Rent Near ${city.name} City Centre`
+            : fullTitle.length <= 60
+              ? fullTitle
+              : fullTitle.replace("Best Areas to Live in", "Best Areas in"),
+          description,
+          crumbs: [
+            ["Home", "/"],
+            [`${city.name} areas`, city.path],
+            [heading, path],
+          ],
+          photo: photos[ranked[0].area],
+          jsonLd: {
+            "@context": "https://schema.org",
+            "@type": "ItemList",
+            name: heading,
+            itemListElement: ranked.map((a, i) => ({
+              "@type": "ListItem",
+              position: i + 1,
+              name: a.area,
+              url: `${ssr.SITE_URL}${ssr.areaPath(a.area, city)}`,
+            })),
+          },
+        })
+      );
+      pageCount += 1;
+    }
+
+    // 3c. Comparisons of neighbouring areas, e.g. /manchester/compare/sale-vs-timperley
+    const pairs = guides.comparePairs(areas);
+    const ranks = guides.lifeStageRanks(city, areas);
+    for (const [a, b] of pairs) {
+      const path = guides.comparePath(a, b, city);
+      const body = renderToStaticMarkup(React.createElement(ssr.ComparePage, { a, b, city, areas, photos, ranks, pairs }));
+      await mkdir(inDist(path), { recursive: true });
+      await writeFile(
+        resolve(inDist(path), "index.html"),
+        staticPageHtml(template, ssr, body, {
+          path,
+          title: ssr.compareTitle(a, b),
+          description: ssr.compareDescription(a, b, city),
+          crumbs: [
+            ["Home", "/"],
+            [`${city.name} areas`, city.path],
+            [`${a.area} vs ${b.area}`, path],
+          ],
+          photo: photos[a.area] ?? photos[b.area],
+        })
+      );
+    }
+    pageCount += pairs.length;
+    console.log(`wrote 5 lists and ${pairs.length} comparison pages for ${city.id}`);
   }
 
   // 4. Privacy notice

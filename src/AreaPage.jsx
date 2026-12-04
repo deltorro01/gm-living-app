@@ -8,6 +8,7 @@ import { workLocationsFor } from "./workLocation.js";
 import SiteFooter from "./SiteFooter.jsx";
 import { isInCentre, commuteShort } from "./commuteText.js";
 import { areaHighlights, areaComparisons, areaTags, whoLivesHere } from "./areaSummary.js";
+import { listPlaces, comparisonsFor } from "./guides.js";
 
 const HOME_TYPES = [
   ["flat", "Flats"],
@@ -28,10 +29,10 @@ function distanceKm(a, b) {
   return 2 * 6371 * Math.asin(Math.sqrt(h));
 }
 
-const LEVEL = { 1: "Very low", 2: "Low", 3: "Average", 4: "High", 5: "Very high" };
+export const LEVEL = { 1: "Very low", 2: "Low", 3: "Average", 4: "High", 5: "Very high" };
 
 // [field, label, based on official data?]
-const RATINGS = [
+export const RATINGS = [
   ["safety", "Safety", true],
   ["schools", "Schools", true],
   ["greenSpace", "Green space", false],
@@ -231,6 +232,9 @@ export default function AreaPage({ area, areas, photo, city }) {
   const comparisons = areaComparisons(area, areas, city, workLocations?.[0]?.name);
   const homeTypes = area.homeTypes && HOME_TYPES.filter(([key]) => area.homeTypes[key]?.share > 0);
   const near = area.nearby;
+  // Links to the "best areas" lists this area makes, and its comparison pages.
+  const inLists = listPlaces(area, city, areas);
+  const compareWith = comparisonsFor(area, areas, city);
 
   return (
     <div className="app-shell">
@@ -508,6 +512,36 @@ export default function AreaPage({ area, areas, photo, city }) {
             {(allFromData || near) && " Map data © OpenStreetMap contributors, available under the Open Database Licence."}
           </p>
         </div>
+
+        {(compareWith.length > 0 || inLists.length > 0) && (
+          <div className="panel section-gap">
+            {inLists.length > 0 && (
+              <>
+                <h2>{`${area.area} in our lists`}</h2>
+                <ul className="glance-list plain">
+                  {inLists.map((p) => (
+                    <li key={p.path}>
+                      {`Number ${p.position} in `}
+                      <a href={p.path}>{p.text}</a>
+                    </li>
+                  ))}
+                </ul>
+              </>
+            )}
+            {compareWith.length > 0 && (
+              <>
+                <h2 className={inLists.length > 0 ? "spaced-top" : undefined}>{`Compare ${area.area} with nearby areas`}</h2>
+                <ul className="area-link-list">
+                  {compareWith.map((c) => (
+                    <li key={c.path}>
+                      <a href={c.path}>{`${area.area} vs ${c.other.area}`}</a>
+                    </li>
+                  ))}
+                </ul>
+              </>
+            )}
+          </div>
+        )}
 
         <div className="panel section-gap">
           <h2>Areas near {area.area}</h2>

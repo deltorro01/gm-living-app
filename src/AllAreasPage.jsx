@@ -6,6 +6,7 @@
 import SiteHeader from "./SiteHeader.jsx";
 import SiteFooter from "./SiteFooter.jsx";
 import { areaPath } from "./slug.js";
+import GuideLinks from "./GuideLinks.jsx";
 
 // cities: [{ city, areas }]
 export default function AllAreasPage({ cities }) {
@@ -48,6 +49,20 @@ export default function AllAreasPage({ cities }) {
               ))}
             </section>
           ))}
+        </div>
+
+        <div className="panel section-gap">
+          <h2>Best areas lists</h2>
+          <div className="guide-columns">
+            {cities.map(({ city }) => (
+              <div key={city.id}>
+                <h3>
+                  <a href={city.path}>{city.region}</a>
+                </h3>
+                <GuideLinks city={city} />
+              </div>
+            ))}
+          </div>
         </div>
 
         <SiteFooter />
