@@ -4,6 +4,7 @@
 import SiteHeader from "./SiteHeader.jsx";
 import SiteFooter from "./SiteFooter.jsx";
 import { PhotoCredit } from "./AreaPage.jsx";
+import GuideLinks from "./GuideLinks.jsx";
 
 // cities: [{ city, areas }] in the order to show them.
 export default function HomePage({ cities }) {
@@ -42,6 +43,19 @@ export default function HomePage({ cities }) {
               </section>
             );
           })}
+        </div>
+
+        <div className="panel section-gap">
+          <h2>Best areas to live</h2>
+          <p className="muted">Top 10 lists for different households, ranked by our finder.</p>
+          <div className="guide-columns">
+            {cities.map(({ city }) => (
+              <div key={city.id}>
+                <h3>{city.region}</h3>
+                <GuideLinks city={city} />
+              </div>
+            ))}
+          </div>
         </div>
 
         <SiteFooter />

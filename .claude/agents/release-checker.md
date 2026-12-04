@@ -19,10 +19,12 @@ Work from the project root. Read `CLAUDE.md` first for the project rules.
 4. **Output checks** (in `dist/`):
    - `dist/index.html` exists and contains the city chooser (a link to each city path).
    - Each city's page file exists (see `pageFile` in `src/cities.js`, e.g. `dist/manchester.html`) and contains prerendered text inside the root element, not an empty `<div id="root"></div>`.
-   - The number of `dist/<city>/*/index.html` area guide pages equals that city's area count.
-   - Every area guide page has a non-empty `<title>`, a `<meta name="description">` and a `<link rel="canonical">`. Report any duplicate titles.
+   - The number of area guide pages equals that city's area count. Area guides are the `dist/<city>/*/index.html` folders, except the five list folders (`best-areas-for-*` and `cheapest-areas-near-the-city-centre`).
+   - Each city has those five "best areas" list pages, each listing 10 areas (fewer only for the cheapest list if few areas are within 30 minutes).
+   - Each city has comparison pages at `dist/<city>/compare/*/index.html` (a-vs-b). The build output says how many (`wrote 5 lists and N comparison pages`); check the folder count matches. 274 in total at the time of writing.
+   - Every area guide, list and comparison page has a non-empty `<title>`, a `<meta name="description">` and a `<link rel="canonical">`. Report any duplicate titles.
    - `dist/privacy/index.html` exists.
-   - `dist/sitemap.xml` exists and its `<loc>` count equals 1 (home) + number of cities + all area pages (the privacy page is deliberately not listed; 210 at the time of writing). If the count doesn't match, read the `sitemap` function in `scripts/prerender.mjs` to see what it should contain before calling it a failure.
+   - `dist/sitemap.xml` exists and its `<loc>` count equals 1 (home) + 1 (`/areas`) + number of cities + all area guides + 5 lists per city + all comparison pages (the privacy and 404 pages are deliberately not listed; 500 at the time of writing). If the count doesn't match, read the `sitemap` function in `scripts/prerender.mjs` to see what it should contain before calling it a failure.
    - No file in `dist/` contains `@example.com` (rule 5 in `CLAUDE.md`).
 
 5. **Headers sanity.** Confirm `vercel.json` is valid JSON (`node -e "JSON.parse(require('fs').readFileSync('vercel.json','utf8'))"`).

@@ -59,6 +59,7 @@ export const CITIES = {
     id: "leeds",
     name: "Leeds",
     region: "West Yorkshire",
+    guideName: "Leeds & West Yorkshire", // page titles, e.g. "Best Areas to Live in Leeds & West Yorkshire for Families"
     path: "/leeds",
     pageFile: "leeds.html",
     centreLabel: "Leeds city centre",
