@@ -1,6 +1,6 @@
 # How the match score works
 
-This document describes how each area's match score is calculated in `src/App.jsx`. Any change to these rules changes the rankings, so it should be agreed and tested before it is made (see "Change history" at the end).
+This document describes how each area's match score is calculated in `src/scoring.js` (used by the finder in `src/App.jsx` and by the "best areas" lists). Any change to these rules changes the rankings, so it should be agreed and tested before it is made (see "Change history" at the end).
 
 ## Overview
 

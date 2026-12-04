@@ -12,11 +12,13 @@ Read this file first in every session. Then read `DECISIONS.md` before changing 
 
 The home page (`/`) is a city chooser. Live at https://www.whereshouldiliveinthe.uk/, hosted on Vercel from the `main` branch.
 
-Stack: React 18, Vite 6, Leaflet (results map), plain CSS, self-hosted fonts via `@fontsource`. No TypeScript, no router library. The build is `vite build && node scripts/prerender.mjs`. The prerender step writes the HTML that search engines read, the area guide pages and the sitemap, so a build is not complete until it has run.
+Stack: React 18, Vite 6, Leaflet (results map), plain CSS, self-hosted fonts via `@fontsource`. No TypeScript, no router library. The build is `vite build && node scripts/prerender.mjs`. The prerender step writes the HTML that search engines read, the area guide pages, the "best areas" lists, the comparison pages and the sitemap, so a build is not complete until it has run.
 
 ## Key files
 
-- `src/App.jsx`: the finder (form, scoring, results).
+- `src/App.jsx`: the finder (form and results).
+- `src/scoring.js`: the match scoring, shared by the finder and the "best areas" lists. Rule 1 below applies to it.
+- `src/guides.js`, `src/BestAreasPage.jsx`, `src/ComparePage.jsx`: the "best areas" lists (five per city) and comparisons of neighbouring areas. New cities get them automatically; see "Adding a city" in `README.md`.
 - `src/cities.js`: settings for each city. Adding a city starts here; follow "Adding a city" in `README.md`.
 - `src/workLocation.js`: "Where do you work?" for cities with several work locations. It must leave cities without work locations unchanged.
 - `src/data/<city>/areas.json`: each city's dataset. This is the only place area data lives. It includes `BuyURL` and `RentURL`, which must be kept.

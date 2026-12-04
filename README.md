@@ -50,7 +50,7 @@ To look at the finished build, including the area guide pages, run `npm run prev
 - `public/consent.js`: the cookie banner. Google Analytics only loads after a visitor clicks "Accept"; "Reject" is just as easy, the choice is remembered in the browser, and "Cookie settings" in the footer reopens the banner. The Google Analytics ID lives here, not in the HTML pages.
 - `src/PrivacyPage.jsx`: the privacy notice at `/privacy`. Update it if the site starts using another service that handles visitors' information.
 - `src/slug.js`: turns area names into page addresses (`Hale Barns` becomes `/manchester/hale-barns`).
-- `scripts/prerender.mjs`: runs after `vite build`. It writes the app's HTML into the home and city pages so search engines can read it, links the area names on each city page, writes the area guide pages to `dist/<city>/<area>/index.html`, and writes `dist/sitemap.xml`. The sitemap is generated, so there is no `public/sitemap.xml` to edit.
+- `scripts/prerender.mjs`: runs after `vite build`. It writes the app's HTML into the home and city pages so search engines can read it, links the area names on each city page, writes the area guide pages to `dist/<city>/<area>/index.html`, the "best areas" lists to `dist/<city>/best-areas-for-<who>/` and the comparisons to `dist/<city>/compare/<a>-vs-<b>/`, and writes `dist/sitemap.xml`. The sitemap is generated, so there is no `public/sitemap.xml` to edit.
 - `scripts/data/`: scripts that calculate figures from official data (see "Data sources" below).
 
 ## Data sources
@@ -136,8 +136,16 @@ These are the steps that worked for Liverpool and Leeds. Each city takes a few s
    - Copy a city page to `<city>.html`, change its title, description, address and share image, and list its areas by borough in the fallback text.
    - Add `<city>.html` to `vite.config.js`.
    - Add a `/<city>` rewrite to `vercel.json`. Leave the headers alone unless a new outside service is added.
-   - The home page card, header menu, area guides and sitemap all follow from `src/cities.js`.
-10. **Check:** run `npm run build`, then `npm run preview`. Check the new finder, several area guides and a phone-sized window. Check that the other cities' results haven't changed. Push the branch, review the Vercel preview, then merge to `main`.
+   - The home page card, header menu, area guides, "best areas" lists, comparison pages and sitemap all follow from `src/cities.js`.
+   - If the city's name alone undersells the region in page titles, set `guideName` (Leeds uses "Leeds & West Yorkshire"). Lists use `centreLabel` for "near the city centre" and the first of `workLocations` for commute wording, so check both read well.
+   - No area may be called the same as a list page or "compare" (for example an area named "Compare"): the build stops with an error if one would clash.
+10. **Check:** run `npm run build`, then `npm run preview`. The build prints `wrote 5 lists and N comparison pages for <city>`. Check:
+   - The new finder, several area guides, and a phone-sized window.
+   - The five lists at `/<city>/best-areas-for-families`, `-for-young-professionals`, `-for-first-time-buyers`, `-for-downsizers` and `/<city>/cheapest-areas-near-the-city-centre`. Each should show 10 areas that look sensible for that household. The cheapest list only counts areas within 30 minutes of the centre, so it can be shorter.
+   - Two or three comparison pages (linked from the bottom of each area guide).
+   - That the other cities' results haven't changed.
+   - Then update the expected numbers in `.claude/agents/release-checker.md` (area count, comparison page total and sitemap total), and run the release checker.
+   - Push the branch, review the Vercel preview, then merge to `main`, and resubmit `sitemap.xml` in Google Search Console.
 
 ## Hosting
 
