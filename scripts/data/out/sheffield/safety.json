@@ -1,0 +1,439 @@
+{
+  "source": "English Indices of Deprivation 2025, Crime domain",
+  "results": [
+    {
+      "area": "Sheffield City Centre",
+      "neighbourhoods": 27,
+      "population": 57778,
+      "crimeDecile": 2.8,
+      "crimeScore": 0.729
+    },
+    {
+      "area": "Kelham Island",
+      "neighbourhoods": 23,
+      "population": 46881,
+      "crimeDecile": 2.8,
+      "crimeScore": 0.757
+    },
+    {
+      "area": "Broomhill",
+      "neighbourhoods": 39,
+      "population": 67242,
+      "crimeDecile": 6.3,
+      "crimeScore": -0.235
+    },
+    {
+      "area": "Crookes",
+      "neighbourhoods": 33,
+      "population": 55734,
+      "crimeDecile": 6.7,
+      "crimeScore": -0.331
+    },
+    {
+      "area": "Walkley",
+      "neighbourhoods": 30,
+      "population": 49019,
+      "crimeDecile": 5.3,
+      "crimeScore": 0.04
+    },
+    {
+      "area": "Hillsborough",
+      "neighbourhoods": 26,
+      "population": 39117,
+      "crimeDecile": 4.9,
+      "crimeScore": 0.195
+    },
+    {
+      "area": "Ecclesall",
+      "neighbourhoods": 25,
+      "population": 41670,
+      "crimeDecile": 8.2,
+      "crimeScore": -0.889
+    },
+    {
+      "area": "Nether Edge",
+      "neighbourhoods": 36,
+      "population": 60464,
+      "crimeDecile": 5.1,
+      "crimeScore": 0.058
+    },
+    {
+      "area": "Sharrow",
+      "neighbourhoods": 35,
+      "population": 62375,
+      "crimeDecile": 5,
+      "crimeScore": 0.122
+    },
+    {
+      "area": "Meersbrook",
+      "neighbourhoods": 31,
+      "population": 51385,
+      "crimeDecile": 4.1,
+      "crimeScore": 0.381
+    },
+    {
+      "area": "Heeley",
+      "neighbourhoods": 31,
+      "population": 53953,
+      "crimeDecile": 3.5,
+      "crimeScore": 0.546
+    },
+    {
+      "area": "Fulwood",
+      "neighbourhoods": 10,
+      "population": 16000,
+      "crimeDecile": 8.7,
+      "crimeScore": -1.027
+    },
+    {
+      "area": "Ranmoor",
+      "neighbourhoods": 23,
+      "population": 39228,
+      "crimeDecile": 8.4,
+      "crimeScore": -0.89
+    },
+    {
+      "area": "Crosspool",
+      "neighbourhoods": 27,
+      "population": 45084,
+      "crimeDecile": 8,
+      "crimeScore": -0.738
+    },
+    {
+      "area": "Dore",
+      "neighbourhoods": 11,
+      "population": 18455,
+      "crimeDecile": 8.1,
+      "crimeScore": -0.765
+    },
+    {
+      "area": "Totley",
+      "neighbourhoods": 8,
+      "population": 13830,
+      "crimeDecile": 7.5,
+      "crimeScore": -0.567
+    },
+    {
+      "area": "Woodseats",
+      "neighbourhoods": 25,
+      "population": 40269,
+      "crimeDecile": 5.5,
+      "crimeScore": -0.054
+    },
+    {
+      "area": "Norton",
+      "neighbourhoods": 15,
+      "population": 23754,
+      "crimeDecile": 3.9,
+      "crimeScore": 0.48
+    },
+    {
+      "area": "Gleadless",
+      "neighbourhoods": 24,
+      "population": 36707,
+      "crimeDecile": 3.4,
+      "crimeScore": 0.668
+    },
+    {
+      "area": "Handsworth",
+      "neighbourhoods": 19,
+      "population": 32500,
+      "crimeDecile": 3.6,
+      "crimeScore": 0.568
+    },
+    {
+      "area": "Darnall",
+      "neighbourhoods": 13,
+      "population": 23268,
+      "crimeDecile": 3.3,
+      "crimeScore": 0.574
+    },
+    {
+      "area": "Firth Park",
+      "neighbourhoods": 25,
+      "population": 46151,
+      "crimeDecile": 2.1,
+      "crimeScore": 0.929
+    },
+    {
+      "area": "Stannington",
+      "neighbourhoods": 14,
+      "population": 21368,
+      "crimeDecile": 6.9,
+      "crimeScore": -0.417
+    },
+    {
+      "area": "Chapeltown",
+      "neighbourhoods": 11,
+      "population": 16660,
+      "crimeDecile": 7.1,
+      "crimeScore": -0.455
+    },
+    {
+      "area": "High Green",
+      "neighbourhoods": 13,
+      "population": 20043,
+      "crimeDecile": 6.3,
+      "crimeScore": -0.198
+    },
+    {
+      "area": "Stocksbridge",
+      "neighbourhoods": 9,
+      "population": 13631,
+      "crimeDecile": 5.3,
+      "crimeScore": -0.01
+    },
+    {
+      "area": "Mosborough",
+      "neighbourhoods": 12,
+      "population": 19393,
+      "crimeDecile": 5.4,
+      "crimeScore": 0.086
+    },
+    {
+      "area": "Beighton",
+      "neighbourhoods": 11,
+      "population": 15345,
+      "crimeDecile": 5.3,
+      "crimeScore": -0.009
+    },
+    {
+      "area": "Rotherham Town Centre",
+      "neighbourhoods": 14,
+      "population": 26060,
+      "crimeDecile": 1.8,
+      "crimeScore": 1.113
+    },
+    {
+      "area": "Wickersley",
+      "neighbourhoods": 16,
+      "population": 24457,
+      "crimeDecile": 6.4,
+      "crimeScore": -0.211
+    },
+    {
+      "area": "Whiston",
+      "neighbourhoods": 8,
+      "population": 14034,
+      "crimeDecile": 6.1,
+      "crimeScore": -0.172
+    },
+    {
+      "area": "Rawmarsh",
+      "neighbourhoods": 12,
+      "population": 18310,
+      "crimeDecile": 2.8,
+      "crimeScore": 0.7
+    },
+    {
+      "area": "Maltby",
+      "neighbourhoods": 12,
+      "population": 17604,
+      "crimeDecile": 4.1,
+      "crimeScore": 0.401
+    },
+    {
+      "area": "Dinnington",
+      "neighbourhoods": 13,
+      "population": 18230,
+      "crimeDecile": 5.4,
+      "crimeScore": 0.095
+    },
+    {
+      "area": "Wath upon Dearne",
+      "neighbourhoods": 10,
+      "population": 17131,
+      "crimeDecile": 4.4,
+      "crimeScore": 0.263
+    },
+    {
+      "area": "Swallownest",
+      "neighbourhoods": 10,
+      "population": 15399,
+      "crimeDecile": 5.4,
+      "crimeScore": 0.064
+    },
+    {
+      "area": "Bramley",
+      "neighbourhoods": 17,
+      "population": 25878,
+      "crimeDecile": 6.5,
+      "crimeScore": -0.221
+    },
+    {
+      "area": "Kimberworth",
+      "neighbourhoods": 15,
+      "population": 23034,
+      "crimeDecile": 2.6,
+      "crimeScore": 0.807
+    },
+    {
+      "area": "Brinsworth",
+      "neighbourhoods": 10,
+      "population": 16683,
+      "crimeDecile": 5.8,
+      "crimeScore": -0.07
+    },
+    {
+      "area": "Barnsley Town Centre",
+      "neighbourhoods": 23,
+      "population": 39564,
+      "crimeDecile": 2.5,
+      "crimeScore": 0.89
+    },
+    {
+      "area": "Penistone",
+      "neighbourhoods": 7,
+      "population": 12470,
+      "crimeDecile": 7.9,
+      "crimeScore": -0.673
+    },
+    {
+      "area": "Darton",
+      "neighbourhoods": 8,
+      "population": 13255,
+      "crimeDecile": 5.9,
+      "crimeScore": -0.074
+    },
+    {
+      "area": "Cawthorne",
+      "neighbourhoods": 1,
+      "population": 1289,
+      "crimeDecile": 9,
+      "crimeScore": -0.833
+    },
+    {
+      "area": "Hoyland",
+      "neighbourhoods": 12,
+      "population": 19448,
+      "crimeDecile": 3.4,
+      "crimeScore": 0.53
+    },
+    {
+      "area": "Wombwell",
+      "neighbourhoods": 12,
+      "population": 20830,
+      "crimeDecile": 3.6,
+      "crimeScore": 0.507
+    },
+    {
+      "area": "Royston",
+      "neighbourhoods": 9,
+      "population": 14261,
+      "crimeDecile": 3.4,
+      "crimeScore": 0.525
+    },
+    {
+      "area": "Dodworth",
+      "neighbourhoods": 7,
+      "population": 11112,
+      "crimeDecile": 6.3,
+      "crimeScore": -0.198
+    },
+    {
+      "area": "Mapplewell",
+      "neighbourhoods": 10,
+      "population": 16172,
+      "crimeDecile": 4.5,
+      "crimeScore": 0.22
+    },
+    {
+      "area": "Goldthorpe",
+      "neighbourhoods": 10,
+      "population": 16626,
+      "crimeDecile": 2.1,
+      "crimeScore": 1.035
+    },
+    {
+      "area": "Doncaster City Centre",
+      "neighbourhoods": 21,
+      "population": 33510,
+      "crimeDecile": 1.8,
+      "crimeScore": 1.289
+    },
+    {
+      "area": "Bessacarr",
+      "neighbourhoods": 14,
+      "population": 22092,
+      "crimeDecile": 5.4,
+      "crimeScore": 0.02
+    },
+    {
+      "area": "Cantley",
+      "neighbourhoods": 11,
+      "population": 17034,
+      "crimeDecile": 4.9,
+      "crimeScore": 0.162
+    },
+    {
+      "area": "Bawtry",
+      "neighbourhoods": 2,
+      "population": 3981,
+      "crimeDecile": 4.4,
+      "crimeScore": 0.21
+    },
+    {
+      "area": "Tickhill",
+      "neighbourhoods": 4,
+      "population": 5263,
+      "crimeDecile": 7.4,
+      "crimeScore": -0.476
+    },
+    {
+      "area": "Sprotbrough",
+      "neighbourhoods": 6,
+      "population": 8722,
+      "crimeDecile": 5.3,
+      "crimeScore": 0.005
+    },
+    {
+      "area": "Thorne",
+      "neighbourhoods": 8,
+      "population": 13452,
+      "crimeDecile": 3.4,
+      "crimeScore": 0.52
+    },
+    {
+      "area": "Armthorpe",
+      "neighbourhoods": 13,
+      "population": 18982,
+      "crimeDecile": 4.5,
+      "crimeScore": 0.336
+    },
+    {
+      "area": "Mexborough",
+      "neighbourhoods": 15,
+      "population": 22747,
+      "crimeDecile": 2.8,
+      "crimeScore": 0.784
+    },
+    {
+      "area": "Conisbrough",
+      "neighbourhoods": 9,
+      "population": 14797,
+      "crimeDecile": 2.5,
+      "crimeScore": 0.924
+    },
+    {
+      "area": "Hatfield",
+      "neighbourhoods": 10,
+      "population": 15495,
+      "crimeDecile": 3.2,
+      "crimeScore": 0.64
+    },
+    {
+      "area": "Balby",
+      "neighbourhoods": 17,
+      "population": 27812,
+      "crimeDecile": 2.2,
+      "crimeScore": 1.043
+    },
+    {
+      "area": "Adwick le Street",
+      "neighbourhoods": 10,
+      "population": 15058,
+      "crimeDecile": 2.5,
+      "crimeScore": 0.952
+    }
+  ]
+}

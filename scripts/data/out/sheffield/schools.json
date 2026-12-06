@@ -1,0 +1,563 @@
+{
+  "source": "Ofsted state-funded schools inspections and outcomes",
+  "results": [
+    {
+      "area": "Sheffield City Centre",
+      "primarySchools": 10,
+      "primaryKm": 2,
+      "secondarySchools": 4,
+      "secondaryKm": 3,
+      "reportCards": 2,
+      "score": 3.12
+    },
+    {
+      "area": "Kelham Island",
+      "primarySchools": 8,
+      "primaryKm": 2,
+      "secondarySchools": 7,
+      "secondaryKm": 3,
+      "reportCards": 3,
+      "score": 3.15
+    },
+    {
+      "area": "Broomhill",
+      "primarySchools": 11,
+      "primaryKm": 2,
+      "secondarySchools": 9,
+      "secondaryKm": 3,
+      "reportCards": 3,
+      "score": 3.4
+    },
+    {
+      "area": "Crookes",
+      "primarySchools": 13,
+      "primaryKm": 2,
+      "secondarySchools": 6,
+      "secondaryKm": 3,
+      "reportCards": 2,
+      "score": 3.46
+    },
+    {
+      "area": "Walkley",
+      "primarySchools": 10,
+      "primaryKm": 2,
+      "secondarySchools": 7,
+      "secondaryKm": 3,
+      "reportCards": 3,
+      "score": 3.46
+    },
+    {
+      "area": "Hillsborough",
+      "primarySchools": 11,
+      "primaryKm": 2,
+      "secondarySchools": 4,
+      "secondaryKm": 3,
+      "reportCards": 3,
+      "score": 3.24
+    },
+    {
+      "area": "Ecclesall",
+      "primarySchools": 12,
+      "primaryKm": 2,
+      "secondarySchools": 6,
+      "secondaryKm": 3,
+      "reportCards": 2,
+      "score": 3.6
+    },
+    {
+      "area": "Nether Edge",
+      "primarySchools": 14,
+      "primaryKm": 2,
+      "secondarySchools": 7,
+      "secondaryKm": 3,
+      "reportCards": 5,
+      "score": 3.52
+    },
+    {
+      "area": "Sharrow",
+      "primarySchools": 14,
+      "primaryKm": 2,
+      "secondarySchools": 8,
+      "secondaryKm": 3,
+      "reportCards": 5,
+      "score": 3.56
+    },
+    {
+      "area": "Meersbrook",
+      "primarySchools": 14,
+      "primaryKm": 2,
+      "secondarySchools": 5,
+      "secondaryKm": 3,
+      "reportCards": 5,
+      "score": 3.48
+    },
+    {
+      "area": "Heeley",
+      "primarySchools": 12,
+      "primaryKm": 2,
+      "secondarySchools": 6,
+      "secondaryKm": 3,
+      "reportCards": 5,
+      "score": 3.46
+    },
+    {
+      "area": "Fulwood",
+      "primarySchools": 9,
+      "primaryKm": 3,
+      "secondarySchools": 4,
+      "secondaryKm": 3,
+      "reportCards": 1,
+      "score": 3.65
+    },
+    {
+      "area": "Ranmoor",
+      "primarySchools": 9,
+      "primaryKm": 2,
+      "secondarySchools": 6,
+      "secondaryKm": 3,
+      "reportCards": 1,
+      "score": 3.6
+    },
+    {
+      "area": "Crosspool",
+      "primarySchools": 10,
+      "primaryKm": 2,
+      "secondarySchools": 5,
+      "secondaryKm": 3,
+      "reportCards": 1,
+      "score": 3.57
+    },
+    {
+      "area": "Dore",
+      "primarySchools": 4,
+      "primaryKm": 2,
+      "secondarySchools": 2,
+      "secondaryKm": 3,
+      "reportCards": 1,
+      "score": 3.8
+    },
+    {
+      "area": "Totley",
+      "primarySchools": 3,
+      "primaryKm": 2,
+      "secondarySchools": 1,
+      "secondaryKm": 3,
+      "reportCards": 1,
+      "score": 4.18
+    },
+    {
+      "area": "Woodseats",
+      "primarySchools": 15,
+      "primaryKm": 2,
+      "secondarySchools": 4,
+      "secondaryKm": 3,
+      "reportCards": 4,
+      "score": 3.52
+    },
+    {
+      "area": "Norton",
+      "primarySchools": 7,
+      "primaryKm": 2,
+      "secondarySchools": 2,
+      "secondaryKm": 3,
+      "reportCards": 1,
+      "score": 3.36
+    },
+    {
+      "area": "Gleadless",
+      "primarySchools": 9,
+      "primaryKm": 2,
+      "secondarySchools": 5,
+      "secondaryKm": 3,
+      "reportCards": 3,
+      "score": 3.14
+    },
+    {
+      "area": "Handsworth",
+      "primarySchools": 9,
+      "primaryKm": 2,
+      "secondarySchools": 3,
+      "secondaryKm": 3,
+      "reportCards": 0,
+      "score": 3.03
+    },
+    {
+      "area": "Darnall",
+      "primarySchools": 7,
+      "primaryKm": 2,
+      "secondarySchools": 3,
+      "secondaryKm": 3,
+      "reportCards": 1,
+      "score": 2.86
+    },
+    {
+      "area": "Firth Park",
+      "primarySchools": 13,
+      "primaryKm": 2,
+      "secondarySchools": 6,
+      "secondaryKm": 3,
+      "reportCards": 4,
+      "score": 2.86
+    },
+    {
+      "area": "Stannington",
+      "primarySchools": 6,
+      "primaryKm": 2,
+      "secondarySchools": 3,
+      "secondaryKm": 3,
+      "reportCards": 1,
+      "score": 3.83
+    },
+    {
+      "area": "Chapeltown",
+      "primarySchools": 6,
+      "primaryKm": 2,
+      "secondarySchools": 1,
+      "secondaryKm": 3,
+      "reportCards": 3,
+      "score": 3.18
+    },
+    {
+      "area": "High Green",
+      "primarySchools": 7,
+      "primaryKm": 2,
+      "secondarySchools": 1,
+      "secondaryKm": 3,
+      "reportCards": 4,
+      "score": 3.16
+    },
+    {
+      "area": "Stocksbridge",
+      "primarySchools": 4,
+      "primaryKm": 2,
+      "secondarySchools": 1,
+      "secondaryKm": 3,
+      "reportCards": 1,
+      "score": 2.67
+    },
+    {
+      "area": "Mosborough",
+      "primarySchools": 8,
+      "primaryKm": 2,
+      "secondarySchools": 3,
+      "secondaryKm": 3,
+      "reportCards": 3,
+      "score": 3.11
+    },
+    {
+      "area": "Beighton",
+      "primarySchools": 7,
+      "primaryKm": 2,
+      "secondarySchools": 2,
+      "secondaryKm": 3,
+      "reportCards": 3,
+      "score": 2.91
+    },
+    {
+      "area": "Rotherham Town Centre",
+      "primarySchools": 9,
+      "primaryKm": 2,
+      "secondarySchools": 5,
+      "secondaryKm": 3,
+      "reportCards": 2,
+      "score": 3.17
+    },
+    {
+      "area": "Wickersley",
+      "primarySchools": 6,
+      "primaryKm": 2,
+      "secondarySchools": 2,
+      "secondaryKm": 3,
+      "reportCards": 2,
+      "score": 3.21
+    },
+    {
+      "area": "Whiston",
+      "primarySchools": 6,
+      "primaryKm": 2,
+      "secondarySchools": 2,
+      "secondaryKm": 3,
+      "reportCards": 3,
+      "score": 3.38
+    },
+    {
+      "area": "Rawmarsh",
+      "primarySchools": 7,
+      "primaryKm": 2,
+      "secondarySchools": 3,
+      "secondaryKm": 3,
+      "reportCards": 3,
+      "score": 3.24
+    },
+    {
+      "area": "Maltby",
+      "primarySchools": 5,
+      "primaryKm": 2,
+      "secondarySchools": 1,
+      "secondaryKm": 3,
+      "reportCards": 3,
+      "score": 3.09
+    },
+    {
+      "area": "Dinnington",
+      "primarySchools": 6,
+      "primaryKm": 2,
+      "secondarySchools": 1,
+      "secondaryKm": 3,
+      "reportCards": 1,
+      "score": 2.36
+    },
+    {
+      "area": "Wath upon Dearne",
+      "primarySchools": 5,
+      "primaryKm": 2,
+      "secondarySchools": 3,
+      "secondaryKm": 3,
+      "reportCards": 3,
+      "score": 3.06
+    },
+    {
+      "area": "Swallownest",
+      "primarySchools": 6,
+      "primaryKm": 2,
+      "secondarySchools": 2,
+      "secondaryKm": 3,
+      "reportCards": 3,
+      "score": 2.93
+    },
+    {
+      "area": "Bramley",
+      "primarySchools": 6,
+      "primaryKm": 2,
+      "secondarySchools": 1,
+      "secondaryKm": 3,
+      "reportCards": 2,
+      "score": 3.21
+    },
+    {
+      "area": "Kimberworth",
+      "primarySchools": 8,
+      "primaryKm": 2,
+      "secondarySchools": 3,
+      "secondaryKm": 3,
+      "reportCards": 3,
+      "score": 3.26
+    },
+    {
+      "area": "Brinsworth",
+      "primarySchools": 6,
+      "primaryKm": 2,
+      "secondarySchools": 2,
+      "secondaryKm": 3,
+      "reportCards": 2,
+      "score": 2.98
+    },
+    {
+      "area": "Barnsley Town Centre",
+      "primarySchools": 10,
+      "primaryKm": 2,
+      "secondarySchools": 3,
+      "secondaryKm": 3,
+      "reportCards": 1,
+      "score": 3.31
+    },
+    {
+      "area": "Penistone",
+      "primarySchools": 3,
+      "primaryKm": 2,
+      "secondarySchools": 1,
+      "secondaryKm": 3,
+      "reportCards": 0,
+      "score": 3.25
+    },
+    {
+      "area": "Darton",
+      "primarySchools": 3,
+      "primaryKm": 3,
+      "secondarySchools": 1,
+      "secondaryKm": 3,
+      "reportCards": 1,
+      "score": 3.21
+    },
+    {
+      "area": "Cawthorne",
+      "primarySchools": 3,
+      "primaryKm": 3,
+      "secondarySchools": 1,
+      "secondaryKm": 3,
+      "reportCards": 0,
+      "score": 3.25
+    },
+    {
+      "area": "Hoyland",
+      "primarySchools": 6,
+      "primaryKm": 2,
+      "secondarySchools": 1,
+      "secondaryKm": 3,
+      "reportCards": 1,
+      "score": 3.15
+    },
+    {
+      "area": "Wombwell",
+      "primarySchools": 6,
+      "primaryKm": 2,
+      "secondarySchools": 1,
+      "secondaryKm": 3,
+      "reportCards": 1,
+      "score": 3.23
+    },
+    {
+      "area": "Royston",
+      "primarySchools": 5,
+      "primaryKm": 2,
+      "secondarySchools": 1,
+      "secondaryKm": 3,
+      "reportCards": 0,
+      "score": 2.63
+    },
+    {
+      "area": "Dodworth",
+      "primarySchools": 11,
+      "primaryKm": 3,
+      "secondarySchools": 2,
+      "secondaryKm": 3,
+      "reportCards": 1,
+      "score": 3.37
+    },
+    {
+      "area": "Mapplewell",
+      "primarySchools": 4,
+      "primaryKm": 2,
+      "secondarySchools": 1,
+      "secondaryKm": 3,
+      "reportCards": 3,
+      "score": 3.22
+    },
+    {
+      "area": "Goldthorpe",
+      "primarySchools": 7,
+      "primaryKm": 2,
+      "secondarySchools": 1,
+      "secondaryKm": 3,
+      "reportCards": 1,
+      "score": 3.21
+    },
+    {
+      "area": "Doncaster City Centre",
+      "primarySchools": 7,
+      "primaryKm": 2,
+      "secondarySchools": 5,
+      "secondaryKm": 3,
+      "reportCards": 2,
+      "score": 3.29
+    },
+    {
+      "area": "Bessacarr",
+      "primarySchools": 4,
+      "primaryKm": 2,
+      "secondarySchools": 1,
+      "secondaryKm": 3,
+      "reportCards": 0,
+      "score": 3.25
+    },
+    {
+      "area": "Cantley",
+      "primarySchools": 5,
+      "primaryKm": 2,
+      "secondarySchools": 2,
+      "secondaryKm": 3,
+      "reportCards": 0,
+      "score": 3.25
+    },
+    {
+      "area": "Bawtry",
+      "primarySchools": 3,
+      "primaryKm": 4,
+      "secondarySchools": 1,
+      "secondaryKm": 3,
+      "reportCards": 0,
+      "score": 3.25
+    },
+    {
+      "area": "Tickhill",
+      "primarySchools": 4,
+      "primaryKm": 4,
+      "secondarySchools": 1,
+      "secondaryKm": 4,
+      "reportCards": 2,
+      "score": 3.22
+    },
+    {
+      "area": "Sprotbrough",
+      "primarySchools": 5,
+      "primaryKm": 2,
+      "secondarySchools": 3,
+      "secondaryKm": 4,
+      "reportCards": 3,
+      "score": 3.29
+    },
+    {
+      "area": "Thorne",
+      "primarySchools": 3,
+      "primaryKm": 2,
+      "secondarySchools": 1,
+      "secondaryKm": 3,
+      "reportCards": 1,
+      "score": 3.23
+    },
+    {
+      "area": "Armthorpe",
+      "primarySchools": 3,
+      "primaryKm": 2,
+      "secondarySchools": 3,
+      "secondaryKm": 3,
+      "reportCards": 1,
+      "score": 3.36
+    },
+    {
+      "area": "Mexborough",
+      "primarySchools": 6,
+      "primaryKm": 2,
+      "secondarySchools": 3,
+      "secondaryKm": 3,
+      "reportCards": 2,
+      "score": 3.1
+    },
+    {
+      "area": "Conisbrough",
+      "primarySchools": 6,
+      "primaryKm": 2,
+      "secondarySchools": 1,
+      "secondaryKm": 3,
+      "reportCards": 2,
+      "score": 3.58
+    },
+    {
+      "area": "Hatfield",
+      "primarySchools": 5,
+      "primaryKm": 2,
+      "secondarySchools": 1,
+      "secondaryKm": 3,
+      "reportCards": 1,
+      "score": 3.21
+    },
+    {
+      "area": "Balby",
+      "primarySchools": 8,
+      "primaryKm": 2,
+      "secondarySchools": 5,
+      "secondaryKm": 3,
+      "reportCards": 2,
+      "score": 3.15
+    },
+    {
+      "area": "Adwick le Street",
+      "primarySchools": 5,
+      "primaryKm": 2,
+      "secondarySchools": 2,
+      "secondaryKm": 3,
+      "reportCards": 1,
+      "score": 3.28
+    }
+  ]
+}

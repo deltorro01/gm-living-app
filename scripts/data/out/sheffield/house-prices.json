@@ -1,0 +1,1209 @@
+{
+  "period": "2025-09 to 2026-08",
+  "boroughTypeMedian": {
+    "Sheffield": {
+      "D": 385000,
+      "S": 224000,
+      "T": 195000,
+      "F": 145000
+    },
+    "Rotherham": {
+      "D": 310000,
+      "S": 187000,
+      "T": 138000,
+      "F": 105000
+    },
+    "Barnsley": {
+      "D": 300000,
+      "S": 180000,
+      "T": 137000,
+      "F": 103000
+    },
+    "Doncaster": {
+      "D": 285000,
+      "S": 170000,
+      "T": 125000,
+      "F": 108000
+    }
+  },
+  "results": [
+    {
+      "area": "Sheffield City Centre",
+      "medianPrice": 141000,
+      "sales": 242,
+      "radiusKm": 1.5,
+      "flatShare": 77,
+      "typeShare": {
+        "detached": 2,
+        "semi": 7,
+        "terraced": 14,
+        "flat": 77
+      },
+      "typeMedian": {
+        "D": null,
+        "S": 215000,
+        "T": 172000,
+        "F": 123000
+      }
+    },
+    {
+      "area": "Kelham Island",
+      "medianPrice": 147000,
+      "sales": 225,
+      "radiusKm": 1.5,
+      "flatShare": 68,
+      "typeShare": {
+        "detached": 0,
+        "semi": 12,
+        "terraced": 20,
+        "flat": 68
+      },
+      "typeMedian": {
+        "D": null,
+        "S": 200000,
+        "T": 173000,
+        "F": 127000
+      }
+    },
+    {
+      "area": "Broomhill",
+      "medianPrice": 277000,
+      "sales": 502,
+      "radiusKm": 1.5,
+      "flatShare": 23,
+      "typeShare": {
+        "detached": 6,
+        "semi": 18,
+        "terraced": 54,
+        "flat": 23
+      },
+      "typeMedian": {
+        "D": 434000,
+        "S": 365000,
+        "T": 275000,
+        "F": 163000
+      }
+    },
+    {
+      "area": "Crookes",
+      "medianPrice": 260000,
+      "sales": 517,
+      "radiusKm": 1.5,
+      "flatShare": 14,
+      "typeShare": {
+        "detached": 9,
+        "semi": 22,
+        "terraced": 55,
+        "flat": 14
+      },
+      "typeMedian": {
+        "D": 365000,
+        "S": 325000,
+        "T": 247000,
+        "F": 160000
+      }
+    },
+    {
+      "area": "Walkley",
+      "medianPrice": 230000,
+      "sales": 490,
+      "radiusKm": 1.5,
+      "flatShare": 13,
+      "typeShare": {
+        "detached": 4,
+        "semi": 17,
+        "terraced": 66,
+        "flat": 13
+      },
+      "typeMedian": {
+        "D": 342000,
+        "S": 281000,
+        "T": 228000,
+        "F": 133000
+      }
+    },
+    {
+      "area": "Hillsborough",
+      "medianPrice": 220000,
+      "sales": 432,
+      "radiusKm": 1.5,
+      "flatShare": 8,
+      "typeShare": {
+        "detached": 5,
+        "semi": 22,
+        "terraced": 65,
+        "flat": 8
+      },
+      "typeMedian": {
+        "D": 335000,
+        "S": 250000,
+        "T": 210000,
+        "F": 139000
+      }
+    },
+    {
+      "area": "Ecclesall",
+      "medianPrice": 363000,
+      "sales": 340,
+      "radiusKm": 1.5,
+      "flatShare": 21,
+      "typeShare": {
+        "detached": 14,
+        "semi": 36,
+        "terraced": 29,
+        "flat": 21
+      },
+      "typeMedian": {
+        "D": 618000,
+        "S": 425000,
+        "T": 339000,
+        "F": 198000
+      }
+    },
+    {
+      "area": "Nether Edge",
+      "medianPrice": 240000,
+      "sales": 523,
+      "radiusKm": 1.5,
+      "flatShare": 18,
+      "typeShare": {
+        "detached": 7,
+        "semi": 24,
+        "terraced": 50,
+        "flat": 18
+      },
+      "typeMedian": {
+        "D": 520000,
+        "S": 298000,
+        "T": 232000,
+        "F": 170000
+      }
+    },
+    {
+      "area": "Sharrow",
+      "medianPrice": 243000,
+      "sales": 477,
+      "radiusKm": 1.5,
+      "flatShare": 19,
+      "typeShare": {
+        "detached": 6,
+        "semi": 19,
+        "terraced": 56,
+        "flat": 19
+      },
+      "typeMedian": {
+        "D": 568000,
+        "S": 350000,
+        "T": 240000,
+        "F": 165000
+      }
+    },
+    {
+      "area": "Meersbrook",
+      "medianPrice": 215000,
+      "sales": 371,
+      "radiusKm": 1.5,
+      "flatShare": 10,
+      "typeShare": {
+        "detached": 6,
+        "semi": 33,
+        "terraced": 51,
+        "flat": 10
+      },
+      "typeMedian": {
+        "D": 390000,
+        "S": 250000,
+        "T": 206000,
+        "F": 133000
+      }
+    },
+    {
+      "area": "Heeley",
+      "medianPrice": 215000,
+      "sales": 347,
+      "radiusKm": 1.5,
+      "flatShare": 12,
+      "typeShare": {
+        "detached": 5,
+        "semi": 30,
+        "terraced": 52,
+        "flat": 12
+      },
+      "typeMedian": {
+        "D": 372000,
+        "S": 250000,
+        "T": 215000,
+        "F": 117000
+      }
+    },
+    {
+      "area": "Fulwood",
+      "medianPrice": 486000,
+      "sales": 137,
+      "radiusKm": 1.5,
+      "flatShare": 19,
+      "typeShare": {
+        "detached": 47,
+        "semi": 28,
+        "terraced": 7,
+        "flat": 19
+      },
+      "typeMedian": {
+        "D": 627000,
+        "S": 465000,
+        "T": 355000,
+        "F": 185000
+      }
+    },
+    {
+      "area": "Ranmoor",
+      "medianPrice": 370000,
+      "sales": 333,
+      "radiusKm": 1.5,
+      "flatShare": 24,
+      "typeShare": {
+        "detached": 19,
+        "semi": 30,
+        "terraced": 27,
+        "flat": 24
+      },
+      "typeMedian": {
+        "D": 613000,
+        "S": 425000,
+        "T": 340000,
+        "F": 200000
+      }
+    },
+    {
+      "area": "Crosspool",
+      "medianPrice": 285000,
+      "sales": 393,
+      "radiusKm": 1.5,
+      "flatShare": 22,
+      "typeShare": {
+        "detached": 12,
+        "semi": 22,
+        "terraced": 44,
+        "flat": 22
+      },
+      "typeMedian": {
+        "D": 553000,
+        "S": 377000,
+        "T": 267000,
+        "F": 200000
+      }
+    },
+    {
+      "area": "Dore",
+      "medianPrice": 530000,
+      "sales": 116,
+      "radiusKm": 1.5,
+      "flatShare": 13,
+      "typeShare": {
+        "detached": 51,
+        "semi": 28,
+        "terraced": 9,
+        "flat": 13
+      },
+      "typeMedian": {
+        "D": 675000,
+        "S": 509000,
+        "T": 263000,
+        "F": 225000
+      }
+    },
+    {
+      "area": "Totley",
+      "medianPrice": 423000,
+      "sales": 112,
+      "radiusKm": 1.5,
+      "flatShare": 12,
+      "typeShare": {
+        "detached": 38,
+        "semi": 38,
+        "terraced": 13,
+        "flat": 12
+      },
+      "typeMedian": {
+        "D": 560000,
+        "S": 418000,
+        "T": 258000,
+        "F": 220000
+      }
+    },
+    {
+      "area": "Woodseats",
+      "medianPrice": 246000,
+      "sales": 452,
+      "radiusKm": 1.5,
+      "flatShare": 13,
+      "typeShare": {
+        "detached": 7,
+        "semi": 32,
+        "terraced": 47,
+        "flat": 13
+      },
+      "typeMedian": {
+        "D": 450000,
+        "S": 280000,
+        "T": 226000,
+        "F": 160000
+      }
+    },
+    {
+      "area": "Norton",
+      "medianPrice": 250000,
+      "sales": 187,
+      "radiusKm": 1.5,
+      "flatShare": 14,
+      "typeShare": {
+        "detached": 21,
+        "semi": 34,
+        "terraced": 30,
+        "flat": 14
+      },
+      "typeMedian": {
+        "D": 425000,
+        "S": 272000,
+        "T": 168000,
+        "F": 125000
+      }
+    },
+    {
+      "area": "Gleadless",
+      "medianPrice": 175000,
+      "sales": 271,
+      "radiusKm": 1.5,
+      "flatShare": 8,
+      "typeShare": {
+        "detached": 8,
+        "semi": 63,
+        "terraced": 20,
+        "flat": 8
+      },
+      "typeMedian": {
+        "D": 259000,
+        "S": 186000,
+        "T": 132000,
+        "F": 133000
+      }
+    },
+    {
+      "area": "Handsworth",
+      "medianPrice": 191000,
+      "sales": 201,
+      "radiusKm": 1.5,
+      "flatShare": 8,
+      "typeShare": {
+        "detached": 9,
+        "semi": 69,
+        "terraced": 13,
+        "flat": 8
+      },
+      "typeMedian": {
+        "D": 315000,
+        "S": 195000,
+        "T": 185000,
+        "F": 129000
+      }
+    },
+    {
+      "area": "Darnall",
+      "medianPrice": 157000,
+      "sales": 82,
+      "radiusKm": 1.5,
+      "flatShare": 5,
+      "typeShare": {
+        "detached": 1,
+        "semi": 50,
+        "terraced": 44,
+        "flat": 5
+      },
+      "typeMedian": {
+        "D": null,
+        "S": 170000,
+        "T": 141000,
+        "F": null
+      }
+    },
+    {
+      "area": "Firth Park",
+      "medianPrice": 141000,
+      "sales": 188,
+      "radiusKm": 1.5,
+      "flatShare": 6,
+      "typeShare": {
+        "detached": 5,
+        "semi": 50,
+        "terraced": 39,
+        "flat": 6
+      },
+      "typeMedian": {
+        "D": 196000,
+        "S": 161000,
+        "T": 132000,
+        "F": 118000
+      }
+    },
+    {
+      "area": "Stannington",
+      "medianPrice": 275000,
+      "sales": 175,
+      "radiusKm": 1.5,
+      "flatShare": 6,
+      "typeShare": {
+        "detached": 27,
+        "semi": 45,
+        "terraced": 22,
+        "flat": 6
+      },
+      "typeMedian": {
+        "D": 381000,
+        "S": 283000,
+        "T": 191000,
+        "F": 175000
+      }
+    },
+    {
+      "area": "Chapeltown",
+      "medianPrice": 217000,
+      "sales": 176,
+      "radiusKm": 1.5,
+      "flatShare": 9,
+      "typeShare": {
+        "detached": 20,
+        "semi": 49,
+        "terraced": 21,
+        "flat": 9
+      },
+      "typeMedian": {
+        "D": 348000,
+        "S": 225000,
+        "T": 175000,
+        "F": 133000
+      }
+    },
+    {
+      "area": "High Green",
+      "medianPrice": 213000,
+      "sales": 205,
+      "radiusKm": 1.5,
+      "flatShare": 6,
+      "typeShare": {
+        "detached": 27,
+        "semi": 45,
+        "terraced": 21,
+        "flat": 6
+      },
+      "typeMedian": {
+        "D": 335000,
+        "S": 215000,
+        "T": 156000,
+        "F": 135000
+      }
+    },
+    {
+      "area": "Stocksbridge",
+      "medianPrice": 181000,
+      "sales": 149,
+      "radiusKm": 1.5,
+      "flatShare": 3,
+      "typeShare": {
+        "detached": 21,
+        "semi": 44,
+        "terraced": 33,
+        "flat": 3
+      },
+      "typeMedian": {
+        "D": 302000,
+        "S": 188000,
+        "T": 161000,
+        "F": null
+      }
+    },
+    {
+      "area": "Mosborough",
+      "medianPrice": 220000,
+      "sales": 149,
+      "radiusKm": 1.5,
+      "flatShare": 6,
+      "typeShare": {
+        "detached": 30,
+        "semi": 39,
+        "terraced": 26,
+        "flat": 6
+      },
+      "typeMedian": {
+        "D": 352000,
+        "S": 213000,
+        "T": 159000,
+        "F": 127000
+      }
+    },
+    {
+      "area": "Beighton",
+      "medianPrice": 203000,
+      "sales": 148,
+      "radiusKm": 1.5,
+      "flatShare": 1,
+      "typeShare": {
+        "detached": 30,
+        "semi": 45,
+        "terraced": 24,
+        "flat": 1
+      },
+      "typeMedian": {
+        "D": 305000,
+        "S": 195000,
+        "T": 160000,
+        "F": null
+      }
+    },
+    {
+      "area": "Rotherham Town Centre",
+      "medianPrice": 115000,
+      "sales": 124,
+      "radiusKm": 1.5,
+      "flatShare": 15,
+      "typeShare": {
+        "detached": 9,
+        "semi": 40,
+        "terraced": 37,
+        "flat": 15
+      },
+      "typeMedian": {
+        "D": 284000,
+        "S": 170000,
+        "T": 87000,
+        "F": 81000
+      }
+    },
+    {
+      "area": "Wickersley",
+      "medianPrice": 220000,
+      "sales": 210,
+      "radiusKm": 1.5,
+      "flatShare": 6,
+      "typeShare": {
+        "detached": 33,
+        "semi": 42,
+        "terraced": 20,
+        "flat": 6
+      },
+      "typeMedian": {
+        "D": 338000,
+        "S": 201000,
+        "T": 165000,
+        "F": 118000
+      }
+    },
+    {
+      "area": "Whiston",
+      "medianPrice": 239000,
+      "sales": 164,
+      "radiusKm": 1.5,
+      "flatShare": 3,
+      "typeShare": {
+        "detached": 25,
+        "semi": 68,
+        "terraced": 4,
+        "flat": 3
+      },
+      "typeMedian": {
+        "D": 350000,
+        "S": 220000,
+        "T": 145000,
+        "F": 108000
+      }
+    },
+    {
+      "area": "Rawmarsh",
+      "medianPrice": 155000,
+      "sales": 147,
+      "radiusKm": 1.5,
+      "flatShare": 3,
+      "typeShare": {
+        "detached": 18,
+        "semi": 54,
+        "terraced": 25,
+        "flat": 3
+      },
+      "typeMedian": {
+        "D": 250000,
+        "S": 160000,
+        "T": 120000,
+        "F": null
+      }
+    },
+    {
+      "area": "Maltby",
+      "medianPrice": 165000,
+      "sales": 143,
+      "radiusKm": 1.5,
+      "flatShare": 3,
+      "typeShare": {
+        "detached": 31,
+        "semi": 35,
+        "terraced": 30,
+        "flat": 3
+      },
+      "typeMedian": {
+        "D": 240000,
+        "S": 165000,
+        "T": 110000,
+        "F": 70000
+      }
+    },
+    {
+      "area": "Dinnington",
+      "medianPrice": 185000,
+      "sales": 154,
+      "radiusKm": 1.5,
+      "flatShare": 1,
+      "typeShare": {
+        "detached": 32,
+        "semi": 51,
+        "terraced": 17,
+        "flat": 1
+      },
+      "typeMedian": {
+        "D": 290000,
+        "S": 180000,
+        "T": 131000,
+        "F": null
+      }
+    },
+    {
+      "area": "Wath upon Dearne",
+      "medianPrice": 178000,
+      "sales": 146,
+      "radiusKm": 1.5,
+      "flatShare": 3,
+      "typeShare": {
+        "detached": 21,
+        "semi": 34,
+        "terraced": 43,
+        "flat": 3
+      },
+      "typeMedian": {
+        "D": 290000,
+        "S": 188000,
+        "T": 138000,
+        "F": null
+      }
+    },
+    {
+      "area": "Swallownest",
+      "medianPrice": 200000,
+      "sales": 135,
+      "radiusKm": 1.5,
+      "flatShare": 2,
+      "typeShare": {
+        "detached": 26,
+        "semi": 54,
+        "terraced": 18,
+        "flat": 2
+      },
+      "typeMedian": {
+        "D": 318000,
+        "S": 192000,
+        "T": 154000,
+        "F": null
+      }
+    },
+    {
+      "area": "Bramley",
+      "medianPrice": 220000,
+      "sales": 234,
+      "radiusKm": 1.5,
+      "flatShare": 5,
+      "typeShare": {
+        "detached": 39,
+        "semi": 38,
+        "terraced": 18,
+        "flat": 5
+      },
+      "typeMedian": {
+        "D": 330000,
+        "S": 200000,
+        "T": 165000,
+        "F": 112000
+      }
+    },
+    {
+      "area": "Kimberworth",
+      "medianPrice": 155000,
+      "sales": 180,
+      "radiusKm": 1.5,
+      "flatShare": 4,
+      "typeShare": {
+        "detached": 13,
+        "semi": 48,
+        "terraced": 36,
+        "flat": 4
+      },
+      "typeMedian": {
+        "D": 223000,
+        "S": 170000,
+        "T": 110000,
+        "F": 82000
+      }
+    },
+    {
+      "area": "Brinsworth",
+      "medianPrice": 195000,
+      "sales": 118,
+      "radiusKm": 1.5,
+      "flatShare": 0,
+      "typeShare": {
+        "detached": 16,
+        "semi": 68,
+        "terraced": 16,
+        "flat": 0
+      },
+      "typeMedian": {
+        "D": 295000,
+        "S": 190000,
+        "T": 125000,
+        "F": null
+      }
+    },
+    {
+      "area": "Barnsley Town Centre",
+      "medianPrice": 135000,
+      "sales": 308,
+      "radiusKm": 1.5,
+      "flatShare": 14,
+      "typeShare": {
+        "detached": 7,
+        "semi": 24,
+        "terraced": 55,
+        "flat": 14
+      },
+      "typeMedian": {
+        "D": 312000,
+        "S": 185000,
+        "T": 126000,
+        "F": 100000
+      }
+    },
+    {
+      "area": "Penistone",
+      "medianPrice": 243000,
+      "sales": 132,
+      "radiusKm": 1.5,
+      "flatShare": 11,
+      "typeShare": {
+        "detached": 36,
+        "semi": 32,
+        "terraced": 21,
+        "flat": 11
+      },
+      "typeMedian": {
+        "D": 375000,
+        "S": 228000,
+        "T": 181000,
+        "F": 128000
+      }
+    },
+    {
+      "area": "Darton",
+      "medianPrice": 215000,
+      "sales": 139,
+      "radiusKm": 1.5,
+      "flatShare": 5,
+      "typeShare": {
+        "detached": 32,
+        "semi": 37,
+        "terraced": 26,
+        "flat": 5
+      },
+      "typeMedian": {
+        "D": 363000,
+        "S": 197000,
+        "T": 159000,
+        "F": 127000
+      }
+    },
+    {
+      "area": "Cawthorne",
+      "medianPrice": 293000,
+      "sales": 36,
+      "radiusKm": 2.5,
+      "flatShare": 0,
+      "typeShare": {
+        "detached": 47,
+        "semi": 36,
+        "terraced": 17,
+        "flat": 0
+      },
+      "typeMedian": {
+        "D": 445000,
+        "S": 185000,
+        "T": 195000,
+        "F": null
+      }
+    },
+    {
+      "area": "Hoyland",
+      "medianPrice": 173000,
+      "sales": 143,
+      "radiusKm": 1.5,
+      "flatShare": 6,
+      "typeShare": {
+        "detached": 20,
+        "semi": 50,
+        "terraced": 24,
+        "flat": 6
+      },
+      "typeMedian": {
+        "D": 290000,
+        "S": 175000,
+        "T": 125000,
+        "F": 96000
+      }
+    },
+    {
+      "area": "Wombwell",
+      "medianPrice": 170000,
+      "sales": 197,
+      "radiusKm": 1.5,
+      "flatShare": 3,
+      "typeShare": {
+        "detached": 18,
+        "semi": 38,
+        "terraced": 41,
+        "flat": 3
+      },
+      "typeMedian": {
+        "D": 275000,
+        "S": 185000,
+        "T": 121000,
+        "F": 86000
+      }
+    },
+    {
+      "area": "Royston",
+      "medianPrice": 187000,
+      "sales": 160,
+      "radiusKm": 1.5,
+      "flatShare": 1,
+      "typeShare": {
+        "detached": 33,
+        "semi": 37,
+        "terraced": 29,
+        "flat": 1
+      },
+      "typeMedian": {
+        "D": 295000,
+        "S": 186000,
+        "T": 114000,
+        "F": null
+      }
+    },
+    {
+      "area": "Dodworth",
+      "medianPrice": 211000,
+      "sales": 101,
+      "radiusKm": 1.5,
+      "flatShare": 7,
+      "typeShare": {
+        "detached": 38,
+        "semi": 36,
+        "terraced": 20,
+        "flat": 7
+      },
+      "typeMedian": {
+        "D": 349000,
+        "S": 181000,
+        "T": 159000,
+        "F": 150000
+      }
+    },
+    {
+      "area": "Mapplewell",
+      "medianPrice": 220000,
+      "sales": 134,
+      "radiusKm": 1.5,
+      "flatShare": 2,
+      "typeShare": {
+        "detached": 37,
+        "semi": 39,
+        "terraced": 22,
+        "flat": 2
+      },
+      "typeMedian": {
+        "D": 348000,
+        "S": 195000,
+        "T": 151000,
+        "F": null
+      }
+    },
+    {
+      "area": "Goldthorpe",
+      "medianPrice": 155000,
+      "sales": 157,
+      "radiusKm": 1.5,
+      "flatShare": 0,
+      "typeShare": {
+        "detached": 27,
+        "semi": 34,
+        "terraced": 38,
+        "flat": 0
+      },
+      "typeMedian": {
+        "D": 255000,
+        "S": 158000,
+        "T": 84000,
+        "F": null
+      }
+    },
+    {
+      "area": "Doncaster City Centre",
+      "medianPrice": 130000,
+      "sales": 149,
+      "radiusKm": 1.5,
+      "flatShare": 5,
+      "typeShare": {
+        "detached": 7,
+        "semi": 26,
+        "terraced": 62,
+        "flat": 5
+      },
+      "typeMedian": {
+        "D": 280000,
+        "S": 203000,
+        "T": 100000,
+        "F": 85000
+      }
+    },
+    {
+      "area": "Bessacarr",
+      "medianPrice": 230000,
+      "sales": 221,
+      "radiusKm": 1.5,
+      "flatShare": 4,
+      "typeShare": {
+        "detached": 50,
+        "semi": 33,
+        "terraced": 12,
+        "flat": 4
+      },
+      "typeMedian": {
+        "D": 315000,
+        "S": 186000,
+        "T": 159000,
+        "F": 104000
+      }
+    },
+    {
+      "area": "Cantley",
+      "medianPrice": 226000,
+      "sales": 136,
+      "radiusKm": 1.5,
+      "flatShare": 1,
+      "typeShare": {
+        "detached": 44,
+        "semi": 36,
+        "terraced": 18,
+        "flat": 1
+      },
+      "typeMedian": {
+        "D": 369000,
+        "S": 175000,
+        "T": 159000,
+        "F": null
+      }
+    },
+    {
+      "area": "Bawtry",
+      "medianPrice": 283000,
+      "sales": 52,
+      "radiusKm": 1.5,
+      "flatShare": 13,
+      "typeShare": {
+        "detached": 50,
+        "semi": 29,
+        "terraced": 8,
+        "flat": 13
+      },
+      "typeMedian": {
+        "D": 365000,
+        "S": 238000,
+        "T": null,
+        "F": 140000
+      }
+    },
+    {
+      "area": "Tickhill",
+      "medianPrice": 300000,
+      "sales": 83,
+      "radiusKm": 1.5,
+      "flatShare": 0,
+      "typeShare": {
+        "detached": 46,
+        "semi": 40,
+        "terraced": 14,
+        "flat": 0
+      },
+      "typeMedian": {
+        "D": 423000,
+        "S": 240000,
+        "T": 228000,
+        "F": null
+      }
+    },
+    {
+      "area": "Sprotbrough",
+      "medianPrice": 302000,
+      "sales": 85,
+      "radiusKm": 1.5,
+      "flatShare": 0,
+      "typeShare": {
+        "detached": 58,
+        "semi": 36,
+        "terraced": 6,
+        "flat": 0
+      },
+      "typeMedian": {
+        "D": 360000,
+        "S": 220000,
+        "T": 174000,
+        "F": null
+      }
+    },
+    {
+      "area": "Thorne",
+      "medianPrice": 160000,
+      "sales": 143,
+      "radiusKm": 1.5,
+      "flatShare": 6,
+      "typeShare": {
+        "detached": 15,
+        "semi": 55,
+        "terraced": 25,
+        "flat": 6
+      },
+      "typeMedian": {
+        "D": 260000,
+        "S": 160000,
+        "T": 126000,
+        "F": 109000
+      }
+    },
+    {
+      "area": "Armthorpe",
+      "medianPrice": 187000,
+      "sales": 201,
+      "radiusKm": 1.5,
+      "flatShare": 5,
+      "typeShare": {
+        "detached": 29,
+        "semi": 54,
+        "terraced": 11,
+        "flat": 5
+      },
+      "typeMedian": {
+        "D": 265000,
+        "S": 180000,
+        "T": 158000,
+        "F": 98000
+      }
+    },
+    {
+      "area": "Mexborough",
+      "medianPrice": 135000,
+      "sales": 169,
+      "radiusKm": 1.5,
+      "flatShare": 4,
+      "typeShare": {
+        "detached": 15,
+        "semi": 36,
+        "terraced": 45,
+        "flat": 4
+      },
+      "typeMedian": {
+        "D": 235000,
+        "S": 170000,
+        "T": 104000,
+        "F": 139000
+      }
+    },
+    {
+      "area": "Conisbrough",
+      "medianPrice": 150000,
+      "sales": 149,
+      "radiusKm": 1.5,
+      "flatShare": 2,
+      "typeShare": {
+        "detached": 15,
+        "semi": 54,
+        "terraced": 28,
+        "flat": 2
+      },
+      "typeMedian": {
+        "D": 259000,
+        "S": 153000,
+        "T": 121000,
+        "F": null
+      }
+    },
+    {
+      "area": "Hatfield",
+      "medianPrice": 178000,
+      "sales": 142,
+      "radiusKm": 1.5,
+      "flatShare": 2,
+      "typeShare": {
+        "detached": 32,
+        "semi": 54,
+        "terraced": 12,
+        "flat": 2
+      },
+      "typeMedian": {
+        "D": 235000,
+        "S": 170000,
+        "T": 133000,
+        "F": null
+      }
+    },
+    {
+      "area": "Balby",
+      "medianPrice": 149000,
+      "sales": 242,
+      "radiusKm": 1.5,
+      "flatShare": 3,
+      "typeShare": {
+        "detached": 19,
+        "semi": 41,
+        "terraced": 36,
+        "flat": 3
+      },
+      "typeMedian": {
+        "D": 255000,
+        "S": 153000,
+        "T": 108000,
+        "F": 93000
+      }
+    },
+    {
+      "area": "Adwick le Street",
+      "medianPrice": 160000,
+      "sales": 88,
+      "radiusKm": 1.5,
+      "flatShare": 0,
+      "typeShare": {
+        "detached": 19,
+        "semi": 55,
+        "terraced": 26,
+        "flat": 0
+      },
+      "typeMedian": {
+        "D": 250000,
+        "S": 163000,
+        "T": 120000,
+        "F": null
+      }
+    }
+  ]
+}

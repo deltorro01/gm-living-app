@@ -1,0 +1,5188 @@
+[
+  {
+    "area": "Sheffield City Centre",
+    "borough": "Sheffield",
+    "averageRent": 820,
+    "averageHousePrice": 141000,
+    "nightlife": 5,
+    "cafes": 5,
+    "greenSpace": 1,
+    "culture": 5,
+    "quietness": 1,
+    "schools": 3,
+    "safety": 3,
+    "tram": true,
+    "train": true,
+    "cycling": 5,
+    "driving": 4,
+    "commuteCityMinutes": 0,
+    "commuteMinutes": {
+      "sheffield": 0,
+      "doncaster": 24,
+      "rotherham": 25,
+      "barnsley": 23
+    },
+    "apartments": 5,
+    "terraces": 2,
+    "semis": 0,
+    "detached": 1,
+    "value": 5,
+    "BuyURL": "https://www.rightmove.co.uk/property-for-sale/S1.html",
+    "RentURL": "https://www.rightmove.co.uk/property-to-rent/S1.html",
+    "homeTypes": {
+      "flat": {
+        "share": 77,
+        "price": 123000
+      },
+      "terraced": {
+        "share": 14,
+        "price": 172000
+      },
+      "semi": {
+        "share": 7,
+        "price": 215000
+      },
+      "detached": {
+        "share": 2,
+        "price": null
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 127,
+      "cafes": 120,
+      "culturalVenues": 29,
+      "stations": [
+        "Sheffield"
+      ]
+    },
+    "census": {
+      "youngAdults": 50.9,
+      "children": 10.7,
+      "over65": 5.2,
+      "familiesWithKids": 17.4,
+      "livingAlone": 45,
+      "owned": 21.1,
+      "privateRented": 49.2,
+      "socialRented": 29.3,
+      "workFromHome": 32.4,
+      "publicTransport": 15,
+      "car": 28.8,
+      "walkOrCycle": 20.3,
+      "students": 46.3,
+      "retired": 5.2
+    },
+    "lat": 53.38115,
+    "lng": -1.46866,
+    "dataSources": {
+      "averageHousePrice": "Median of 242 HM Land Registry sales within 1.5 km, 2025-09 to 2026-08",
+      "safety": "English Indices of Deprivation 2025 crime domain, average national decile 2.8 (ranked against the other areas)",
+      "averageRent": "Estimated from local house prices (like for like) so the Sheffield areas average the ONS borough rent of £936 (2026-09); differences between areas are estimates",
+      "schools": "Ofsted grades of 10 primary schools within 2 km and 4 secondary schools within 3 km, average score 3.12 of 5 (ranked against the other areas)",
+      "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 0 min (door to door 0 min)",
+      "greenSpace": "OpenStreetMap: 15.9% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
+      "lifestyle": "OpenStreetMap within 1 km: 127 bars and pubs, 120 cafés, 29 cultural venues; station: Sheffield"
+    }
+  },
+  {
+    "area": "Kelham Island",
+    "borough": "Sheffield",
+    "averageRent": 830,
+    "averageHousePrice": 147000,
+    "nightlife": 5,
+    "cafes": 5,
+    "greenSpace": 1,
+    "culture": 5,
+    "quietness": 2,
+    "schools": 3,
+    "safety": 3,
+    "tram": true,
+    "train": true,
+    "cycling": 4,
+    "driving": 5,
+    "commuteCityMinutes": 2,
+    "commuteMinutes": {
+      "sheffield": 2,
+      "doncaster": 52,
+      "rotherham": 30,
+      "barnsley": 40
+    },
+    "apartments": 5,
+    "terraces": 3,
+    "semis": 1,
+    "detached": 0,
+    "value": 5,
+    "BuyURL": "https://www.rightmove.co.uk/property-for-sale/S3.html",
+    "RentURL": "https://www.rightmove.co.uk/property-to-rent/S3.html",
+    "homeTypes": {
+      "flat": {
+        "share": 68,
+        "price": 127000
+      },
+      "terraced": {
+        "share": 20,
+        "price": 173000
+      },
+      "semi": {
+        "share": 12,
+        "price": 200000
+      },
+      "detached": {
+        "share": 0,
+        "price": null
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 87,
+      "cafes": 74,
+      "culturalVenues": 15,
+      "stations": [
+        "Sheffield"
+      ]
+    },
+    "census": {
+      "youngAdults": 46.1,
+      "children": 13.5,
+      "over65": 7,
+      "familiesWithKids": 19.9,
+      "livingAlone": 46,
+      "owned": 22.8,
+      "privateRented": 42,
+      "socialRented": 34.9,
+      "workFromHome": 31.9,
+      "publicTransport": 15.4,
+      "car": 30.3,
+      "walkOrCycle": 18.7,
+      "students": 38.8,
+      "retired": 7.1
+    },
+    "lat": 53.38932,
+    "lng": -1.47144,
+    "dataSources": {
+      "averageHousePrice": "Median of 225 HM Land Registry sales within 1.5 km, 2025-09 to 2026-08",
+      "safety": "English Indices of Deprivation 2025 crime domain, average national decile 2.8 (ranked against the other areas)",
+      "averageRent": "Estimated from local house prices (like for like) so the Sheffield areas average the ONS borough rent of £936 (2026-09); differences between areas are estimates",
+      "schools": "Ofsted grades of 8 primary schools within 2 km and 7 secondary schools within 3 km, average score 3.15 of 5 (ranked against the other areas)",
+      "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 2 min (door to door 13 min)",
+      "greenSpace": "OpenStreetMap: 23% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
+      "lifestyle": "OpenStreetMap within 1 km: 87 bars and pubs, 74 cafés, 15 cultural venues; station: Sheffield"
+    }
+  },
+  {
+    "area": "Broomhill",
+    "borough": "Sheffield",
+    "averageRent": 1030,
+    "averageHousePrice": 277000,
+    "nightlife": 3,
+    "cafes": 4,
+    "greenSpace": 1,
+    "culture": 3,
+    "quietness": 3,
+    "schools": 4,
+    "safety": 4,
+    "tram": false,
+    "train": false,
+    "cycling": 3,
+    "driving": 4,
+    "commuteCityMinutes": 10,
+    "commuteMinutes": {
+      "sheffield": 10,
+      "doncaster": 53,
+      "rotherham": 45,
+      "barnsley": 53
+    },
+    "apartments": 3,
+    "terraces": 4,
+    "semis": 2,
+    "detached": 1,
+    "value": 3,
+    "BuyURL": "https://www.rightmove.co.uk/property-for-sale/S10.html",
+    "RentURL": "https://www.rightmove.co.uk/property-to-rent/S10.html",
+    "homeTypes": {
+      "flat": {
+        "share": 23,
+        "price": 163000
+      },
+      "terraced": {
+        "share": 54,
+        "price": 275000
+      },
+      "semi": {
+        "share": 18,
+        "price": 365000
+      },
+      "detached": {
+        "share": 6,
+        "price": 434000
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 20,
+      "cafes": 36,
+      "culturalVenues": 7,
+      "stations": []
+    },
+    "census": {
+      "youngAdults": 41.1,
+      "children": 11,
+      "over65": 11,
+      "familiesWithKids": 19.6,
+      "livingAlone": 35.6,
+      "owned": 46,
+      "privateRented": 39.2,
+      "socialRented": 14.7,
+      "workFromHome": 39.8,
+      "publicTransport": 7.4,
+      "car": 32.1,
+      "walkOrCycle": 18.8,
+      "students": 38.6,
+      "retired": 12.2
+    },
+    "lat": 53.37797,
+    "lng": -1.50099,
+    "dataSources": {
+      "averageHousePrice": "Median of 502 HM Land Registry sales within 1.5 km, 2025-09 to 2026-08",
+      "safety": "English Indices of Deprivation 2025 crime domain, average national decile 6.3 (ranked against the other areas)",
+      "averageRent": "Estimated from local house prices (like for like) so the Sheffield areas average the ONS borough rent of £936 (2026-09); differences between areas are estimates",
+      "schools": "Ofsted grades of 11 primary schools within 2 km and 9 secondary schools within 3 km, average score 3.4 of 5 (ranked against the other areas)",
+      "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 10 min (door to door 20 min)",
+      "greenSpace": "OpenStreetMap: 17.3% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
+      "lifestyle": "OpenStreetMap within 1 km: 20 bars and pubs, 36 cafés, 7 cultural venues"
+    }
+  },
+  {
+    "area": "Crookes",
+    "borough": "Sheffield",
+    "averageRent": 990,
+    "averageHousePrice": 260000,
+    "nightlife": 2,
+    "cafes": 3,
+    "greenSpace": 2,
+    "culture": 2,
+    "quietness": 3,
+    "schools": 4,
+    "safety": 4,
+    "tram": false,
+    "train": false,
+    "cycling": 2,
+    "driving": 4,
+    "commuteCityMinutes": 13,
+    "commuteMinutes": {
+      "sheffield": 13,
+      "doncaster": 58,
+      "rotherham": 47,
+      "barnsley": 60
+    },
+    "apartments": 2,
+    "terraces": 4,
+    "semis": 2,
+    "detached": 1,
+    "value": 3,
+    "BuyURL": "https://www.rightmove.co.uk/property-for-sale/S10.html",
+    "RentURL": "https://www.rightmove.co.uk/property-to-rent/S10.html",
+    "homeTypes": {
+      "flat": {
+        "share": 14,
+        "price": 160000
+      },
+      "terraced": {
+        "share": 55,
+        "price": 247000
+      },
+      "semi": {
+        "share": 22,
+        "price": 325000
+      },
+      "detached": {
+        "share": 9,
+        "price": 365000
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 15,
+      "cafes": 22,
+      "culturalVenues": 2,
+      "stations": []
+    },
+    "census": {
+      "youngAdults": 33,
+      "children": 12.3,
+      "over65": 14.5,
+      "familiesWithKids": 21,
+      "livingAlone": 34.3,
+      "owned": 56,
+      "privateRented": 28.6,
+      "socialRented": 15.3,
+      "workFromHome": 38.1,
+      "publicTransport": 7.4,
+      "car": 37.5,
+      "walkOrCycle": 15.2,
+      "students": 29.8,
+      "retired": 16.2
+    },
+    "lat": 53.38524,
+    "lng": -1.50816,
+    "dataSources": {
+      "averageHousePrice": "Median of 517 HM Land Registry sales within 1.5 km, 2025-09 to 2026-08",
+      "safety": "English Indices of Deprivation 2025 crime domain, average national decile 6.7 (ranked against the other areas)",
+      "averageRent": "Estimated from local house prices (like for like) so the Sheffield areas average the ONS borough rent of £936 (2026-09); differences between areas are estimates",
+      "schools": "Ofsted grades of 13 primary schools within 2 km and 6 secondary schools within 3 km, average score 3.46 of 5 (ranked against the other areas)",
+      "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 13 min (door to door 22 min)",
+      "greenSpace": "OpenStreetMap: 25.5% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
+      "lifestyle": "OpenStreetMap within 1 km: 15 bars and pubs, 22 cafés, 2 cultural venues"
+    }
+  },
+  {
+    "area": "Walkley",
+    "borough": "Sheffield",
+    "averageRent": 940,
+    "averageHousePrice": 230000,
+    "nightlife": 2,
+    "cafes": 3,
+    "greenSpace": 2,
+    "culture": 2,
+    "quietness": 3,
+    "schools": 4,
+    "safety": 3,
+    "tram": true,
+    "train": false,
+    "cycling": 3,
+    "driving": 4,
+    "commuteCityMinutes": 12,
+    "commuteMinutes": {
+      "sheffield": 12,
+      "doncaster": 57,
+      "rotherham": 39,
+      "barnsley": 47
+    },
+    "apartments": 1,
+    "terraces": 5,
+    "semis": 2,
+    "detached": 1,
+    "value": 4,
+    "BuyURL": "https://www.rightmove.co.uk/property-for-sale/S6.html",
+    "RentURL": "https://www.rightmove.co.uk/property-to-rent/S6.html",
+    "homeTypes": {
+      "flat": {
+        "share": 13,
+        "price": 133000
+      },
+      "terraced": {
+        "share": 66,
+        "price": 228000
+      },
+      "semi": {
+        "share": 17,
+        "price": 281000
+      },
+      "detached": {
+        "share": 4,
+        "price": 342000
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 19,
+      "cafes": 14,
+      "culturalVenues": 3,
+      "stations": []
+    },
+    "census": {
+      "youngAdults": 38.9,
+      "children": 12.5,
+      "over65": 12.1,
+      "familiesWithKids": 19.1,
+      "livingAlone": 38.4,
+      "owned": 47.6,
+      "privateRented": 35.2,
+      "socialRented": 17,
+      "workFromHome": 37,
+      "publicTransport": 9.6,
+      "car": 35.7,
+      "walkOrCycle": 15.5,
+      "students": 24.9,
+      "retired": 13.4
+    },
+    "lat": 53.39468,
+    "lng": -1.49452,
+    "dataSources": {
+      "averageHousePrice": "Median of 490 HM Land Registry sales within 1.5 km, 2025-09 to 2026-08",
+      "safety": "English Indices of Deprivation 2025 crime domain, average national decile 5.3 (ranked against the other areas)",
+      "averageRent": "Estimated from local house prices (like for like) so the Sheffield areas average the ONS borough rent of £936 (2026-09); differences between areas are estimates",
+      "schools": "Ofsted grades of 10 primary schools within 2 km and 7 secondary schools within 3 km, average score 3.46 of 5 (ranked against the other areas)",
+      "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 12 min (door to door 23 min)",
+      "greenSpace": "OpenStreetMap: 25.8% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
+      "lifestyle": "OpenStreetMap within 1 km: 19 bars and pubs, 14 cafés, 3 cultural venues"
+    }
+  },
+  {
+    "area": "Hillsborough",
+    "borough": "Sheffield",
+    "averageRent": 910,
+    "averageHousePrice": 220000,
+    "nightlife": 2,
+    "cafes": 3,
+    "greenSpace": 2,
+    "culture": 2,
+    "quietness": 2,
+    "schools": 3,
+    "safety": 3,
+    "tram": true,
+    "train": false,
+    "cycling": 3,
+    "driving": 4,
+    "commuteCityMinutes": 15,
+    "commuteMinutes": {
+      "sheffield": 15,
+      "doncaster": 61,
+      "rotherham": 43,
+      "barnsley": 51
+    },
+    "apartments": 1,
+    "terraces": 5,
+    "semis": 3,
+    "detached": 1,
+    "value": 4,
+    "BuyURL": "https://www.rightmove.co.uk/property-for-sale/S6.html",
+    "RentURL": "https://www.rightmove.co.uk/property-to-rent/S6.html",
+    "homeTypes": {
+      "flat": {
+        "share": 8,
+        "price": 139000
+      },
+      "terraced": {
+        "share": 65,
+        "price": 210000
+      },
+      "semi": {
+        "share": 22,
+        "price": 250000
+      },
+      "detached": {
+        "share": 5,
+        "price": 335000
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 19,
+      "cafes": 17,
+      "culturalVenues": 3,
+      "stations": []
+    },
+    "census": {
+      "youngAdults": 22.4,
+      "children": 15.8,
+      "over65": 17.6,
+      "familiesWithKids": 24,
+      "livingAlone": 34.9,
+      "owned": 61.7,
+      "privateRented": 19.9,
+      "socialRented": 18.3,
+      "workFromHome": 31.5,
+      "publicTransport": 10.2,
+      "car": 45.2,
+      "walkOrCycle": 11,
+      "students": 6.5,
+      "retired": 20.8
+    },
+    "lat": 53.40441,
+    "lng": -1.50119,
+    "dataSources": {
+      "averageHousePrice": "Median of 432 HM Land Registry sales within 1.5 km, 2025-09 to 2026-08",
+      "safety": "English Indices of Deprivation 2025 crime domain, average national decile 4.9 (ranked against the other areas)",
+      "averageRent": "Estimated from local house prices (like for like) so the Sheffield areas average the ONS borough rent of £936 (2026-09); differences between areas are estimates",
+      "schools": "Ofsted grades of 11 primary schools within 2 km and 4 secondary schools within 3 km, average score 3.24 of 5 (ranked against the other areas)",
+      "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 15 min (door to door 24 min)",
+      "greenSpace": "OpenStreetMap: 26.5% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
+      "lifestyle": "OpenStreetMap within 1 km: 19 bars and pubs, 17 cafés, 3 cultural venues"
+    }
+  },
+  {
+    "area": "Ecclesall",
+    "borough": "Sheffield",
+    "averageRent": 1150,
+    "averageHousePrice": 363000,
+    "nightlife": 2,
+    "cafes": 3,
+    "greenSpace": 1,
+    "culture": 1,
+    "quietness": 3,
+    "schools": 4,
+    "safety": 4,
+    "tram": false,
+    "train": false,
+    "cycling": 2,
+    "driving": 4,
+    "commuteCityMinutes": 23,
+    "commuteMinutes": {
+      "sheffield": 23,
+      "doncaster": 59,
+      "rotherham": 51,
+      "barnsley": 60
+    },
+    "apartments": 2,
+    "terraces": 4,
+    "semis": 3,
+    "detached": 1,
+    "value": 2,
+    "BuyURL": "https://www.rightmove.co.uk/property-for-sale/S11.html",
+    "RentURL": "https://www.rightmove.co.uk/property-to-rent/S11.html",
+    "homeTypes": {
+      "flat": {
+        "share": 21,
+        "price": 198000
+      },
+      "terraced": {
+        "share": 29,
+        "price": 339000
+      },
+      "semi": {
+        "share": 36,
+        "price": 425000
+      },
+      "detached": {
+        "share": 14,
+        "price": 618000
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 7,
+      "cafes": 12,
+      "culturalVenues": 1,
+      "stations": []
+    },
+    "census": {
+      "youngAdults": 19.1,
+      "children": 16.1,
+      "over65": 17.6,
+      "familiesWithKids": 29.1,
+      "livingAlone": 27.8,
+      "owned": 77.1,
+      "privateRented": 19.2,
+      "socialRented": 3.6,
+      "workFromHome": 45.4,
+      "publicTransport": 4,
+      "car": 36.8,
+      "walkOrCycle": 12.3,
+      "students": 16.9,
+      "retired": 21.6
+    },
+    "lat": 53.35757,
+    "lng": -1.51285,
+    "dataSources": {
+      "averageHousePrice": "Median of 340 HM Land Registry sales within 1.5 km, 2025-09 to 2026-08",
+      "safety": "English Indices of Deprivation 2025 crime domain, average national decile 8.2 (ranked against the other areas)",
+      "averageRent": "Estimated from local house prices (like for like) so the Sheffield areas average the ONS borough rent of £936 (2026-09); differences between areas are estimates",
+      "schools": "Ofsted grades of 12 primary schools within 2 km and 6 secondary schools within 3 km, average score 3.6 of 5 (ranked against the other areas)",
+      "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 23 min (door to door 32 min)",
+      "greenSpace": "OpenStreetMap: 23.4% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
+      "lifestyle": "OpenStreetMap within 1 km: 7 bars and pubs, 12 cafés, 1 cultural venues"
+    }
+  },
+  {
+    "area": "Nether Edge",
+    "borough": "Sheffield",
+    "averageRent": 980,
+    "averageHousePrice": 240000,
+    "nightlife": 3,
+    "cafes": 4,
+    "greenSpace": 1,
+    "culture": 2,
+    "quietness": 3,
+    "schools": 4,
+    "safety": 3,
+    "tram": false,
+    "train": false,
+    "cycling": 3,
+    "driving": 4,
+    "commuteCityMinutes": 16,
+    "commuteMinutes": {
+      "sheffield": 16,
+      "doncaster": 61,
+      "rotherham": 46,
+      "barnsley": 54
+    },
+    "apartments": 2,
+    "terraces": 4,
+    "semis": 3,
+    "detached": 1,
+    "value": 3,
+    "BuyURL": "https://www.rightmove.co.uk/property-for-sale/S7.html",
+    "RentURL": "https://www.rightmove.co.uk/property-to-rent/S7.html",
+    "homeTypes": {
+      "flat": {
+        "share": 18,
+        "price": 170000
+      },
+      "terraced": {
+        "share": 50,
+        "price": 232000
+      },
+      "semi": {
+        "share": 24,
+        "price": 298000
+      },
+      "detached": {
+        "share": 7,
+        "price": 520000
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 23,
+      "cafes": 26,
+      "culturalVenues": 3,
+      "stations": []
+    },
+    "census": {
+      "youngAdults": 30.3,
+      "children": 14.7,
+      "over65": 12.7,
+      "familiesWithKids": 24.3,
+      "livingAlone": 33.2,
+      "owned": 58,
+      "privateRented": 30.6,
+      "socialRented": 11.3,
+      "workFromHome": 37.3,
+      "publicTransport": 7.2,
+      "car": 37.5,
+      "walkOrCycle": 15.2,
+      "students": 20.3,
+      "retired": 14.6
+    },
+    "lat": 53.35885,
+    "lng": -1.48408,
+    "dataSources": {
+      "averageHousePrice": "Median of 523 HM Land Registry sales within 1.5 km, 2025-09 to 2026-08",
+      "safety": "English Indices of Deprivation 2025 crime domain, average national decile 5.1 (ranked against the other areas)",
+      "averageRent": "Estimated from local house prices (like for like) so the Sheffield areas average the ONS borough rent of £936 (2026-09); differences between areas are estimates",
+      "schools": "Ofsted grades of 14 primary schools within 2 km and 7 secondary schools within 3 km, average score 3.52 of 5 (ranked against the other areas)",
+      "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 16 min (door to door 23 min)",
+      "greenSpace": "OpenStreetMap: 14.6% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
+      "lifestyle": "OpenStreetMap within 1 km: 23 bars and pubs, 26 cafés, 3 cultural venues"
+    }
+  },
+  {
+    "area": "Sharrow",
+    "borough": "Sheffield",
+    "averageRent": 1000,
+    "averageHousePrice": 243000,
+    "nightlife": 3,
+    "cafes": 4,
+    "greenSpace": 1,
+    "culture": 2,
+    "quietness": 3,
+    "schools": 4,
+    "safety": 3,
+    "tram": false,
+    "train": false,
+    "cycling": 3,
+    "driving": 4,
+    "commuteCityMinutes": 13,
+    "commuteMinutes": {
+      "sheffield": 13,
+      "doncaster": 63,
+      "rotherham": 46,
+      "barnsley": 50
+    },
+    "apartments": 2,
+    "terraces": 4,
+    "semis": 2,
+    "detached": 1,
+    "value": 3,
+    "BuyURL": "https://www.rightmove.co.uk/property-for-sale/S7.html",
+    "RentURL": "https://www.rightmove.co.uk/property-to-rent/S7.html",
+    "homeTypes": {
+      "flat": {
+        "share": 19,
+        "price": 165000
+      },
+      "terraced": {
+        "share": 56,
+        "price": 240000
+      },
+      "semi": {
+        "share": 19,
+        "price": 350000
+      },
+      "detached": {
+        "share": 6,
+        "price": 568000
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 36,
+      "cafes": 38,
+      "culturalVenues": 4,
+      "stations": []
+    },
+    "census": {
+      "youngAdults": 34.9,
+      "children": 13.3,
+      "over65": 10.8,
+      "familiesWithKids": 22.7,
+      "livingAlone": 34.6,
+      "owned": 51.7,
+      "privateRented": 35.8,
+      "socialRented": 12.4,
+      "workFromHome": 37.3,
+      "publicTransport": 8.1,
+      "car": 34.5,
+      "walkOrCycle": 17.1,
+      "students": 28.7,
+      "retired": 12.1
+    },
+    "lat": 53.36297,
+    "lng": -1.48457,
+    "dataSources": {
+      "averageHousePrice": "Median of 477 HM Land Registry sales within 1.5 km, 2025-09 to 2026-08",
+      "safety": "English Indices of Deprivation 2025 crime domain, average national decile 5 (ranked against the other areas)",
+      "averageRent": "Estimated from local house prices (like for like) so the Sheffield areas average the ONS borough rent of £936 (2026-09); differences between areas are estimates",
+      "schools": "Ofsted grades of 14 primary schools within 2 km and 8 secondary schools within 3 km, average score 3.56 of 5 (ranked against the other areas)",
+      "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 13 min (door to door 25 min)",
+      "greenSpace": "OpenStreetMap: 12.9% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
+      "lifestyle": "OpenStreetMap within 1 km: 36 bars and pubs, 38 cafés, 4 cultural venues"
+    }
+  },
+  {
+    "area": "Meersbrook",
+    "borough": "Sheffield",
+    "averageRent": 910,
+    "averageHousePrice": 215000,
+    "nightlife": 2,
+    "cafes": 3,
+    "greenSpace": 3,
+    "culture": 1,
+    "quietness": 4,
+    "schools": 4,
+    "safety": 3,
+    "tram": false,
+    "train": false,
+    "cycling": 2,
+    "driving": 4,
+    "commuteCityMinutes": 18,
+    "commuteMinutes": {
+      "sheffield": 18,
+      "doncaster": 61,
+      "rotherham": 53,
+      "barnsley": 60
+    },
+    "apartments": 1,
+    "terraces": 4,
+    "semis": 3,
+    "detached": 1,
+    "value": 4,
+    "BuyURL": "https://www.rightmove.co.uk/property-for-sale/S8.html",
+    "RentURL": "https://www.rightmove.co.uk/property-to-rent/S8.html",
+    "homeTypes": {
+      "flat": {
+        "share": 10,
+        "price": 133000
+      },
+      "terraced": {
+        "share": 51,
+        "price": 206000
+      },
+      "semi": {
+        "share": 33,
+        "price": 250000
+      },
+      "detached": {
+        "share": 6,
+        "price": 390000
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 8,
+      "cafes": 9,
+      "culturalVenues": 1,
+      "stations": []
+    },
+    "census": {
+      "youngAdults": 25.3,
+      "children": 17.5,
+      "over65": 13.6,
+      "familiesWithKids": 27.4,
+      "livingAlone": 33.6,
+      "owned": 56,
+      "privateRented": 23,
+      "socialRented": 21,
+      "workFromHome": 32.7,
+      "publicTransport": 10.2,
+      "car": 41.9,
+      "walkOrCycle": 12.3,
+      "students": 12.2,
+      "retired": 15.7
+    },
+    "lat": 53.3534,
+    "lng": -1.4642,
+    "dataSources": {
+      "averageHousePrice": "Median of 371 HM Land Registry sales within 1.5 km, 2025-09 to 2026-08",
+      "safety": "English Indices of Deprivation 2025 crime domain, average national decile 4.1 (ranked against the other areas)",
+      "averageRent": "Estimated from local house prices (like for like) so the Sheffield areas average the ONS borough rent of £936 (2026-09); differences between areas are estimates",
+      "schools": "Ofsted grades of 14 primary schools within 2 km and 5 secondary schools within 3 km, average score 3.48 of 5 (ranked against the other areas)",
+      "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 18 min (door to door 31 min)",
+      "greenSpace": "OpenStreetMap: 35.5% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
+      "lifestyle": "OpenStreetMap within 1 km: 8 bars and pubs, 9 cafés, 1 cultural venues"
+    }
+  },
+  {
+    "area": "Heeley",
+    "borough": "Sheffield",
+    "averageRent": 910,
+    "averageHousePrice": 215000,
+    "nightlife": 2,
+    "cafes": 3,
+    "greenSpace": 3,
+    "culture": 2,
+    "quietness": 3,
+    "schools": 4,
+    "safety": 3,
+    "tram": true,
+    "train": false,
+    "cycling": 3,
+    "driving": 4,
+    "commuteCityMinutes": 14,
+    "commuteMinutes": {
+      "sheffield": 14,
+      "doncaster": 58,
+      "rotherham": 45,
+      "barnsley": 48
+    },
+    "apartments": 1,
+    "terraces": 4,
+    "semis": 3,
+    "detached": 1,
+    "value": 4,
+    "BuyURL": "https://www.rightmove.co.uk/property-for-sale/S2.html",
+    "RentURL": "https://www.rightmove.co.uk/property-to-rent/S2.html",
+    "homeTypes": {
+      "flat": {
+        "share": 12,
+        "price": 117000
+      },
+      "terraced": {
+        "share": 52,
+        "price": 215000
+      },
+      "semi": {
+        "share": 30,
+        "price": 250000
+      },
+      "detached": {
+        "share": 5,
+        "price": 372000
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 19,
+      "cafes": 19,
+      "culturalVenues": 2,
+      "stations": []
+    },
+    "census": {
+      "youngAdults": 29.8,
+      "children": 16.1,
+      "over65": 11.7,
+      "familiesWithKids": 26,
+      "livingAlone": 34.6,
+      "owned": 48.5,
+      "privateRented": 27.4,
+      "socialRented": 24,
+      "workFromHome": 31.7,
+      "publicTransport": 11,
+      "car": 39.7,
+      "walkOrCycle": 14.4,
+      "students": 21.5,
+      "retired": 13.1
+    },
+    "lat": 53.36028,
+    "lng": -1.46507,
+    "dataSources": {
+      "averageHousePrice": "Median of 347 HM Land Registry sales within 1.5 km, 2025-09 to 2026-08",
+      "safety": "English Indices of Deprivation 2025 crime domain, average national decile 3.5 (ranked against the other areas)",
+      "averageRent": "Estimated from local house prices (like for like) so the Sheffield areas average the ONS borough rent of £936 (2026-09); differences between areas are estimates",
+      "schools": "Ofsted grades of 12 primary schools within 2 km and 6 secondary schools within 3 km, average score 3.46 of 5 (ranked against the other areas)",
+      "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 14 min (door to door 27 min)",
+      "greenSpace": "OpenStreetMap: 27.5% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
+      "lifestyle": "OpenStreetMap within 1 km: 19 bars and pubs, 19 cafés, 2 cultural venues"
+    }
+  },
+  {
+    "area": "Fulwood",
+    "borough": "Sheffield",
+    "averageRent": 1150,
+    "averageHousePrice": 486000,
+    "nightlife": 1,
+    "cafes": 2,
+    "greenSpace": 3,
+    "culture": 1,
+    "quietness": 4,
+    "schools": 4,
+    "safety": 5,
+    "tram": false,
+    "train": false,
+    "cycling": 2,
+    "driving": 4,
+    "commuteCityMinutes": 28,
+    "commuteMinutes": {
+      "sheffield": 28,
+      "doncaster": 77,
+      "rotherham": 61,
+      "barnsley": 67
+    },
+    "apartments": 2,
+    "terraces": 1,
+    "semis": 3,
+    "detached": 3,
+    "value": 2,
+    "BuyURL": "https://www.rightmove.co.uk/property-for-sale/S10.html",
+    "RentURL": "https://www.rightmove.co.uk/property-to-rent/S10.html",
+    "homeTypes": {
+      "flat": {
+        "share": 19,
+        "price": 185000
+      },
+      "terraced": {
+        "share": 7,
+        "price": 355000
+      },
+      "semi": {
+        "share": 28,
+        "price": 465000
+      },
+      "detached": {
+        "share": 47,
+        "price": 627000
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 2,
+      "cafes": 3,
+      "culturalVenues": 0,
+      "stations": []
+    },
+    "census": {
+      "youngAdults": 10.7,
+      "children": 16.9,
+      "over65": 25.3,
+      "familiesWithKids": 27.9,
+      "livingAlone": 29.4,
+      "owned": 81.6,
+      "privateRented": 11.7,
+      "socialRented": 6.7,
+      "workFromHome": 43.6,
+      "publicTransport": 3.5,
+      "car": 43.6,
+      "walkOrCycle": 8,
+      "students": 6.6,
+      "retired": 31.6
+    },
+    "lat": 53.36861,
+    "lng": -1.55033,
+    "dataSources": {
+      "averageHousePrice": "Median of 137 HM Land Registry sales within 1.5 km, 2025-09 to 2026-08",
+      "safety": "English Indices of Deprivation 2025 crime domain, average national decile 8.7 (ranked against the other areas)",
+      "averageRent": "Estimated from local house prices (like for like) so the Sheffield areas average the ONS borough rent of £936 (2026-09); differences between areas are estimates",
+      "schools": "Ofsted grades of 9 primary schools within 3 km and 4 secondary schools within 3 km, average score 3.65 of 5 (ranked against the other areas)",
+      "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 28 min (door to door 47 min)",
+      "greenSpace": "OpenStreetMap: 50.8% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
+      "lifestyle": "OpenStreetMap within 1 km: 2 bars and pubs, 3 cafés, 0 cultural venues"
+    }
+  },
+  {
+    "area": "Ranmoor",
+    "borough": "Sheffield",
+    "averageRent": 1140,
+    "averageHousePrice": 370000,
+    "nightlife": 2,
+    "cafes": 2,
+    "greenSpace": 1,
+    "culture": 1,
+    "quietness": 4,
+    "schools": 4,
+    "safety": 4,
+    "tram": false,
+    "train": false,
+    "cycling": 2,
+    "driving": 4,
+    "commuteCityMinutes": 18,
+    "commuteMinutes": {
+      "sheffield": 18,
+      "doncaster": 69,
+      "rotherham": 51,
+      "barnsley": 60
+    },
+    "apartments": 3,
+    "terraces": 4,
+    "semis": 3,
+    "detached": 1,
+    "value": 3,
+    "BuyURL": "https://www.rightmove.co.uk/property-for-sale/S10.html",
+    "RentURL": "https://www.rightmove.co.uk/property-to-rent/S10.html",
+    "homeTypes": {
+      "flat": {
+        "share": 24,
+        "price": 200000
+      },
+      "terraced": {
+        "share": 27,
+        "price": 340000
+      },
+      "semi": {
+        "share": 30,
+        "price": 425000
+      },
+      "detached": {
+        "share": 19,
+        "price": 613000
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 7,
+      "cafes": 5,
+      "culturalVenues": 1,
+      "stations": []
+    },
+    "census": {
+      "youngAdults": 22.1,
+      "children": 14.6,
+      "over65": 17.2,
+      "familiesWithKids": 27.1,
+      "livingAlone": 29.3,
+      "owned": 72,
+      "privateRented": 22.5,
+      "socialRented": 5.5,
+      "workFromHome": 44.5,
+      "publicTransport": 4.3,
+      "car": 36.2,
+      "walkOrCycle": 13.7,
+      "students": 23.8,
+      "retired": 20.4
+    },
+    "lat": 53.37048,
+    "lng": -1.52491,
+    "dataSources": {
+      "averageHousePrice": "Median of 333 HM Land Registry sales within 1.5 km, 2025-09 to 2026-08",
+      "safety": "English Indices of Deprivation 2025 crime domain, average national decile 8.4 (ranked against the other areas)",
+      "averageRent": "Estimated from local house prices (like for like) so the Sheffield areas average the ONS borough rent of £936 (2026-09); differences between areas are estimates",
+      "schools": "Ofsted grades of 9 primary schools within 2 km and 6 secondary schools within 3 km, average score 3.6 of 5 (ranked against the other areas)",
+      "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 18 min (door to door 32 min)",
+      "greenSpace": "OpenStreetMap: 23.5% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
+      "lifestyle": "OpenStreetMap within 1 km: 7 bars and pubs, 5 cafés, 1 cultural venues"
+    }
+  },
+  {
+    "area": "Crosspool",
+    "borough": "Sheffield",
+    "averageRent": 1060,
+    "averageHousePrice": 285000,
+    "nightlife": 1,
+    "cafes": 2,
+    "greenSpace": 3,
+    "culture": 1,
+    "quietness": 3,
+    "schools": 4,
+    "safety": 4,
+    "tram": false,
+    "train": false,
+    "cycling": 2,
+    "driving": 4,
+    "commuteCityMinutes": 17,
+    "commuteMinutes": {
+      "sheffield": 17,
+      "doncaster": 69,
+      "rotherham": 48,
+      "barnsley": 59
+    },
+    "apartments": 2,
+    "terraces": 4,
+    "semis": 2,
+    "detached": 1,
+    "value": 3,
+    "BuyURL": "https://www.rightmove.co.uk/property-for-sale/S10.html",
+    "RentURL": "https://www.rightmove.co.uk/property-to-rent/S10.html",
+    "homeTypes": {
+      "flat": {
+        "share": 22,
+        "price": 200000
+      },
+      "terraced": {
+        "share": 44,
+        "price": 267000
+      },
+      "semi": {
+        "share": 22,
+        "price": 377000
+      },
+      "detached": {
+        "share": 12,
+        "price": 553000
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 5,
+      "cafes": 4,
+      "culturalVenues": 0,
+      "stations": []
+    },
+    "census": {
+      "youngAdults": 27.5,
+      "children": 12.9,
+      "over65": 16.2,
+      "familiesWithKids": 23.5,
+      "livingAlone": 31.3,
+      "owned": 65.8,
+      "privateRented": 25.7,
+      "socialRented": 8.5,
+      "workFromHome": 42.2,
+      "publicTransport": 5.2,
+      "car": 36.5,
+      "walkOrCycle": 14.7,
+      "students": 26.7,
+      "retired": 18.9
+    },
+    "lat": 53.37903,
+    "lng": -1.52137,
+    "dataSources": {
+      "averageHousePrice": "Median of 393 HM Land Registry sales within 1.5 km, 2025-09 to 2026-08",
+      "safety": "English Indices of Deprivation 2025 crime domain, average national decile 8 (ranked against the other areas)",
+      "averageRent": "Estimated from local house prices (like for like) so the Sheffield areas average the ONS borough rent of £936 (2026-09); differences between areas are estimates",
+      "schools": "Ofsted grades of 10 primary schools within 2 km and 5 secondary schools within 3 km, average score 3.57 of 5 (ranked against the other areas)",
+      "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 17 min (door to door 33 min)",
+      "greenSpace": "OpenStreetMap: 32.4% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
+      "lifestyle": "OpenStreetMap within 1 km: 5 bars and pubs, 4 cafés, 0 cultural venues"
+    }
+  },
+  {
+    "area": "Dore",
+    "borough": "Sheffield",
+    "averageRent": 1200,
+    "averageHousePrice": 530000,
+    "nightlife": 1,
+    "cafes": 2,
+    "greenSpace": 3,
+    "culture": 1,
+    "quietness": 4,
+    "schools": 5,
+    "safety": 4,
+    "tram": false,
+    "train": true,
+    "cycling": 2,
+    "driving": 3,
+    "commuteCityMinutes": 30,
+    "commuteMinutes": {
+      "sheffield": 30,
+      "doncaster": 67,
+      "rotherham": 56,
+      "barnsley": 62
+    },
+    "apartments": 1,
+    "terraces": 2,
+    "semis": 3,
+    "detached": 4,
+    "value": 1,
+    "BuyURL": "https://www.rightmove.co.uk/property-for-sale/S17.html",
+    "RentURL": "https://www.rightmove.co.uk/property-to-rent/S17.html",
+    "homeTypes": {
+      "flat": {
+        "share": 13,
+        "price": 225000
+      },
+      "terraced": {
+        "share": 9,
+        "price": 263000
+      },
+      "semi": {
+        "share": 28,
+        "price": 509000
+      },
+      "detached": {
+        "share": 51,
+        "price": 675000
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 2,
+      "cafes": 2,
+      "culturalVenues": 0,
+      "stations": [
+        "Dore and Totley"
+      ]
+    },
+    "census": {
+      "youngAdults": 10,
+      "children": 17.3,
+      "over65": 26.4,
+      "familiesWithKids": 28.6,
+      "livingAlone": 28.9,
+      "owned": 85,
+      "privateRented": 7.9,
+      "socialRented": 7.1,
+      "workFromHome": 45,
+      "publicTransport": 3.1,
+      "car": 46.6,
+      "walkOrCycle": 4.4,
+      "students": 5.9,
+      "retired": 32.3
+    },
+    "lat": 53.32798,
+    "lng": -1.53604,
+    "dataSources": {
+      "averageHousePrice": "Median of 116 HM Land Registry sales within 1.5 km, 2025-09 to 2026-08",
+      "safety": "English Indices of Deprivation 2025 crime domain, average national decile 8.1 (ranked against the other areas)",
+      "averageRent": "Estimated from local house prices (like for like) so the Sheffield areas average the ONS borough rent of £936 (2026-09); differences between areas are estimates",
+      "schools": "Ofsted grades of 4 primary schools within 2 km and 2 secondary schools within 3 km, average score 3.8 of 5 (ranked against the other areas)",
+      "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 30 min (door to door 50 min)",
+      "greenSpace": "OpenStreetMap: 51.2% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
+      "lifestyle": "OpenStreetMap within 1 km: 2 bars and pubs, 2 cafés, 0 cultural venues; station: Dore and Totley"
+    }
+  },
+  {
+    "area": "Totley",
+    "borough": "Sheffield",
+    "averageRent": 1120,
+    "averageHousePrice": 423000,
+    "nightlife": 1,
+    "cafes": 2,
+    "greenSpace": 4,
+    "culture": 2,
+    "quietness": 4,
+    "schools": 5,
+    "safety": 4,
+    "tram": false,
+    "train": false,
+    "cycling": 2,
+    "driving": 3,
+    "commuteCityMinutes": 34,
+    "commuteMinutes": {
+      "sheffield": 34,
+      "doncaster": 62,
+      "rotherham": 52,
+      "barnsley": 65
+    },
+    "apartments": 1,
+    "terraces": 2,
+    "semis": 3,
+    "detached": 3,
+    "value": 3,
+    "BuyURL": "https://www.rightmove.co.uk/property-for-sale/S17.html",
+    "RentURL": "https://www.rightmove.co.uk/property-to-rent/S17.html",
+    "homeTypes": {
+      "flat": {
+        "share": 12,
+        "price": 220000
+      },
+      "terraced": {
+        "share": 13,
+        "price": 258000
+      },
+      "semi": {
+        "share": 38,
+        "price": 418000
+      },
+      "detached": {
+        "share": 38,
+        "price": 560000
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 3,
+      "cafes": 1,
+      "culturalVenues": 1,
+      "stations": []
+    },
+    "census": {
+      "youngAdults": 9.9,
+      "children": 17.5,
+      "over65": 26.3,
+      "familiesWithKids": 28.3,
+      "livingAlone": 30.5,
+      "owned": 82.7,
+      "privateRented": 8.8,
+      "socialRented": 8.4,
+      "workFromHome": 44.5,
+      "publicTransport": 3.3,
+      "car": 46.5,
+      "walkOrCycle": 4.6,
+      "students": 5.7,
+      "retired": 32.2
+    },
+    "lat": 53.31432,
+    "lng": -1.54157,
+    "dataSources": {
+      "averageHousePrice": "Median of 112 HM Land Registry sales within 1.5 km, 2025-09 to 2026-08",
+      "safety": "English Indices of Deprivation 2025 crime domain, average national decile 7.5 (ranked against the other areas)",
+      "averageRent": "Estimated from local house prices (like for like) so the Sheffield areas average the ONS borough rent of £936 (2026-09); differences between areas are estimates",
+      "schools": "Ofsted grades of 3 primary schools within 2 km and 1 secondary schools within 3 km, average score 4.18 of 5 (ranked against the other areas)",
+      "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 34 min (door to door 49 min)",
+      "greenSpace": "OpenStreetMap: 63.6% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
+      "lifestyle": "OpenStreetMap within 1 km: 3 bars and pubs, 1 cafés, 1 cultural venues"
+    }
+  },
+  {
+    "area": "Woodseats",
+    "borough": "Sheffield",
+    "averageRent": 960,
+    "averageHousePrice": 246000,
+    "nightlife": 2,
+    "cafes": 3,
+    "greenSpace": 3,
+    "culture": 2,
+    "quietness": 3,
+    "schools": 4,
+    "safety": 4,
+    "tram": false,
+    "train": false,
+    "cycling": 3,
+    "driving": 4,
+    "commuteCityMinutes": 21,
+    "commuteMinutes": {
+      "sheffield": 21,
+      "doncaster": 65,
+      "rotherham": 53,
+      "barnsley": 61
+    },
+    "apartments": 2,
+    "terraces": 4,
+    "semis": 3,
+    "detached": 1,
+    "value": 3,
+    "BuyURL": "https://www.rightmove.co.uk/property-for-sale/S8.html",
+    "RentURL": "https://www.rightmove.co.uk/property-to-rent/S8.html",
+    "homeTypes": {
+      "flat": {
+        "share": 13,
+        "price": 160000
+      },
+      "terraced": {
+        "share": 47,
+        "price": 226000
+      },
+      "semi": {
+        "share": 32,
+        "price": 280000
+      },
+      "detached": {
+        "share": 7,
+        "price": 450000
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 11,
+      "cafes": 18,
+      "culturalVenues": 1,
+      "stations": []
+    },
+    "census": {
+      "youngAdults": 21.4,
+      "children": 16.9,
+      "over65": 15.9,
+      "familiesWithKids": 27,
+      "livingAlone": 32.2,
+      "owned": 69.6,
+      "privateRented": 22.5,
+      "socialRented": 7.8,
+      "workFromHome": 38.7,
+      "publicTransport": 6.3,
+      "car": 41,
+      "walkOrCycle": 11.6,
+      "students": 7.4,
+      "retired": 19
+    },
+    "lat": 53.34899,
+    "lng": -1.47732,
+    "dataSources": {
+      "averageHousePrice": "Median of 452 HM Land Registry sales within 1.5 km, 2025-09 to 2026-08",
+      "safety": "English Indices of Deprivation 2025 crime domain, average national decile 5.5 (ranked against the other areas)",
+      "averageRent": "Estimated from local house prices (like for like) so the Sheffield areas average the ONS borough rent of £936 (2026-09); differences between areas are estimates",
+      "schools": "Ofsted grades of 15 primary schools within 2 km and 4 secondary schools within 3 km, average score 3.52 of 5 (ranked against the other areas)",
+      "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 21 min (door to door 34 min)",
+      "greenSpace": "OpenStreetMap: 34% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
+      "lifestyle": "OpenStreetMap within 1 km: 11 bars and pubs, 18 cafés, 1 cultural venues"
+    }
+  },
+  {
+    "area": "Norton",
+    "borough": "Sheffield",
+    "averageRent": 900,
+    "averageHousePrice": 250000,
+    "nightlife": 1,
+    "cafes": 2,
+    "greenSpace": 4,
+    "culture": 1,
+    "quietness": 3,
+    "schools": 4,
+    "safety": 3,
+    "tram": false,
+    "train": false,
+    "cycling": 2,
+    "driving": 4,
+    "commuteCityMinutes": 34,
+    "commuteMinutes": {
+      "sheffield": 34,
+      "doncaster": 80,
+      "rotherham": 68,
+      "barnsley": 78
+    },
+    "apartments": 2,
+    "terraces": 4,
+    "semis": 3,
+    "detached": 2,
+    "value": 3,
+    "BuyURL": "https://www.rightmove.co.uk/property-for-sale/S8.html",
+    "RentURL": "https://www.rightmove.co.uk/property-to-rent/S8.html",
+    "homeTypes": {
+      "flat": {
+        "share": 14,
+        "price": 125000
+      },
+      "terraced": {
+        "share": 30,
+        "price": 168000
+      },
+      "semi": {
+        "share": 34,
+        "price": 272000
+      },
+      "detached": {
+        "share": 21,
+        "price": 425000
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 2,
+      "cafes": 7,
+      "culturalVenues": 1,
+      "stations": []
+    },
+    "census": {
+      "youngAdults": 17.3,
+      "children": 16.9,
+      "over65": 21.8,
+      "familiesWithKids": 25.7,
+      "livingAlone": 36.2,
+      "owned": 61.4,
+      "privateRented": 11.7,
+      "socialRented": 26.8,
+      "workFromHome": 29.8,
+      "publicTransport": 9,
+      "car": 52.3,
+      "walkOrCycle": 7.2,
+      "students": 5.6,
+      "retired": 26
+    },
+    "lat": 53.3312,
+    "lng": -1.46327,
+    "dataSources": {
+      "averageHousePrice": "Median of 187 HM Land Registry sales within 1.5 km, 2025-09 to 2026-08",
+      "safety": "English Indices of Deprivation 2025 crime domain, average national decile 3.9 (ranked against the other areas)",
+      "averageRent": "Estimated from local house prices (like for like) so the Sheffield areas average the ONS borough rent of £936 (2026-09); differences between areas are estimates",
+      "schools": "Ofsted grades of 7 primary schools within 2 km and 2 secondary schools within 3 km, average score 3.36 of 5 (ranked against the other areas)",
+      "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 34 min (door to door 47 min)",
+      "greenSpace": "OpenStreetMap: 57.6% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
+      "lifestyle": "OpenStreetMap within 1 km: 2 bars and pubs, 7 cafés, 1 cultural venues"
+    }
+  },
+  {
+    "area": "Gleadless",
+    "borough": "Sheffield",
+    "averageRent": 790,
+    "averageHousePrice": 175000,
+    "nightlife": 2,
+    "cafes": 2,
+    "greenSpace": 3,
+    "culture": 1,
+    "quietness": 3,
+    "schools": 3,
+    "safety": 3,
+    "tram": true,
+    "train": false,
+    "cycling": 2,
+    "driving": 4,
+    "commuteCityMinutes": 21,
+    "commuteMinutes": {
+      "sheffield": 21,
+      "doncaster": 65,
+      "rotherham": 49,
+      "barnsley": 51
+    },
+    "apartments": 1,
+    "terraces": 3,
+    "semis": 4,
+    "detached": 1,
+    "value": 4,
+    "BuyURL": "https://www.rightmove.co.uk/property-for-sale/S12.html",
+    "RentURL": "https://www.rightmove.co.uk/property-to-rent/S12.html",
+    "homeTypes": {
+      "flat": {
+        "share": 8,
+        "price": 133000
+      },
+      "terraced": {
+        "share": 20,
+        "price": 132000
+      },
+      "semi": {
+        "share": 63,
+        "price": 186000
+      },
+      "detached": {
+        "share": 8,
+        "price": 259000
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 6,
+      "cafes": 1,
+      "culturalVenues": 1,
+      "stations": []
+    },
+    "census": {
+      "youngAdults": 19.3,
+      "children": 17.9,
+      "over65": 19.7,
+      "familiesWithKids": 27.4,
+      "livingAlone": 33.2,
+      "owned": 57.9,
+      "privateRented": 12.3,
+      "socialRented": 29.8,
+      "workFromHome": 21,
+      "publicTransport": 13,
+      "car": 58.1,
+      "walkOrCycle": 5.5,
+      "students": 6.2,
+      "retired": 23
+    },
+    "lat": 53.34995,
+    "lng": -1.42721,
+    "dataSources": {
+      "averageHousePrice": "Median of 271 HM Land Registry sales within 1.5 km, 2025-09 to 2026-08",
+      "safety": "English Indices of Deprivation 2025 crime domain, average national decile 3.4 (ranked against the other areas)",
+      "averageRent": "Estimated from local house prices (like for like) so the Sheffield areas average the ONS borough rent of £936 (2026-09); differences between areas are estimates",
+      "schools": "Ofsted grades of 9 primary schools within 2 km and 5 secondary schools within 3 km, average score 3.14 of 5 (ranked against the other areas)",
+      "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 21 min (door to door 32 min)",
+      "greenSpace": "OpenStreetMap: 33.9% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
+      "lifestyle": "OpenStreetMap within 1 km: 6 bars and pubs, 1 cafés, 1 cultural venues"
+    }
+  },
+  {
+    "area": "Handsworth",
+    "borough": "Sheffield",
+    "averageRent": 830,
+    "averageHousePrice": 191000,
+    "nightlife": 2,
+    "cafes": 2,
+    "greenSpace": 3,
+    "culture": 1,
+    "quietness": 3,
+    "schools": 3,
+    "safety": 3,
+    "tram": false,
+    "train": false,
+    "cycling": 4,
+    "driving": 4,
+    "commuteCityMinutes": 20,
+    "commuteMinutes": {
+      "sheffield": 20,
+      "doncaster": 65,
+      "rotherham": 42,
+      "barnsley": 56
+    },
+    "apartments": 1,
+    "terraces": 2,
+    "semis": 5,
+    "detached": 1,
+    "value": 4,
+    "BuyURL": "https://www.rightmove.co.uk/property-for-sale/S13.html",
+    "RentURL": "https://www.rightmove.co.uk/property-to-rent/S13.html",
+    "homeTypes": {
+      "flat": {
+        "share": 8,
+        "price": 129000
+      },
+      "terraced": {
+        "share": 13,
+        "price": 185000
+      },
+      "semi": {
+        "share": 69,
+        "price": 195000
+      },
+      "detached": {
+        "share": 9,
+        "price": 315000
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 6,
+      "cafes": 4,
+      "culturalVenues": 0,
+      "stations": []
+    },
+    "census": {
+      "youngAdults": 20.5,
+      "children": 18.4,
+      "over65": 18.1,
+      "familiesWithKids": 29.7,
+      "livingAlone": 31.2,
+      "owned": 63.9,
+      "privateRented": 12.7,
+      "socialRented": 23.3,
+      "workFromHome": 21.4,
+      "publicTransport": 8.5,
+      "car": 61.9,
+      "walkOrCycle": 5.9,
+      "students": 6.5,
+      "retired": 21.5
+    },
+    "lat": 53.37246,
+    "lng": -1.38902,
+    "dataSources": {
+      "averageHousePrice": "Median of 201 HM Land Registry sales within 1.5 km, 2025-09 to 2026-08",
+      "safety": "English Indices of Deprivation 2025 crime domain, average national decile 3.6 (ranked against the other areas)",
+      "averageRent": "Estimated from local house prices (like for like) so the Sheffield areas average the ONS borough rent of £936 (2026-09); differences between areas are estimates",
+      "schools": "Ofsted grades of 9 primary schools within 2 km and 3 secondary schools within 3 km, average score 3.03 of 5 (ranked against the other areas)",
+      "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 20 min (door to door 26 min)",
+      "greenSpace": "OpenStreetMap: 46% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
+      "lifestyle": "OpenStreetMap within 1 km: 6 bars and pubs, 4 cafés, 0 cultural venues"
+    }
+  },
+  {
+    "area": "Darnall",
+    "borough": "Sheffield",
+    "averageRent": 760,
+    "averageHousePrice": 157000,
+    "nightlife": 1,
+    "cafes": 3,
+    "greenSpace": 3,
+    "culture": 1,
+    "quietness": 3,
+    "schools": 2,
+    "safety": 3,
+    "tram": true,
+    "train": true,
+    "cycling": 4,
+    "driving": 4,
+    "commuteCityMinutes": 19,
+    "commuteMinutes": {
+      "sheffield": 19,
+      "doncaster": 52,
+      "rotherham": 38,
+      "barnsley": 49
+    },
+    "apartments": 1,
+    "terraces": 4,
+    "semis": 4,
+    "detached": 0,
+    "value": 5,
+    "BuyURL": "https://www.rightmove.co.uk/property-for-sale/S9.html",
+    "RentURL": "https://www.rightmove.co.uk/property-to-rent/S9.html",
+    "homeTypes": {
+      "flat": {
+        "share": 5,
+        "price": null
+      },
+      "terraced": {
+        "share": 44,
+        "price": 141000
+      },
+      "semi": {
+        "share": 50,
+        "price": 170000
+      },
+      "detached": {
+        "share": 1,
+        "price": null
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 2,
+      "cafes": 8,
+      "culturalVenues": 1,
+      "stations": [
+        "Darnall"
+      ]
+    },
+    "census": {
+      "youngAdults": 21.3,
+      "children": 23.6,
+      "over65": 12.7,
+      "familiesWithKids": 36.6,
+      "livingAlone": 32.1,
+      "owned": 43.7,
+      "privateRented": 16.4,
+      "socialRented": 39.8,
+      "workFromHome": 15.8,
+      "publicTransport": 13.3,
+      "car": 55.2,
+      "walkOrCycle": 10.1,
+      "students": 10.3,
+      "retired": 15.2
+    },
+    "lat": 53.38747,
+    "lng": -1.41785,
+    "dataSources": {
+      "averageHousePrice": "Median of 82 HM Land Registry sales within 1.5 km, 2025-09 to 2026-08",
+      "safety": "English Indices of Deprivation 2025 crime domain, average national decile 3.3 (ranked against the other areas)",
+      "averageRent": "Estimated from local house prices (like for like) so the Sheffield areas average the ONS borough rent of £936 (2026-09); differences between areas are estimates",
+      "schools": "Ofsted grades of 7 primary schools within 2 km and 3 secondary schools within 3 km, average score 2.86 of 5 (ranked against the other areas)",
+      "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 19 min (door to door 27 min)",
+      "greenSpace": "OpenStreetMap: 30.5% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
+      "lifestyle": "OpenStreetMap within 1 km: 2 bars and pubs, 8 cafés, 1 cultural venues; station: Darnall"
+    }
+  },
+  {
+    "area": "Firth Park",
+    "borough": "Sheffield",
+    "averageRent": 740,
+    "averageHousePrice": 141000,
+    "nightlife": 1,
+    "cafes": 2,
+    "greenSpace": 3,
+    "culture": 1,
+    "quietness": 3,
+    "schools": 2,
+    "safety": 2,
+    "tram": false,
+    "train": false,
+    "cycling": 2,
+    "driving": 4,
+    "commuteCityMinutes": 25,
+    "commuteMinutes": {
+      "sheffield": 25,
+      "doncaster": 64,
+      "rotherham": 38,
+      "barnsley": 46
+    },
+    "apartments": 1,
+    "terraces": 4,
+    "semis": 4,
+    "detached": 1,
+    "value": 5,
+    "BuyURL": "https://www.rightmove.co.uk/property-for-sale/S5.html",
+    "RentURL": "https://www.rightmove.co.uk/property-to-rent/S5.html",
+    "homeTypes": {
+      "flat": {
+        "share": 6,
+        "price": 118000
+      },
+      "terraced": {
+        "share": 39,
+        "price": 132000
+      },
+      "semi": {
+        "share": 50,
+        "price": 161000
+      },
+      "detached": {
+        "share": 5,
+        "price": 196000
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 0,
+      "cafes": 7,
+      "culturalVenues": 1,
+      "stations": []
+    },
+    "census": {
+      "youngAdults": 20.9,
+      "children": 23.1,
+      "over65": 13.8,
+      "familiesWithKids": 35.6,
+      "livingAlone": 31.2,
+      "owned": 45.9,
+      "privateRented": 18.2,
+      "socialRented": 35.8,
+      "workFromHome": 16.5,
+      "publicTransport": 14.1,
+      "car": 53.8,
+      "walkOrCycle": 10.6,
+      "students": 9.5,
+      "retired": 16.5
+    },
+    "lat": 53.41813,
+    "lng": -1.4479,
+    "dataSources": {
+      "averageHousePrice": "Median of 188 HM Land Registry sales within 1.5 km, 2025-09 to 2026-08",
+      "safety": "English Indices of Deprivation 2025 crime domain, average national decile 2.1 (ranked against the other areas)",
+      "averageRent": "Estimated from local house prices (like for like) so the Sheffield areas average the ONS borough rent of £936 (2026-09); differences between areas are estimates",
+      "schools": "Ofsted grades of 13 primary schools within 2 km and 6 secondary schools within 3 km, average score 2.86 of 5 (ranked against the other areas)",
+      "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 25 min (door to door 33 min)",
+      "greenSpace": "OpenStreetMap: 32.2% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
+      "lifestyle": "OpenStreetMap within 1 km: 0 bars and pubs, 7 cafés, 1 cultural venues"
+    }
+  },
+  {
+    "area": "Stannington",
+    "borough": "Sheffield",
+    "averageRent": 940,
+    "averageHousePrice": 275000,
+    "nightlife": 1,
+    "cafes": 2,
+    "greenSpace": 4,
+    "culture": 1,
+    "quietness": 4,
+    "schools": 5,
+    "safety": 4,
+    "tram": false,
+    "train": false,
+    "cycling": 2,
+    "driving": 4,
+    "commuteCityMinutes": 32,
+    "commuteMinutes": {
+      "sheffield": 32,
+      "doncaster": 79,
+      "rotherham": 65,
+      "barnsley": 73
+    },
+    "apartments": 1,
+    "terraces": 3,
+    "semis": 4,
+    "detached": 2,
+    "value": 4,
+    "BuyURL": "https://www.rightmove.co.uk/property-for-sale/S6.html",
+    "RentURL": "https://www.rightmove.co.uk/property-to-rent/S6.html",
+    "homeTypes": {
+      "flat": {
+        "share": 6,
+        "price": 175000
+      },
+      "terraced": {
+        "share": 22,
+        "price": 191000
+      },
+      "semi": {
+        "share": 45,
+        "price": 283000
+      },
+      "detached": {
+        "share": 27,
+        "price": 381000
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 2,
+      "cafes": 2,
+      "culturalVenues": 1,
+      "stations": []
+    },
+    "census": {
+      "youngAdults": 15.5,
+      "children": 15.8,
+      "over65": 23.8,
+      "familiesWithKids": 24.7,
+      "livingAlone": 31.2,
+      "owned": 74.9,
+      "privateRented": 8.9,
+      "socialRented": 16.2,
+      "workFromHome": 32.5,
+      "publicTransport": 6.2,
+      "car": 52.4,
+      "walkOrCycle": 7.3,
+      "students": 5.2,
+      "retired": 28.6
+    },
+    "lat": 53.39475,
+    "lng": -1.53443,
+    "dataSources": {
+      "averageHousePrice": "Median of 175 HM Land Registry sales within 1.5 km, 2025-09 to 2026-08",
+      "safety": "English Indices of Deprivation 2025 crime domain, average national decile 6.9 (ranked against the other areas)",
+      "averageRent": "Estimated from local house prices (like for like) so the Sheffield areas average the ONS borough rent of £936 (2026-09); differences between areas are estimates",
+      "schools": "Ofsted grades of 6 primary schools within 2 km and 3 secondary schools within 3 km, average score 3.83 of 5 (ranked against the other areas)",
+      "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 32 min (door to door 45 min)",
+      "greenSpace": "OpenStreetMap: 57.6% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
+      "lifestyle": "OpenStreetMap within 1 km: 2 bars and pubs, 2 cafés, 1 cultural venues"
+    }
+  },
+  {
+    "area": "Chapeltown",
+    "borough": "Sheffield",
+    "averageRent": 860,
+    "averageHousePrice": 217000,
+    "nightlife": 2,
+    "cafes": 2,
+    "greenSpace": 4,
+    "culture": 1,
+    "quietness": 3,
+    "schools": 3,
+    "safety": 4,
+    "tram": false,
+    "train": true,
+    "cycling": 3,
+    "driving": 4,
+    "commuteCityMinutes": 14,
+    "commuteMinutes": {
+      "sheffield": 14,
+      "doncaster": 52,
+      "rotherham": 26,
+      "barnsley": 15
+    },
+    "apartments": 1,
+    "terraces": 3,
+    "semis": 4,
+    "detached": 1,
+    "value": 4,
+    "BuyURL": "https://www.rightmove.co.uk/property-for-sale/S35.html",
+    "RentURL": "https://www.rightmove.co.uk/property-to-rent/S35.html",
+    "homeTypes": {
+      "flat": {
+        "share": 9,
+        "price": 133000
+      },
+      "terraced": {
+        "share": 21,
+        "price": 175000
+      },
+      "semi": {
+        "share": 49,
+        "price": 225000
+      },
+      "detached": {
+        "share": 20,
+        "price": 348000
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 7,
+      "cafes": 2,
+      "culturalVenues": 1,
+      "stations": [
+        "Chapeltown"
+      ]
+    },
+    "census": {
+      "youngAdults": 14.9,
+      "children": 14.1,
+      "over65": 26.1,
+      "familiesWithKids": 24.2,
+      "livingAlone": 26.9,
+      "owned": 79.6,
+      "privateRented": 9.8,
+      "socialRented": 10.6,
+      "workFromHome": 26.2,
+      "publicTransport": 5.1,
+      "car": 62,
+      "walkOrCycle": 5.2,
+      "students": 4.7,
+      "retired": 30.4
+    },
+    "lat": 53.46155,
+    "lng": -1.4654,
+    "dataSources": {
+      "averageHousePrice": "Median of 176 HM Land Registry sales within 1.5 km, 2025-09 to 2026-08",
+      "safety": "English Indices of Deprivation 2025 crime domain, average national decile 7.1 (ranked against the other areas)",
+      "averageRent": "Estimated from local house prices (like for like) so the Sheffield areas average the ONS borough rent of £936 (2026-09); differences between areas are estimates",
+      "schools": "Ofsted grades of 6 primary schools within 2 km and 1 secondary schools within 3 km, average score 3.18 of 5 (ranked against the other areas)",
+      "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 14 min (door to door 38 min)",
+      "greenSpace": "OpenStreetMap: 57.6% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
+      "lifestyle": "OpenStreetMap within 1 km: 7 bars and pubs, 2 cafés, 1 cultural venues; station: Chapeltown"
+    }
+  },
+  {
+    "area": "High Green",
+    "borough": "Sheffield",
+    "averageRent": 840,
+    "averageHousePrice": 213000,
+    "nightlife": 1,
+    "cafes": 2,
+    "greenSpace": 3,
+    "culture": 1,
+    "quietness": 4,
+    "schools": 3,
+    "safety": 4,
+    "tram": false,
+    "train": false,
+    "cycling": 2,
+    "driving": 4,
+    "commuteCityMinutes": 52,
+    "commuteMinutes": {
+      "sheffield": 52,
+      "doncaster": 90,
+      "rotherham": 55,
+      "barnsley": 46
+    },
+    "apartments": 1,
+    "terraces": 3,
+    "semis": 3,
+    "detached": 2,
+    "value": 4,
+    "BuyURL": "https://www.rightmove.co.uk/property-for-sale/S35.html",
+    "RentURL": "https://www.rightmove.co.uk/property-to-rent/S35.html",
+    "homeTypes": {
+      "flat": {
+        "share": 6,
+        "price": 135000
+      },
+      "terraced": {
+        "share": 21,
+        "price": 156000
+      },
+      "semi": {
+        "share": 45,
+        "price": 215000
+      },
+      "detached": {
+        "share": 27,
+        "price": 335000
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 5,
+      "cafes": 2,
+      "culturalVenues": 0,
+      "stations": []
+    },
+    "census": {
+      "youngAdults": 15.8,
+      "children": 15.3,
+      "over65": 24.4,
+      "familiesWithKids": 25.3,
+      "livingAlone": 28.6,
+      "owned": 74.6,
+      "privateRented": 10.5,
+      "socialRented": 14.9,
+      "workFromHome": 24.5,
+      "publicTransport": 5.5,
+      "car": 63,
+      "walkOrCycle": 5.4,
+      "students": 4.7,
+      "retired": 28.9
+    },
+    "lat": 53.47087,
+    "lng": -1.48834,
+    "dataSources": {
+      "averageHousePrice": "Median of 205 HM Land Registry sales within 1.5 km, 2025-09 to 2026-08",
+      "safety": "English Indices of Deprivation 2025 crime domain, average national decile 6.3 (ranked against the other areas)",
+      "averageRent": "Estimated from local house prices (like for like) so the Sheffield areas average the ONS borough rent of £936 (2026-09); differences between areas are estimates",
+      "schools": "Ofsted grades of 7 primary schools within 2 km and 1 secondary schools within 3 km, average score 3.16 of 5 (ranked against the other areas)",
+      "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 52 min (door to door 69 min)",
+      "greenSpace": "OpenStreetMap: 51.9% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
+      "lifestyle": "OpenStreetMap within 1 km: 5 bars and pubs, 2 cafés, 0 cultural venues"
+    }
+  },
+  {
+    "area": "Stocksbridge",
+    "borough": "Sheffield",
+    "averageRent": 800,
+    "averageHousePrice": 181000,
+    "nightlife": 1,
+    "cafes": 2,
+    "greenSpace": 4,
+    "culture": 2,
+    "quietness": 3,
+    "schools": 2,
+    "safety": 3,
+    "tram": false,
+    "train": false,
+    "cycling": 2,
+    "driving": 3,
+    "commuteCityMinutes": 67,
+    "commuteMinutes": {
+      "sheffield": 67,
+      "doncaster": 105,
+      "rotherham": 90,
+      "barnsley": 73
+    },
+    "apartments": 1,
+    "terraces": 4,
+    "semis": 3,
+    "detached": 2,
+    "value": 4,
+    "BuyURL": "https://www.rightmove.co.uk/property-for-sale/S36.html",
+    "RentURL": "https://www.rightmove.co.uk/property-to-rent/S36.html",
+    "homeTypes": {
+      "flat": {
+        "share": 3,
+        "price": null
+      },
+      "terraced": {
+        "share": 33,
+        "price": 161000
+      },
+      "semi": {
+        "share": 44,
+        "price": 188000
+      },
+      "detached": {
+        "share": 21,
+        "price": 302000
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 4,
+      "cafes": 4,
+      "culturalVenues": 2,
+      "stations": []
+    },
+    "census": {
+      "youngAdults": 15.6,
+      "children": 15.5,
+      "over65": 23.9,
+      "familiesWithKids": 25.4,
+      "livingAlone": 30.3,
+      "owned": 73.9,
+      "privateRented": 12.3,
+      "socialRented": 13.7,
+      "workFromHome": 24.1,
+      "publicTransport": 4.5,
+      "car": 62,
+      "walkOrCycle": 8.3,
+      "students": 5,
+      "retired": 29
+    },
+    "lat": 53.48276,
+    "lng": -1.59483,
+    "dataSources": {
+      "averageHousePrice": "Median of 149 HM Land Registry sales within 1.5 km, 2025-09 to 2026-08",
+      "safety": "English Indices of Deprivation 2025 crime domain, average national decile 5.3 (ranked against the other areas)",
+      "averageRent": "Estimated from local house prices (like for like) so the Sheffield areas average the ONS borough rent of £936 (2026-09); differences between areas are estimates",
+      "schools": "Ofsted grades of 4 primary schools within 2 km and 1 secondary schools within 3 km, average score 2.67 of 5 (ranked against the other areas)",
+      "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 67 min (door to door 79 min)",
+      "greenSpace": "OpenStreetMap: 61.6% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
+      "lifestyle": "OpenStreetMap within 1 km: 4 bars and pubs, 4 cafés, 2 cultural venues"
+    }
+  },
+  {
+    "area": "Mosborough",
+    "borough": "Sheffield",
+    "averageRent": 840,
+    "averageHousePrice": 220000,
+    "nightlife": 2,
+    "cafes": 2,
+    "greenSpace": 4,
+    "culture": 1,
+    "quietness": 4,
+    "schools": 3,
+    "safety": 4,
+    "tram": false,
+    "train": false,
+    "cycling": 3,
+    "driving": 3,
+    "commuteCityMinutes": 55,
+    "commuteMinutes": {
+      "sheffield": 55,
+      "doncaster": 91,
+      "rotherham": 76,
+      "barnsley": 84
+    },
+    "apartments": 1,
+    "terraces": 3,
+    "semis": 3,
+    "detached": 2,
+    "value": 3,
+    "BuyURL": "https://www.rightmove.co.uk/property-for-sale/S20.html",
+    "RentURL": "https://www.rightmove.co.uk/property-to-rent/S20.html",
+    "homeTypes": {
+      "flat": {
+        "share": 6,
+        "price": 127000
+      },
+      "terraced": {
+        "share": 26,
+        "price": 159000
+      },
+      "semi": {
+        "share": 39,
+        "price": 213000
+      },
+      "detached": {
+        "share": 30,
+        "price": 352000
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 5,
+      "cafes": 0,
+      "culturalVenues": 0,
+      "stations": []
+    },
+    "census": {
+      "youngAdults": 17,
+      "children": 15.1,
+      "over65": 22.5,
+      "familiesWithKids": 24.4,
+      "livingAlone": 30.9,
+      "owned": 71.1,
+      "privateRented": 10.6,
+      "socialRented": 18.2,
+      "workFromHome": 26.8,
+      "publicTransport": 5.7,
+      "car": 60.6,
+      "walkOrCycle": 5.5,
+      "students": 5.1,
+      "retired": 26.9
+    },
+    "lat": 53.32608,
+    "lng": -1.36415,
+    "dataSources": {
+      "averageHousePrice": "Median of 149 HM Land Registry sales within 1.5 km, 2025-09 to 2026-08",
+      "safety": "English Indices of Deprivation 2025 crime domain, average national decile 5.4 (ranked against the other areas)",
+      "averageRent": "Estimated from local house prices (like for like) so the Sheffield areas average the ONS borough rent of £936 (2026-09); differences between areas are estimates",
+      "schools": "Ofsted grades of 8 primary schools within 2 km and 3 secondary schools within 3 km, average score 3.11 of 5 (ranked against the other areas)",
+      "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 55 min (door to door 75 min)",
+      "greenSpace": "OpenStreetMap: 60.9% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
+      "lifestyle": "OpenStreetMap within 1 km: 5 bars and pubs, 0 cafés, 0 cultural venues"
+    }
+  },
+  {
+    "area": "Beighton",
+    "borough": "Sheffield",
+    "averageRent": 810,
+    "averageHousePrice": 203000,
+    "nightlife": 1,
+    "cafes": 2,
+    "greenSpace": 4,
+    "culture": 1,
+    "quietness": 4,
+    "schools": 2,
+    "safety": 3,
+    "tram": false,
+    "train": false,
+    "cycling": 4,
+    "driving": 4,
+    "commuteCityMinutes": 36,
+    "commuteMinutes": {
+      "sheffield": 36,
+      "doncaster": 76,
+      "rotherham": 50,
+      "barnsley": 71
+    },
+    "apartments": 1,
+    "terraces": 3,
+    "semis": 3,
+    "detached": 2,
+    "value": 4,
+    "BuyURL": "https://www.rightmove.co.uk/property-for-sale/S20.html",
+    "RentURL": "https://www.rightmove.co.uk/property-to-rent/S20.html",
+    "homeTypes": {
+      "flat": {
+        "share": 1,
+        "price": null
+      },
+      "terraced": {
+        "share": 24,
+        "price": 160000
+      },
+      "semi": {
+        "share": 45,
+        "price": 195000
+      },
+      "detached": {
+        "share": 30,
+        "price": 305000
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 3,
+      "cafes": 2,
+      "culturalVenues": 0,
+      "stations": []
+    },
+    "census": {
+      "youngAdults": 17.1,
+      "children": 15.6,
+      "over65": 20.9,
+      "familiesWithKids": 26.5,
+      "livingAlone": 28.1,
+      "owned": 74.8,
+      "privateRented": 11.8,
+      "socialRented": 13.3,
+      "workFromHome": 26.5,
+      "publicTransport": 5.1,
+      "car": 60.9,
+      "walkOrCycle": 6.3,
+      "students": 4.4,
+      "retired": 25.5
+    },
+    "lat": 53.3484,
+    "lng": -1.33596,
+    "dataSources": {
+      "averageHousePrice": "Median of 148 HM Land Registry sales within 1.5 km, 2025-09 to 2026-08",
+      "safety": "English Indices of Deprivation 2025 crime domain, average national decile 5.3 (ranked against the other areas)",
+      "averageRent": "Estimated from local house prices (like for like) so the Sheffield areas average the ONS borough rent of £936 (2026-09); differences between areas are estimates",
+      "schools": "Ofsted grades of 7 primary schools within 2 km and 2 secondary schools within 3 km, average score 2.91 of 5 (ranked against the other areas)",
+      "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 36 min (door to door 56 min)",
+      "greenSpace": "OpenStreetMap: 63% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
+      "lifestyle": "OpenStreetMap within 1 km: 3 bars and pubs, 2 cafés, 0 cultural venues"
+    }
+  },
+  {
+    "area": "Rotherham Town Centre",
+    "borough": "Rotherham",
+    "averageRent": 620,
+    "averageHousePrice": 115000,
+    "nightlife": 3,
+    "cafes": 3,
+    "greenSpace": 2,
+    "culture": 2,
+    "quietness": 2,
+    "schools": 3,
+    "safety": 2,
+    "tram": true,
+    "train": true,
+    "cycling": 4,
+    "driving": 4,
+    "commuteCityMinutes": 18,
+    "commuteMinutes": {
+      "sheffield": 18,
+      "doncaster": 42,
+      "rotherham": 0,
+      "barnsley": 38
+    },
+    "apartments": 2,
+    "terraces": 4,
+    "semis": 3,
+    "detached": 1,
+    "value": 5,
+    "BuyURL": "https://www.rightmove.co.uk/property-for-sale/S60.html",
+    "RentURL": "https://www.rightmove.co.uk/property-to-rent/S60.html",
+    "homeTypes": {
+      "flat": {
+        "share": 15,
+        "price": 81000
+      },
+      "terraced": {
+        "share": 37,
+        "price": 87000
+      },
+      "semi": {
+        "share": 40,
+        "price": 170000
+      },
+      "detached": {
+        "share": 9,
+        "price": 284000
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 20,
+      "cafes": 16,
+      "culturalVenues": 5,
+      "stations": [
+        "Rotherham Central"
+      ]
+    },
+    "census": {
+      "youngAdults": 23,
+      "children": 21.1,
+      "over65": 12.6,
+      "familiesWithKids": 31.5,
+      "livingAlone": 37.8,
+      "owned": 40.4,
+      "privateRented": 29.1,
+      "socialRented": 30,
+      "workFromHome": 16.6,
+      "publicTransport": 9.4,
+      "car": 57.2,
+      "walkOrCycle": 11.8,
+      "students": 8.2,
+      "retired": 14.7
+    },
+    "lat": 53.43096,
+    "lng": -1.35668,
+    "dataSources": {
+      "averageHousePrice": "Median of 124 HM Land Registry sales within 1.5 km, 2025-09 to 2026-08",
+      "safety": "English Indices of Deprivation 2025 crime domain, average national decile 1.8 (ranked against the other areas)",
+      "averageRent": "Estimated from local house prices (like for like) so the Rotherham areas average the ONS borough rent of £689 (2026-09); differences between areas are estimates",
+      "schools": "Ofsted grades of 9 primary schools within 2 km and 5 secondary schools within 3 km, average score 3.17 of 5 (ranked against the other areas)",
+      "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 18 min (door to door 37 min)",
+      "greenSpace": "OpenStreetMap: 27.4% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
+      "lifestyle": "OpenStreetMap within 1 km: 20 bars and pubs, 16 cafés, 5 cultural venues; station: Rotherham Central"
+    }
+  },
+  {
+    "area": "Wickersley",
+    "borough": "Rotherham",
+    "averageRent": 740,
+    "averageHousePrice": 220000,
+    "nightlife": 1,
+    "cafes": 2,
+    "greenSpace": 3,
+    "culture": 2,
+    "quietness": 3,
+    "schools": 3,
+    "safety": 4,
+    "tram": false,
+    "train": false,
+    "cycling": 2,
+    "driving": 4,
+    "commuteCityMinutes": 48,
+    "commuteMinutes": {
+      "sheffield": 48,
+      "doncaster": 68,
+      "rotherham": 19,
+      "barnsley": 66
+    },
+    "apartments": 1,
+    "terraces": 3,
+    "semis": 3,
+    "detached": 3,
+    "value": 4,
+    "BuyURL": "https://www.rightmove.co.uk/property-for-sale/S66.html",
+    "RentURL": "https://www.rightmove.co.uk/property-to-rent/S66.html",
+    "homeTypes": {
+      "flat": {
+        "share": 6,
+        "price": 118000
+      },
+      "terraced": {
+        "share": 20,
+        "price": 165000
+      },
+      "semi": {
+        "share": 42,
+        "price": 201000
+      },
+      "detached": {
+        "share": 33,
+        "price": 338000
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 4,
+      "cafes": 2,
+      "culturalVenues": 1,
+      "stations": []
+    },
+    "census": {
+      "youngAdults": 14.4,
+      "children": 16,
+      "over65": 23.8,
+      "familiesWithKids": 27,
+      "livingAlone": 28.5,
+      "owned": 74.2,
+      "privateRented": 15,
+      "socialRented": 10.6,
+      "workFromHome": 24.1,
+      "publicTransport": 3,
+      "car": 66.3,
+      "walkOrCycle": 5.2,
+      "students": 5.1,
+      "retired": 29
+    },
+    "lat": 53.42124,
+    "lng": -1.28046,
+    "dataSources": {
+      "averageHousePrice": "Median of 210 HM Land Registry sales within 1.5 km, 2025-09 to 2026-08",
+      "safety": "English Indices of Deprivation 2025 crime domain, average national decile 6.4 (ranked against the other areas)",
+      "averageRent": "Estimated from local house prices (like for like) so the Rotherham areas average the ONS borough rent of £689 (2026-09); differences between areas are estimates",
+      "schools": "Ofsted grades of 6 primary schools within 2 km and 2 secondary schools within 3 km, average score 3.21 of 5 (ranked against the other areas)",
+      "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 48 min (door to door 58 min)",
+      "greenSpace": "OpenStreetMap: 46.8% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
+      "lifestyle": "OpenStreetMap within 1 km: 4 bars and pubs, 2 cafés, 1 cultural venues"
+    }
+  },
+  {
+    "area": "Whiston",
+    "borough": "Rotherham",
+    "averageRent": 760,
+    "averageHousePrice": 239000,
+    "nightlife": 1,
+    "cafes": 2,
+    "greenSpace": 4,
+    "culture": 1,
+    "quietness": 3,
+    "schools": 4,
+    "safety": 4,
+    "tram": false,
+    "train": false,
+    "cycling": 3,
+    "driving": 4,
+    "commuteCityMinutes": 44,
+    "commuteMinutes": {
+      "sheffield": 44,
+      "doncaster": 63,
+      "rotherham": 19,
+      "barnsley": 64
+    },
+    "apartments": 1,
+    "terraces": 0,
+    "semis": 5,
+    "detached": 2,
+    "value": 4,
+    "BuyURL": "https://www.rightmove.co.uk/property-for-sale/S60.html",
+    "RentURL": "https://www.rightmove.co.uk/property-to-rent/S60.html",
+    "homeTypes": {
+      "flat": {
+        "share": 3,
+        "price": 108000
+      },
+      "terraced": {
+        "share": 4,
+        "price": 145000
+      },
+      "semi": {
+        "share": 68,
+        "price": 220000
+      },
+      "detached": {
+        "share": 25,
+        "price": 350000
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 4,
+      "cafes": 0,
+      "culturalVenues": 0,
+      "stations": []
+    },
+    "census": {
+      "youngAdults": 16,
+      "children": 16.2,
+      "over65": 23.5,
+      "familiesWithKids": 27.1,
+      "livingAlone": 27.8,
+      "owned": 77,
+      "privateRented": 11.6,
+      "socialRented": 11.1,
+      "workFromHome": 24.5,
+      "publicTransport": 2.6,
+      "car": 64.3,
+      "walkOrCycle": 6.4,
+      "students": 6.5,
+      "retired": 28
+    },
+    "lat": 53.40584,
+    "lng": -1.32649,
+    "dataSources": {
+      "averageHousePrice": "Median of 164 HM Land Registry sales within 1.5 km, 2025-09 to 2026-08",
+      "safety": "English Indices of Deprivation 2025 crime domain, average national decile 6.1 (ranked against the other areas)",
+      "averageRent": "Estimated from local house prices (like for like) so the Rotherham areas average the ONS borough rent of £689 (2026-09); differences between areas are estimates",
+      "schools": "Ofsted grades of 6 primary schools within 2 km and 2 secondary schools within 3 km, average score 3.38 of 5 (ranked against the other areas)",
+      "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 44 min (door to door 63 min)",
+      "greenSpace": "OpenStreetMap: 56.1% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
+      "lifestyle": "OpenStreetMap within 1 km: 4 bars and pubs, 0 cafés, 0 cultural venues"
+    }
+  },
+  {
+    "area": "Rawmarsh",
+    "borough": "Rotherham",
+    "averageRent": 650,
+    "averageHousePrice": 155000,
+    "nightlife": 2,
+    "cafes": 2,
+    "greenSpace": 3,
+    "culture": 1,
+    "quietness": 4,
+    "schools": 3,
+    "safety": 3,
+    "tram": false,
+    "train": false,
+    "cycling": 2,
+    "driving": 3,
+    "commuteCityMinutes": 41,
+    "commuteMinutes": {
+      "sheffield": 41,
+      "doncaster": 55,
+      "rotherham": 12,
+      "barnsley": 56
+    },
+    "apartments": 1,
+    "terraces": 3,
+    "semis": 4,
+    "detached": 1,
+    "value": 5,
+    "BuyURL": "https://www.rightmove.co.uk/property-for-sale/S62.html",
+    "RentURL": "https://www.rightmove.co.uk/property-to-rent/S62.html",
+    "homeTypes": {
+      "flat": {
+        "share": 3,
+        "price": null
+      },
+      "terraced": {
+        "share": 25,
+        "price": 120000
+      },
+      "semi": {
+        "share": 54,
+        "price": 160000
+      },
+      "detached": {
+        "share": 18,
+        "price": 250000
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 6,
+      "cafes": 0,
+      "culturalVenues": 1,
+      "stations": []
+    },
+    "census": {
+      "youngAdults": 19.3,
+      "children": 18.1,
+      "over65": 18,
+      "familiesWithKids": 28.1,
+      "livingAlone": 32.2,
+      "owned": 57.4,
+      "privateRented": 14.7,
+      "socialRented": 27.5,
+      "workFromHome": 18.1,
+      "publicTransport": 7.7,
+      "car": 65.6,
+      "walkOrCycle": 6.7,
+      "students": 5.1,
+      "retired": 22.3
+    },
+    "lat": 53.46168,
+    "lng": -1.34436,
+    "dataSources": {
+      "averageHousePrice": "Median of 147 HM Land Registry sales within 1.5 km, 2025-09 to 2026-08",
+      "safety": "English Indices of Deprivation 2025 crime domain, average national decile 2.8 (ranked against the other areas)",
+      "averageRent": "Estimated from local house prices (like for like) so the Rotherham areas average the ONS borough rent of £689 (2026-09); differences between areas are estimates",
+      "schools": "Ofsted grades of 7 primary schools within 2 km and 3 secondary schools within 3 km, average score 3.24 of 5 (ranked against the other areas)",
+      "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 41 min (door to door 53 min)",
+      "greenSpace": "OpenStreetMap: 51.9% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
+      "lifestyle": "OpenStreetMap within 1 km: 6 bars and pubs, 0 cafés, 1 cultural venues"
+    }
+  },
+  {
+    "area": "Maltby",
+    "borough": "Rotherham",
+    "averageRent": 630,
+    "averageHousePrice": 165000,
+    "nightlife": 2,
+    "cafes": 2,
+    "greenSpace": 4,
+    "culture": 1,
+    "quietness": 3,
+    "schools": 3,
+    "safety": 3,
+    "tram": false,
+    "train": false,
+    "cycling": 2,
+    "driving": 4,
+    "commuteCityMinutes": 77,
+    "commuteMinutes": {
+      "sheffield": 77,
+      "doncaster": 51,
+      "rotherham": 47,
+      "barnsley": 97
+    },
+    "apartments": 1,
+    "terraces": 4,
+    "semis": 3,
+    "detached": 2,
+    "value": 5,
+    "BuyURL": "https://www.rightmove.co.uk/property-for-sale/S66.html",
+    "RentURL": "https://www.rightmove.co.uk/property-to-rent/S66.html",
+    "homeTypes": {
+      "flat": {
+        "share": 3,
+        "price": 70000
+      },
+      "terraced": {
+        "share": 30,
+        "price": 110000
+      },
+      "semi": {
+        "share": 35,
+        "price": 165000
+      },
+      "detached": {
+        "share": 31,
+        "price": 240000
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 5,
+      "cafes": 1,
+      "culturalVenues": 0,
+      "stations": []
+    },
+    "census": {
+      "youngAdults": 18.3,
+      "children": 17.5,
+      "over65": 20.4,
+      "familiesWithKids": 27.1,
+      "livingAlone": 29.9,
+      "owned": 65.1,
+      "privateRented": 17.6,
+      "socialRented": 17.1,
+      "workFromHome": 17.8,
+      "publicTransport": 5.3,
+      "car": 67.7,
+      "walkOrCycle": 7.4,
+      "students": 4.7,
+      "retired": 25
+    },
+    "lat": 53.42313,
+    "lng": -1.20195,
+    "dataSources": {
+      "averageHousePrice": "Median of 143 HM Land Registry sales within 1.5 km, 2025-09 to 2026-08",
+      "safety": "English Indices of Deprivation 2025 crime domain, average national decile 4.1 (ranked against the other areas)",
+      "averageRent": "Estimated from local house prices (like for like) so the Rotherham areas average the ONS borough rent of £689 (2026-09); differences between areas are estimates",
+      "schools": "Ofsted grades of 5 primary schools within 2 km and 1 secondary schools within 3 km, average score 3.09 of 5 (ranked against the other areas)",
+      "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 77 min (door to door 96 min)",
+      "greenSpace": "OpenStreetMap: 56% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
+      "lifestyle": "OpenStreetMap within 1 km: 5 bars and pubs, 1 cafés, 0 cultural venues"
+    }
+  },
+  {
+    "area": "Dinnington",
+    "borough": "Rotherham",
+    "averageRent": 690,
+    "averageHousePrice": 185000,
+    "nightlife": 1,
+    "cafes": 2,
+    "greenSpace": 3,
+    "culture": 1,
+    "quietness": 4,
+    "schools": 1,
+    "safety": 4,
+    "tram": false,
+    "train": false,
+    "cycling": 2,
+    "driving": 4,
+    "commuteCityMinutes": 57,
+    "commuteMinutes": {
+      "sheffield": 57,
+      "doncaster": 90,
+      "rotherham": 72,
+      "barnsley": 86
+    },
+    "apartments": 1,
+    "terraces": 2,
+    "semis": 4,
+    "detached": 2,
+    "value": 4,
+    "BuyURL": "https://www.rightmove.co.uk/property-for-sale/S25.html",
+    "RentURL": "https://www.rightmove.co.uk/property-to-rent/S25.html",
+    "homeTypes": {
+      "flat": {
+        "share": 1,
+        "price": null
+      },
+      "terraced": {
+        "share": 17,
+        "price": 131000
+      },
+      "semi": {
+        "share": 51,
+        "price": 180000
+      },
+      "detached": {
+        "share": 32,
+        "price": 290000
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 2,
+      "cafes": 3,
+      "culturalVenues": 1,
+      "stations": []
+    },
+    "census": {
+      "youngAdults": 17.8,
+      "children": 17.1,
+      "over65": 20.8,
+      "familiesWithKids": 28,
+      "livingAlone": 28.7,
+      "owned": 69.5,
+      "privateRented": 15.7,
+      "socialRented": 14.7,
+      "workFromHome": 21.8,
+      "publicTransport": 3.1,
+      "car": 67.1,
+      "walkOrCycle": 6.4,
+      "students": 5,
+      "retired": 25.3
+    },
+    "lat": 53.36847,
+    "lng": -1.21078,
+    "dataSources": {
+      "averageHousePrice": "Median of 154 HM Land Registry sales within 1.5 km, 2025-09 to 2026-08",
+      "safety": "English Indices of Deprivation 2025 crime domain, average national decile 5.4 (ranked against the other areas)",
+      "averageRent": "Estimated from local house prices (like for like) so the Rotherham areas average the ONS borough rent of £689 (2026-09); differences between areas are estimates",
+      "schools": "Ofsted grades of 6 primary schools within 2 km and 1 secondary schools within 3 km, average score 2.36 of 5 (ranked against the other areas)",
+      "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 57 min (door to door 81 min)",
+      "greenSpace": "OpenStreetMap: 52.5% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
+      "lifestyle": "OpenStreetMap within 1 km: 2 bars and pubs, 3 cafés, 1 cultural venues"
+    }
+  },
+  {
+    "area": "Wath upon Dearne",
+    "borough": "Rotherham",
+    "averageRent": 700,
+    "averageHousePrice": 178000,
+    "nightlife": 1,
+    "cafes": 2,
+    "greenSpace": 3,
+    "culture": 2,
+    "quietness": 3,
+    "schools": 3,
+    "safety": 3,
+    "tram": false,
+    "train": false,
+    "cycling": 4,
+    "driving": 2,
+    "commuteCityMinutes": 65,
+    "commuteMinutes": {
+      "sheffield": 65,
+      "doncaster": 56,
+      "rotherham": 40,
+      "barnsley": 41
+    },
+    "apartments": 1,
+    "terraces": 4,
+    "semis": 3,
+    "detached": 2,
+    "value": 4,
+    "BuyURL": "https://www.rightmove.co.uk/property-for-sale/S63.html",
+    "RentURL": "https://www.rightmove.co.uk/property-to-rent/S63.html",
+    "homeTypes": {
+      "flat": {
+        "share": 3,
+        "price": null
+      },
+      "terraced": {
+        "share": 43,
+        "price": 138000
+      },
+      "semi": {
+        "share": 34,
+        "price": 188000
+      },
+      "detached": {
+        "share": 21,
+        "price": 290000
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 3,
+      "cafes": 0,
+      "culturalVenues": 1,
+      "stations": []
+    },
+    "census": {
+      "youngAdults": 17.8,
+      "children": 18.9,
+      "over65": 17.8,
+      "familiesWithKids": 31.3,
+      "livingAlone": 29.4,
+      "owned": 61.1,
+      "privateRented": 14.5,
+      "socialRented": 24.1,
+      "workFromHome": 21.9,
+      "publicTransport": 3.7,
+      "car": 64.8,
+      "walkOrCycle": 7.5,
+      "students": 5.5,
+      "retired": 22.3
+    },
+    "lat": 53.5024,
+    "lng": -1.34528,
+    "dataSources": {
+      "averageHousePrice": "Median of 146 HM Land Registry sales within 1.5 km, 2025-09 to 2026-08",
+      "safety": "English Indices of Deprivation 2025 crime domain, average national decile 4.4 (ranked against the other areas)",
+      "averageRent": "Estimated from local house prices (like for like) so the Rotherham areas average the ONS borough rent of £689 (2026-09); differences between areas are estimates",
+      "schools": "Ofsted grades of 5 primary schools within 2 km and 3 secondary schools within 3 km, average score 3.06 of 5 (ranked against the other areas)",
+      "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 65 min (door to door 76 min)",
+      "greenSpace": "OpenStreetMap: 50.9% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
+      "lifestyle": "OpenStreetMap within 1 km: 3 bars and pubs, 0 cafés, 1 cultural venues"
+    }
+  },
+  {
+    "area": "Swallownest",
+    "borough": "Rotherham",
+    "averageRent": 720,
+    "averageHousePrice": 200000,
+    "nightlife": 1,
+    "cafes": 2,
+    "greenSpace": 3,
+    "culture": 1,
+    "quietness": 3,
+    "schools": 2,
+    "safety": 4,
+    "tram": false,
+    "train": false,
+    "cycling": 3,
+    "driving": 4,
+    "commuteCityMinutes": 39,
+    "commuteMinutes": {
+      "sheffield": 39,
+      "doncaster": 79,
+      "rotherham": 41,
+      "barnsley": 72
+    },
+    "apartments": 1,
+    "terraces": 3,
+    "semis": 4,
+    "detached": 2,
+    "value": 4,
+    "BuyURL": "https://www.rightmove.co.uk/property-for-sale/S26.html",
+    "RentURL": "https://www.rightmove.co.uk/property-to-rent/S26.html",
+    "homeTypes": {
+      "flat": {
+        "share": 2,
+        "price": null
+      },
+      "terraced": {
+        "share": 18,
+        "price": 154000
+      },
+      "semi": {
+        "share": 54,
+        "price": 192000
+      },
+      "detached": {
+        "share": 26,
+        "price": 318000
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 2,
+      "cafes": 2,
+      "culturalVenues": 1,
+      "stations": []
+    },
+    "census": {
+      "youngAdults": 16.5,
+      "children": 17.7,
+      "over65": 21.4,
+      "familiesWithKids": 29.3,
+      "livingAlone": 26.4,
+      "owned": 74.7,
+      "privateRented": 11,
+      "socialRented": 14.2,
+      "workFromHome": 24.2,
+      "publicTransport": 3.8,
+      "car": 65.9,
+      "walkOrCycle": 4.7,
+      "students": 5,
+      "retired": 25.8
+    },
+    "lat": 53.36242,
+    "lng": -1.32468,
+    "dataSources": {
+      "averageHousePrice": "Median of 135 HM Land Registry sales within 1.5 km, 2025-09 to 2026-08",
+      "safety": "English Indices of Deprivation 2025 crime domain, average national decile 5.4 (ranked against the other areas)",
+      "averageRent": "Estimated from local house prices (like for like) so the Rotherham areas average the ONS borough rent of £689 (2026-09); differences between areas are estimates",
+      "schools": "Ofsted grades of 6 primary schools within 2 km and 2 secondary schools within 3 km, average score 2.93 of 5 (ranked against the other areas)",
+      "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 39 min (door to door 49 min)",
+      "greenSpace": "OpenStreetMap: 55.2% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
+      "lifestyle": "OpenStreetMap within 1 km: 2 bars and pubs, 2 cafés, 1 cultural venues"
+    }
+  },
+  {
+    "area": "Bramley",
+    "borough": "Rotherham",
+    "averageRent": 730,
+    "averageHousePrice": 220000,
+    "nightlife": 1,
+    "cafes": 2,
+    "greenSpace": 3,
+    "culture": 1,
+    "quietness": 3,
+    "schools": 3,
+    "safety": 4,
+    "tram": false,
+    "train": false,
+    "cycling": 3,
+    "driving": 4,
+    "commuteCityMinutes": 61,
+    "commuteMinutes": {
+      "sheffield": 61,
+      "doncaster": 68,
+      "rotherham": 27,
+      "barnsley": 76
+    },
+    "apartments": 1,
+    "terraces": 2,
+    "semis": 3,
+    "detached": 3,
+    "value": 3,
+    "BuyURL": "https://www.rightmove.co.uk/property-for-sale/S66.html",
+    "RentURL": "https://www.rightmove.co.uk/property-to-rent/S66.html",
+    "homeTypes": {
+      "flat": {
+        "share": 5,
+        "price": 112000
+      },
+      "terraced": {
+        "share": 18,
+        "price": 165000
+      },
+      "semi": {
+        "share": 38,
+        "price": 200000
+      },
+      "detached": {
+        "share": 39,
+        "price": 330000
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 3,
+      "cafes": 2,
+      "culturalVenues": 0,
+      "stations": []
+    },
+    "census": {
+      "youngAdults": 14.6,
+      "children": 15.8,
+      "over65": 23.8,
+      "familiesWithKids": 26.7,
+      "livingAlone": 28.3,
+      "owned": 74.6,
+      "privateRented": 15,
+      "socialRented": 10.1,
+      "workFromHome": 23.9,
+      "publicTransport": 3,
+      "car": 66.5,
+      "walkOrCycle": 5.2,
+      "students": 5.1,
+      "retired": 29
+    },
+    "lat": 53.42561,
+    "lng": -1.26559,
+    "dataSources": {
+      "averageHousePrice": "Median of 234 HM Land Registry sales within 1.5 km, 2025-09 to 2026-08",
+      "safety": "English Indices of Deprivation 2025 crime domain, average national decile 6.5 (ranked against the other areas)",
+      "averageRent": "Estimated from local house prices (like for like) so the Rotherham areas average the ONS borough rent of £689 (2026-09); differences between areas are estimates",
+      "schools": "Ofsted grades of 6 primary schools within 2 km and 1 secondary schools within 3 km, average score 3.21 of 5 (ranked against the other areas)",
+      "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 61 min (door to door 73 min)",
+      "greenSpace": "OpenStreetMap: 40.8% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
+      "lifestyle": "OpenStreetMap within 1 km: 3 bars and pubs, 2 cafés, 0 cultural venues"
+    }
+  },
+  {
+    "area": "Kimberworth",
+    "borough": "Rotherham",
+    "averageRent": 640,
+    "averageHousePrice": 155000,
+    "nightlife": 2,
+    "cafes": 2,
+    "greenSpace": 3,
+    "culture": 1,
+    "quietness": 4,
+    "schools": 3,
+    "safety": 3,
+    "tram": false,
+    "train": false,
+    "cycling": 3,
+    "driving": 4,
+    "commuteCityMinutes": 30,
+    "commuteMinutes": {
+      "sheffield": 30,
+      "doncaster": 51,
+      "rotherham": 13,
+      "barnsley": 46
+    },
+    "apartments": 1,
+    "terraces": 4,
+    "semis": 4,
+    "detached": 1,
+    "value": 5,
+    "BuyURL": "https://www.rightmove.co.uk/property-for-sale/S61.html",
+    "RentURL": "https://www.rightmove.co.uk/property-to-rent/S61.html",
+    "homeTypes": {
+      "flat": {
+        "share": 4,
+        "price": 82000
+      },
+      "terraced": {
+        "share": 36,
+        "price": 110000
+      },
+      "semi": {
+        "share": 48,
+        "price": 170000
+      },
+      "detached": {
+        "share": 13,
+        "price": 223000
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 6,
+      "cafes": 0,
+      "culturalVenues": 1,
+      "stations": []
+    },
+    "census": {
+      "youngAdults": 19.9,
+      "children": 18.6,
+      "over65": 16.6,
+      "familiesWithKids": 29.2,
+      "livingAlone": 32.3,
+      "owned": 54.9,
+      "privateRented": 16.8,
+      "socialRented": 27.9,
+      "workFromHome": 16.6,
+      "publicTransport": 7.2,
+      "car": 65.5,
+      "walkOrCycle": 7.3,
+      "students": 6.2,
+      "retired": 20.3
+    },
+    "lat": 53.435,
+    "lng": -1.39694,
+    "dataSources": {
+      "averageHousePrice": "Median of 180 HM Land Registry sales within 1.5 km, 2025-09 to 2026-08",
+      "safety": "English Indices of Deprivation 2025 crime domain, average national decile 2.6 (ranked against the other areas)",
+      "averageRent": "Estimated from local house prices (like for like) so the Rotherham areas average the ONS borough rent of £689 (2026-09); differences between areas are estimates",
+      "schools": "Ofsted grades of 8 primary schools within 2 km and 3 secondary schools within 3 km, average score 3.26 of 5 (ranked against the other areas)",
+      "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 30 min (door to door 49 min)",
+      "greenSpace": "OpenStreetMap: 47.7% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
+      "lifestyle": "OpenStreetMap within 1 km: 6 bars and pubs, 0 cafés, 1 cultural venues"
+    }
+  },
+  {
+    "area": "Brinsworth",
+    "borough": "Rotherham",
+    "averageRent": 700,
+    "averageHousePrice": 195000,
+    "nightlife": 1,
+    "cafes": 2,
+    "greenSpace": 3,
+    "culture": 1,
+    "quietness": 3,
+    "schools": 3,
+    "safety": 4,
+    "tram": false,
+    "train": false,
+    "cycling": 3,
+    "driving": 4,
+    "commuteCityMinutes": 41,
+    "commuteMinutes": {
+      "sheffield": 41,
+      "doncaster": 57,
+      "rotherham": 11,
+      "barnsley": 60
+    },
+    "apartments": 1,
+    "terraces": 2,
+    "semis": 4,
+    "detached": 1,
+    "value": 4,
+    "BuyURL": "https://www.rightmove.co.uk/property-for-sale/S60.html",
+    "RentURL": "https://www.rightmove.co.uk/property-to-rent/S60.html",
+    "homeTypes": {
+      "flat": {
+        "share": 0,
+        "price": null
+      },
+      "terraced": {
+        "share": 16,
+        "price": 125000
+      },
+      "semi": {
+        "share": 68,
+        "price": 190000
+      },
+      "detached": {
+        "share": 16,
+        "price": 295000
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 5,
+      "cafes": 1,
+      "culturalVenues": 0,
+      "stations": []
+    },
+    "census": {
+      "youngAdults": 19.4,
+      "children": 17.7,
+      "over65": 19.5,
+      "familiesWithKids": 29.2,
+      "livingAlone": 26.2,
+      "owned": 72.5,
+      "privateRented": 13.8,
+      "socialRented": 13.5,
+      "workFromHome": 21,
+      "publicTransport": 4.6,
+      "car": 65.3,
+      "walkOrCycle": 6.5,
+      "students": 5.2,
+      "retired": 23.6
+    },
+    "lat": 53.4068,
+    "lng": -1.36825,
+    "dataSources": {
+      "averageHousePrice": "Median of 118 HM Land Registry sales within 1.5 km, 2025-09 to 2026-08",
+      "safety": "English Indices of Deprivation 2025 crime domain, average national decile 5.8 (ranked against the other areas)",
+      "averageRent": "Estimated from local house prices (like for like) so the Rotherham areas average the ONS borough rent of £689 (2026-09); differences between areas are estimates",
+      "schools": "Ofsted grades of 6 primary schools within 2 km and 2 secondary schools within 3 km, average score 2.98 of 5 (ranked against the other areas)",
+      "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 41 min (door to door 61 min)",
+      "greenSpace": "OpenStreetMap: 48.8% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
+      "lifestyle": "OpenStreetMap within 1 km: 5 bars and pubs, 1 cafés, 0 cultural venues"
+    }
+  },
+  {
+    "area": "Barnsley Town Centre",
+    "borough": "Barnsley",
+    "averageRent": 670,
+    "averageHousePrice": 135000,
+    "nightlife": 3,
+    "cafes": 4,
+    "greenSpace": 3,
+    "culture": 3,
+    "quietness": 1,
+    "schools": 3,
+    "safety": 3,
+    "tram": false,
+    "train": true,
+    "cycling": 3,
+    "driving": 4,
+    "commuteCityMinutes": 26,
+    "commuteMinutes": {
+      "sheffield": 26,
+      "doncaster": 51,
+      "rotherham": 39,
+      "barnsley": 0
+    },
+    "apartments": 2,
+    "terraces": 4,
+    "semis": 3,
+    "detached": 1,
+    "value": 5,
+    "BuyURL": "https://www.rightmove.co.uk/property-for-sale/S70.html",
+    "RentURL": "https://www.rightmove.co.uk/property-to-rent/S70.html",
+    "homeTypes": {
+      "flat": {
+        "share": 14,
+        "price": 100000
+      },
+      "terraced": {
+        "share": 55,
+        "price": 126000
+      },
+      "semi": {
+        "share": 24,
+        "price": 185000
+      },
+      "detached": {
+        "share": 7,
+        "price": 312000
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 66,
+      "cafes": 26,
+      "culturalVenues": 9,
+      "stations": [
+        "Barnsley Interchange"
+      ]
+    },
+    "census": {
+      "youngAdults": 22.7,
+      "children": 16.3,
+      "over65": 16.1,
+      "familiesWithKids": 25.4,
+      "livingAlone": 36.4,
+      "owned": 53.6,
+      "privateRented": 28.7,
+      "socialRented": 17.3,
+      "workFromHome": 16.9,
+      "publicTransport": 8.5,
+      "car": 60.4,
+      "walkOrCycle": 11.9,
+      "students": 5.1,
+      "retired": 19.1
+    },
+    "lat": 53.55292,
+    "lng": -1.47985,
+    "dataSources": {
+      "averageHousePrice": "Median of 308 HM Land Registry sales within 1.5 km, 2025-09 to 2026-08",
+      "safety": "English Indices of Deprivation 2025 crime domain, average national decile 2.5 (ranked against the other areas)",
+      "averageRent": "Estimated from local house prices (like for like) so the Barnsley areas average the ONS borough rent of £697 (2026-09); differences between areas are estimates",
+      "schools": "Ofsted grades of 10 primary schools within 2 km and 3 secondary schools within 3 km, average score 3.31 of 5 (ranked against the other areas)",
+      "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 26 min (door to door 45 min)",
+      "greenSpace": "OpenStreetMap: 31.7% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
+      "lifestyle": "OpenStreetMap within 1 km: 66 bars and pubs, 26 cafés, 9 cultural venues; station: Barnsley Interchange"
+    }
+  },
+  {
+    "area": "Penistone",
+    "borough": "Barnsley",
+    "averageRent": 770,
+    "averageHousePrice": 243000,
+    "nightlife": 2,
+    "cafes": 3,
+    "greenSpace": 5,
+    "culture": 2,
+    "quietness": 3,
+    "schools": 3,
+    "safety": 4,
+    "tram": false,
+    "train": true,
+    "cycling": 2,
+    "driving": 3,
+    "commuteCityMinutes": 55,
+    "commuteMinutes": {
+      "sheffield": 55,
+      "doncaster": 79,
+      "rotherham": 55,
+      "barnsley": 26
+    },
+    "apartments": 1,
+    "terraces": 3,
+    "semis": 3,
+    "detached": 3,
+    "value": 4,
+    "BuyURL": "https://www.rightmove.co.uk/property-for-sale/S36.html",
+    "RentURL": "https://www.rightmove.co.uk/property-to-rent/S36.html",
+    "homeTypes": {
+      "flat": {
+        "share": 11,
+        "price": 128000
+      },
+      "terraced": {
+        "share": 21,
+        "price": 181000
+      },
+      "semi": {
+        "share": 32,
+        "price": 228000
+      },
+      "detached": {
+        "share": 36,
+        "price": 375000
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 7,
+      "cafes": 8,
+      "culturalVenues": 2,
+      "stations": [
+        "Penistone"
+      ]
+    },
+    "census": {
+      "youngAdults": 13.5,
+      "children": 18,
+      "over65": 20.9,
+      "familiesWithKids": 29.4,
+      "livingAlone": 27.1,
+      "owned": 77.1,
+      "privateRented": 11.6,
+      "socialRented": 11.2,
+      "workFromHome": 30.2,
+      "publicTransport": 2.1,
+      "car": 60.2,
+      "walkOrCycle": 6.4,
+      "students": 5.3,
+      "retired": 26.5
+    },
+    "lat": 53.52567,
+    "lng": -1.63082,
+    "dataSources": {
+      "averageHousePrice": "Median of 132 HM Land Registry sales within 1.5 km, 2025-09 to 2026-08",
+      "safety": "English Indices of Deprivation 2025 crime domain, average national decile 7.9 (ranked against the other areas)",
+      "averageRent": "Estimated from local house prices (like for like) so the Barnsley areas average the ONS borough rent of £697 (2026-09); differences between areas are estimates",
+      "schools": "Ofsted grades of 3 primary schools within 2 km and 1 secondary schools within 3 km, average score 3.25 of 5 (ranked against the other areas)",
+      "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 55 min (door to door 83 min)",
+      "greenSpace": "OpenStreetMap: 65.8% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
+      "lifestyle": "OpenStreetMap within 1 km: 7 bars and pubs, 8 cafés, 2 cultural venues; station: Penistone"
+    }
+  },
+  {
+    "area": "Darton",
+    "borough": "Barnsley",
+    "averageRent": 730,
+    "averageHousePrice": 215000,
+    "nightlife": 1,
+    "cafes": 2,
+    "greenSpace": 5,
+    "culture": 1,
+    "quietness": 3,
+    "schools": 3,
+    "safety": 4,
+    "tram": false,
+    "train": true,
+    "cycling": 2,
+    "driving": 4,
+    "commuteCityMinutes": 52,
+    "commuteMinutes": {
+      "sheffield": 52,
+      "doncaster": 67,
+      "rotherham": 66,
+      "barnsley": 24
+    },
+    "apartments": 1,
+    "terraces": 3,
+    "semis": 3,
+    "detached": 2,
+    "value": 5,
+    "BuyURL": "https://www.rightmove.co.uk/property-for-sale/S75.html",
+    "RentURL": "https://www.rightmove.co.uk/property-to-rent/S75.html",
+    "homeTypes": {
+      "flat": {
+        "share": 5,
+        "price": 127000
+      },
+      "terraced": {
+        "share": 26,
+        "price": 159000
+      },
+      "semi": {
+        "share": 37,
+        "price": 197000
+      },
+      "detached": {
+        "share": 32,
+        "price": 363000
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 3,
+      "cafes": 1,
+      "culturalVenues": 0,
+      "stations": [
+        "Darton"
+      ]
+    },
+    "census": {
+      "youngAdults": 17.1,
+      "children": 16.2,
+      "over65": 21.5,
+      "familiesWithKids": 26.4,
+      "livingAlone": 29.4,
+      "owned": 74.4,
+      "privateRented": 13.4,
+      "socialRented": 12,
+      "workFromHome": 27.8,
+      "publicTransport": 2.9,
+      "car": 64.2,
+      "walkOrCycle": 3.7,
+      "students": 4.6,
+      "retired": 26.1
+    },
+    "lat": 53.58478,
+    "lng": -1.53318,
+    "dataSources": {
+      "averageHousePrice": "Median of 139 HM Land Registry sales within 1.5 km, 2025-09 to 2026-08",
+      "safety": "English Indices of Deprivation 2025 crime domain, average national decile 5.9 (ranked against the other areas)",
+      "averageRent": "Estimated from local house prices (like for like) so the Barnsley areas average the ONS borough rent of £697 (2026-09); differences between areas are estimates",
+      "schools": "Ofsted grades of 3 primary schools within 3 km and 1 secondary schools within 3 km, average score 3.21 of 5 (ranked against the other areas)",
+      "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 52 min (door to door 72 min)",
+      "greenSpace": "OpenStreetMap: 64.9% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
+      "lifestyle": "OpenStreetMap within 1 km: 3 bars and pubs, 1 cafés, 0 cultural venues; station: Darton"
+    }
+  },
+  {
+    "area": "Cawthorne",
+    "borough": "Barnsley",
+    "averageRent": 780,
+    "averageHousePrice": 293000,
+    "nightlife": 1,
+    "cafes": 2,
+    "greenSpace": 5,
+    "culture": 1,
+    "quietness": 5,
+    "schools": 3,
+    "safety": 5,
+    "tram": false,
+    "train": false,
+    "cycling": 2,
+    "driving": 4,
+    "commuteCityMinutes": 68,
+    "commuteMinutes": {
+      "sheffield": 68,
+      "doncaster": 89,
+      "rotherham": 78,
+      "barnsley": 24
+    },
+    "apartments": 1,
+    "terraces": 2,
+    "semis": 3,
+    "detached": 3,
+    "value": 4,
+    "BuyURL": "https://www.rightmove.co.uk/property-for-sale/S75.html",
+    "RentURL": "https://www.rightmove.co.uk/property-to-rent/S75.html",
+    "homeTypes": {
+      "flat": {
+        "share": 0,
+        "price": null
+      },
+      "terraced": {
+        "share": 17,
+        "price": 195000
+      },
+      "semi": {
+        "share": 36,
+        "price": 185000
+      },
+      "detached": {
+        "share": 47,
+        "price": 445000
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 1,
+      "cafes": 1,
+      "culturalVenues": 1,
+      "stations": []
+    },
+    "census": {
+      "youngAdults": 7.8,
+      "children": 11.9,
+      "over65": 33.8,
+      "familiesWithKids": 19.6,
+      "livingAlone": 31.1,
+      "owned": 73.8,
+      "privateRented": 18,
+      "socialRented": 8.2,
+      "workFromHome": 33.7,
+      "publicTransport": 1,
+      "car": 59.1,
+      "walkOrCycle": 4.9,
+      "students": 3.7,
+      "retired": 38.6
+    },
+    "lat": 53.56885,
+    "lng": -1.57148,
+    "dataSources": {
+      "averageHousePrice": "Median of 36 HM Land Registry sales within 2.5 km, 2025-09 to 2026-08",
+      "safety": "English Indices of Deprivation 2025 crime domain, average national decile 9 (ranked against the other areas)",
+      "averageRent": "Estimated from local house prices (like for like) so the Barnsley areas average the ONS borough rent of £697 (2026-09); differences between areas are estimates",
+      "schools": "Ofsted grades of 3 primary schools within 3 km and 1 secondary schools within 3 km, average score 3.25 of 5 (ranked against the other areas)",
+      "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 68 min (door to door 87 min)",
+      "greenSpace": "OpenStreetMap: 90% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
+      "lifestyle": "OpenStreetMap within 1 km: 1 bars and pubs, 1 cafés, 1 cultural venues"
+    }
+  },
+  {
+    "area": "Hoyland",
+    "borough": "Barnsley",
+    "averageRent": 660,
+    "averageHousePrice": 173000,
+    "nightlife": 2,
+    "cafes": 2,
+    "greenSpace": 3,
+    "culture": 1,
+    "quietness": 4,
+    "schools": 3,
+    "safety": 3,
+    "tram": false,
+    "train": true,
+    "cycling": 3,
+    "driving": 4,
+    "commuteCityMinutes": 35,
+    "commuteMinutes": {
+      "sheffield": 35,
+      "doncaster": 65,
+      "rotherham": 32,
+      "barnsley": 22
+    },
+    "apartments": 1,
+    "terraces": 3,
+    "semis": 4,
+    "detached": 2,
+    "value": 4,
+    "BuyURL": "https://www.rightmove.co.uk/property-for-sale/S74.html",
+    "RentURL": "https://www.rightmove.co.uk/property-to-rent/S74.html",
+    "homeTypes": {
+      "flat": {
+        "share": 6,
+        "price": 96000
+      },
+      "terraced": {
+        "share": 24,
+        "price": 125000
+      },
+      "semi": {
+        "share": 50,
+        "price": 175000
+      },
+      "detached": {
+        "share": 20,
+        "price": 290000
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 10,
+      "cafes": 2,
+      "culturalVenues": 1,
+      "stations": [
+        "Elsecar",
+        "Rockingham"
+      ]
+    },
+    "census": {
+      "youngAdults": 17.7,
+      "children": 16.7,
+      "over65": 20.3,
+      "familiesWithKids": 26.7,
+      "livingAlone": 31.4,
+      "owned": 61.6,
+      "privateRented": 15.6,
+      "socialRented": 22.5,
+      "workFromHome": 19.8,
+      "publicTransport": 5.3,
+      "car": 66.5,
+      "walkOrCycle": 6.6,
+      "students": 4.8,
+      "retired": 24.4
+    },
+    "lat": 53.50076,
+    "lng": -1.43796,
+    "dataSources": {
+      "averageHousePrice": "Median of 143 HM Land Registry sales within 1.5 km, 2025-09 to 2026-08",
+      "safety": "English Indices of Deprivation 2025 crime domain, average national decile 3.4 (ranked against the other areas)",
+      "averageRent": "Estimated from local house prices (like for like) so the Barnsley areas average the ONS borough rent of £697 (2026-09); differences between areas are estimates",
+      "schools": "Ofsted grades of 6 primary schools within 2 km and 1 secondary schools within 3 km, average score 3.15 of 5 (ranked against the other areas)",
+      "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 35 min (door to door 55 min)",
+      "greenSpace": "OpenStreetMap: 50.5% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
+      "lifestyle": "OpenStreetMap within 1 km: 10 bars and pubs, 2 cafés, 1 cultural venues; station: Elsecar, Rockingham"
+    }
+  },
+  {
+    "area": "Wombwell",
+    "borough": "Barnsley",
+    "averageRent": 660,
+    "averageHousePrice": 170000,
+    "nightlife": 2,
+    "cafes": 2,
+    "greenSpace": 4,
+    "culture": 2,
+    "quietness": 3,
+    "schools": 3,
+    "safety": 3,
+    "tram": false,
+    "train": true,
+    "cycling": 4,
+    "driving": 3,
+    "commuteCityMinutes": 54,
+    "commuteMinutes": {
+      "sheffield": 54,
+      "doncaster": 67,
+      "rotherham": 51,
+      "barnsley": 23
+    },
+    "apartments": 1,
+    "terraces": 4,
+    "semis": 3,
+    "detached": 1,
+    "value": 5,
+    "BuyURL": "https://www.rightmove.co.uk/property-for-sale/S73.html",
+    "RentURL": "https://www.rightmove.co.uk/property-to-rent/S73.html",
+    "homeTypes": {
+      "flat": {
+        "share": 3,
+        "price": 86000
+      },
+      "terraced": {
+        "share": 41,
+        "price": 121000
+      },
+      "semi": {
+        "share": 38,
+        "price": 185000
+      },
+      "detached": {
+        "share": 18,
+        "price": 275000
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 6,
+      "cafes": 5,
+      "culturalVenues": 2,
+      "stations": [
+        "Wombwell"
+      ]
+    },
+    "census": {
+      "youngAdults": 20.8,
+      "children": 17.6,
+      "over65": 17.1,
+      "familiesWithKids": 27.9,
+      "livingAlone": 30.4,
+      "owned": 60.5,
+      "privateRented": 20.1,
+      "socialRented": 19.1,
+      "workFromHome": 19.7,
+      "publicTransport": 5.6,
+      "car": 65.6,
+      "walkOrCycle": 7.6,
+      "students": 4.3,
+      "retired": 21
+    },
+    "lat": 53.52197,
+    "lng": -1.39774,
+    "dataSources": {
+      "averageHousePrice": "Median of 197 HM Land Registry sales within 1.5 km, 2025-09 to 2026-08",
+      "safety": "English Indices of Deprivation 2025 crime domain, average national decile 3.6 (ranked against the other areas)",
+      "averageRent": "Estimated from local house prices (like for like) so the Barnsley areas average the ONS borough rent of £697 (2026-09); differences between areas are estimates",
+      "schools": "Ofsted grades of 6 primary schools within 2 km and 1 secondary schools within 3 km, average score 3.23 of 5 (ranked against the other areas)",
+      "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 54 min (door to door 70 min)",
+      "greenSpace": "OpenStreetMap: 55.4% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
+      "lifestyle": "OpenStreetMap within 1 km: 6 bars and pubs, 5 cafés, 2 cultural venues; station: Wombwell"
+    }
+  },
+  {
+    "area": "Royston",
+    "borough": "Barnsley",
+    "averageRent": 670,
+    "averageHousePrice": 187000,
+    "nightlife": 1,
+    "cafes": 2,
+    "greenSpace": 4,
+    "culture": 1,
+    "quietness": 4,
+    "schools": 1,
+    "safety": 3,
+    "tram": false,
+    "train": false,
+    "cycling": 3,
+    "driving": 4,
+    "commuteCityMinutes": 72,
+    "commuteMinutes": {
+      "sheffield": 72,
+      "doncaster": 76,
+      "rotherham": 81,
+      "barnsley": 41
+    },
+    "apartments": 1,
+    "terraces": 4,
+    "semis": 3,
+    "detached": 2,
+    "value": 4,
+    "BuyURL": "https://www.rightmove.co.uk/property-for-sale/S71.html",
+    "RentURL": "https://www.rightmove.co.uk/property-to-rent/S71.html",
+    "homeTypes": {
+      "flat": {
+        "share": 1,
+        "price": null
+      },
+      "terraced": {
+        "share": 29,
+        "price": 114000
+      },
+      "semi": {
+        "share": 37,
+        "price": 186000
+      },
+      "detached": {
+        "share": 33,
+        "price": 295000
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 3,
+      "cafes": 0,
+      "culturalVenues": 1,
+      "stations": []
+    },
+    "census": {
+      "youngAdults": 17.2,
+      "children": 17,
+      "over65": 20.7,
+      "familiesWithKids": 27.9,
+      "livingAlone": 28.8,
+      "owned": 69.1,
+      "privateRented": 13,
+      "socialRented": 17.6,
+      "workFromHome": 20.8,
+      "publicTransport": 3.5,
+      "car": 67.9,
+      "walkOrCycle": 6.2,
+      "students": 4.9,
+      "retired": 25.9
+    },
+    "lat": 53.59843,
+    "lng": -1.45476,
+    "dataSources": {
+      "averageHousePrice": "Median of 160 HM Land Registry sales within 1.5 km, 2025-09 to 2026-08",
+      "safety": "English Indices of Deprivation 2025 crime domain, average national decile 3.4 (ranked against the other areas)",
+      "averageRent": "Estimated from local house prices (like for like) so the Barnsley areas average the ONS borough rent of £697 (2026-09); differences between areas are estimates",
+      "schools": "Ofsted grades of 5 primary schools within 2 km and 1 secondary schools within 3 km, average score 2.63 of 5 (ranked against the other areas)",
+      "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 72 min (door to door 86 min)",
+      "greenSpace": "OpenStreetMap: 62.7% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
+      "lifestyle": "OpenStreetMap within 1 km: 3 bars and pubs, 0 cafés, 1 cultural venues"
+    }
+  },
+  {
+    "area": "Dodworth",
+    "borough": "Barnsley",
+    "averageRent": 720,
+    "averageHousePrice": 211000,
+    "nightlife": 1,
+    "cafes": 2,
+    "greenSpace": 5,
+    "culture": 1,
+    "quietness": 3,
+    "schools": 4,
+    "safety": 4,
+    "tram": false,
+    "train": true,
+    "cycling": 2,
+    "driving": 4,
+    "commuteCityMinutes": 49,
+    "commuteMinutes": {
+      "sheffield": 49,
+      "doncaster": 83,
+      "rotherham": 48,
+      "barnsley": 16
+    },
+    "apartments": 1,
+    "terraces": 3,
+    "semis": 3,
+    "detached": 3,
+    "value": 5,
+    "BuyURL": "https://www.rightmove.co.uk/property-for-sale/S75.html",
+    "RentURL": "https://www.rightmove.co.uk/property-to-rent/S75.html",
+    "homeTypes": {
+      "flat": {
+        "share": 7,
+        "price": 150000
+      },
+      "terraced": {
+        "share": 20,
+        "price": 159000
+      },
+      "semi": {
+        "share": 36,
+        "price": 181000
+      },
+      "detached": {
+        "share": 38,
+        "price": 349000
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 5,
+      "cafes": 1,
+      "culturalVenues": 1,
+      "stations": [
+        "Dodworth"
+      ]
+    },
+    "census": {
+      "youngAdults": 14.8,
+      "children": 14.4,
+      "over65": 26,
+      "familiesWithKids": 23.8,
+      "livingAlone": 31,
+      "owned": 75,
+      "privateRented": 10.8,
+      "socialRented": 13.8,
+      "workFromHome": 23.4,
+      "publicTransport": 3.3,
+      "car": 64.8,
+      "walkOrCycle": 6.8,
+      "students": 4.4,
+      "retired": 30.8
+    },
+    "lat": 53.54285,
+    "lng": -1.52661,
+    "dataSources": {
+      "averageHousePrice": "Median of 101 HM Land Registry sales within 1.5 km, 2025-09 to 2026-08",
+      "safety": "English Indices of Deprivation 2025 crime domain, average national decile 6.3 (ranked against the other areas)",
+      "averageRent": "Estimated from local house prices (like for like) so the Barnsley areas average the ONS borough rent of £697 (2026-09); differences between areas are estimates",
+      "schools": "Ofsted grades of 11 primary schools within 3 km and 2 secondary schools within 3 km, average score 3.37 of 5 (ranked against the other areas)",
+      "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 49 min (door to door 72 min)",
+      "greenSpace": "OpenStreetMap: 69.6% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
+      "lifestyle": "OpenStreetMap within 1 km: 5 bars and pubs, 1 cafés, 1 cultural venues; station: Dodworth"
+    }
+  },
+  {
+    "area": "Mapplewell",
+    "borough": "Barnsley",
+    "averageRent": 720,
+    "averageHousePrice": 220000,
+    "nightlife": 1,
+    "cafes": 2,
+    "greenSpace": 4,
+    "culture": 1,
+    "quietness": 4,
+    "schools": 3,
+    "safety": 3,
+    "tram": false,
+    "train": false,
+    "cycling": 2,
+    "driving": 4,
+    "commuteCityMinutes": 63,
+    "commuteMinutes": {
+      "sheffield": 63,
+      "doncaster": 87,
+      "rotherham": 70,
+      "barnsley": 23
+    },
+    "apartments": 1,
+    "terraces": 3,
+    "semis": 3,
+    "detached": 3,
+    "value": 4,
+    "BuyURL": "https://www.rightmove.co.uk/property-for-sale/S75.html",
+    "RentURL": "https://www.rightmove.co.uk/property-to-rent/S75.html",
+    "homeTypes": {
+      "flat": {
+        "share": 2,
+        "price": null
+      },
+      "terraced": {
+        "share": 22,
+        "price": 151000
+      },
+      "semi": {
+        "share": 39,
+        "price": 195000
+      },
+      "detached": {
+        "share": 37,
+        "price": 348000
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 3,
+      "cafes": 2,
+      "culturalVenues": 1,
+      "stations": []
+    },
+    "census": {
+      "youngAdults": 18.6,
+      "children": 17.3,
+      "over65": 19.2,
+      "familiesWithKids": 28.5,
+      "livingAlone": 29.5,
+      "owned": 66.3,
+      "privateRented": 12.4,
+      "socialRented": 21,
+      "workFromHome": 22.2,
+      "publicTransport": 4.1,
+      "car": 66.1,
+      "walkOrCycle": 5.7,
+      "students": 5.1,
+      "retired": 23.9
+    },
+    "lat": 53.58502,
+    "lng": -1.50416,
+    "dataSources": {
+      "averageHousePrice": "Median of 134 HM Land Registry sales within 1.5 km, 2025-09 to 2026-08",
+      "safety": "English Indices of Deprivation 2025 crime domain, average national decile 4.5 (ranked against the other areas)",
+      "averageRent": "Estimated from local house prices (like for like) so the Barnsley areas average the ONS borough rent of £697 (2026-09); differences between areas are estimates",
+      "schools": "Ofsted grades of 4 primary schools within 2 km and 1 secondary schools within 3 km, average score 3.22 of 5 (ranked against the other areas)",
+      "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 63 min (door to door 78 min)",
+      "greenSpace": "OpenStreetMap: 61.3% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
+      "lifestyle": "OpenStreetMap within 1 km: 3 bars and pubs, 2 cafés, 1 cultural venues"
+    }
+  },
+  {
+    "area": "Goldthorpe",
+    "borough": "Barnsley",
+    "averageRent": 600,
+    "averageHousePrice": 155000,
+    "nightlife": 1,
+    "cafes": 2,
+    "greenSpace": 4,
+    "culture": 1,
+    "quietness": 4,
+    "schools": 3,
+    "safety": 2,
+    "tram": false,
+    "train": true,
+    "cycling": 2,
+    "driving": 3,
+    "commuteCityMinutes": 58,
+    "commuteMinutes": {
+      "sheffield": 58,
+      "doncaster": 35,
+      "rotherham": 40,
+      "barnsley": 36
+    },
+    "apartments": 1,
+    "terraces": 4,
+    "semis": 3,
+    "detached": 2,
+    "value": 5,
+    "BuyURL": "https://www.rightmove.co.uk/property-for-sale/S63.html",
+    "RentURL": "https://www.rightmove.co.uk/property-to-rent/S63.html",
+    "homeTypes": {
+      "flat": {
+        "share": 0,
+        "price": null
+      },
+      "terraced": {
+        "share": 38,
+        "price": 84000
+      },
+      "semi": {
+        "share": 34,
+        "price": 158000
+      },
+      "detached": {
+        "share": 27,
+        "price": 255000
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 1,
+      "cafes": 0,
+      "culturalVenues": 1,
+      "stations": [
+        "Goldthorpe",
+        "Thurnscoe"
+      ]
+    },
+    "census": {
+      "youngAdults": 20.6,
+      "children": 19.2,
+      "over65": 16.5,
+      "familiesWithKids": 29.1,
+      "livingAlone": 30.6,
+      "owned": 55.1,
+      "privateRented": 22.6,
+      "socialRented": 22.2,
+      "workFromHome": 16.7,
+      "publicTransport": 5.6,
+      "car": 67.5,
+      "walkOrCycle": 8.2,
+      "students": 4.8,
+      "retired": 20.4
+    },
+    "lat": 53.53398,
+    "lng": -1.30474,
+    "dataSources": {
+      "averageHousePrice": "Median of 157 HM Land Registry sales within 1.5 km, 2025-09 to 2026-08",
+      "safety": "English Indices of Deprivation 2025 crime domain, average national decile 2.1 (ranked against the other areas)",
+      "averageRent": "Estimated from local house prices (like for like) so the Barnsley areas average the ONS borough rent of £697 (2026-09); differences between areas are estimates",
+      "schools": "Ofsted grades of 7 primary schools within 2 km and 1 secondary schools within 3 km, average score 3.21 of 5 (ranked against the other areas)",
+      "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 58 min (door to door 76 min)",
+      "greenSpace": "OpenStreetMap: 62% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
+      "lifestyle": "OpenStreetMap within 1 km: 1 bars and pubs, 0 cafés, 1 cultural venues; station: Goldthorpe, Thurnscoe"
+    }
+  },
+  {
+    "area": "Doncaster City Centre",
+    "borough": "Doncaster",
+    "averageRent": 650,
+    "averageHousePrice": 130000,
+    "nightlife": 3,
+    "cafes": 3,
+    "greenSpace": 2,
+    "culture": 2,
+    "quietness": 2,
+    "schools": 3,
+    "safety": 2,
+    "tram": false,
+    "train": true,
+    "cycling": 4,
+    "driving": 4,
+    "commuteCityMinutes": 27,
+    "commuteMinutes": {
+      "sheffield": 27,
+      "doncaster": 0,
+      "rotherham": 30,
+      "barnsley": 53
+    },
+    "apartments": 1,
+    "terraces": 4,
+    "semis": 3,
+    "detached": 1,
+    "value": 5,
+    "BuyURL": "https://www.rightmove.co.uk/property-for-sale/DN1.html",
+    "RentURL": "https://www.rightmove.co.uk/property-to-rent/DN1.html",
+    "homeTypes": {
+      "flat": {
+        "share": 5,
+        "price": 85000
+      },
+      "terraced": {
+        "share": 62,
+        "price": 100000
+      },
+      "semi": {
+        "share": 26,
+        "price": 203000
+      },
+      "detached": {
+        "share": 7,
+        "price": 280000
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 58,
+      "cafes": 16,
+      "culturalVenues": 5,
+      "stations": [
+        "Doncaster"
+      ]
+    },
+    "census": {
+      "youngAdults": 26,
+      "children": 16.9,
+      "over65": 12.5,
+      "familiesWithKids": 25.4,
+      "livingAlone": 41,
+      "owned": 41.8,
+      "privateRented": 42.5,
+      "socialRented": 15.5,
+      "workFromHome": 13.6,
+      "publicTransport": 9.8,
+      "car": 56,
+      "walkOrCycle": 15.8,
+      "students": 5.9,
+      "retired": 14.1
+    },
+    "lat": 53.5226,
+    "lng": -1.13296,
+    "dataSources": {
+      "averageHousePrice": "Median of 149 HM Land Registry sales within 1.5 km, 2025-09 to 2026-08",
+      "safety": "English Indices of Deprivation 2025 crime domain, average national decile 1.8 (ranked against the other areas)",
+      "averageRent": "Estimated from local house prices (like for like) so the Doncaster areas average the ONS borough rent of £699 (2026-09); differences between areas are estimates",
+      "schools": "Ofsted grades of 7 primary schools within 2 km and 5 secondary schools within 3 km, average score 3.29 of 5 (ranked against the other areas)",
+      "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 27 min (door to door 53 min)",
+      "greenSpace": "OpenStreetMap: 26.2% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
+      "lifestyle": "OpenStreetMap within 1 km: 58 bars and pubs, 16 cafés, 5 cultural venues; station: Doncaster"
+    }
+  },
+  {
+    "area": "Bessacarr",
+    "borough": "Doncaster",
+    "averageRent": 720,
+    "averageHousePrice": 230000,
+    "nightlife": 1,
+    "cafes": 1,
+    "greenSpace": 3,
+    "culture": 2,
+    "quietness": 4,
+    "schools": 3,
+    "safety": 4,
+    "tram": false,
+    "train": false,
+    "cycling": 3,
+    "driving": 4,
+    "commuteCityMinutes": 68,
+    "commuteMinutes": {
+      "sheffield": 68,
+      "doncaster": 18,
+      "rotherham": 74,
+      "barnsley": 82
+    },
+    "apartments": 1,
+    "terraces": 2,
+    "semis": 3,
+    "detached": 4,
+    "value": 3,
+    "BuyURL": "https://www.rightmove.co.uk/property-for-sale/DN4.html",
+    "RentURL": "https://www.rightmove.co.uk/property-to-rent/DN4.html",
+    "homeTypes": {
+      "flat": {
+        "share": 4,
+        "price": 104000
+      },
+      "terraced": {
+        "share": 12,
+        "price": 159000
+      },
+      "semi": {
+        "share": 33,
+        "price": 186000
+      },
+      "detached": {
+        "share": 50,
+        "price": 315000
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 2,
+      "cafes": 0,
+      "culturalVenues": 2,
+      "stations": []
+    },
+    "census": {
+      "youngAdults": 15.3,
+      "children": 16.2,
+      "over65": 25,
+      "familiesWithKids": 25.5,
+      "livingAlone": 29.4,
+      "owned": 74.6,
+      "privateRented": 13.2,
+      "socialRented": 12,
+      "workFromHome": 26.5,
+      "publicTransport": 3.4,
+      "car": 63,
+      "walkOrCycle": 4.9,
+      "students": 4.7,
+      "retired": 30.1
+    },
+    "lat": 53.50246,
+    "lng": -1.07308,
+    "dataSources": {
+      "averageHousePrice": "Median of 221 HM Land Registry sales within 1.5 km, 2025-09 to 2026-08",
+      "safety": "English Indices of Deprivation 2025 crime domain, average national decile 5.4 (ranked against the other areas)",
+      "averageRent": "Estimated from local house prices (like for like) so the Doncaster areas average the ONS borough rent of £699 (2026-09); differences between areas are estimates",
+      "schools": "Ofsted grades of 4 primary schools within 2 km and 1 secondary schools within 3 km, average score 3.25 of 5 (ranked against the other areas)",
+      "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 68 min (door to door 84 min)",
+      "greenSpace": "OpenStreetMap: 39% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
+      "lifestyle": "OpenStreetMap within 1 km: 2 bars and pubs, 0 cafés, 2 cultural venues"
+    }
+  },
+  {
+    "area": "Cantley",
+    "borough": "Doncaster",
+    "averageRent": 740,
+    "averageHousePrice": 226000,
+    "nightlife": 1,
+    "cafes": 2,
+    "greenSpace": 4,
+    "culture": 1,
+    "quietness": 5,
+    "schools": 3,
+    "safety": 3,
+    "tram": false,
+    "train": false,
+    "cycling": 2,
+    "driving": 4,
+    "commuteCityMinutes": 66,
+    "commuteMinutes": {
+      "sheffield": 66,
+      "doncaster": 20,
+      "rotherham": 68,
+      "barnsley": 82
+    },
+    "apartments": 1,
+    "terraces": 2,
+    "semis": 3,
+    "detached": 3,
+    "value": 4,
+    "BuyURL": "https://www.rightmove.co.uk/property-for-sale/DN4.html",
+    "RentURL": "https://www.rightmove.co.uk/property-to-rent/DN4.html",
+    "homeTypes": {
+      "flat": {
+        "share": 1,
+        "price": null
+      },
+      "terraced": {
+        "share": 18,
+        "price": 159000
+      },
+      "semi": {
+        "share": 36,
+        "price": 175000
+      },
+      "detached": {
+        "share": 44,
+        "price": 369000
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 2,
+      "cafes": 0,
+      "culturalVenues": 1,
+      "stations": []
+    },
+    "census": {
+      "youngAdults": 15.3,
+      "children": 16.5,
+      "over65": 24.4,
+      "familiesWithKids": 25.7,
+      "livingAlone": 30.4,
+      "owned": 71,
+      "privateRented": 13.6,
+      "socialRented": 15.1,
+      "workFromHome": 25.5,
+      "publicTransport": 3.7,
+      "car": 63.3,
+      "walkOrCycle": 5.3,
+      "students": 4.7,
+      "retired": 29.3
+    },
+    "lat": 53.51422,
+    "lng": -1.07522,
+    "dataSources": {
+      "averageHousePrice": "Median of 136 HM Land Registry sales within 1.5 km, 2025-09 to 2026-08",
+      "safety": "English Indices of Deprivation 2025 crime domain, average national decile 4.9 (ranked against the other areas)",
+      "averageRent": "Estimated from local house prices (like for like) so the Doncaster areas average the ONS borough rent of £699 (2026-09); differences between areas are estimates",
+      "schools": "Ofsted grades of 5 primary schools within 2 km and 2 secondary schools within 3 km, average score 3.25 of 5 (ranked against the other areas)",
+      "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 66 min (door to door 76 min)",
+      "greenSpace": "OpenStreetMap: 57.6% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
+      "lifestyle": "OpenStreetMap within 1 km: 2 bars and pubs, 0 cafés, 1 cultural venues"
+    }
+  },
+  {
+    "area": "Bawtry",
+    "borough": "Doncaster",
+    "averageRent": 780,
+    "averageHousePrice": 283000,
+    "nightlife": 2,
+    "cafes": 2,
+    "greenSpace": 5,
+    "culture": 1,
+    "quietness": 4,
+    "schools": 3,
+    "safety": 3,
+    "tram": false,
+    "train": false,
+    "cycling": 2,
+    "driving": 1,
+    "commuteCityMinutes": 99,
+    "commuteMinutes": {
+      "sheffield": 99,
+      "doncaster": 57,
+      "rotherham": 110,
+      "barnsley": 111
+    },
+    "apartments": 1,
+    "terraces": 2,
+    "semis": 3,
+    "detached": 4,
+    "value": 1,
+    "BuyURL": "https://www.rightmove.co.uk/property-for-sale/DN10.html",
+    "RentURL": "https://www.rightmove.co.uk/property-to-rent/DN10.html",
+    "homeTypes": {
+      "flat": {
+        "share": 13,
+        "price": 140000
+      },
+      "terraced": {
+        "share": 8,
+        "price": null
+      },
+      "semi": {
+        "share": 29,
+        "price": 238000
+      },
+      "detached": {
+        "share": 50,
+        "price": 365000
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 7,
+      "cafes": 1,
+      "culturalVenues": 1,
+      "stations": []
+    },
+    "census": {
+      "youngAdults": 13.3,
+      "children": 13.3,
+      "over65": 27.4,
+      "familiesWithKids": 21.5,
+      "livingAlone": 34.8,
+      "owned": 75.8,
+      "privateRented": 14.7,
+      "socialRented": 9.4,
+      "workFromHome": 29.8,
+      "publicTransport": 2.2,
+      "car": 60.2,
+      "walkOrCycle": 6.5,
+      "students": 4.1,
+      "retired": 31.2
+    },
+    "lat": 53.4301,
+    "lng": -1.021,
+    "dataSources": {
+      "averageHousePrice": "Median of 52 HM Land Registry sales within 1.5 km, 2025-09 to 2026-08",
+      "safety": "English Indices of Deprivation 2025 crime domain, average national decile 4.4 (ranked against the other areas)",
+      "averageRent": "Estimated from local house prices (like for like) so the Doncaster areas average the ONS borough rent of £699 (2026-09); differences between areas are estimates",
+      "schools": "Ofsted grades of 3 primary schools within 4 km and 1 secondary schools within 3 km, average score 3.25 of 5 (ranked against the other areas)",
+      "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 99 min (door to door 207 min)",
+      "greenSpace": "OpenStreetMap: 81.2% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
+      "lifestyle": "OpenStreetMap within 1 km: 7 bars and pubs, 1 cafés, 1 cultural venues"
+    }
+  },
+  {
+    "area": "Tickhill",
+    "borough": "Doncaster",
+    "averageRent": 830,
+    "averageHousePrice": 300000,
+    "nightlife": 2,
+    "cafes": 2,
+    "greenSpace": 5,
+    "culture": 1,
+    "quietness": 3,
+    "schools": 3,
+    "safety": 4,
+    "tram": false,
+    "train": false,
+    "cycling": 2,
+    "driving": 3,
+    "commuteCityMinutes": 80,
+    "commuteMinutes": {
+      "sheffield": 80,
+      "doncaster": 36,
+      "rotherham": 71,
+      "barnsley": 97
+    },
+    "apartments": 1,
+    "terraces": 2,
+    "semis": 3,
+    "detached": 3,
+    "value": 2,
+    "BuyURL": "https://www.rightmove.co.uk/property-for-sale/DN11.html",
+    "RentURL": "https://www.rightmove.co.uk/property-to-rent/DN11.html",
+    "homeTypes": {
+      "flat": {
+        "share": 0,
+        "price": null
+      },
+      "terraced": {
+        "share": 14,
+        "price": 228000
+      },
+      "semi": {
+        "share": 40,
+        "price": 240000
+      },
+      "detached": {
+        "share": 46,
+        "price": 423000
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 6,
+      "cafes": 1,
+      "culturalVenues": 0,
+      "stations": []
+    },
+    "census": {
+      "youngAdults": 11.2,
+      "children": 12.2,
+      "over65": 34.5,
+      "familiesWithKids": 19.6,
+      "livingAlone": 32.3,
+      "owned": 80.3,
+      "privateRented": 12.4,
+      "socialRented": 7.3,
+      "workFromHome": 30.3,
+      "publicTransport": 1.9,
+      "car": 60,
+      "walkOrCycle": 6,
+      "students": 3.7,
+      "retired": 39.5
+    },
+    "lat": 53.43308,
+    "lng": -1.10924,
+    "dataSources": {
+      "averageHousePrice": "Median of 83 HM Land Registry sales within 1.5 km, 2025-09 to 2026-08",
+      "safety": "English Indices of Deprivation 2025 crime domain, average national decile 7.4 (ranked against the other areas)",
+      "averageRent": "Estimated from local house prices (like for like) so the Doncaster areas average the ONS borough rent of £699 (2026-09); differences between areas are estimates",
+      "schools": "Ofsted grades of 4 primary schools within 4 km and 1 secondary schools within 4 km, average score 3.22 of 5 (ranked against the other areas)",
+      "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 80 min (door to door 143 min)",
+      "greenSpace": "OpenStreetMap: 77.3% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
+      "lifestyle": "OpenStreetMap within 1 km: 6 bars and pubs, 1 cafés, 0 cultural venues"
+    }
+  },
+  {
+    "area": "Sprotbrough",
+    "borough": "Doncaster",
+    "averageRent": 770,
+    "averageHousePrice": 302000,
+    "nightlife": 1,
+    "cafes": 2,
+    "greenSpace": 5,
+    "culture": 1,
+    "quietness": 4,
+    "schools": 3,
+    "safety": 3,
+    "tram": false,
+    "train": false,
+    "cycling": 3,
+    "driving": 4,
+    "commuteCityMinutes": 74,
+    "commuteMinutes": {
+      "sheffield": 74,
+      "doncaster": 19,
+      "rotherham": 59,
+      "barnsley": 71
+    },
+    "apartments": 1,
+    "terraces": 1,
+    "semis": 3,
+    "detached": 5,
+    "value": 3,
+    "BuyURL": "https://www.rightmove.co.uk/property-for-sale/DN5.html",
+    "RentURL": "https://www.rightmove.co.uk/property-to-rent/DN5.html",
+    "homeTypes": {
+      "flat": {
+        "share": 0,
+        "price": null
+      },
+      "terraced": {
+        "share": 6,
+        "price": 174000
+      },
+      "semi": {
+        "share": 36,
+        "price": 220000
+      },
+      "detached": {
+        "share": 58,
+        "price": 360000
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 4,
+      "cafes": 1,
+      "culturalVenues": 0,
+      "stations": []
+    },
+    "census": {
+      "youngAdults": 14.7,
+      "children": 15.6,
+      "over65": 24.2,
+      "familiesWithKids": 27.3,
+      "livingAlone": 25.4,
+      "owned": 82.2,
+      "privateRented": 11.1,
+      "socialRented": 6.4,
+      "workFromHome": 26.1,
+      "publicTransport": 3.5,
+      "car": 64.1,
+      "walkOrCycle": 4.8,
+      "students": 5.4,
+      "retired": 29.4
+    },
+    "lat": 53.51218,
+    "lng": -1.18876,
+    "dataSources": {
+      "averageHousePrice": "Median of 85 HM Land Registry sales within 1.5 km, 2025-09 to 2026-08",
+      "safety": "English Indices of Deprivation 2025 crime domain, average national decile 5.3 (ranked against the other areas)",
+      "averageRent": "Estimated from local house prices (like for like) so the Doncaster areas average the ONS borough rent of £699 (2026-09); differences between areas are estimates",
+      "schools": "Ofsted grades of 5 primary schools within 2 km and 3 secondary schools within 4 km, average score 3.29 of 5 (ranked against the other areas)",
+      "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 74 min (door to door 98 min)",
+      "greenSpace": "OpenStreetMap: 76.1% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
+      "lifestyle": "OpenStreetMap within 1 km: 4 bars and pubs, 1 cafés, 0 cultural venues"
+    }
+  },
+  {
+    "area": "Thorne",
+    "borough": "Doncaster",
+    "averageRent": 660,
+    "averageHousePrice": 160000,
+    "nightlife": 1,
+    "cafes": 2,
+    "greenSpace": 3,
+    "culture": 1,
+    "quietness": 4,
+    "schools": 3,
+    "safety": 3,
+    "tram": false,
+    "train": true,
+    "cycling": 2,
+    "driving": 4,
+    "commuteCityMinutes": 63,
+    "commuteMinutes": {
+      "sheffield": 63,
+      "doncaster": 32,
+      "rotherham": 83,
+      "barnsley": 83
+    },
+    "apartments": 1,
+    "terraces": 3,
+    "semis": 4,
+    "detached": 1,
+    "value": 5,
+    "BuyURL": "https://www.rightmove.co.uk/property-for-sale/DN8.html",
+    "RentURL": "https://www.rightmove.co.uk/property-to-rent/DN8.html",
+    "homeTypes": {
+      "flat": {
+        "share": 6,
+        "price": 109000
+      },
+      "terraced": {
+        "share": 25,
+        "price": 126000
+      },
+      "semi": {
+        "share": 55,
+        "price": 160000
+      },
+      "detached": {
+        "share": 15,
+        "price": 260000
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 3,
+      "cafes": 1,
+      "culturalVenues": 1,
+      "stations": [
+        "Thorne South",
+        "Thorne North"
+      ]
+    },
+    "census": {
+      "youngAdults": 18.6,
+      "children": 16.4,
+      "over65": 21.9,
+      "familiesWithKids": 26.3,
+      "livingAlone": 31.6,
+      "owned": 62.5,
+      "privateRented": 17.5,
+      "socialRented": 19.6,
+      "workFromHome": 15.3,
+      "publicTransport": 3.6,
+      "car": 66.4,
+      "walkOrCycle": 13.5,
+      "students": 4.4,
+      "retired": 24.9
+    },
+    "lat": 53.61104,
+    "lng": -0.96095,
+    "dataSources": {
+      "averageHousePrice": "Median of 143 HM Land Registry sales within 1.5 km, 2025-09 to 2026-08",
+      "safety": "English Indices of Deprivation 2025 crime domain, average national decile 3.4 (ranked against the other areas)",
+      "averageRent": "Estimated from local house prices (like for like) so the Doncaster areas average the ONS borough rent of £699 (2026-09); differences between areas are estimates",
+      "schools": "Ofsted grades of 3 primary schools within 2 km and 1 secondary schools within 3 km, average score 3.23 of 5 (ranked against the other areas)",
+      "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 63 min (door to door 103 min)",
+      "greenSpace": "OpenStreetMap: 52.3% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
+      "lifestyle": "OpenStreetMap within 1 km: 3 bars and pubs, 1 cafés, 1 cultural venues; station: Thorne South, Thorne North"
+    }
+  },
+  {
+    "area": "Armthorpe",
+    "borough": "Doncaster",
+    "averageRent": 690,
+    "averageHousePrice": 187000,
+    "nightlife": 1,
+    "cafes": 1,
+    "greenSpace": 3,
+    "culture": 1,
+    "quietness": 5,
+    "schools": 4,
+    "safety": 3,
+    "tram": false,
+    "train": false,
+    "cycling": 2,
+    "driving": 4,
+    "commuteCityMinutes": 71,
+    "commuteMinutes": {
+      "sheffield": 71,
+      "doncaster": 20,
+      "rotherham": 69,
+      "barnsley": 83
+    },
+    "apartments": 1,
+    "terraces": 2,
+    "semis": 4,
+    "detached": 2,
+    "value": 5,
+    "BuyURL": "https://www.rightmove.co.uk/property-for-sale/DN3.html",
+    "RentURL": "https://www.rightmove.co.uk/property-to-rent/DN3.html",
+    "homeTypes": {
+      "flat": {
+        "share": 5,
+        "price": 98000
+      },
+      "terraced": {
+        "share": 11,
+        "price": 158000
+      },
+      "semi": {
+        "share": 54,
+        "price": 180000
+      },
+      "detached": {
+        "share": 29,
+        "price": 265000
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 1,
+      "cafes": 0,
+      "culturalVenues": 0,
+      "stations": []
+    },
+    "census": {
+      "youngAdults": 17.6,
+      "children": 16.7,
+      "over65": 21.4,
+      "familiesWithKids": 26.6,
+      "livingAlone": 31,
+      "owned": 67.3,
+      "privateRented": 18.3,
+      "socialRented": 14.1,
+      "workFromHome": 17.1,
+      "publicTransport": 4.4,
+      "car": 67.5,
+      "walkOrCycle": 8.6,
+      "students": 4.3,
+      "retired": 26
+    },
+    "lat": 53.53667,
+    "lng": -1.06148,
+    "dataSources": {
+      "averageHousePrice": "Median of 201 HM Land Registry sales within 1.5 km, 2025-09 to 2026-08",
+      "safety": "English Indices of Deprivation 2025 crime domain, average national decile 4.5 (ranked against the other areas)",
+      "averageRent": "Estimated from local house prices (like for like) so the Doncaster areas average the ONS borough rent of £699 (2026-09); differences between areas are estimates",
+      "schools": "Ofsted grades of 3 primary schools within 2 km and 3 secondary schools within 3 km, average score 3.36 of 5 (ranked against the other areas)",
+      "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 71 min (door to door 83 min)",
+      "greenSpace": "OpenStreetMap: 53.7% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
+      "lifestyle": "OpenStreetMap within 1 km: 1 bars and pubs, 0 cafés, 0 cultural venues"
+    }
+  },
+  {
+    "area": "Mexborough",
+    "borough": "Doncaster",
+    "averageRent": 650,
+    "averageHousePrice": 135000,
+    "nightlife": 2,
+    "cafes": 2,
+    "greenSpace": 3,
+    "culture": 1,
+    "quietness": 3,
+    "schools": 3,
+    "safety": 3,
+    "tram": false,
+    "train": true,
+    "cycling": 3,
+    "driving": 3,
+    "commuteCityMinutes": 29,
+    "commuteMinutes": {
+      "sheffield": 29,
+      "doncaster": 34,
+      "rotherham": 13,
+      "barnsley": 49
+    },
+    "apartments": 1,
+    "terraces": 4,
+    "semis": 3,
+    "detached": 1,
+    "value": 5,
+    "BuyURL": "https://www.rightmove.co.uk/property-for-sale/S64.html",
+    "RentURL": "https://www.rightmove.co.uk/property-to-rent/S64.html",
+    "homeTypes": {
+      "flat": {
+        "share": 4,
+        "price": 139000
+      },
+      "terraced": {
+        "share": 45,
+        "price": 104000
+      },
+      "semi": {
+        "share": 36,
+        "price": 170000
+      },
+      "detached": {
+        "share": 15,
+        "price": 235000
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 9,
+      "cafes": 1,
+      "culturalVenues": 1,
+      "stations": [
+        "Mexborough",
+        "Swinton (South Yorkshire)"
+      ]
+    },
+    "census": {
+      "youngAdults": 20,
+      "children": 16.9,
+      "over65": 20.3,
+      "familiesWithKids": 25.7,
+      "livingAlone": 33.4,
+      "owned": 57.7,
+      "privateRented": 19.1,
+      "socialRented": 22.9,
+      "workFromHome": 18.3,
+      "publicTransport": 5.5,
+      "car": 65.2,
+      "walkOrCycle": 9,
+      "students": 4.4,
+      "retired": 24.5
+    },
+    "lat": 53.49421,
+    "lng": -1.29416,
+    "dataSources": {
+      "averageHousePrice": "Median of 169 HM Land Registry sales within 1.5 km, 2025-09 to 2026-08",
+      "safety": "English Indices of Deprivation 2025 crime domain, average national decile 2.8 (ranked against the other areas)",
+      "averageRent": "Estimated from local house prices (like for like) so the Doncaster areas average the ONS borough rent of £699 (2026-09); differences between areas are estimates",
+      "schools": "Ofsted grades of 6 primary schools within 2 km and 3 secondary schools within 3 km, average score 3.1 of 5 (ranked against the other areas)",
+      "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 29 min (door to door 55 min)",
+      "greenSpace": "OpenStreetMap: 47.1% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
+      "lifestyle": "OpenStreetMap within 1 km: 9 bars and pubs, 1 cafés, 1 cultural venues; station: Mexborough, Swinton (South Yorkshire)"
+    }
+  },
+  {
+    "area": "Conisbrough",
+    "borough": "Doncaster",
+    "averageRent": 650,
+    "averageHousePrice": 150000,
+    "nightlife": 1,
+    "cafes": 2,
+    "greenSpace": 4,
+    "culture": 1,
+    "quietness": 4,
+    "schools": 4,
+    "safety": 3,
+    "tram": false,
+    "train": true,
+    "cycling": 3,
+    "driving": 4,
+    "commuteCityMinutes": 41,
+    "commuteMinutes": {
+      "sheffield": 41,
+      "doncaster": 21,
+      "rotherham": 27,
+      "barnsley": 62
+    },
+    "apartments": 1,
+    "terraces": 4,
+    "semis": 4,
+    "detached": 1,
+    "value": 5,
+    "BuyURL": "https://www.rightmove.co.uk/property-for-sale/DN12.html",
+    "RentURL": "https://www.rightmove.co.uk/property-to-rent/DN12.html",
+    "homeTypes": {
+      "flat": {
+        "share": 2,
+        "price": null
+      },
+      "terraced": {
+        "share": 28,
+        "price": 121000
+      },
+      "semi": {
+        "share": 54,
+        "price": 153000
+      },
+      "detached": {
+        "share": 15,
+        "price": 259000
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 3,
+      "cafes": 0,
+      "culturalVenues": 1,
+      "stations": [
+        "Conisbrough"
+      ]
+    },
+    "census": {
+      "youngAdults": 18.4,
+      "children": 18.3,
+      "over65": 19.2,
+      "familiesWithKids": 28.4,
+      "livingAlone": 31.6,
+      "owned": 60.5,
+      "privateRented": 15.3,
+      "socialRented": 23.6,
+      "workFromHome": 16.2,
+      "publicTransport": 6.8,
+      "car": 67.4,
+      "walkOrCycle": 7.7,
+      "students": 5,
+      "retired": 22.9
+    },
+    "lat": 53.48191,
+    "lng": -1.22931,
+    "dataSources": {
+      "averageHousePrice": "Median of 149 HM Land Registry sales within 1.5 km, 2025-09 to 2026-08",
+      "safety": "English Indices of Deprivation 2025 crime domain, average national decile 2.5 (ranked against the other areas)",
+      "averageRent": "Estimated from local house prices (like for like) so the Doncaster areas average the ONS borough rent of £699 (2026-09); differences between areas are estimates",
+      "schools": "Ofsted grades of 6 primary schools within 2 km and 1 secondary schools within 3 km, average score 3.58 of 5 (ranked against the other areas)",
+      "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 41 min (door to door 76 min)",
+      "greenSpace": "OpenStreetMap: 61.7% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
+      "lifestyle": "OpenStreetMap within 1 km: 3 bars and pubs, 0 cafés, 1 cultural venues; station: Conisbrough"
+    }
+  },
+  {
+    "area": "Hatfield",
+    "borough": "Doncaster",
+    "averageRent": 660,
+    "averageHousePrice": 178000,
+    "nightlife": 1,
+    "cafes": 2,
+    "greenSpace": 4,
+    "culture": 1,
+    "quietness": 3,
+    "schools": 3,
+    "safety": 3,
+    "tram": false,
+    "train": false,
+    "cycling": 2,
+    "driving": 4,
+    "commuteCityMinutes": 78,
+    "commuteMinutes": {
+      "sheffield": 78,
+      "doncaster": 35,
+      "rotherham": 83,
+      "barnsley": 93
+    },
+    "apartments": 1,
+    "terraces": 2,
+    "semis": 4,
+    "detached": 2,
+    "value": 4,
+    "BuyURL": "https://www.rightmove.co.uk/property-for-sale/DN7.html",
+    "RentURL": "https://www.rightmove.co.uk/property-to-rent/DN7.html",
+    "homeTypes": {
+      "flat": {
+        "share": 2,
+        "price": null
+      },
+      "terraced": {
+        "share": 12,
+        "price": 133000
+      },
+      "semi": {
+        "share": 54,
+        "price": 170000
+      },
+      "detached": {
+        "share": 32,
+        "price": 235000
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 2,
+      "cafes": 0,
+      "culturalVenues": 0,
+      "stations": []
+    },
+    "census": {
+      "youngAdults": 20.8,
+      "children": 15,
+      "over65": 19.5,
+      "familiesWithKids": 27.3,
+      "livingAlone": 29.1,
+      "owned": 71.9,
+      "privateRented": 14.7,
+      "socialRented": 13.3,
+      "workFromHome": 18.5,
+      "publicTransport": 4.7,
+      "car": 67.6,
+      "walkOrCycle": 7.3,
+      "students": 4.9,
+      "retired": 22.8
+    },
+    "lat": 53.57789,
+    "lng": -1.00011,
+    "dataSources": {
+      "averageHousePrice": "Median of 142 HM Land Registry sales within 1.5 km, 2025-09 to 2026-08",
+      "safety": "English Indices of Deprivation 2025 crime domain, average national decile 3.2 (ranked against the other areas)",
+      "averageRent": "Estimated from local house prices (like for like) so the Doncaster areas average the ONS borough rent of £699 (2026-09); differences between areas are estimates",
+      "schools": "Ofsted grades of 5 primary schools within 2 km and 1 secondary schools within 3 km, average score 3.21 of 5 (ranked against the other areas)",
+      "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 78 min (door to door 96 min)",
+      "greenSpace": "OpenStreetMap: 60.5% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
+      "lifestyle": "OpenStreetMap within 1 km: 2 bars and pubs, 0 cafés, 0 cultural venues"
+    }
+  },
+  {
+    "area": "Balby",
+    "borough": "Doncaster",
+    "averageRent": 640,
+    "averageHousePrice": 149000,
+    "nightlife": 1,
+    "cafes": 1,
+    "greenSpace": 3,
+    "culture": 1,
+    "quietness": 3,
+    "schools": 3,
+    "safety": 3,
+    "tram": false,
+    "train": false,
+    "cycling": 3,
+    "driving": 4,
+    "commuteCityMinutes": 59,
+    "commuteMinutes": {
+      "sheffield": 59,
+      "doncaster": 12,
+      "rotherham": 54,
+      "barnsley": 71
+    },
+    "apartments": 1,
+    "terraces": 4,
+    "semis": 3,
+    "detached": 1,
+    "value": 5,
+    "BuyURL": "https://www.rightmove.co.uk/property-for-sale/DN4.html",
+    "RentURL": "https://www.rightmove.co.uk/property-to-rent/DN4.html",
+    "homeTypes": {
+      "flat": {
+        "share": 3,
+        "price": 93000
+      },
+      "terraced": {
+        "share": 36,
+        "price": 108000
+      },
+      "semi": {
+        "share": 41,
+        "price": 153000
+      },
+      "detached": {
+        "share": 19,
+        "price": 255000
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 2,
+      "cafes": 0,
+      "culturalVenues": 1,
+      "stations": []
+    },
+    "census": {
+      "youngAdults": 22,
+      "children": 18.6,
+      "over65": 14.7,
+      "familiesWithKids": 29.8,
+      "livingAlone": 32.7,
+      "owned": 53.4,
+      "privateRented": 27.6,
+      "socialRented": 18.6,
+      "workFromHome": 16.4,
+      "publicTransport": 7.8,
+      "car": 62.4,
+      "walkOrCycle": 9.6,
+      "students": 5.3,
+      "retired": 17.7
+    },
+    "lat": 53.50295,
+    "lng": -1.15477,
+    "dataSources": {
+      "averageHousePrice": "Median of 242 HM Land Registry sales within 1.5 km, 2025-09 to 2026-08",
+      "safety": "English Indices of Deprivation 2025 crime domain, average national decile 2.2 (ranked against the other areas)",
+      "averageRent": "Estimated from local house prices (like for like) so the Doncaster areas average the ONS borough rent of £699 (2026-09); differences between areas are estimates",
+      "schools": "Ofsted grades of 8 primary schools within 2 km and 5 secondary schools within 3 km, average score 3.15 of 5 (ranked against the other areas)",
+      "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 59 min (door to door 71 min)",
+      "greenSpace": "OpenStreetMap: 37.5% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
+      "lifestyle": "OpenStreetMap within 1 km: 2 bars and pubs, 0 cafés, 1 cultural venues"
+    }
+  },
+  {
+    "area": "Adwick le Street",
+    "borough": "Doncaster",
+    "averageRent": 660,
+    "averageHousePrice": 160000,
+    "nightlife": 1,
+    "cafes": 1,
+    "greenSpace": 3,
+    "culture": 1,
+    "quietness": 5,
+    "schools": 3,
+    "safety": 3,
+    "tram": false,
+    "train": true,
+    "cycling": 2,
+    "driving": 4,
+    "commuteCityMinutes": 52,
+    "commuteMinutes": {
+      "sheffield": 52,
+      "doncaster": 16,
+      "rotherham": 33,
+      "barnsley": 71
+    },
+    "apartments": 1,
+    "terraces": 3,
+    "semis": 4,
+    "detached": 1,
+    "value": 5,
+    "BuyURL": "https://www.rightmove.co.uk/property-for-sale/DN6.html",
+    "RentURL": "https://www.rightmove.co.uk/property-to-rent/DN6.html",
+    "homeTypes": {
+      "flat": {
+        "share": 0,
+        "price": null
+      },
+      "terraced": {
+        "share": 26,
+        "price": 120000
+      },
+      "semi": {
+        "share": 55,
+        "price": 163000
+      },
+      "detached": {
+        "share": 19,
+        "price": 250000
+      }
+    },
+    "nearby": {
+      "radiusKm": 1,
+      "barsAndPubs": 1,
+      "cafes": 0,
+      "culturalVenues": 0,
+      "stations": [
+        "Adwick"
+      ]
+    },
+    "census": {
+      "youngAdults": 19.2,
+      "children": 19.7,
+      "over65": 16.6,
+      "familiesWithKids": 30.1,
+      "livingAlone": 29.8,
+      "owned": 56.5,
+      "privateRented": 15.8,
+      "socialRented": 27.2,
+      "workFromHome": 14.5,
+      "publicTransport": 6.4,
+      "car": 66.6,
+      "walkOrCycle": 9.7,
+      "students": 5.5,
+      "retired": 19.5
+    },
+    "lat": 53.57186,
+    "lng": -1.18606,
+    "dataSources": {
+      "averageHousePrice": "Median of 88 HM Land Registry sales within 1.5 km, 2025-09 to 2026-08",
+      "safety": "English Indices of Deprivation 2025 crime domain, average national decile 2.5 (ranked against the other areas)",
+      "averageRent": "Estimated from local house prices (like for like) so the Doncaster areas average the ONS borough rent of £699 (2026-09); differences between areas are estimates",
+      "schools": "Ofsted grades of 5 primary schools within 2 km and 2 secondary schools within 3 km, average score 3.28 of 5 (ranked against the other areas)",
+      "commuteCityMinutes": "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables, weekday 07:30-08:30, average time on board bus, tram or train 52 min (door to door 76 min)",
+      "greenSpace": "OpenStreetMap: 53.2% of land within 1.5 km is green or open countryside (parks, playing fields, woods, fields, heath, and unbuilt land with no mapped use) (ranked against the other areas)",
+      "lifestyle": "OpenStreetMap within 1 km: 1 bars and pubs, 0 cafés, 0 cultural venues; station: Adwick"
+    }
+  }
+]

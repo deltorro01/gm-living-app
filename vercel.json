@@ -5,6 +5,7 @@
     { "source": "/manchester.html", "destination": "/manchester", "permanent": true },
     { "source": "/liverpool.html", "destination": "/liverpool", "permanent": true },
     { "source": "/leeds.html", "destination": "/leeds", "permanent": true },
+    { "source": "/sheffield.html", "destination": "/sheffield", "permanent": true },
     { "source": "/index.html", "destination": "/", "permanent": true }
   ],
   "rewrites": [
@@ -19,6 +20,10 @@
     {
       "source": "/leeds",
       "destination": "/leeds.html"
+    },
+    {
+      "source": "/sheffield",
+      "destination": "/sheffield.html"
     }
   ],
   "headers": [

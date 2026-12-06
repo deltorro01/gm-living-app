@@ -6,7 +6,8 @@
 //   averageRent         rents.json (ONS borough level, modelled per area)
 //   commuteCityMinutes  commute.json (time on board bus/train/ferry)
 //   train               osm-ratings.json (a station within about a mile)
-//   tram                false unless the city has trams (Liverpool doesn't)
+//   tram                a tram stop within 1 km (osm-ratings.mjs), only where
+//                       city.mjs sets hasTram (Sheffield); otherwise false
 //
 // 1-5 ratings: areas are put in order by the measure, then given the same
 // spread of ratings that Manchester has for that field, so a rating means
@@ -149,7 +150,7 @@ const areas = locations.map((l) => {
     quietness: R.quietness[n],
     schools: R.schools[n],
     safety: R.safety[n],
-    tram: false,
+    tram: SETTINGS_FOR_CITY.hasTram ? osm[n].tram : false,
     train: osm[n].station,
     cycling: R.cycling[n],
     driving: R.driving[n],

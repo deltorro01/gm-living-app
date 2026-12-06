@@ -35,5 +35,7 @@ Open items only. When an item is done, mark it `[x]` and add the commit hash. Do
 - [x] Add Leeds (West Yorkshire) as the third city: 65 areas, five work locations, photos and pages, on the `leeds` branch. (`978c91e` to `43a5d86`)
 - [ ] Leeds: swap the home page card and share image (now the Trinity Leeds area photo) for a wider view of the city, if a good freely licensed one turns up.
 - [ ] Leeds: when the Bus Open Data site is back, consider re-running the commute times with its own Yorkshire GTFS instead of the TravelWhiz copy (see `README.md`).
-- [ ] Next city: follow "Adding a city" in `README.md`. Sheffield (South Yorkshire, with Supertram) was the runner-up to Leeds.
+- [ ] Sheffield (South Yorkshire) as the fourth city, on the `sheffield` branch: 62 areas, data, photos and pages built. Waiting for the Vercel preview check before merging.
+- [ ] Sheffield: swap the Sheffield City Centre area photo (now the Catholic Cathedral nave) for a street scene if a better one turns up.
+- [ ] Sheffield commutes: Bawtry and Tickhill come out very slow because their main buses into Doncaster are in the East Midlands timetable, which was not used (owner chose to keep it as is, Dec 2026). Adding TravelWhiz `uk-busmetro-EM.gtfs.zip` to `commute.mjs` would fix it.
 - [ ] Improve the scoring approach, with a plan and sign-off first (see `SCORING.md`).

@@ -1,0 +1,524 @@
+{
+  "source": "ONS Price Index of Private Rents",
+  "method": "modelled",
+  "official": {
+    "Doncaster": {
+      "month": "2026-09",
+      "rent": 699,
+      "twoBed": 641
+    },
+    "Rotherham": {
+      "month": "2026-09",
+      "rent": 689,
+      "twoBed": 618
+    },
+    "Barnsley": {
+      "month": "2026-09",
+      "rent": 697,
+      "twoBed": 631
+    },
+    "Sheffield": {
+      "month": "2026-09",
+      "rent": 936,
+      "twoBed": 844
+    }
+  },
+  "results": [
+    {
+      "area": "Sheffield City Centre",
+      "borough": "Sheffield",
+      "priceLevel": 0.86,
+      "rent": 820,
+      "boroughOfficial": 936,
+      "month": "2026-09"
+    },
+    {
+      "area": "Kelham Island",
+      "borough": "Sheffield",
+      "priceLevel": 0.88,
+      "rent": 830,
+      "boroughOfficial": 936,
+      "month": "2026-09"
+    },
+    {
+      "area": "Broomhill",
+      "borough": "Sheffield",
+      "priceLevel": 1.37,
+      "rent": 1030,
+      "boroughOfficial": 936,
+      "month": "2026-09"
+    },
+    {
+      "area": "Crookes",
+      "borough": "Sheffield",
+      "priceLevel": 1.26,
+      "rent": 990,
+      "boroughOfficial": 936,
+      "month": "2026-09"
+    },
+    {
+      "area": "Walkley",
+      "borough": "Sheffield",
+      "priceLevel": 1.14,
+      "rent": 940,
+      "boroughOfficial": 936,
+      "month": "2026-09"
+    },
+    {
+      "area": "Hillsborough",
+      "borough": "Sheffield",
+      "priceLevel": 1.07,
+      "rent": 910,
+      "boroughOfficial": 936,
+      "month": "2026-09"
+    },
+    {
+      "area": "Ecclesall",
+      "borough": "Sheffield",
+      "priceLevel": 1.7,
+      "rent": 1150,
+      "boroughOfficial": 936,
+      "month": "2026-09"
+    },
+    {
+      "area": "Nether Edge",
+      "borough": "Sheffield",
+      "priceLevel": 1.23,
+      "rent": 980,
+      "boroughOfficial": 936,
+      "month": "2026-09"
+    },
+    {
+      "area": "Sharrow",
+      "borough": "Sheffield",
+      "priceLevel": 1.29,
+      "rent": 1000,
+      "boroughOfficial": 936,
+      "month": "2026-09"
+    },
+    {
+      "area": "Meersbrook",
+      "borough": "Sheffield",
+      "priceLevel": 1.06,
+      "rent": 910,
+      "boroughOfficial": 936,
+      "month": "2026-09"
+    },
+    {
+      "area": "Heeley",
+      "borough": "Sheffield",
+      "priceLevel": 1.06,
+      "rent": 910,
+      "boroughOfficial": 936,
+      "month": "2026-09"
+    },
+    {
+      "area": "Fulwood",
+      "borough": "Sheffield",
+      "priceLevel": 1.7,
+      "rent": 1150,
+      "boroughOfficial": 936,
+      "month": "2026-09"
+    },
+    {
+      "area": "Ranmoor",
+      "borough": "Sheffield",
+      "priceLevel": 1.67,
+      "rent": 1140,
+      "boroughOfficial": 936,
+      "month": "2026-09"
+    },
+    {
+      "area": "Crosspool",
+      "borough": "Sheffield",
+      "priceLevel": 1.45,
+      "rent": 1060,
+      "boroughOfficial": 936,
+      "month": "2026-09"
+    },
+    {
+      "area": "Dore",
+      "borough": "Sheffield",
+      "priceLevel": 1.84,
+      "rent": 1200,
+      "boroughOfficial": 936,
+      "month": "2026-09"
+    },
+    {
+      "area": "Totley",
+      "borough": "Sheffield",
+      "priceLevel": 1.6,
+      "rent": 1120,
+      "boroughOfficial": 936,
+      "month": "2026-09"
+    },
+    {
+      "area": "Woodseats",
+      "borough": "Sheffield",
+      "priceLevel": 1.18,
+      "rent": 960,
+      "boroughOfficial": 936,
+      "month": "2026-09"
+    },
+    {
+      "area": "Norton",
+      "borough": "Sheffield",
+      "priceLevel": 1.03,
+      "rent": 900,
+      "boroughOfficial": 936,
+      "month": "2026-09"
+    },
+    {
+      "area": "Gleadless",
+      "borough": "Sheffield",
+      "priceLevel": 0.79,
+      "rent": 790,
+      "boroughOfficial": 936,
+      "month": "2026-09"
+    },
+    {
+      "area": "Handsworth",
+      "borough": "Sheffield",
+      "priceLevel": 0.88,
+      "rent": 830,
+      "boroughOfficial": 936,
+      "month": "2026-09"
+    },
+    {
+      "area": "Darnall",
+      "borough": "Sheffield",
+      "priceLevel": 0.74,
+      "rent": 760,
+      "boroughOfficial": 936,
+      "month": "2026-09"
+    },
+    {
+      "area": "Firth Park",
+      "borough": "Sheffield",
+      "priceLevel": 0.7,
+      "rent": 740,
+      "boroughOfficial": 936,
+      "month": "2026-09"
+    },
+    {
+      "area": "Stannington",
+      "borough": "Sheffield",
+      "priceLevel": 1.12,
+      "rent": 940,
+      "boroughOfficial": 936,
+      "month": "2026-09"
+    },
+    {
+      "area": "Chapeltown",
+      "borough": "Sheffield",
+      "priceLevel": 0.95,
+      "rent": 860,
+      "boroughOfficial": 936,
+      "month": "2026-09"
+    },
+    {
+      "area": "High Green",
+      "borough": "Sheffield",
+      "priceLevel": 0.9,
+      "rent": 840,
+      "boroughOfficial": 936,
+      "month": "2026-09"
+    },
+    {
+      "area": "Stocksbridge",
+      "borough": "Sheffield",
+      "priceLevel": 0.82,
+      "rent": 800,
+      "boroughOfficial": 936,
+      "month": "2026-09"
+    },
+    {
+      "area": "Mosborough",
+      "borough": "Sheffield",
+      "priceLevel": 0.9,
+      "rent": 840,
+      "boroughOfficial": 936,
+      "month": "2026-09"
+    },
+    {
+      "area": "Beighton",
+      "borough": "Sheffield",
+      "priceLevel": 0.83,
+      "rent": 810,
+      "boroughOfficial": 936,
+      "month": "2026-09"
+    },
+    {
+      "area": "Rotherham Town Centre",
+      "borough": "Rotherham",
+      "priceLevel": 0.79,
+      "rent": 620,
+      "boroughOfficial": 689,
+      "month": "2026-09"
+    },
+    {
+      "area": "Wickersley",
+      "borough": "Rotherham",
+      "priceLevel": 1.11,
+      "rent": 740,
+      "boroughOfficial": 689,
+      "month": "2026-09"
+    },
+    {
+      "area": "Whiston",
+      "borough": "Rotherham",
+      "priceLevel": 1.16,
+      "rent": 760,
+      "boroughOfficial": 689,
+      "month": "2026-09"
+    },
+    {
+      "area": "Rawmarsh",
+      "borough": "Rotherham",
+      "priceLevel": 0.85,
+      "rent": 650,
+      "boroughOfficial": 689,
+      "month": "2026-09"
+    },
+    {
+      "area": "Maltby",
+      "borough": "Rotherham",
+      "priceLevel": 0.82,
+      "rent": 630,
+      "boroughOfficial": 689,
+      "month": "2026-09"
+    },
+    {
+      "area": "Dinnington",
+      "borough": "Rotherham",
+      "priceLevel": 0.95,
+      "rent": 690,
+      "boroughOfficial": 689,
+      "month": "2026-09"
+    },
+    {
+      "area": "Wath upon Dearne",
+      "borough": "Rotherham",
+      "priceLevel": 0.99,
+      "rent": 700,
+      "boroughOfficial": 689,
+      "month": "2026-09"
+    },
+    {
+      "area": "Swallownest",
+      "borough": "Rotherham",
+      "priceLevel": 1.04,
+      "rent": 720,
+      "boroughOfficial": 689,
+      "month": "2026-09"
+    },
+    {
+      "area": "Bramley",
+      "borough": "Rotherham",
+      "priceLevel": 1.09,
+      "rent": 730,
+      "boroughOfficial": 689,
+      "month": "2026-09"
+    },
+    {
+      "area": "Kimberworth",
+      "borough": "Rotherham",
+      "priceLevel": 0.84,
+      "rent": 640,
+      "boroughOfficial": 689,
+      "month": "2026-09"
+    },
+    {
+      "area": "Brinsworth",
+      "borough": "Rotherham",
+      "priceLevel": 0.99,
+      "rent": 700,
+      "boroughOfficial": 689,
+      "month": "2026-09"
+    },
+    {
+      "area": "Barnsley Town Centre",
+      "borough": "Barnsley",
+      "priceLevel": 0.96,
+      "rent": 670,
+      "boroughOfficial": 697,
+      "month": "2026-09"
+    },
+    {
+      "area": "Penistone",
+      "borough": "Barnsley",
+      "priceLevel": 1.27,
+      "rent": 770,
+      "boroughOfficial": 697,
+      "month": "2026-09"
+    },
+    {
+      "area": "Darton",
+      "borough": "Barnsley",
+      "priceLevel": 1.16,
+      "rent": 730,
+      "boroughOfficial": 697,
+      "month": "2026-09"
+    },
+    {
+      "area": "Cawthorne",
+      "borough": "Barnsley",
+      "priceLevel": 1.31,
+      "rent": 780,
+      "boroughOfficial": 697,
+      "month": "2026-09"
+    },
+    {
+      "area": "Hoyland",
+      "borough": "Barnsley",
+      "priceLevel": 0.95,
+      "rent": 660,
+      "boroughOfficial": 697,
+      "month": "2026-09"
+    },
+    {
+      "area": "Wombwell",
+      "borough": "Barnsley",
+      "priceLevel": 0.94,
+      "rent": 660,
+      "boroughOfficial": 697,
+      "month": "2026-09"
+    },
+    {
+      "area": "Royston",
+      "borough": "Barnsley",
+      "priceLevel": 0.96,
+      "rent": 670,
+      "boroughOfficial": 697,
+      "month": "2026-09"
+    },
+    {
+      "area": "Dodworth",
+      "borough": "Barnsley",
+      "priceLevel": 1.13,
+      "rent": 720,
+      "boroughOfficial": 697,
+      "month": "2026-09"
+    },
+    {
+      "area": "Mapplewell",
+      "borough": "Barnsley",
+      "priceLevel": 1.12,
+      "rent": 720,
+      "boroughOfficial": 697,
+      "month": "2026-09"
+    },
+    {
+      "area": "Goldthorpe",
+      "borough": "Barnsley",
+      "priceLevel": 0.77,
+      "rent": 600,
+      "boroughOfficial": 697,
+      "month": "2026-09"
+    },
+    {
+      "area": "Doncaster City Centre",
+      "borough": "Doncaster",
+      "priceLevel": 0.91,
+      "rent": 650,
+      "boroughOfficial": 699,
+      "month": "2026-09"
+    },
+    {
+      "area": "Bessacarr",
+      "borough": "Doncaster",
+      "priceLevel": 1.12,
+      "rent": 720,
+      "boroughOfficial": 699,
+      "month": "2026-09"
+    },
+    {
+      "area": "Cantley",
+      "borough": "Doncaster",
+      "priceLevel": 1.19,
+      "rent": 740,
+      "boroughOfficial": 699,
+      "month": "2026-09"
+    },
+    {
+      "area": "Bawtry",
+      "borough": "Doncaster",
+      "priceLevel": 1.32,
+      "rent": 780,
+      "boroughOfficial": 699,
+      "month": "2026-09"
+    },
+    {
+      "area": "Tickhill",
+      "borough": "Doncaster",
+      "priceLevel": 1.5,
+      "rent": 830,
+      "boroughOfficial": 699,
+      "month": "2026-09"
+    },
+    {
+      "area": "Sprotbrough",
+      "borough": "Doncaster",
+      "priceLevel": 1.28,
+      "rent": 770,
+      "boroughOfficial": 699,
+      "month": "2026-09"
+    },
+    {
+      "area": "Thorne",
+      "borough": "Doncaster",
+      "priceLevel": 0.96,
+      "rent": 660,
+      "boroughOfficial": 699,
+      "month": "2026-09"
+    },
+    {
+      "area": "Armthorpe",
+      "borough": "Doncaster",
+      "priceLevel": 1.04,
+      "rent": 690,
+      "boroughOfficial": 699,
+      "month": "2026-09"
+    },
+    {
+      "area": "Mexborough",
+      "borough": "Doncaster",
+      "priceLevel": 0.91,
+      "rent": 650,
+      "boroughOfficial": 699,
+      "month": "2026-09"
+    },
+    {
+      "area": "Conisbrough",
+      "borough": "Doncaster",
+      "priceLevel": 0.92,
+      "rent": 650,
+      "boroughOfficial": 699,
+      "month": "2026-09"
+    },
+    {
+      "area": "Hatfield",
+      "borough": "Doncaster",
+      "priceLevel": 0.95,
+      "rent": 660,
+      "boroughOfficial": 699,
+      "month": "2026-09"
+    },
+    {
+      "area": "Balby",
+      "borough": "Doncaster",
+      "priceLevel": 0.88,
+      "rent": 640,
+      "boroughOfficial": 699,
+      "month": "2026-09"
+    },
+    {
+      "area": "Adwick le Street",
+      "borough": "Doncaster",
+      "priceLevel": 0.94,
+      "rent": 660,
+      "boroughOfficial": 699,
+      "month": "2026-09"
+    }
+  ]
+}

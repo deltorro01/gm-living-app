@@ -1,10 +1,11 @@
-# Where Should I Live? (Greater Manchester, Liverpool City Region and West Yorkshire)
+# Where Should I Live? (Greater Manchester, Liverpool City Region, West Yorkshire and South Yorkshire)
 
-A React web app that helps people find the best area to live in, based on their life stage, budget, commute and lifestyle priorities. It ranks areas by match score in three city regions:
+A React web app that helps people find the best area to live in, based on their life stage, budget, commute and lifestyle priorities. It ranks areas by match score in four city regions:
 
 - **Greater Manchester:** 86 areas, at `/manchester`.
 - **Liverpool City Region:** 55 areas, at `/liverpool`.
 - **West Yorkshire:** 65 areas, at `/leeds`, with commute times to five work locations (Leeds, Bradford, Wakefield, Huddersfield and Halifax).
+- **South Yorkshire:** 62 areas, at `/sheffield`, with commute times to four work locations (Sheffield, Doncaster, Rotherham and Barnsley) and Supertram stops.
 
 ## Running the app locally
 
@@ -33,9 +34,9 @@ To look at the finished build, including the area guide pages, run `npm run prev
 - `src/cityData.js` and `src/ssr-entry.jsx`: load each city's data, in the browser and at build time.
 - `src/data/<city>/areas.json`: each city's area dataset, for example `src/data/manchester/areas.json`. Edit this to change area data.
 - `index.html` and `src/HomePage.jsx`: the home page, where visitors choose a city. It is built as a plain page with no app JavaScript. Each city card's photo and credit are set in `src/cities.js` (`homePhoto`). `public/home-redirect.js` sends old shared links such as `/?rent=1200` on to `/manchester`, because the home page used to be the Manchester finder.
-- `manchester.html`, `liverpool.html` and `leeds.html`: the city pages served at `/manchester`, `/liverpool` and `/leeds`. Each has its own title, description and share image, and fallback text listing every area by borough (the build turns these names into links). Each one is listed in `vite.config.js`.
+- `manchester.html`, `liverpool.html`, `leeds.html` and `sheffield.html`: the city pages served at `/manchester`, `/liverpool`, `/leeds` and `/sheffield`. Each has its own title, description and share image, and fallback text listing every area by borough (the build turns these names into links). Each one is listed in `vite.config.js`.
 - `vercel.json`: routing for the city pages, and the security headers sent with every page. The Content-Security-Policy lists the only outside places the site may load from (Google Analytics and OpenStreetMap map tiles). If you add another outside service, such as a font, video or new analytics tool, add it there too or the browser will block it.
-- `public/`: files served as they are, such as the favicon, robots file and the city share images (`images/manchester.jpg`, `images/liverpool.jpg`; Leeds reuses its city-centre area photo).
+- `public/`: files served as they are, such as the favicon, robots file and the city share images (`images/manchester.jpg`, `images/liverpool.jpg`; Leeds and Sheffield reuse one of their area photos).
 - `SCORING.md`: how the match score is calculated.
 - `src/AreaPage.jsx`: the guide page for each area (for example `/manchester/ancoats`). These are plain pages built at build time and load no JavaScript.
 - `src/guides.js`, `src/BestAreasPage.jsx`, `src/ComparePage.jsx`: "best areas" lists (for example `/manchester/best-areas-for-families`, five per city) and side-by-side comparisons of neighbouring areas (for example `/manchester/compare/sale-vs-timperley`, each area with its two nearest neighbours). Built at build time like the area guides. The lists rank areas with the finder's own scoring (`src/scoring.js`, shared with `src/App.jsx`), using the settings each list page states, so they always agree with the finder. New cities get them automatically.
@@ -110,9 +111,22 @@ Built the same way as Liverpool, with `--city=leeds`. Every figure is calculated
 
 To refresh: `house-prices.mjs`, `safety.mjs`, `rents.mjs` and `schools.mjs` with `--city=leeds`; then `cif-to-gtfs.mjs <unzipped rail timetable> <rail output folder> --city=leeds`; `commute.mjs <Yorkshire bus GTFS folder> <rail output folder> --city=leeds`; `osm-ratings.mjs <west-yorkshire> <north-yorkshire> <greater-manchester extract folders> --city=leeds`; `green-space-osm.mjs` with the same three folders and `--city=leeds` (green space works as for Manchester, counting unbuilt countryside); then `build-city.mjs --city=leeds` and `add-guide-extras.mjs --city=leeds`. Check that 15 December 2026 (`travelDate`) still has a normal number of bus trips in a newer timetable, or pick a new date.
 
+### South Yorkshire (Sheffield)
+
+Built the same way as Leeds, with `--city=sheffield`. Every figure is calculated. The area list is `scripts/data/sheffield/area-list.json`. The differences from Leeds:
+
+- **Work locations:** Sheffield (Fargate), Doncaster (Market Place), Rotherham (All Saints Square) and Barnsley (the Town Hall). `commuteCityMinutes` is the Sheffield time.
+- **Commute data:** the same Yorkshire TravelWhiz GTFS as Leeds (`uk-busmetro-Y.gtfs.zip`), which includes South Yorkshire buses and Supertram, plus the national rail timetable. Bawtry and Tickhill come out slow because their main buses into Doncaster are listed in the East Midlands file (`uk-busmetro-EM.gtfs.zip`), which was not used; adding it as a third folder to `commute.mjs` would fix them (see `TODO.md`).
+- **Trams:** `hasTram: true` in `city.mjs`, so `tram` is true where a Supertram stop is within 1 km (`osm-ratings.mjs`, from OpenStreetMap `tram_stop`s).
+- **Schools:** `ofstedRegions` adds East Midlands for schools near Dore, Totley and Bawtry.
+- **OpenStreetMap:** the Geofabrik extracts for South Yorkshire, Derbyshire and West Yorkshire.
+- **Map points:** the four centres, Kelham Island, Hillsborough and Woodseats are set from a postcode (Ordnance Survey has no settlement point for the last three).
+
+To refresh: as for Leeds with `--city=sheffield`; `cif-to-gtfs.mjs` and `commute.mjs` use the same Yorkshire bus folder; `osm-ratings.mjs` and `green-space-osm.mjs` take the South Yorkshire, Derbyshire and West Yorkshire extract folders.
+
 ## Adding a city
 
-These are the steps that worked for Liverpool and Leeds. Each city takes a few sessions, mostly waiting for downloads and reviewing lists. Work on a branch, and commit after each step.
+These are the steps that worked for Liverpool, Leeds and Sheffield. Each city takes a few sessions, mostly waiting for downloads and reviewing lists. Work on a branch, and commit after each step.
 
 1. **Area list.** Write `scripts/data/<city>/area-list.json`: `[{ "area": "...", "borough": "..." }]`, about 50 to 70 areas covering every price range. For town and city centres, add a `postcode` at the spot that should count as the centre (with a `note`). Run `node scripts/data/check-area-list.mjs --city=<city>`. It finds each map point (Ordnance Survey Open Names via postcodes.io, inside the right borough only), lists places with the same name elsewhere, and writes `out/<city>/locations.json`. Get the list approved before going further.
 2. **Settings.** Add the city to `SETTINGS` in `scripts/data/city.mjs`:
