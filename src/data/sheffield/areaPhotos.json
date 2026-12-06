@@ -1,0 +1,622 @@
+{
+  "Sheffield City Centre": {
+    "src": "/images/areas/sheffield/sheffield-city-centre.jpg",
+    "width": 960,
+    "height": 720,
+    "author": "Stephen Craven",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sheffield_Catholic_Cathedral,_nave_-_geograph.org.uk_-_8425712.jpg",
+    "alt": "Sheffield City Centre: Sheffield Catholic Cathedral: nave"
+  },
+  "Kelham Island": {
+    "src": "/images/areas/sheffield/kelham-island.jpg",
+    "width": 960,
+    "height": 686,
+    "author": "David Hallam-Jones",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sheffield,_S3_-_Kelham_Island_-_geograph.org.uk_-_3200990.jpg",
+    "alt": "Sheffield, S3 - Kelham Island"
+  },
+  "Broomhill": {
+    "src": "/images/areas/sheffield/broomhill.jpg",
+    "width": 960,
+    "height": 638,
+    "author": "Ian S",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Fox_%5E_Duck,_Fulwood_Road,_Sheffield_-_geograph.org.uk_-_5664356.jpg",
+    "alt": "Broomhill: Fox & Duck, Fulwood Road, Sheffield"
+  },
+  "Crookes": {
+    "src": "/images/areas/sheffield/crookes.jpg",
+    "width": 960,
+    "height": 641,
+    "author": "David Martin",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Shops_in_Crookes_-_geograph.org.uk_-_5836205.jpg",
+    "alt": "Shops in Crookes"
+  },
+  "Walkley": {
+    "src": "/images/areas/sheffield/walkley.jpg",
+    "width": 960,
+    "height": 687,
+    "author": "Jonathan Clitheroe",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Firwood_Cottage_Public_House_-_geograph.org.uk_-_5494120.jpg",
+    "alt": "Walkley: The Firwood Cottage Public House"
+  },
+  "Hillsborough": {
+    "src": "/images/areas/sheffield/hillsborough.jpg",
+    "width": 960,
+    "height": 768,
+    "author": "Buttons0603",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hillsborough_Park_tram_stop.jpg",
+    "alt": "Hillsborough Park tram stop, South Yorkshire Supertram, Sheffield"
+  },
+  "Ecclesall": {
+    "src": "/images/areas/sheffield/ecclesall.jpg",
+    "width": 960,
+    "height": 691,
+    "author": "Neil Theasby",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Street_corner_in_suburban_Sheffield_-_geograph.org.uk_-_4328860.jpg",
+    "alt": "Ecclesall: Street corner in suburban Sheffield"
+  },
+  "Nether Edge": {
+    "src": "/images/areas/sheffield/nether-edge.jpg",
+    "width": 960,
+    "height": 638,
+    "author": "Ian S",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Glen_Road,_Nether_Edge,_Sheffield_-_geograph.org.uk_-_3963016.jpg",
+    "alt": "Glen Road, Nether Edge, Sheffield"
+  },
+  "Sharrow": {
+    "src": "/images/areas/sheffield/sharrow.jpg",
+    "width": 960,
+    "height": 720,
+    "author": "Ian Murfitt",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kenwood_Hall_Hotel_-_geograph.org.uk_-_2575133.jpg",
+    "alt": "Sharrow: Kenwood Hall Hotel"
+  },
+  "Meersbrook": {
+    "src": "/images/areas/sheffield/meersbrook.jpg",
+    "width": 960,
+    "height": 639,
+    "author": "Terry Robinson",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Carfield_Primary_School,_Argyle_Close,_Meersbrook,_Sheffield_-_6_-_geograph.org.uk_-_3013565.jpg",
+    "alt": "Carfield Primary School, Argyle Close, Meersbrook, Sheffield - 6"
+  },
+  "Heeley": {
+    "src": "/images/areas/sheffield/heeley.jpg",
+    "width": 960,
+    "height": 720,
+    "author": "Colin Pyle",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:B6386_Richards_Road,_Heeley_-_geograph.org.uk_-_6066483.jpg",
+    "alt": "B6386 Richards Road, Heeley"
+  },
+  "Fulwood": {
+    "src": "/images/areas/sheffield/fulwood.jpg",
+    "width": 960,
+    "height": 704,
+    "author": "Neil Theasby",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:View_from_Harrop_Lane_to_Fulwood_-_geograph.org.uk_-_6714644.jpg",
+    "alt": "View from Harrop Lane to Fulwood"
+  },
+  "Ranmoor": {
+    "src": "/images/areas/sheffield/ranmoor.jpg",
+    "width": 960,
+    "height": 638,
+    "author": "Ian S",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Fulwood_Road,_Ranmoor,_Sheffield_-_geograph.org.uk_-_5663773.jpg",
+    "alt": "Fulwood Road, Ranmoor, Sheffield"
+  },
+  "Crosspool": {
+    "src": "/images/areas/sheffield/crosspool.jpg",
+    "width": 960,
+    "height": 720,
+    "author": "Richard Vince",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Lydgate_Lane,_Crosspool_-_geograph.org.uk_-_7882996.jpg",
+    "alt": "Lydgate Lane, Crosspool"
+  },
+  "Dore": {
+    "src": "/images/areas/sheffield/dore.jpg",
+    "width": 960,
+    "height": 635,
+    "author": "Chris Morgan",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Devonshire_Arms,_Dore_-_geograph.org.uk_-_6438555.jpg",
+    "alt": "Devonshire Arms, Dore"
+  },
+  "Totley": {
+    "src": "/images/areas/sheffield/totley.jpg",
+    "width": 960,
+    "height": 476,
+    "author": "Chris Morgan",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Former_Fleur_de_Lys_site_redeveloped_as_housing_-_geograph.org.uk_-_5479025.jpg",
+    "alt": "Totley: Former Fleur de Lys site redeveloped as housing"
+  },
+  "Woodseats": {
+    "src": "/images/areas/sheffield/woodseats.jpg",
+    "width": 960,
+    "height": 640,
+    "author": "Lewis Clarke",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sheffield_,_A61_Chesterfield_Road_-_geograph.org.uk_-_5951747.jpg",
+    "alt": "Woodseats: Sheffield : A61 Chesterfield Road"
+  },
+  "Norton": {
+    "src": "/images/areas/sheffield/norton.jpg",
+    "width": 960,
+    "height": 590,
+    "author": "David Howard",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Norton_Lane,_Sheffield_-_geograph.org.uk_-_8102370.jpg",
+    "alt": "Norton Lane, Sheffield"
+  },
+  "Gleadless": {
+    "src": "/images/areas/sheffield/gleadless.jpg",
+    "width": 960,
+    "height": 719,
+    "author": "Neil Theasby",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%22The_New_Inn%22_-_Gleadless_Common-Hollinsend_Road_corner_-_geograph.org.uk_-_2123458.jpg",
+    "alt": "\"The New Inn\" - Gleadless Common/Hollinsend Road corner"
+  },
+  "Handsworth": {
+    "src": "/images/areas/sheffield/handsworth.jpg",
+    "width": 960,
+    "height": 743,
+    "author": "John Salmon",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:St_Mary,_Handsworth_-_geograph.org.uk_-_6358283.jpg",
+    "alt": "St Mary, Handsworth"
+  },
+  "Darnall": {
+    "src": "/images/areas/sheffield/darnall.jpg",
+    "width": 960,
+    "height": 698,
+    "author": "Jonathan Clitheroe",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Staniforth_Road_in_Darnall_-_geograph.org.uk_-_3116255.jpg",
+    "alt": "Staniforth Road in Darnall"
+  },
+  "Firth Park": {
+    "src": "/images/areas/sheffield/firth-park.jpg",
+    "width": 960,
+    "height": 701,
+    "author": "Jonathan Clitheroe",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Firth_Park_Library_-_geograph.org.uk_-_2730182.jpg",
+    "alt": "Firth Park Library"
+  },
+  "Stannington": {
+    "src": "/images/areas/sheffield/stannington.jpg",
+    "width": 960,
+    "height": 720,
+    "author": "Steve Fareham",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Wood_Lane_Stannington_-_geograph.org.uk_-_4786786.jpg",
+    "alt": "Wood Lane Stannington"
+  },
+  "Chapeltown": {
+    "src": "/images/areas/sheffield/chapeltown.jpg",
+    "width": 960,
+    "height": 720,
+    "author": "Dave Bevis",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Chapeltown_-_St_John%27s_Church.jpg",
+    "alt": "Chapeltown - St John's Church"
+  },
+  "High Green": {
+    "src": "/images/areas/sheffield/high-green.jpg",
+    "width": 960,
+    "height": 686,
+    "author": "Neil Theasby",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:House_on_South_Road,_High_Green_-_geograph.org.uk_-_3265041.jpg",
+    "alt": "House on South Road, High Green"
+  },
+  "Stocksbridge": {
+    "src": "/images/areas/sheffield/stocksbridge.jpg",
+    "width": 960,
+    "height": 563,
+    "author": "Dave Pickersgill",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Deepcar_and_Stocksbridge_-_geograph.org.uk_-_6544065.jpg",
+    "alt": "Deepcar and Stocksbridge"
+  },
+  "Mosborough": {
+    "src": "/images/areas/sheffield/mosborough.jpg",
+    "width": 960,
+    "height": 720,
+    "author": "Jonathan Clitheroe",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Crossroads_in_Mosborough_-_geograph.org.uk_-_2826283.jpg",
+    "alt": "Crossroads in Mosborough"
+  },
+  "Beighton": {
+    "src": "/images/areas/sheffield/beighton.jpg",
+    "width": 960,
+    "height": 702,
+    "author": "Neil Theasby",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Beighton_Parish_Church_-_geograph.org.uk_-_8201170.jpg",
+    "alt": "Beighton Parish Church"
+  },
+  "Rotherham Town Centre": {
+    "src": "/images/areas/sheffield/rotherham-town-centre.jpg",
+    "width": 960,
+    "height": 723,
+    "author": "Daniel from Glasgow, United Kingdom",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:A_sunny_Sunday_in_Rotherham_(52206858754).jpg",
+    "alt": "Rotherham Town Centre: A sunny Sunday in Rotherham"
+  },
+  "Wickersley": {
+    "src": "/images/areas/sheffield/wickersley.jpg",
+    "width": 960,
+    "height": 638,
+    "author": "Ian S",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Masons_Arms,_Bawtry_Road,_Wickersley_-_geograph.org.uk_-_5913097.jpg",
+    "alt": "Masons Arms, Bawtry Road, Wickersley"
+  },
+  "Whiston": {
+    "src": "/images/areas/sheffield/whiston.jpg",
+    "width": 960,
+    "height": 720,
+    "author": "Jonathan Clitheroe",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Whiston_Village_Scene_-_geograph.org.uk_-_5015650.jpg",
+    "alt": "Whiston Village Scene"
+  },
+  "Rawmarsh": {
+    "src": "/images/areas/sheffield/rawmarsh.jpg",
+    "width": 960,
+    "height": 717,
+    "author": "Xboxrocker84",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:High_Street,_Rawmarsh.jpg",
+    "alt": "Rawmarsh: 58 High Street, Rotherham"
+  },
+  "Maltby": {
+    "src": "/images/areas/sheffield/maltby.jpg",
+    "width": 960,
+    "height": 789,
+    "author": "Dave Bevis",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Maltby_-_rear_of_former_Co-op_-_geograph.org.uk_-_4196094.jpg",
+    "alt": "Maltby - rear of former Co-op"
+  },
+  "Dinnington": {
+    "src": "/images/areas/sheffield/dinnington.jpg",
+    "width": 960,
+    "height": 686,
+    "author": "Neil Theasby",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:St_Leonard%27s_Church_in_Dinnington_-_geograph.org.uk_-_4116854.jpg",
+    "alt": "St Leonard's Church in Dinnington"
+  },
+  "Wath upon Dearne": {
+    "src": "/images/areas/sheffield/wath-upon-dearne.jpg",
+    "width": 960,
+    "height": 638,
+    "author": "Ian S",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:The_town_centre,_Wath_upon_Dearne_-_geograph.org.uk_-_4008703.jpg",
+    "alt": "The town centre, Wath upon Dearne"
+  },
+  "Swallownest": {
+    "src": "/images/areas/sheffield/swallownest.jpg",
+    "width": 960,
+    "height": 697,
+    "author": "Jonathan Clitheroe",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rotherham_Road_in_Swallownest_-_geograph.org.uk_-_5015514.jpg",
+    "alt": "Rotherham Road in Swallownest"
+  },
+  "Bramley": {
+    "src": "/images/areas/sheffield/bramley.jpg",
+    "width": 960,
+    "height": 732,
+    "author": "Ian S",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:The_King_Henry_on_Bawtry_Road_-_geograph.org.uk_-_3982775.jpg",
+    "alt": "Bramley: The King Henry on Bawtry Road"
+  },
+  "Kimberworth": {
+    "src": "/images/areas/sheffield/kimberworth.jpg",
+    "width": 960,
+    "height": 720,
+    "author": "Keith Edkins",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Green_Dragon,_Kimberworth_-_geograph.org.uk_-_2306638.jpg",
+    "alt": "The Green Dragon, Kimberworth"
+  },
+  "Brinsworth": {
+    "src": "/images/areas/sheffield/brinsworth.jpg",
+    "width": 960,
+    "height": 719,
+    "author": "Neil Theasby",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ellis_Street,_Brinsworth_-_geograph.org.uk_-_2620615.jpg",
+    "alt": "Ellis Street, Brinsworth"
+  },
+  "Barnsley Town Centre": {
+    "src": "/images/areas/sheffield/barnsley-town-centre.jpg",
+    "width": 960,
+    "height": 720,
+    "author": "Jonosunde",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Lightbox_Library_at_the_New_Town_Square.jpg",
+    "alt": "Barnsley Town Centre: The recently opened Lightbox Library and adjoining Falco Lounge during midday in Barnsley, Sout…"
+  },
+  "Penistone": {
+    "src": "/images/areas/sheffield/penistone.jpg",
+    "width": 960,
+    "height": 639,
+    "author": "Ian S",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Market_Street,_Penistone_-_geograph.org.uk_-_5091463.jpg",
+    "alt": "Market Street, Penistone"
+  },
+  "Darton": {
+    "src": "/images/areas/sheffield/darton.jpg",
+    "width": 960,
+    "height": 716,
+    "author": "Dave Bevis",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Darton_-_All_Saints_Church_-_geograph.org.uk_-_2289093.jpg",
+    "alt": "Darton - All Saints Church"
+  },
+  "Cawthorne": {
+    "src": "/images/areas/sheffield/cawthorne.jpg",
+    "width": 960,
+    "height": 716,
+    "author": "Humphrey Bolton",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cawthorne_Post_Office_-_geograph.org.uk_-_6417361.jpg",
+    "alt": "Cawthorne Post Office"
+  },
+  "Hoyland": {
+    "src": "/images/areas/sheffield/hoyland.jpg",
+    "width": 960,
+    "height": 720,
+    "author": "Chemical Engineer",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hoyland_Road,_Hoyland_2014.jpg",
+    "alt": "Hoyland Road, Hoyland, Barnsley S74"
+  },
+  "Wombwell": {
+    "src": "/images/areas/sheffield/wombwell.jpg",
+    "width": 960,
+    "height": 716,
+    "author": "Dave Bevis",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Wombwell_-_shops_on_north-west_side_of_Station_Road_-_geograph.org.uk_-_3498177.jpg",
+    "alt": "Wombwell - shops on north-west side of Station Road"
+  },
+  "Royston": {
+    "src": "/images/areas/sheffield/royston.jpg",
+    "width": 960,
+    "height": 720,
+    "author": "Chemical Engineer",
+    "licence": "Public domain",
+    "licenceUrl": null,
+    "page": "https://commons.wikimedia.org/wiki/File:StJohnsRoyston.jpg",
+    "alt": "Parish Church of St John the Baptist, Royston, South Yorkshire, (Church of England)13 to 15th Century"
+  },
+  "Dodworth": {
+    "src": "/images/areas/sheffield/dodworth.jpg",
+    "width": 960,
+    "height": 639,
+    "author": "Ian S",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Station_Road,_Dodworth_-_geograph.org.uk_-_5089851.jpg",
+    "alt": "Station Road, Dodworth"
+  },
+  "Mapplewell": {
+    "src": "/images/areas/sheffield/mapplewell.jpg",
+    "width": 960,
+    "height": 539,
+    "author": "ChicXulub",
+    "licence": "Public domain",
+    "licenceUrl": null,
+    "page": "https://commons.wikimedia.org/wiki/File:Mapplewell_village_in_South_Yorkshire,_16_September_2014.jpg",
+    "alt": "Photograph taken at the 3 lanes end junction in Mapplewell village in South Yorkshire on 16 September 2014"
+  },
+  "Goldthorpe": {
+    "src": "/images/areas/sheffield/goldthorpe.jpg",
+    "width": 960,
+    "height": 720,
+    "author": "JThomas",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Horse_and_Groom_pub,_Goldthorpe_-_geograph.org.uk_-_3326996.jpg",
+    "alt": "The Horse and Groom pub, Goldthorpe"
+  },
+  "Doncaster City Centre": {
+    "src": "/images/areas/sheffield/doncaster-city-centre.jpg",
+    "width": 960,
+    "height": 817,
+    "author": "Stephen Richards",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:1_Hallgate,_Doncaster_-_geograph.org.uk_-_8172197.jpg",
+    "alt": "Doncaster City Centre: 1 Hallgate, Doncaster"
+  },
+  "Bessacarr": {
+    "src": "/images/areas/sheffield/bessacarr.jpg",
+    "width": 960,
+    "height": 720,
+    "author": "Jonathan Thacker",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:And_then_the_heavens_opened_(geograph_3998457).jpg",
+    "alt": "Bessacarr: And then the heavens opened"
+  },
+  "Cantley": {
+    "src": "/images/areas/sheffield/cantley.jpg",
+    "width": 960,
+    "height": 720,
+    "author": "Jonathan Thacker",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:St._Hugh_of_Lincoln,_New_Cantley_-_geograph.org.uk_-_3305857.jpg",
+    "alt": "Cantley: St"
+  },
+  "Bawtry": {
+    "src": "/images/areas/sheffield/bawtry.jpg",
+    "width": 960,
+    "height": 698,
+    "author": "Neil Theasby",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:St_Nicholas%27s_Church,_Bawtry_-_geograph.org.uk_-_4863466.jpg",
+    "alt": "St Nicholas's Church, Bawtry"
+  },
+  "Tickhill": {
+    "src": "/images/areas/sheffield/tickhill.jpg",
+    "width": 960,
+    "height": 720,
+    "author": "Jonathan Thacker",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Market_Cross,_Tickhill_-_geograph.org.uk_-_3920493.jpg",
+    "alt": "The Market Cross, Tickhill"
+  },
+  "Sprotbrough": {
+    "src": "/images/areas/sheffield/sprotbrough.jpg",
+    "width": 960,
+    "height": 713,
+    "author": "Jonathan Clitheroe",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Memorial_and_Green_in_Sprotborough_-_geograph.org.uk_-_5000218.jpg",
+    "alt": "Sprotbrough: Memorial and Green in Sprotborough"
+  },
+  "Thorne": {
+    "src": "/images/areas/sheffield/thorne.jpg",
+    "width": 960,
+    "height": 639,
+    "author": "Ian S",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Market_Place,_Thorne_-_geograph.org.uk_-_5804167.jpg",
+    "alt": "Market Place, Thorne"
+  },
+  "Armthorpe": {
+    "src": "/images/areas/sheffield/armthorpe.jpg",
+    "width": 960,
+    "height": 639,
+    "author": "Ian S",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Barton_Lane,_Armthorpe_-_geograph.org.uk_-_5802290.jpg",
+    "alt": "Barton Lane, Armthorpe"
+  },
+  "Mexborough": {
+    "src": "/images/areas/sheffield/mexborough.jpg",
+    "width": 960,
+    "height": 541,
+    "author": "Chris Morgan",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:River_Don_Navigation,_Mexborough_-_geograph.org.uk_-_7316487.jpg",
+    "alt": "River Don Navigation, Mexborough"
+  },
+  "Conisbrough": {
+    "src": "/images/areas/sheffield/conisbrough.jpg",
+    "width": 960,
+    "height": 712,
+    "author": "Dave Bevis",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Conisbrough_-_St_Peter%27s_Parish_Church_-_geograph.org.uk_-_3973020.jpg",
+    "alt": "Conisbrough - St Peter's Parish Church"
+  },
+  "Hatfield": {
+    "src": "/images/areas/sheffield/hatfield.jpg",
+    "width": 960,
+    "height": 710,
+    "author": "Alan Murray-Rust",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ingram_Arms_-_geograph.org.uk_-_1709123.jpg",
+    "alt": "Hatfield: Ingram Arms The newest of the three pubs in the centre of the village"
+  },
+  "Balby": {
+    "src": "/images/areas/sheffield/balby.jpg",
+    "width": 960,
+    "height": 729,
+    "author": "Jonathan Clitheroe",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Victorian_Villas_on_Ashfield_Road_-_geograph.org.uk_-_5177059.jpg",
+    "alt": "Balby: Victorian Villas on Ashfield Road"
+  },
+  "Adwick le Street": {
+    "src": "/images/areas/sheffield/adwick-le-street.jpg",
+    "width": 960,
+    "height": 720,
+    "author": "Christine Johnstone",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Entrance_to_the_park,_Adwick_le_Street_-_geograph.org.uk_-_5631605.jpg",
+    "alt": "Entrance to the park, Adwick le Street"
+  }
+}

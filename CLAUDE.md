@@ -4,11 +4,12 @@ Read this file first in every session. Then read `DECISIONS.md` before changing 
 
 ## What the app is
 
-"Where Should I Live?" is a React + Vite site that helps people find the best place to live, based on life stage, budget, commute and lifestyle. It covers three areas:
+"Where Should I Live?" is a React + Vite site that helps people find the best place to live, based on life stage, budget, commute and lifestyle. It covers four areas:
 
 - **Greater Manchester**: 86 areas, at `/manchester`.
 - **Liverpool City Region**: 55 areas, at `/liverpool`.
 - **West Yorkshire**: 65 areas, at `/leeds`, with a "Where do you work?" choice of five centres.
+- **South Yorkshire**: 62 areas, at `/sheffield`, with a "Where do you work?" choice of four centres and Supertram stops.
 
 The home page (`/`) is a city chooser. Live at https://www.whereshouldiliveinthe.uk/, hosted on Vercel from the `main` branch.
 

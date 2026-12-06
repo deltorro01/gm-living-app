@@ -105,7 +105,7 @@
       empty.className = "site-search-empty";
       empty.setAttribute("role", "option");
       empty.setAttribute("aria-disabled", "true");
-      empty.textContent = "No matching areas. Try a city: Manchester, Liverpool or Leeds.";
+      empty.textContent = "No matching areas. Try a city: Manchester, Liverpool, Leeds or Sheffield.";
       list.appendChild(empty);
     }
     matches.forEach(function (item, i) {

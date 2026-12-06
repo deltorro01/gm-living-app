@@ -91,6 +91,41 @@ export const CITIES = {
       page: "https://commons.wikimedia.org/wiki/File:The_Trinity_Shopping_Centre,_Leeds_-_geograph.org.uk_-_3551901.jpg",
     },
   },
+  sheffield: {
+    id: "sheffield",
+    name: "Sheffield",
+    region: "South Yorkshire",
+    guideName: "Sheffield & South Yorkshire", // page titles, e.g. "Best Areas in Sheffield & South Yorkshire for Families"
+    path: "/sheffield",
+    pageFile: "sheffield.html",
+    centreLabel: "Sheffield city centre",
+    centrePoint: "Fargate",
+    transitOperator: "Bus Open Data, Traveline and Rail Delivery Group",
+    transitModes: "bus, tram or train",
+    transitModesPlural: "buses, trams or trains",
+    mapCenter: [53.45, -1.35],
+    hasTram: true, // Supertram: a stop within 1 km of the area
+    subreddit: "sheffield", // "See what locals say" links on the area guides
+    // "Where do you work?" (see src/workLocation.js). The first is the default
+    // and matches centreLabel. Journey times are in each area's commuteMinutes.
+    workLocations: [
+      { id: "sheffield", name: "Sheffield city centre" },
+      { id: "doncaster", name: "Doncaster city centre" },
+      { id: "rotherham", name: "Rotherham town centre" },
+      { id: "barnsley", name: "Barnsley town centre" },
+    ],
+    // The Kelham Island area photo (credited there too).
+    homePhoto: {
+      src: "/images/areas/sheffield/kelham-island.jpg",
+      width: 960,
+      height: 686,
+      alt: "New flats and old works beside the River Don at Kelham Island, Sheffield",
+      author: "David Hallam-Jones",
+      licence: "CC BY-SA 2.0",
+      licenceUrl: "https://creativecommons.org/licenses/by-sa/2.0",
+      page: "https://commons.wikimedia.org/wiki/File:Sheffield,_S3_-_Kelham_Island_-_geograph.org.uk_-_3200990.jpg",
+    },
+  },
 };
 
 export const DEFAULT_CITY = "manchester";

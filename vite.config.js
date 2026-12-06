@@ -30,6 +30,7 @@ export default defineConfig({
         manchester: resolve(__dirname, 'manchester.html'),
         liverpool: resolve(__dirname, 'liverpool.html'),
         leeds: resolve(__dirname, 'leeds.html'),
+        sheffield: resolve(__dirname, 'sheffield.html'),
       },
     },
   },

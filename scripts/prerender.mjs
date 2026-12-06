@@ -293,9 +293,9 @@ try {
           path,
           title: cheapest
             ? `Cheapest Areas to Rent Near ${city.name} City Centre`
-            : fullTitle.length <= 60
-              ? fullTitle
-              : fullTitle.replace("Best Areas to Live in", "Best Areas in"),
+            : [fullTitle, fullTitle.replace("Best Areas to Live in", "Best Areas in"), `Best Areas in ${city.name} for ${list.whoTitle}`].find(
+                (t) => t.length <= 60
+              ) ?? `Best Areas in ${city.name} for ${list.whoTitle}`,
           description,
           crumbs: [
             ["Home", "/"],
@@ -371,7 +371,7 @@ try {
     staticPageHtml(templates[homeCity.id], ssr, allAreasBody, {
       path: "/areas",
       title: "All areas | Where Should I Live?",
-      description: "Guides to every area covered: Greater Manchester, the Liverpool City Region and West Yorkshire, by city and borough.",
+      description: "Guides to every area covered: Greater Manchester, the Liverpool City Region, West Yorkshire and South Yorkshire, by city and borough.",
       crumbs: [
         ["Home", "/"],
         ["All areas", "/areas"],
@@ -391,7 +391,7 @@ try {
     staticPageHtml(templates[homeCity.id], ssr, notFoundBody, {
       path: "/404",
       title: "Page not found | Where Should I Live?",
-      description: "This page doesn't exist. Find the right place to live in Greater Manchester, the Liverpool City Region or West Yorkshire.",
+      description: "This page doesn't exist. Find the right place to live in Greater Manchester, Liverpool, West Yorkshire or South Yorkshire.",
       noindex: true,
     })
   );
