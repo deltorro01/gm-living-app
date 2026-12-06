@@ -1,0 +1,443 @@
+[
+  {
+    "area": "Sheffield City Centre",
+    "borough": "Sheffield",
+    "lat": 53.38115,
+    "lng": -1.46866,
+    "matchType": "manual",
+    "note": "Fargate by the Town Hall, set from a postcode (S1 2PA)"
+  },
+  {
+    "area": "Kelham Island",
+    "borough": "Sheffield",
+    "lat": 53.38932,
+    "lng": -1.47144,
+    "matchType": "manual",
+    "note": "Kelham Island Museum, set from a postcode (not an Ordnance Survey settlement) (S3 8RD)"
+  },
+  {
+    "area": "Broomhill",
+    "borough": "Sheffield",
+    "lat": 53.37797,
+    "lng": -1.50099,
+    "matchType": "Suburban Area"
+  },
+  {
+    "area": "Crookes",
+    "borough": "Sheffield",
+    "lat": 53.38524,
+    "lng": -1.50816,
+    "matchType": "Suburban Area"
+  },
+  {
+    "area": "Walkley",
+    "borough": "Sheffield",
+    "lat": 53.39468,
+    "lng": -1.49452,
+    "matchType": "Suburban Area"
+  },
+  {
+    "area": "Hillsborough",
+    "borough": "Sheffield",
+    "lat": 53.40441,
+    "lng": -1.50119,
+    "matchType": "manual",
+    "note": "Hillsborough Corner shops, set from a postcode (no Ordnance Survey settlement point) (S6 2BE)"
+  },
+  {
+    "area": "Ecclesall",
+    "borough": "Sheffield",
+    "lat": 53.35757,
+    "lng": -1.51285,
+    "matchType": "Suburban Area"
+  },
+  {
+    "area": "Nether Edge",
+    "borough": "Sheffield",
+    "lat": 53.35885,
+    "lng": -1.48408,
+    "matchType": "Suburban Area"
+  },
+  {
+    "area": "Sharrow",
+    "borough": "Sheffield",
+    "lat": 53.36297,
+    "lng": -1.48457,
+    "matchType": "Suburban Area"
+  },
+  {
+    "area": "Meersbrook",
+    "borough": "Sheffield",
+    "lat": 53.3534,
+    "lng": -1.4642,
+    "matchType": "Suburban Area"
+  },
+  {
+    "area": "Heeley",
+    "borough": "Sheffield",
+    "lat": 53.36028,
+    "lng": -1.46507,
+    "matchType": "Suburban Area"
+  },
+  {
+    "area": "Fulwood",
+    "borough": "Sheffield",
+    "lat": 53.36861,
+    "lng": -1.55033,
+    "matchType": "Suburban Area"
+  },
+  {
+    "area": "Ranmoor",
+    "borough": "Sheffield",
+    "lat": 53.37048,
+    "lng": -1.52491,
+    "matchType": "Suburban Area"
+  },
+  {
+    "area": "Crosspool",
+    "borough": "Sheffield",
+    "lat": 53.37903,
+    "lng": -1.52137,
+    "matchType": "Suburban Area"
+  },
+  {
+    "area": "Dore",
+    "borough": "Sheffield",
+    "lat": 53.32798,
+    "lng": -1.53604,
+    "matchType": "Suburban Area"
+  },
+  {
+    "area": "Totley",
+    "borough": "Sheffield",
+    "lat": 53.31432,
+    "lng": -1.54157,
+    "matchType": "Suburban Area"
+  },
+  {
+    "area": "Woodseats",
+    "borough": "Sheffield",
+    "lat": 53.34899,
+    "lng": -1.47732,
+    "matchType": "manual",
+    "note": "Chesterfield Road shops, set from a postcode (no Ordnance Survey settlement point) (S8 9EQ)"
+  },
+  {
+    "area": "Norton",
+    "borough": "Sheffield",
+    "lat": 53.3312,
+    "lng": -1.46327,
+    "matchType": "Suburban Area"
+  },
+  {
+    "area": "Gleadless",
+    "borough": "Sheffield",
+    "lat": 53.34995,
+    "lng": -1.42721,
+    "matchType": "Suburban Area"
+  },
+  {
+    "area": "Handsworth",
+    "borough": "Sheffield",
+    "lat": 53.37246,
+    "lng": -1.38902,
+    "matchType": "Suburban Area"
+  },
+  {
+    "area": "Darnall",
+    "borough": "Sheffield",
+    "lat": 53.38747,
+    "lng": -1.41785,
+    "matchType": "Suburban Area"
+  },
+  {
+    "area": "Firth Park",
+    "borough": "Sheffield",
+    "lat": 53.41813,
+    "lng": -1.4479,
+    "matchType": "Suburban Area"
+  },
+  {
+    "area": "Stannington",
+    "borough": "Sheffield",
+    "lat": 53.39475,
+    "lng": -1.53443,
+    "matchType": "Suburban Area"
+  },
+  {
+    "area": "Chapeltown",
+    "borough": "Sheffield",
+    "lat": 53.46155,
+    "lng": -1.4654,
+    "matchType": "Other Settlement"
+  },
+  {
+    "area": "High Green",
+    "borough": "Sheffield",
+    "lat": 53.47087,
+    "lng": -1.48834,
+    "matchType": "Other Settlement"
+  },
+  {
+    "area": "Stocksbridge",
+    "borough": "Sheffield",
+    "lat": 53.48276,
+    "lng": -1.59483,
+    "matchType": "Town"
+  },
+  {
+    "area": "Mosborough",
+    "borough": "Sheffield",
+    "lat": 53.32608,
+    "lng": -1.36415,
+    "matchType": "Suburban Area"
+  },
+  {
+    "area": "Beighton",
+    "borough": "Sheffield",
+    "lat": 53.3484,
+    "lng": -1.33596,
+    "matchType": "Suburban Area"
+  },
+  {
+    "area": "Rotherham Town Centre",
+    "borough": "Rotherham",
+    "lat": 53.43096,
+    "lng": -1.35668,
+    "matchType": "manual",
+    "note": "All Saints Square, set from a postcode (S60 1PD)"
+  },
+  {
+    "area": "Wickersley",
+    "borough": "Rotherham",
+    "lat": 53.42124,
+    "lng": -1.28046,
+    "matchType": "Village"
+  },
+  {
+    "area": "Whiston",
+    "borough": "Rotherham",
+    "lat": 53.40584,
+    "lng": -1.32649,
+    "matchType": "Village"
+  },
+  {
+    "area": "Rawmarsh",
+    "borough": "Rotherham",
+    "lat": 53.46168,
+    "lng": -1.34436,
+    "matchType": "Town"
+  },
+  {
+    "area": "Maltby",
+    "borough": "Rotherham",
+    "lat": 53.42313,
+    "lng": -1.20195,
+    "matchType": "Town"
+  },
+  {
+    "area": "Dinnington",
+    "borough": "Rotherham",
+    "lat": 53.36847,
+    "lng": -1.21078,
+    "matchType": "Town"
+  },
+  {
+    "area": "Wath upon Dearne",
+    "borough": "Rotherham",
+    "lat": 53.5024,
+    "lng": -1.34528,
+    "matchType": "Town"
+  },
+  {
+    "area": "Swallownest",
+    "borough": "Rotherham",
+    "lat": 53.36242,
+    "lng": -1.32468,
+    "matchType": "Village"
+  },
+  {
+    "area": "Bramley",
+    "borough": "Rotherham",
+    "lat": 53.42561,
+    "lng": -1.26559,
+    "matchType": "Village"
+  },
+  {
+    "area": "Kimberworth",
+    "borough": "Rotherham",
+    "lat": 53.435,
+    "lng": -1.39694,
+    "matchType": "Suburban Area"
+  },
+  {
+    "area": "Brinsworth",
+    "borough": "Rotherham",
+    "lat": 53.4068,
+    "lng": -1.36825,
+    "matchType": "Village"
+  },
+  {
+    "area": "Barnsley Town Centre",
+    "borough": "Barnsley",
+    "lat": 53.55292,
+    "lng": -1.47985,
+    "matchType": "manual",
+    "note": "by the Town Hall, set from a postcode (S70 1SZ)"
+  },
+  {
+    "area": "Penistone",
+    "borough": "Barnsley",
+    "lat": 53.52567,
+    "lng": -1.63082,
+    "matchType": "Town"
+  },
+  {
+    "area": "Darton",
+    "borough": "Barnsley",
+    "lat": 53.58478,
+    "lng": -1.53318,
+    "matchType": "Village"
+  },
+  {
+    "area": "Cawthorne",
+    "borough": "Barnsley",
+    "lat": 53.56885,
+    "lng": -1.57148,
+    "matchType": "Village"
+  },
+  {
+    "area": "Hoyland",
+    "borough": "Barnsley",
+    "lat": 53.50076,
+    "lng": -1.43796,
+    "matchType": "Other Settlement"
+  },
+  {
+    "area": "Wombwell",
+    "borough": "Barnsley",
+    "lat": 53.52197,
+    "lng": -1.39774,
+    "matchType": "Town"
+  },
+  {
+    "area": "Royston",
+    "borough": "Barnsley",
+    "lat": 53.59843,
+    "lng": -1.45476,
+    "matchType": "Town"
+  },
+  {
+    "area": "Dodworth",
+    "borough": "Barnsley",
+    "lat": 53.54285,
+    "lng": -1.52661,
+    "matchType": "Village"
+  },
+  {
+    "area": "Mapplewell",
+    "borough": "Barnsley",
+    "lat": 53.58502,
+    "lng": -1.50416,
+    "matchType": "Suburban Area"
+  },
+  {
+    "area": "Goldthorpe",
+    "borough": "Barnsley",
+    "lat": 53.53398,
+    "lng": -1.30474,
+    "matchType": "Town"
+  },
+  {
+    "area": "Doncaster City Centre",
+    "borough": "Doncaster",
+    "lat": 53.5226,
+    "lng": -1.13296,
+    "matchType": "manual",
+    "note": "High Street and Market Place, set from a postcode (DN1 1DN)"
+  },
+  {
+    "area": "Bessacarr",
+    "borough": "Doncaster",
+    "lat": 53.50246,
+    "lng": -1.07308,
+    "matchType": "Suburban Area"
+  },
+  {
+    "area": "Cantley",
+    "borough": "Doncaster",
+    "lat": 53.51422,
+    "lng": -1.07522,
+    "matchType": "Suburban Area"
+  },
+  {
+    "area": "Bawtry",
+    "borough": "Doncaster",
+    "lat": 53.4301,
+    "lng": -1.021,
+    "matchType": "Town"
+  },
+  {
+    "area": "Tickhill",
+    "borough": "Doncaster",
+    "lat": 53.43308,
+    "lng": -1.10924,
+    "matchType": "Town"
+  },
+  {
+    "area": "Sprotbrough",
+    "borough": "Doncaster",
+    "lat": 53.51218,
+    "lng": -1.18876,
+    "matchType": "Village"
+  },
+  {
+    "area": "Thorne",
+    "borough": "Doncaster",
+    "lat": 53.61104,
+    "lng": -0.96095,
+    "matchType": "Town"
+  },
+  {
+    "area": "Armthorpe",
+    "borough": "Doncaster",
+    "lat": 53.53667,
+    "lng": -1.06148,
+    "matchType": "Village"
+  },
+  {
+    "area": "Mexborough",
+    "borough": "Doncaster",
+    "lat": 53.49421,
+    "lng": -1.29416,
+    "matchType": "Town"
+  },
+  {
+    "area": "Conisbrough",
+    "borough": "Doncaster",
+    "lat": 53.48191,
+    "lng": -1.22931,
+    "matchType": "Town"
+  },
+  {
+    "area": "Hatfield",
+    "borough": "Doncaster",
+    "lat": 53.57789,
+    "lng": -1.00011,
+    "matchType": "Village"
+  },
+  {
+    "area": "Balby",
+    "borough": "Doncaster",
+    "lat": 53.50295,
+    "lng": -1.15477,
+    "matchType": "Suburban Area"
+  },
+  {
+    "area": "Adwick le Street",
+    "borough": "Doncaster",
+    "lat": 53.57186,
+    "lng": -1.18606,
+    "matchType": "Town"
+  }
+]

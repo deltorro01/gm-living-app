@@ -84,6 +84,30 @@ const SETTINGS = {
     // Hand-set Rightmove postcode districts, added at step 7 where needed.
     rightmoveOutcodes: { "Leeds City Centre": "LS1" }, // nearby sales are mostly LS10 (South Bank); Briggate is LS1
   },
+  sheffield: {
+    // Derbyshire and Nottinghamshire for sales near Dore, Totley and Bawtry;
+    // West Yorkshire for the north of Barnsley borough.
+    priceCounties: ["SOUTH YORKSHIRE", "DERBYSHIRE", "NOTTINGHAMSHIRE", "WEST YORKSHIRE"],
+    priceDistricts: [],
+    cityCentre: { lat: 53.38115, lng: -1.46895, name: "Fargate" },
+    workLocations: [
+      { id: "sheffield", name: "Sheffield city centre", lat: 53.38115, lng: -1.46895, spot: "Fargate", postcode: "S1 2PA" },
+      { id: "doncaster", name: "Doncaster city centre", lat: 53.5225, lng: -1.133, spot: "Market Place", postcode: "DN1 1DN" },
+      { id: "rotherham", name: "Rotherham town centre", lat: 53.431, lng: -1.3568, spot: "All Saints Square", postcode: "S60 1PD" },
+      { id: "barnsley", name: "Barnsley town centre", lat: 53.553, lng: -1.48, spot: "the Town Hall", postcode: "S70 1SZ" },
+    ],
+    // As for Leeds. The same Yorkshire timetable includes South Yorkshire's
+    // buses and Supertram (route type 0), and runs to May 2027.
+    travelDate: "20261215",
+    commuteSource:
+      "TravelWhiz GB Bus/Metro GTFS for Yorkshire (from Bus Open Data and Traveline TNDS; CC BY 4.0) and the national rail timetable (Rail Delivery Group)",
+    commuteSourceShort: "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables",
+    commuteModes: "bus, tram or train",
+    wikiCounties: ["South Yorkshire"],
+    // East Midlands for schools just over the border from Dore, Totley and Bawtry.
+    ofstedRegions: ["Yorkshire and the Humber", "East Midlands"],
+    rightmoveOutcodes: {},
+  },
 };
 
 export const SETTINGS_FOR_CITY = SETTINGS[CITY];
