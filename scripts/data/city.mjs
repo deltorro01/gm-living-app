@@ -103,6 +103,7 @@ const SETTINGS = {
       "TravelWhiz GB Bus/Metro GTFS for Yorkshire (from Bus Open Data and Traveline TNDS; CC BY 4.0) and the national rail timetable (Rail Delivery Group)",
     commuteSourceShort: "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables",
     commuteModes: "bus, tram or train",
+    hasTram: true, // Supertram: `tram` is a tram stop within 1 km (osm-ratings.mjs)
     wikiCounties: ["South Yorkshire"],
     // East Midlands for schools just over the border from Dore, Totley and Bawtry.
     ofstedRegions: ["Yorkshire and the Humber", "East Midlands"],

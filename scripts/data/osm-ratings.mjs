@@ -13,6 +13,8 @@
 //   cycleKm     km of cycle paths within CYCLE_RADIUS_M
 //   motorwayKm  straight-line km to the nearest motorway junction
 //   station     a railway station within STATION_RADIUS_M (and its name)
+//   tram        a tram stop within TRAM_RADIUS_M (and its name); only used
+//               where city.mjs sets hasTram (Sheffield)
 //
 // These are raw measures; apply.mjs turns them into 1-5 ratings.
 // Map data © OpenStreetMap contributors, Open Database Licence; extracts by Geofabrik.
@@ -31,6 +33,8 @@ import { readShapefile } from "./shapefile.mjs";
 const RADIUS_M = 1000;
 const CYCLE_RADIUS_M = 1500;
 const STATION_RADIUS_M = 1600; // about a mile
+const TRAM_RADIUS_M = 1000;
+const tramStops = new Map();
 
 const NIGHTLIFE = new Set(["pub", "bar", "nightclub"]);
 const CULTURE = new Set(["museum", "theatre", "cinema", "arts_centre", "library"]);
@@ -99,6 +103,7 @@ for (const dir of args) {
   }
   for (const f of layer("gis_osm_transport_free_1")) {
     if (f.props.fclass === "railway_station" && near(f.point)) stations.set(f.props.osm_id, { name: f.props.name, lng: f.point[0], lat: f.point[1] });
+    if (f.props.fclass === "tram_stop" && near(f.point)) tramStops.set(f.props.osm_id, { name: f.props.name, lng: f.point[0], lat: f.point[1] });
   }
 }
 console.log(`loaded: ${pois.size} places, ${greens.length} green areas, ${mainRoads.length} main roads, ${cycleways.length} cycleways, ${junctions.length} motorway junctions, ${stations.size} stations`);
@@ -155,6 +160,7 @@ const results = locations.map((loc) => {
   const within = (m) => [...pois.values()].filter((p) => distanceKm(loc, p) * 1000 <= m);
   const local = within(RADIUS_M);
   const nearStations = [...stations.values()].filter((s) => distanceKm(loc, s) * 1000 <= STATION_RADIUS_M);
+  const nearTrams = [...tramStops.values()].filter((s) => distanceKm(loc, s) * 1000 <= TRAM_RADIUS_M);
   return {
     area: loc.area,
     nightlife: local.filter((p) => NIGHTLIFE.has(p.kind)).length,
@@ -166,6 +172,8 @@ const results = locations.map((loc) => {
     motorwayKm: junctions.length ? Math.round(Math.min(...junctions.map((j) => distanceKm(loc, j))) * 10) / 10 : null,
     station: nearStations.length > 0,
     stationNames: [...new Set(nearStations.map((s) => s.name).filter(Boolean))],
+    tram: nearTrams.length > 0,
+    tramStopNames: [...new Set(nearTrams.map((s) => s.name).filter(Boolean))],
     greenShare: greenShare(loc),
   };
 });
