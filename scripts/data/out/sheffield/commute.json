@@ -1,0 +1,1506 @@
+{
+  "source": "TravelWhiz GB Bus/Metro GTFS for Yorkshire (from Bus Open Data and Traveline TNDS; CC BY 4.0) and the national rail timetable (Rail Delivery Group)",
+  "travelDate": "20261215",
+  "departTimes": [
+    "07:30",
+    "07:45",
+    "08:00",
+    "08:15",
+    "08:30"
+  ],
+  "cityCentre": {
+    "lat": 53.38115,
+    "lng": -1.46895,
+    "name": "Fargate"
+  },
+  "results": [
+    {
+      "area": "Sheffield City Centre",
+      "doorToDoorMinutes": 0,
+      "onBoardMinutes": 0,
+      "accessStops": 218,
+      "byWorkLocation": {
+        "sheffield": {
+          "doorToDoorMinutes": 0,
+          "onBoardMinutes": 0
+        },
+        "doncaster": {
+          "doorToDoorMinutes": 54,
+          "onBoardMinutes": 24
+        },
+        "rotherham": {
+          "doorToDoorMinutes": 41,
+          "onBoardMinutes": 25
+        },
+        "barnsley": {
+          "doorToDoorMinutes": 45,
+          "onBoardMinutes": 23
+        }
+      }
+    },
+    {
+      "area": "Kelham Island",
+      "doorToDoorMinutes": 13,
+      "onBoardMinutes": 2,
+      "accessStops": 198,
+      "byWorkLocation": {
+        "sheffield": {
+          "doorToDoorMinutes": 13,
+          "onBoardMinutes": 2
+        },
+        "doncaster": {
+          "doorToDoorMinutes": 65,
+          "onBoardMinutes": 52
+        },
+        "rotherham": {
+          "doorToDoorMinutes": 41,
+          "onBoardMinutes": 30
+        },
+        "barnsley": {
+          "doorToDoorMinutes": 49,
+          "onBoardMinutes": 40
+        }
+      }
+    },
+    {
+      "area": "Broomhill",
+      "doorToDoorMinutes": 20,
+      "onBoardMinutes": 10,
+      "accessStops": 93,
+      "byWorkLocation": {
+        "sheffield": {
+          "doorToDoorMinutes": 20,
+          "onBoardMinutes": 10
+        },
+        "doncaster": {
+          "doorToDoorMinutes": 65,
+          "onBoardMinutes": 53
+        },
+        "rotherham": {
+          "doorToDoorMinutes": 54,
+          "onBoardMinutes": 45
+        },
+        "barnsley": {
+          "doorToDoorMinutes": 61,
+          "onBoardMinutes": 53
+        }
+      }
+    },
+    {
+      "area": "Crookes",
+      "doorToDoorMinutes": 22,
+      "onBoardMinutes": 13,
+      "accessStops": 79,
+      "byWorkLocation": {
+        "sheffield": {
+          "doorToDoorMinutes": 22,
+          "onBoardMinutes": 13
+        },
+        "doncaster": {
+          "doorToDoorMinutes": 68,
+          "onBoardMinutes": 58
+        },
+        "rotherham": {
+          "doorToDoorMinutes": 54,
+          "onBoardMinutes": 47
+        },
+        "barnsley": {
+          "doorToDoorMinutes": 65,
+          "onBoardMinutes": 60
+        }
+      }
+    },
+    {
+      "area": "Walkley",
+      "doorToDoorMinutes": 23,
+      "onBoardMinutes": 12,
+      "accessStops": 128,
+      "byWorkLocation": {
+        "sheffield": {
+          "doorToDoorMinutes": 23,
+          "onBoardMinutes": 12
+        },
+        "doncaster": {
+          "doorToDoorMinutes": 76,
+          "onBoardMinutes": 57
+        },
+        "rotherham": {
+          "doorToDoorMinutes": 54,
+          "onBoardMinutes": 39
+        },
+        "barnsley": {
+          "doorToDoorMinutes": 61,
+          "onBoardMinutes": 47
+        }
+      }
+    },
+    {
+      "area": "Hillsborough",
+      "doorToDoorMinutes": 24,
+      "onBoardMinutes": 15,
+      "accessStops": 115,
+      "byWorkLocation": {
+        "sheffield": {
+          "doorToDoorMinutes": 24,
+          "onBoardMinutes": 15
+        },
+        "doncaster": {
+          "doorToDoorMinutes": 76,
+          "onBoardMinutes": 61
+        },
+        "rotherham": {
+          "doorToDoorMinutes": 54,
+          "onBoardMinutes": 43
+        },
+        "barnsley": {
+          "doorToDoorMinutes": 61,
+          "onBoardMinutes": 51
+        }
+      }
+    },
+    {
+      "area": "Ecclesall",
+      "doorToDoorMinutes": 32,
+      "onBoardMinutes": 23,
+      "accessStops": 91,
+      "byWorkLocation": {
+        "sheffield": {
+          "doorToDoorMinutes": 32,
+          "onBoardMinutes": 23
+        },
+        "doncaster": {
+          "doorToDoorMinutes": 75,
+          "onBoardMinutes": 59
+        },
+        "rotherham": {
+          "doorToDoorMinutes": 61,
+          "onBoardMinutes": 51
+        },
+        "barnsley": {
+          "doorToDoorMinutes": 69,
+          "onBoardMinutes": 60
+        }
+      }
+    },
+    {
+      "area": "Nether Edge",
+      "doorToDoorMinutes": 23,
+      "onBoardMinutes": 16,
+      "accessStops": 107,
+      "byWorkLocation": {
+        "sheffield": {
+          "doorToDoorMinutes": 23,
+          "onBoardMinutes": 16
+        },
+        "doncaster": {
+          "doorToDoorMinutes": 72,
+          "onBoardMinutes": 61
+        },
+        "rotherham": {
+          "doorToDoorMinutes": 54,
+          "onBoardMinutes": 46
+        },
+        "barnsley": {
+          "doorToDoorMinutes": 61,
+          "onBoardMinutes": 54
+        }
+      }
+    },
+    {
+      "area": "Sharrow",
+      "doorToDoorMinutes": 25,
+      "onBoardMinutes": 13,
+      "accessStops": 109,
+      "byWorkLocation": {
+        "sheffield": {
+          "doorToDoorMinutes": 25,
+          "onBoardMinutes": 13
+        },
+        "doncaster": {
+          "doorToDoorMinutes": 79,
+          "onBoardMinutes": 63
+        },
+        "rotherham": {
+          "doorToDoorMinutes": 58,
+          "onBoardMinutes": 46
+        },
+        "barnsley": {
+          "doorToDoorMinutes": 61,
+          "onBoardMinutes": 50
+        }
+      }
+    },
+    {
+      "area": "Meersbrook",
+      "doorToDoorMinutes": 31,
+      "onBoardMinutes": 18,
+      "accessStops": 104,
+      "byWorkLocation": {
+        "sheffield": {
+          "doorToDoorMinutes": 31,
+          "onBoardMinutes": 18
+        },
+        "doncaster": {
+          "doorToDoorMinutes": 77,
+          "onBoardMinutes": 61
+        },
+        "rotherham": {
+          "doorToDoorMinutes": 65,
+          "onBoardMinutes": 53
+        },
+        "barnsley": {
+          "doorToDoorMinutes": 71,
+          "onBoardMinutes": 60
+        }
+      }
+    },
+    {
+      "area": "Heeley",
+      "doorToDoorMinutes": 27,
+      "onBoardMinutes": 14,
+      "accessStops": 122,
+      "byWorkLocation": {
+        "sheffield": {
+          "doorToDoorMinutes": 27,
+          "onBoardMinutes": 14
+        },
+        "doncaster": {
+          "doorToDoorMinutes": 77,
+          "onBoardMinutes": 58
+        },
+        "rotherham": {
+          "doorToDoorMinutes": 58,
+          "onBoardMinutes": 45
+        },
+        "barnsley": {
+          "doorToDoorMinutes": 63,
+          "onBoardMinutes": 48
+        }
+      }
+    },
+    {
+      "area": "Fulwood",
+      "doorToDoorMinutes": 47,
+      "onBoardMinutes": 28,
+      "accessStops": 45,
+      "byWorkLocation": {
+        "sheffield": {
+          "doorToDoorMinutes": 47,
+          "onBoardMinutes": 28
+        },
+        "doncaster": {
+          "doorToDoorMinutes": 94,
+          "onBoardMinutes": 77
+        },
+        "rotherham": {
+          "doorToDoorMinutes": 76,
+          "onBoardMinutes": 61
+        },
+        "barnsley": {
+          "doorToDoorMinutes": 80,
+          "onBoardMinutes": 67
+        }
+      }
+    },
+    {
+      "area": "Ranmoor",
+      "doorToDoorMinutes": 32,
+      "onBoardMinutes": 18,
+      "accessStops": 67,
+      "byWorkLocation": {
+        "sheffield": {
+          "doorToDoorMinutes": 32,
+          "onBoardMinutes": 18
+        },
+        "doncaster": {
+          "doorToDoorMinutes": 85,
+          "onBoardMinutes": 69
+        },
+        "rotherham": {
+          "doorToDoorMinutes": 64,
+          "onBoardMinutes": 51
+        },
+        "barnsley": {
+          "doorToDoorMinutes": 71,
+          "onBoardMinutes": 60
+        }
+      }
+    },
+    {
+      "area": "Crosspool",
+      "doorToDoorMinutes": 33,
+      "onBoardMinutes": 17,
+      "accessStops": 55,
+      "byWorkLocation": {
+        "sheffield": {
+          "doorToDoorMinutes": 33,
+          "onBoardMinutes": 17
+        },
+        "doncaster": {
+          "doorToDoorMinutes": 85,
+          "onBoardMinutes": 69
+        },
+        "rotherham": {
+          "doorToDoorMinutes": 62,
+          "onBoardMinutes": 48
+        },
+        "barnsley": {
+          "doorToDoorMinutes": 71,
+          "onBoardMinutes": 59
+        }
+      }
+    },
+    {
+      "area": "Dore",
+      "doorToDoorMinutes": 50,
+      "onBoardMinutes": 30,
+      "accessStops": 30,
+      "byWorkLocation": {
+        "sheffield": {
+          "doorToDoorMinutes": 50,
+          "onBoardMinutes": 30
+        },
+        "doncaster": {
+          "doorToDoorMinutes": 90,
+          "onBoardMinutes": 67
+        },
+        "rotherham": {
+          "doorToDoorMinutes": 75,
+          "onBoardMinutes": 56
+        },
+        "barnsley": {
+          "doorToDoorMinutes": 80,
+          "onBoardMinutes": 62
+        }
+      }
+    },
+    {
+      "area": "Totley",
+      "doorToDoorMinutes": 49,
+      "onBoardMinutes": 34,
+      "accessStops": 19,
+      "byWorkLocation": {
+        "sheffield": {
+          "doorToDoorMinutes": 49,
+          "onBoardMinutes": 34
+        },
+        "doncaster": {
+          "doorToDoorMinutes": 80,
+          "onBoardMinutes": 62
+        },
+        "rotherham": {
+          "doorToDoorMinutes": 67,
+          "onBoardMinutes": 52
+        },
+        "barnsley": {
+          "doorToDoorMinutes": 78,
+          "onBoardMinutes": 65
+        }
+      }
+    },
+    {
+      "area": "Woodseats",
+      "doorToDoorMinutes": 34,
+      "onBoardMinutes": 21,
+      "accessStops": 109,
+      "byWorkLocation": {
+        "sheffield": {
+          "doorToDoorMinutes": 34,
+          "onBoardMinutes": 21
+        },
+        "doncaster": {
+          "doorToDoorMinutes": 82,
+          "onBoardMinutes": 65
+        },
+        "rotherham": {
+          "doorToDoorMinutes": 65,
+          "onBoardMinutes": 53
+        },
+        "barnsley": {
+          "doorToDoorMinutes": 73,
+          "onBoardMinutes": 61
+        }
+      }
+    },
+    {
+      "area": "Norton",
+      "doorToDoorMinutes": 47,
+      "onBoardMinutes": 34,
+      "accessStops": 47,
+      "byWorkLocation": {
+        "sheffield": {
+          "doorToDoorMinutes": 47,
+          "onBoardMinutes": 34
+        },
+        "doncaster": {
+          "doorToDoorMinutes": 97,
+          "onBoardMinutes": 80
+        },
+        "rotherham": {
+          "doorToDoorMinutes": 80,
+          "onBoardMinutes": 68
+        },
+        "barnsley": {
+          "doorToDoorMinutes": 91,
+          "onBoardMinutes": 78
+        }
+      }
+    },
+    {
+      "area": "Gleadless",
+      "doorToDoorMinutes": 32,
+      "onBoardMinutes": 21,
+      "accessStops": 124,
+      "byWorkLocation": {
+        "sheffield": {
+          "doorToDoorMinutes": 32,
+          "onBoardMinutes": 21
+        },
+        "doncaster": {
+          "doorToDoorMinutes": 82,
+          "onBoardMinutes": 65
+        },
+        "rotherham": {
+          "doorToDoorMinutes": 61,
+          "onBoardMinutes": 49
+        },
+        "barnsley": {
+          "doorToDoorMinutes": 63,
+          "onBoardMinutes": 51
+        }
+      }
+    },
+    {
+      "area": "Handsworth",
+      "doorToDoorMinutes": 26,
+      "onBoardMinutes": 20,
+      "accessStops": 48,
+      "byWorkLocation": {
+        "sheffield": {
+          "doorToDoorMinutes": 26,
+          "onBoardMinutes": 20
+        },
+        "doncaster": {
+          "doorToDoorMinutes": 75,
+          "onBoardMinutes": 65
+        },
+        "rotherham": {
+          "doorToDoorMinutes": 49,
+          "onBoardMinutes": 42
+        },
+        "barnsley": {
+          "doorToDoorMinutes": 61,
+          "onBoardMinutes": 56
+        }
+      }
+    },
+    {
+      "area": "Darnall",
+      "doorToDoorMinutes": 27,
+      "onBoardMinutes": 19,
+      "accessStops": 81,
+      "byWorkLocation": {
+        "sheffield": {
+          "doorToDoorMinutes": 27,
+          "onBoardMinutes": 19
+        },
+        "doncaster": {
+          "doorToDoorMinutes": 69,
+          "onBoardMinutes": 52
+        },
+        "rotherham": {
+          "doorToDoorMinutes": 46,
+          "onBoardMinutes": 38
+        },
+        "barnsley": {
+          "doorToDoorMinutes": 61,
+          "onBoardMinutes": 49
+        }
+      }
+    },
+    {
+      "area": "Firth Park",
+      "doorToDoorMinutes": 33,
+      "onBoardMinutes": 25,
+      "accessStops": 114,
+      "byWorkLocation": {
+        "sheffield": {
+          "doorToDoorMinutes": 33,
+          "onBoardMinutes": 25
+        },
+        "doncaster": {
+          "doorToDoorMinutes": 76,
+          "onBoardMinutes": 64
+        },
+        "rotherham": {
+          "doorToDoorMinutes": 47,
+          "onBoardMinutes": 38
+        },
+        "barnsley": {
+          "doorToDoorMinutes": 55,
+          "onBoardMinutes": 46
+        }
+      }
+    },
+    {
+      "area": "Stannington",
+      "doorToDoorMinutes": 45,
+      "onBoardMinutes": 32,
+      "accessStops": 78,
+      "byWorkLocation": {
+        "sheffield": {
+          "doorToDoorMinutes": 45,
+          "onBoardMinutes": 32
+        },
+        "doncaster": {
+          "doorToDoorMinutes": 95,
+          "onBoardMinutes": 79
+        },
+        "rotherham": {
+          "doorToDoorMinutes": 77,
+          "onBoardMinutes": 65
+        },
+        "barnsley": {
+          "doorToDoorMinutes": 83,
+          "onBoardMinutes": 73
+        }
+      }
+    },
+    {
+      "area": "Chapeltown",
+      "doorToDoorMinutes": 38,
+      "onBoardMinutes": 14,
+      "accessStops": 77,
+      "byWorkLocation": {
+        "sheffield": {
+          "doorToDoorMinutes": 38,
+          "onBoardMinutes": 14
+        },
+        "doncaster": {
+          "doorToDoorMinutes": 76,
+          "onBoardMinutes": 52
+        },
+        "rotherham": {
+          "doorToDoorMinutes": 46,
+          "onBoardMinutes": 26
+        },
+        "barnsley": {
+          "doorToDoorMinutes": 41,
+          "onBoardMinutes": 15
+        }
+      }
+    },
+    {
+      "area": "High Green",
+      "doorToDoorMinutes": 69,
+      "onBoardMinutes": 52,
+      "accessStops": 84,
+      "byWorkLocation": {
+        "sheffield": {
+          "doorToDoorMinutes": 69,
+          "onBoardMinutes": 52
+        },
+        "doncaster": {
+          "doorToDoorMinutes": 107,
+          "onBoardMinutes": 90
+        },
+        "rotherham": {
+          "doorToDoorMinutes": 69,
+          "onBoardMinutes": 55
+        },
+        "barnsley": {
+          "doorToDoorMinutes": 58,
+          "onBoardMinutes": 46
+        }
+      }
+    },
+    {
+      "area": "Stocksbridge",
+      "doorToDoorMinutes": 79,
+      "onBoardMinutes": 67,
+      "accessStops": 61,
+      "byWorkLocation": {
+        "sheffield": {
+          "doorToDoorMinutes": 79,
+          "onBoardMinutes": 67
+        },
+        "doncaster": {
+          "doorToDoorMinutes": 121,
+          "onBoardMinutes": 105
+        },
+        "rotherham": {
+          "doorToDoorMinutes": 103,
+          "onBoardMinutes": 90
+        },
+        "barnsley": {
+          "doorToDoorMinutes": 88,
+          "onBoardMinutes": 73
+        }
+      }
+    },
+    {
+      "area": "Mosborough",
+      "doorToDoorMinutes": 75,
+      "onBoardMinutes": 55,
+      "accessStops": 47,
+      "byWorkLocation": {
+        "sheffield": {
+          "doorToDoorMinutes": 75,
+          "onBoardMinutes": 55
+        },
+        "doncaster": {
+          "doorToDoorMinutes": 115,
+          "onBoardMinutes": 91
+        },
+        "rotherham": {
+          "doorToDoorMinutes": 97,
+          "onBoardMinutes": 76
+        },
+        "barnsley": {
+          "doorToDoorMinutes": 104,
+          "onBoardMinutes": 84
+        }
+      }
+    },
+    {
+      "area": "Beighton",
+      "doorToDoorMinutes": 56,
+      "onBoardMinutes": 36,
+      "accessStops": 51,
+      "byWorkLocation": {
+        "sheffield": {
+          "doorToDoorMinutes": 56,
+          "onBoardMinutes": 36
+        },
+        "doncaster": {
+          "doorToDoorMinutes": 100,
+          "onBoardMinutes": 76
+        },
+        "rotherham": {
+          "doorToDoorMinutes": 73,
+          "onBoardMinutes": 50
+        },
+        "barnsley": {
+          "doorToDoorMinutes": 91,
+          "onBoardMinutes": 71
+        }
+      }
+    },
+    {
+      "area": "Rotherham Town Centre",
+      "doorToDoorMinutes": 37,
+      "onBoardMinutes": 18,
+      "accessStops": 103,
+      "byWorkLocation": {
+        "sheffield": {
+          "doorToDoorMinutes": 37,
+          "onBoardMinutes": 18
+        },
+        "doncaster": {
+          "doorToDoorMinutes": 60,
+          "onBoardMinutes": 42
+        },
+        "rotherham": {
+          "doorToDoorMinutes": 0,
+          "onBoardMinutes": 0
+        },
+        "barnsley": {
+          "doorToDoorMinutes": 49,
+          "onBoardMinutes": 38
+        }
+      }
+    },
+    {
+      "area": "Wickersley",
+      "doorToDoorMinutes": 58,
+      "onBoardMinutes": 48,
+      "accessStops": 54,
+      "byWorkLocation": {
+        "sheffield": {
+          "doorToDoorMinutes": 58,
+          "onBoardMinutes": 48
+        },
+        "doncaster": {
+          "doorToDoorMinutes": 82,
+          "onBoardMinutes": 68
+        },
+        "rotherham": {
+          "doorToDoorMinutes": 31,
+          "onBoardMinutes": 19
+        },
+        "barnsley": {
+          "doorToDoorMinutes": 76,
+          "onBoardMinutes": 66
+        }
+      }
+    },
+    {
+      "area": "Whiston",
+      "doorToDoorMinutes": 63,
+      "onBoardMinutes": 44,
+      "accessStops": 42,
+      "byWorkLocation": {
+        "sheffield": {
+          "doorToDoorMinutes": 63,
+          "onBoardMinutes": 44
+        },
+        "doncaster": {
+          "doorToDoorMinutes": 87,
+          "onBoardMinutes": 63
+        },
+        "rotherham": {
+          "doorToDoorMinutes": 35,
+          "onBoardMinutes": 19
+        },
+        "barnsley": {
+          "doorToDoorMinutes": 84,
+          "onBoardMinutes": 64
+        }
+      }
+    },
+    {
+      "area": "Rawmarsh",
+      "doorToDoorMinutes": 53,
+      "onBoardMinutes": 41,
+      "accessStops": 58,
+      "byWorkLocation": {
+        "sheffield": {
+          "doorToDoorMinutes": 53,
+          "onBoardMinutes": 41
+        },
+        "doncaster": {
+          "doorToDoorMinutes": 67,
+          "onBoardMinutes": 55
+        },
+        "rotherham": {
+          "doorToDoorMinutes": 21,
+          "onBoardMinutes": 12
+        },
+        "barnsley": {
+          "doorToDoorMinutes": 64,
+          "onBoardMinutes": 56
+        }
+      }
+    },
+    {
+      "area": "Maltby",
+      "doorToDoorMinutes": 96,
+      "onBoardMinutes": 77,
+      "accessStops": 44,
+      "byWorkLocation": {
+        "sheffield": {
+          "doorToDoorMinutes": 96,
+          "onBoardMinutes": 77
+        },
+        "doncaster": {
+          "doorToDoorMinutes": 72,
+          "onBoardMinutes": 51
+        },
+        "rotherham": {
+          "doorToDoorMinutes": 60,
+          "onBoardMinutes": 47
+        },
+        "barnsley": {
+          "doorToDoorMinutes": 109,
+          "onBoardMinutes": 97
+        }
+      }
+    },
+    {
+      "area": "Dinnington",
+      "doorToDoorMinutes": 81,
+      "onBoardMinutes": 57,
+      "accessStops": 38,
+      "byWorkLocation": {
+        "sheffield": {
+          "doorToDoorMinutes": 81,
+          "onBoardMinutes": 57
+        },
+        "doncaster": {
+          "doorToDoorMinutes": 113,
+          "onBoardMinutes": 90
+        },
+        "rotherham": {
+          "doorToDoorMinutes": 92,
+          "onBoardMinutes": 72
+        },
+        "barnsley": {
+          "doorToDoorMinutes": 107,
+          "onBoardMinutes": 86
+        }
+      }
+    },
+    {
+      "area": "Wath upon Dearne",
+      "doorToDoorMinutes": 76,
+      "onBoardMinutes": 65,
+      "accessStops": 58,
+      "byWorkLocation": {
+        "sheffield": {
+          "doorToDoorMinutes": 76,
+          "onBoardMinutes": 65
+        },
+        "doncaster": {
+          "doorToDoorMinutes": 68,
+          "onBoardMinutes": 56
+        },
+        "rotherham": {
+          "doorToDoorMinutes": 49,
+          "onBoardMinutes": 40
+        },
+        "barnsley": {
+          "doorToDoorMinutes": 49,
+          "onBoardMinutes": 41
+        }
+      }
+    },
+    {
+      "area": "Swallownest",
+      "doorToDoorMinutes": 49,
+      "onBoardMinutes": 39,
+      "accessStops": 60,
+      "byWorkLocation": {
+        "sheffield": {
+          "doorToDoorMinutes": 49,
+          "onBoardMinutes": 39
+        },
+        "doncaster": {
+          "doorToDoorMinutes": 93,
+          "onBoardMinutes": 79
+        },
+        "rotherham": {
+          "doorToDoorMinutes": 65,
+          "onBoardMinutes": 41
+        },
+        "barnsley": {
+          "doorToDoorMinutes": 82,
+          "onBoardMinutes": 72
+        }
+      }
+    },
+    {
+      "area": "Bramley",
+      "doorToDoorMinutes": 73,
+      "onBoardMinutes": 61,
+      "accessStops": 48,
+      "byWorkLocation": {
+        "sheffield": {
+          "doorToDoorMinutes": 73,
+          "onBoardMinutes": 61
+        },
+        "doncaster": {
+          "doorToDoorMinutes": 83,
+          "onBoardMinutes": 68
+        },
+        "rotherham": {
+          "doorToDoorMinutes": 39,
+          "onBoardMinutes": 27
+        },
+        "barnsley": {
+          "doorToDoorMinutes": 87,
+          "onBoardMinutes": 76
+        }
+      }
+    },
+    {
+      "area": "Kimberworth",
+      "doorToDoorMinutes": 49,
+      "onBoardMinutes": 30,
+      "accessStops": 88,
+      "byWorkLocation": {
+        "sheffield": {
+          "doorToDoorMinutes": 49,
+          "onBoardMinutes": 30
+        },
+        "doncaster": {
+          "doorToDoorMinutes": 71,
+          "onBoardMinutes": 51
+        },
+        "rotherham": {
+          "doorToDoorMinutes": 23,
+          "onBoardMinutes": 13
+        },
+        "barnsley": {
+          "doorToDoorMinutes": 61,
+          "onBoardMinutes": 46
+        }
+      }
+    },
+    {
+      "area": "Brinsworth",
+      "doorToDoorMinutes": 61,
+      "onBoardMinutes": 41,
+      "accessStops": 58,
+      "byWorkLocation": {
+        "sheffield": {
+          "doorToDoorMinutes": 61,
+          "onBoardMinutes": 41
+        },
+        "doncaster": {
+          "doorToDoorMinutes": 80,
+          "onBoardMinutes": 57
+        },
+        "rotherham": {
+          "doorToDoorMinutes": 36,
+          "onBoardMinutes": 11
+        },
+        "barnsley": {
+          "doorToDoorMinutes": 78,
+          "onBoardMinutes": 60
+        }
+      }
+    },
+    {
+      "area": "Barnsley Town Centre",
+      "doorToDoorMinutes": 45,
+      "onBoardMinutes": 26,
+      "accessStops": 109,
+      "byWorkLocation": {
+        "sheffield": {
+          "doorToDoorMinutes": 45,
+          "onBoardMinutes": 26
+        },
+        "doncaster": {
+          "doorToDoorMinutes": 67,
+          "onBoardMinutes": 51
+        },
+        "rotherham": {
+          "doorToDoorMinutes": 53,
+          "onBoardMinutes": 39
+        },
+        "barnsley": {
+          "doorToDoorMinutes": 0,
+          "onBoardMinutes": 0
+        }
+      }
+    },
+    {
+      "area": "Penistone",
+      "doorToDoorMinutes": 83,
+      "onBoardMinutes": 55,
+      "accessStops": 47,
+      "byWorkLocation": {
+        "sheffield": {
+          "doorToDoorMinutes": 83,
+          "onBoardMinutes": 55
+        },
+        "doncaster": {
+          "doorToDoorMinutes": 108,
+          "onBoardMinutes": 79
+        },
+        "rotherham": {
+          "doorToDoorMinutes": 81,
+          "onBoardMinutes": 55
+        },
+        "barnsley": {
+          "doorToDoorMinutes": 43,
+          "onBoardMinutes": 26
+        }
+      }
+    },
+    {
+      "area": "Darton",
+      "doorToDoorMinutes": 72,
+      "onBoardMinutes": 52,
+      "accessStops": 43,
+      "byWorkLocation": {
+        "sheffield": {
+          "doorToDoorMinutes": 72,
+          "onBoardMinutes": 52
+        },
+        "doncaster": {
+          "doorToDoorMinutes": 84,
+          "onBoardMinutes": 67
+        },
+        "rotherham": {
+          "doorToDoorMinutes": 81,
+          "onBoardMinutes": 66
+        },
+        "barnsley": {
+          "doorToDoorMinutes": 34,
+          "onBoardMinutes": 24
+        }
+      }
+    },
+    {
+      "area": "Cawthorne",
+      "doorToDoorMinutes": 87,
+      "onBoardMinutes": 68,
+      "accessStops": 9,
+      "byWorkLocation": {
+        "sheffield": {
+          "doorToDoorMinutes": 87,
+          "onBoardMinutes": 68
+        },
+        "doncaster": {
+          "doorToDoorMinutes": 106,
+          "onBoardMinutes": 89
+        },
+        "rotherham": {
+          "doorToDoorMinutes": 92,
+          "onBoardMinutes": 78
+        },
+        "barnsley": {
+          "doorToDoorMinutes": 38,
+          "onBoardMinutes": 24
+        }
+      }
+    },
+    {
+      "area": "Hoyland",
+      "doorToDoorMinutes": 55,
+      "onBoardMinutes": 35,
+      "accessStops": 63,
+      "byWorkLocation": {
+        "sheffield": {
+          "doorToDoorMinutes": 55,
+          "onBoardMinutes": 35
+        },
+        "doncaster": {
+          "doorToDoorMinutes": 86,
+          "onBoardMinutes": 65
+        },
+        "rotherham": {
+          "doorToDoorMinutes": 54,
+          "onBoardMinutes": 32
+        },
+        "barnsley": {
+          "doorToDoorMinutes": 40,
+          "onBoardMinutes": 22
+        }
+      }
+    },
+    {
+      "area": "Wombwell",
+      "doorToDoorMinutes": 70,
+      "onBoardMinutes": 54,
+      "accessStops": 46,
+      "byWorkLocation": {
+        "sheffield": {
+          "doorToDoorMinutes": 70,
+          "onBoardMinutes": 54
+        },
+        "doncaster": {
+          "doorToDoorMinutes": 80,
+          "onBoardMinutes": 67
+        },
+        "rotherham": {
+          "doorToDoorMinutes": 64,
+          "onBoardMinutes": 51
+        },
+        "barnsley": {
+          "doorToDoorMinutes": 35,
+          "onBoardMinutes": 23
+        }
+      }
+    },
+    {
+      "area": "Royston",
+      "doorToDoorMinutes": 86,
+      "onBoardMinutes": 72,
+      "accessStops": 45,
+      "byWorkLocation": {
+        "sheffield": {
+          "doorToDoorMinutes": 86,
+          "onBoardMinutes": 72
+        },
+        "doncaster": {
+          "doorToDoorMinutes": 94,
+          "onBoardMinutes": 76
+        },
+        "rotherham": {
+          "doorToDoorMinutes": 93,
+          "onBoardMinutes": 81
+        },
+        "barnsley": {
+          "doorToDoorMinutes": 51,
+          "onBoardMinutes": 41
+        }
+      }
+    },
+    {
+      "area": "Dodworth",
+      "doorToDoorMinutes": 72,
+      "onBoardMinutes": 49,
+      "accessStops": 37,
+      "byWorkLocation": {
+        "sheffield": {
+          "doorToDoorMinutes": 72,
+          "onBoardMinutes": 49
+        },
+        "doncaster": {
+          "doorToDoorMinutes": 100,
+          "onBoardMinutes": 83
+        },
+        "rotherham": {
+          "doorToDoorMinutes": 69,
+          "onBoardMinutes": 48
+        },
+        "barnsley": {
+          "doorToDoorMinutes": 30,
+          "onBoardMinutes": 16
+        }
+      }
+    },
+    {
+      "area": "Mapplewell",
+      "doorToDoorMinutes": 78,
+      "onBoardMinutes": 63,
+      "accessStops": 58,
+      "byWorkLocation": {
+        "sheffield": {
+          "doorToDoorMinutes": 78,
+          "onBoardMinutes": 63
+        },
+        "doncaster": {
+          "doorToDoorMinutes": 102,
+          "onBoardMinutes": 87
+        },
+        "rotherham": {
+          "doorToDoorMinutes": 82,
+          "onBoardMinutes": 70
+        },
+        "barnsley": {
+          "doorToDoorMinutes": 34,
+          "onBoardMinutes": 23
+        }
+      }
+    },
+    {
+      "area": "Goldthorpe",
+      "doorToDoorMinutes": 76,
+      "onBoardMinutes": 58,
+      "accessStops": 50,
+      "byWorkLocation": {
+        "sheffield": {
+          "doorToDoorMinutes": 76,
+          "onBoardMinutes": 58
+        },
+        "doncaster": {
+          "doorToDoorMinutes": 50,
+          "onBoardMinutes": 35
+        },
+        "rotherham": {
+          "doorToDoorMinutes": 54,
+          "onBoardMinutes": 40
+        },
+        "barnsley": {
+          "doorToDoorMinutes": 49,
+          "onBoardMinutes": 36
+        }
+      }
+    },
+    {
+      "area": "Doncaster City Centre",
+      "doorToDoorMinutes": 53,
+      "onBoardMinutes": 27,
+      "accessStops": 95,
+      "byWorkLocation": {
+        "sheffield": {
+          "doorToDoorMinutes": 53,
+          "onBoardMinutes": 27
+        },
+        "doncaster": {
+          "doorToDoorMinutes": 0,
+          "onBoardMinutes": 0
+        },
+        "rotherham": {
+          "doorToDoorMinutes": 53,
+          "onBoardMinutes": 30
+        },
+        "barnsley": {
+          "doorToDoorMinutes": 69,
+          "onBoardMinutes": 53
+        }
+      }
+    },
+    {
+      "area": "Bessacarr",
+      "doorToDoorMinutes": 84,
+      "onBoardMinutes": 68,
+      "accessStops": 59,
+      "byWorkLocation": {
+        "sheffield": {
+          "doorToDoorMinutes": 84,
+          "onBoardMinutes": 68
+        },
+        "doncaster": {
+          "doorToDoorMinutes": 33,
+          "onBoardMinutes": 18
+        },
+        "rotherham": {
+          "doorToDoorMinutes": 88,
+          "onBoardMinutes": 74
+        },
+        "barnsley": {
+          "doorToDoorMinutes": 94,
+          "onBoardMinutes": 82
+        }
+      }
+    },
+    {
+      "area": "Cantley",
+      "doorToDoorMinutes": 76,
+      "onBoardMinutes": 66,
+      "accessStops": 42,
+      "byWorkLocation": {
+        "sheffield": {
+          "doorToDoorMinutes": 76,
+          "onBoardMinutes": 66
+        },
+        "doncaster": {
+          "doorToDoorMinutes": 27,
+          "onBoardMinutes": 20
+        },
+        "rotherham": {
+          "doorToDoorMinutes": 75,
+          "onBoardMinutes": 68
+        },
+        "barnsley": {
+          "doorToDoorMinutes": 88,
+          "onBoardMinutes": 82
+        }
+      }
+    },
+    {
+      "area": "Bawtry",
+      "doorToDoorMinutes": 207,
+      "onBoardMinutes": 99,
+      "accessStops": 10,
+      "byWorkLocation": {
+        "sheffield": {
+          "doorToDoorMinutes": 207,
+          "onBoardMinutes": 99
+        },
+        "doncaster": {
+          "doorToDoorMinutes": 110,
+          "onBoardMinutes": 57
+        },
+        "rotherham": {
+          "doorToDoorMinutes": 191,
+          "onBoardMinutes": 110
+        },
+        "barnsley": {
+          "doorToDoorMinutes": 226,
+          "onBoardMinutes": 111
+        }
+      }
+    },
+    {
+      "area": "Tickhill",
+      "doorToDoorMinutes": 143,
+      "onBoardMinutes": 80,
+      "accessStops": 32,
+      "byWorkLocation": {
+        "sheffield": {
+          "doorToDoorMinutes": 143,
+          "onBoardMinutes": 80
+        },
+        "doncaster": {
+          "doorToDoorMinutes": 115,
+          "onBoardMinutes": 36
+        },
+        "rotherham": {
+          "doorToDoorMinutes": 133,
+          "onBoardMinutes": 71
+        },
+        "barnsley": {
+          "doorToDoorMinutes": 158,
+          "onBoardMinutes": 97
+        }
+      }
+    },
+    {
+      "area": "Sprotbrough",
+      "doorToDoorMinutes": 98,
+      "onBoardMinutes": 74,
+      "accessStops": 18,
+      "byWorkLocation": {
+        "sheffield": {
+          "doorToDoorMinutes": 98,
+          "onBoardMinutes": 74
+        },
+        "doncaster": {
+          "doorToDoorMinutes": 47,
+          "onBoardMinutes": 19
+        },
+        "rotherham": {
+          "doorToDoorMinutes": 80,
+          "onBoardMinutes": 59
+        },
+        "barnsley": {
+          "doorToDoorMinutes": 90,
+          "onBoardMinutes": 71
+        }
+      }
+    },
+    {
+      "area": "Thorne",
+      "doorToDoorMinutes": 103,
+      "onBoardMinutes": 63,
+      "accessStops": 48,
+      "byWorkLocation": {
+        "sheffield": {
+          "doorToDoorMinutes": 103,
+          "onBoardMinutes": 63
+        },
+        "doncaster": {
+          "doorToDoorMinutes": 61,
+          "onBoardMinutes": 32
+        },
+        "rotherham": {
+          "doorToDoorMinutes": 109,
+          "onBoardMinutes": 83
+        },
+        "barnsley": {
+          "doorToDoorMinutes": 118,
+          "onBoardMinutes": 83
+        }
+      }
+    },
+    {
+      "area": "Armthorpe",
+      "doorToDoorMinutes": 83,
+      "onBoardMinutes": 71,
+      "accessStops": 50,
+      "byWorkLocation": {
+        "sheffield": {
+          "doorToDoorMinutes": 83,
+          "onBoardMinutes": 71
+        },
+        "doncaster": {
+          "doorToDoorMinutes": 29,
+          "onBoardMinutes": 20
+        },
+        "rotherham": {
+          "doorToDoorMinutes": 79,
+          "onBoardMinutes": 69
+        },
+        "barnsley": {
+          "doorToDoorMinutes": 91,
+          "onBoardMinutes": 83
+        }
+      }
+    },
+    {
+      "area": "Mexborough",
+      "doorToDoorMinutes": 55,
+      "onBoardMinutes": 29,
+      "accessStops": 56,
+      "byWorkLocation": {
+        "sheffield": {
+          "doorToDoorMinutes": 55,
+          "onBoardMinutes": 29
+        },
+        "doncaster": {
+          "doorToDoorMinutes": 49,
+          "onBoardMinutes": 34
+        },
+        "rotherham": {
+          "doorToDoorMinutes": 31,
+          "onBoardMinutes": 13
+        },
+        "barnsley": {
+          "doorToDoorMinutes": 63,
+          "onBoardMinutes": 49
+        }
+      }
+    },
+    {
+      "area": "Conisbrough",
+      "doorToDoorMinutes": 76,
+      "onBoardMinutes": 41,
+      "accessStops": 42,
+      "byWorkLocation": {
+        "sheffield": {
+          "doorToDoorMinutes": 76,
+          "onBoardMinutes": 41
+        },
+        "doncaster": {
+          "doorToDoorMinutes": 38,
+          "onBoardMinutes": 21
+        },
+        "rotherham": {
+          "doorToDoorMinutes": 50,
+          "onBoardMinutes": 27
+        },
+        "barnsley": {
+          "doorToDoorMinutes": 83,
+          "onBoardMinutes": 62
+        }
+      }
+    },
+    {
+      "area": "Hatfield",
+      "doorToDoorMinutes": 96,
+      "onBoardMinutes": 78,
+      "accessStops": 34,
+      "byWorkLocation": {
+        "sheffield": {
+          "doorToDoorMinutes": 96,
+          "onBoardMinutes": 78
+        },
+        "doncaster": {
+          "doorToDoorMinutes": 50,
+          "onBoardMinutes": 35
+        },
+        "rotherham": {
+          "doorToDoorMinutes": 97,
+          "onBoardMinutes": 83
+        },
+        "barnsley": {
+          "doorToDoorMinutes": 106,
+          "onBoardMinutes": 93
+        }
+      }
+    },
+    {
+      "area": "Balby",
+      "doorToDoorMinutes": 71,
+      "onBoardMinutes": 59,
+      "accessStops": 66,
+      "byWorkLocation": {
+        "sheffield": {
+          "doorToDoorMinutes": 71,
+          "onBoardMinutes": 59
+        },
+        "doncaster": {
+          "doorToDoorMinutes": 24,
+          "onBoardMinutes": 12
+        },
+        "rotherham": {
+          "doorToDoorMinutes": 62,
+          "onBoardMinutes": 54
+        },
+        "barnsley": {
+          "doorToDoorMinutes": 79,
+          "onBoardMinutes": 71
+        }
+      }
+    },
+    {
+      "area": "Adwick le Street",
+      "doorToDoorMinutes": 76,
+      "onBoardMinutes": 52,
+      "accessStops": 40,
+      "byWorkLocation": {
+        "sheffield": {
+          "doorToDoorMinutes": 76,
+          "onBoardMinutes": 52
+        },
+        "doncaster": {
+          "doorToDoorMinutes": 34,
+          "onBoardMinutes": 16
+        },
+        "rotherham": {
+          "doorToDoorMinutes": 68,
+          "onBoardMinutes": 33
+        },
+        "barnsley": {
+          "doorToDoorMinutes": 87,
+          "onBoardMinutes": 71
+        }
+      }
+    }
+  ]
+}
