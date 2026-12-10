@@ -42,4 +42,5 @@ Open items only. When an item is done, mark it `[x]` and add the commit hash. Do
 - [ ] Resubmit `sitemap.xml` in Google Search Console for the new Newcastle pages (owner).
 - [ ] Page titles: "Living in Heaton" (Leeds and Newcastle), Bramley and Whiston are shared by two cities. Consider adding the city to a guide title when its area name exists in another city (changes existing titles, so ask first).
 - [ ] Improve the scoring approach, with a plan and sign-off first (see `SCORING.md`).
-  - [x] A comparison tool to measure any proposal: `npm run scoring:compare` (see "Testing a scoring change" in `SCORING.md`). (this commit)
+  - [x] A comparison tool to measure any proposal: `npm run scoring:compare` (see "Testing a scoring change" in `SCORING.md`). (`da3d257`)
+  - [ ] Sign off (or not) `SCORING-PROPOSAL.md`: life-stage part rewards ratings, smooth commute curves, new label thresholds. Fixes families being steered towards the centre.
