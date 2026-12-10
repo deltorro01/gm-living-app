@@ -38,4 +38,7 @@ Open items only. When an item is done, mark it `[x]` and add the commit hash. Do
 - [x] Add Sheffield (South Yorkshire) as the fourth city: 62 areas, guides, lists and comparisons. (`28b5c0e`)
 - [ ] Sheffield: swap the Sheffield City Centre area photo (now the Catholic Cathedral nave) for a street scene if a better one turns up.
 - [ ] Sheffield commutes: Bawtry and Tickhill come out very slow because their main buses into Doncaster are in the East Midlands timetable, which was not used (owner chose to keep it as is, Dec 2026). Adding TravelWhiz `uk-busmetro-EM.gtfs.zip` to `commute.mjs` would fix it.
+- [x] Add Newcastle (Tyne and Wear) as the fifth city: 62 areas, Metro stations, guides, lists and comparisons. (`3c4ccf7`)
+- [ ] Resubmit `sitemap.xml` in Google Search Console for the new Newcastle pages (owner).
+- [ ] Page titles: "Living in Heaton" (Leeds and Newcastle), Bramley and Whiston are shared by two cities. Consider adding the city to a guide title when its area name exists in another city (changes existing titles, so ask first).
 - [ ] Improve the scoring approach, with a plan and sign-off first (see `SCORING.md`).
