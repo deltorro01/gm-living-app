@@ -108,6 +108,19 @@ export function getFamilyHomesScore(area) {
   return clamp((houses / FAMILY_HOMES_FULL_MARKS) * 100);
 }
 
+// Student areas: the family score is cut where many residents are students
+// (2021 Census, full-time students of residents aged 16+, within 1.5 km:
+// `census.students` in areas.json). No change at 20% or less; above that the
+// cut grows steadily to 30% at 50% students or more. Families only. It starts
+// at 20% because the Census figure includes sixth-formers and nearby streets.
+export const STUDENT_AREA = { from: 20, to: 50, maxCut: 0.3 };
+
+export function getStudentAreaFactor(area) {
+  const share = area.census?.students ?? 0;
+  const { from, to, maxCut } = STUDENT_AREA;
+  return 1 - maxCut * Math.min(1, Math.max(0, (share - from) / (to - from)));
+}
+
 // The life-stage part rewards how good the area actually is: schools, safety,
 // green space and value use the area's own rating (4/5 = 80), like quietness,
 // cafés and culture. The sliders' "meets or beats" matches are used in the
@@ -134,7 +147,7 @@ export function getLifeStageScore(area, lifeStage, sliderScores) {
 
   if (lifeStage === "family") {
     // The original family mix makes up 88%, and family homes the other 12%.
-    return clamp(
+    const familyScore = clamp(
       (scores.schools * 0.26 +
         scores.green * 0.18 +
         scores.safety * 0.24 +
@@ -144,6 +157,7 @@ export function getLifeStageScore(area, lifeStage, sliderScores) {
         0.88 +
         getFamilyHomesScore(area) * 0.12
     );
+    return clamp(familyScore * getStudentAreaFactor(area));
   }
 
   if (lifeStage === "first-time-buyer") {
