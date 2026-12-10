@@ -5,9 +5,11 @@
 //   averageHousePrice   house-prices.json (median sale price)
 //   averageRent         rents.json (ONS borough level, modelled per area)
 //   commuteCityMinutes  commute.json (time on board bus/train/ferry)
-//   train               osm-ratings.json (a station within about a mile)
-//   tram                a tram stop within 1 km (osm-ratings.mjs), only where
-//                       city.mjs sets hasTram (Sheffield); otherwise false
+//   train               stations.json (national rail timetable) if present,
+//                       otherwise osm-ratings.json (a station within about a mile)
+//   tram                a tram or Metro stop within 1 km (metro.json from
+//                       metro-stops.mjs if present, else osm-ratings.mjs), only where
+//                       city.mjs sets hasTram (Sheffield, Newcastle); otherwise false
 //
 // 1-5 ratings: areas are put in order by the measure, then given the same
 // spread of ratings that Manchester has for that field, so a rating means
@@ -39,6 +41,14 @@ const commute = byArea(await readOut("commute.json"));
 const safety = byArea(await readOut("safety.json"));
 const schools = byArea(await readOut("schools.json"));
 const osm = byArea(await readOut("osm-ratings.json"));
+// Train stations and Metro stops from timetables, where they have been worked
+// out for this city (Newcastle: OpenStreetMap tags Metro stations as railway
+// stations). rail-stations.mjs writes stations.json and metro-stops.mjs
+// writes metro.json. Cities without these files use OpenStreetMap as before.
+const railFile = await optionalOut("stations.json");
+const rail = railFile && byArea(railFile);
+const metroFile = await optionalOut("metro.json");
+const metro = metroFile && byArea(metroFile);
 // Green space: green-space-osm.mjs (green or open countryside within 1.5 km) when
 // it has been run for this city, otherwise the 1 km green share from osm-ratings.
 const greenFile = await optionalOut("greenspace.json");
@@ -150,8 +160,8 @@ const areas = locations.map((l) => {
     quietness: R.quietness[n],
     schools: R.schools[n],
     safety: R.safety[n],
-    tram: SETTINGS_FOR_CITY.hasTram ? osm[n].tram : false,
-    train: osm[n].station,
+    tram: SETTINGS_FOR_CITY.hasTram ? (metro ? metro[n].tram : osm[n].tram) : false,
+    train: rail ? rail[n].station : osm[n].station,
     cycling: R.cycling[n],
     driving: R.driving[n],
     commuteCityMinutes: c.onBoardMinutes,
@@ -173,7 +183,7 @@ const areas = locations.map((l) => {
       schools: `Ofsted grades of ${s.primarySchools} primary schools within ${s.primaryKm} km and ${s.secondarySchools} secondary schools within ${s.secondaryKm} km, average score ${s.score} of 5 (ranked against the other areas)`,
       commuteCityMinutes: `${commuteFrom}, weekday 07:30-08:30, average time on board ${commuteModes} ${c.onBoardMinutes} min (door to door ${c.doorToDoorMinutes} min)`,
       greenSpace: greenNote(n),
-      lifestyle: `OpenStreetMap within 1 km: ${osm[n].nightlife} bars and pubs, ${osm[n].cafes} cafés, ${osm[n].culture} cultural venues${osm[n].station ? `; station: ${osm[n].stationNames.join(", ")}` : ""}`,
+      lifestyle: `OpenStreetMap within 1 km: ${osm[n].nightlife} bars and pubs, ${osm[n].cafes} cafés, ${osm[n].culture} cultural venues${rail ? (rail[n].station ? `; station (national rail timetable): ${rail[n].stationNames.join(", ")}` : "") : osm[n].station ? `; station: ${osm[n].stationNames.join(", ")}` : ""}${metro && metro[n].tram ? `; Metro: ${metro[n].tramStopNames.join(", ")}` : ""}`,
     },
   };
 });

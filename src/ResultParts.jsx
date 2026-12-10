@@ -4,6 +4,7 @@
 import { explainMatch } from "./explain.js";
 import { areaPath } from "./slug.js";
 import { commuteShort } from "./commuteText.js";
+import { tramTerms } from "./cities.js";
 
 export function WhyThisMatch({ area, settings }) {
   const { good, watch } = explainMatch(area, settings);
@@ -50,7 +51,7 @@ export function CompareView({ city, areas, settings, money, onRemove, onClose })
     ["Rent", (a) => `${money(a.averageRent)} pcm`],
     ["Typical price", (a) => money(a.averageHousePrice)],
     [settings?.commuteWhere ? `To ${settings.commuteWhere}` : "To city centre", (a) => commuteShort(a.commuteCityMinutes)],
-    ["Tram stop", (a) => (a.tram ? "Yes" : "No")],
+    ["tram", (a) => (a.tram ? "Yes" : "No")],
     ["Train station", (a) => (a.train ? "Yes" : "No")],
     ["Safety", (a) => `${a.safety}/5`],
     ["Schools", (a) => `${a.schools}/5`],
@@ -58,7 +59,9 @@ export function CompareView({ city, areas, settings, money, onRemove, onClose })
     ["Value for money", (a) => `${a.value}/5`],
     ["Nightlife", (a) => `${a.nightlife}/5`],
     ["Cycling", (a) => `${a.cycling}/5`],
-  ].filter(([label]) => label !== "Tram stop" || city?.hasTram !== false);
+  ]
+    .filter(([label]) => label !== "tram" || city?.hasTram !== false)
+    .map(([label, value]) => [label === "tram" ? tramTerms(city).stop : label, value]);
   return (
     <section className="panel compare-view" aria-label="Area comparison">
       <div className="row-between wrap-gap">

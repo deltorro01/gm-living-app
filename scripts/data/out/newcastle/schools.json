@@ -1,0 +1,563 @@
+{
+  "source": "Ofsted state-funded schools inspections and outcomes",
+  "results": [
+    {
+      "area": "Newcastle City Centre",
+      "primarySchools": 10,
+      "primaryKm": 2,
+      "secondarySchools": 3,
+      "secondaryKm": 3,
+      "reportCards": 3,
+      "score": 3.68
+    },
+    {
+      "area": "Ouseburn",
+      "primarySchools": 9,
+      "primaryKm": 2,
+      "secondarySchools": 3,
+      "secondaryKm": 3,
+      "reportCards": 2,
+      "score": 3.1
+    },
+    {
+      "area": "Jesmond",
+      "primarySchools": 9,
+      "primaryKm": 2,
+      "secondarySchools": 8,
+      "secondaryKm": 3,
+      "reportCards": 1,
+      "score": 3.54
+    },
+    {
+      "area": "Sandyford",
+      "primarySchools": 9,
+      "primaryKm": 2,
+      "secondarySchools": 4,
+      "secondaryKm": 3,
+      "reportCards": 1,
+      "score": 3.43
+    },
+    {
+      "area": "Heaton",
+      "primarySchools": 12,
+      "primaryKm": 2,
+      "secondarySchools": 5,
+      "secondaryKm": 3,
+      "reportCards": 2,
+      "score": 3.42
+    },
+    {
+      "area": "Byker",
+      "primarySchools": 10,
+      "primaryKm": 2,
+      "secondarySchools": 4,
+      "secondaryKm": 3,
+      "reportCards": 2,
+      "score": 2.98
+    },
+    {
+      "area": "Walker",
+      "primarySchools": 10,
+      "primaryKm": 2,
+      "secondarySchools": 5,
+      "secondaryKm": 3,
+      "reportCards": 3,
+      "score": 3.04
+    },
+    {
+      "area": "Gosforth",
+      "primarySchools": 10,
+      "primaryKm": 2,
+      "secondarySchools": 7,
+      "secondaryKm": 3,
+      "reportCards": 1,
+      "score": 3.32
+    },
+    {
+      "area": "South Gosforth",
+      "primarySchools": 9,
+      "primaryKm": 2,
+      "secondarySchools": 8,
+      "secondaryKm": 3,
+      "reportCards": 2,
+      "score": 3.31
+    },
+    {
+      "area": "Fenham",
+      "primarySchools": 15,
+      "primaryKm": 2,
+      "secondarySchools": 5,
+      "secondaryKm": 3,
+      "reportCards": 2,
+      "score": 3.12
+    },
+    {
+      "area": "Benwell",
+      "primarySchools": 15,
+      "primaryKm": 2,
+      "secondarySchools": 5,
+      "secondaryKm": 3,
+      "reportCards": 2,
+      "score": 3.2
+    },
+    {
+      "area": "Elswick",
+      "primarySchools": 16,
+      "primaryKm": 2,
+      "secondarySchools": 5,
+      "secondaryKm": 3,
+      "reportCards": 4,
+      "score": 3.28
+    },
+    {
+      "area": "Kenton",
+      "primarySchools": 9,
+      "primaryKm": 2,
+      "secondarySchools": 7,
+      "secondaryKm": 3,
+      "reportCards": 1,
+      "score": 3.34
+    },
+    {
+      "area": "Westerhope",
+      "primarySchools": 12,
+      "primaryKm": 2,
+      "secondarySchools": 6,
+      "secondaryKm": 3,
+      "reportCards": 2,
+      "score": 3.13
+    },
+    {
+      "area": "Newburn",
+      "primarySchools": 6,
+      "primaryKm": 2,
+      "secondarySchools": 3,
+      "secondaryKm": 3,
+      "reportCards": 0,
+      "score": 3.56
+    },
+    {
+      "area": "Kingston Park",
+      "primarySchools": 6,
+      "primaryKm": 2,
+      "secondarySchools": 4,
+      "secondaryKm": 3,
+      "reportCards": 1,
+      "score": 2.86
+    },
+    {
+      "area": "Newcastle Great Park",
+      "primarySchools": 5,
+      "primaryKm": 2,
+      "secondarySchools": 6,
+      "secondaryKm": 3,
+      "reportCards": 0,
+      "score": 3.09
+    },
+    {
+      "area": "Tynemouth",
+      "primarySchools": 6,
+      "primaryKm": 2,
+      "secondarySchools": 4,
+      "secondaryKm": 3,
+      "reportCards": 3,
+      "score": 3.13
+    },
+    {
+      "area": "North Shields",
+      "primarySchools": 11,
+      "primaryKm": 2,
+      "secondarySchools": 6,
+      "secondaryKm": 3,
+      "reportCards": 5,
+      "score": 3.19
+    },
+    {
+      "area": "Cullercoats",
+      "primarySchools": 5,
+      "primaryKm": 2,
+      "secondarySchools": 6,
+      "secondaryKm": 3,
+      "reportCards": 4,
+      "score": 3.43
+    },
+    {
+      "area": "Whitley Bay",
+      "primarySchools": 11,
+      "primaryKm": 2,
+      "secondarySchools": 7,
+      "secondaryKm": 3,
+      "reportCards": 8,
+      "score": 3.54
+    },
+    {
+      "area": "Monkseaton",
+      "primarySchools": 12,
+      "primaryKm": 2,
+      "secondarySchools": 8,
+      "secondaryKm": 3,
+      "reportCards": 7,
+      "score": 3.47
+    },
+    {
+      "area": "Wallsend",
+      "primarySchools": 10,
+      "primaryKm": 2,
+      "secondarySchools": 5,
+      "secondaryKm": 3,
+      "reportCards": 3,
+      "score": 2.77
+    },
+    {
+      "area": "Killingworth",
+      "primarySchools": 6,
+      "primaryKm": 2,
+      "secondarySchools": 2,
+      "secondaryKm": 3,
+      "reportCards": 2,
+      "score": 3.37
+    },
+    {
+      "area": "Longbenton",
+      "primarySchools": 7,
+      "primaryKm": 2,
+      "secondarySchools": 3,
+      "secondaryKm": 3,
+      "reportCards": 2,
+      "score": 3.6
+    },
+    {
+      "area": "Forest Hall",
+      "primarySchools": 8,
+      "primaryKm": 2,
+      "secondarySchools": 3,
+      "secondaryKm": 3,
+      "reportCards": 2,
+      "score": 3.7
+    },
+    {
+      "area": "Gateshead Town Centre",
+      "primarySchools": 11,
+      "primaryKm": 2,
+      "secondarySchools": 1,
+      "secondaryKm": 3,
+      "reportCards": 2,
+      "score": 3.42
+    },
+    {
+      "area": "Low Fell",
+      "primarySchools": 13,
+      "primaryKm": 2,
+      "secondarySchools": 3,
+      "secondaryKm": 3,
+      "reportCards": 2,
+      "score": 3.61
+    },
+    {
+      "area": "Saltwell",
+      "primarySchools": 14,
+      "primaryKm": 2,
+      "secondarySchools": 5,
+      "secondaryKm": 3,
+      "reportCards": 3,
+      "score": 3.61
+    },
+    {
+      "area": "Felling",
+      "primarySchools": 9,
+      "primaryKm": 2,
+      "secondarySchools": 2,
+      "secondaryKm": 3,
+      "reportCards": 1,
+      "score": 3.41
+    },
+    {
+      "area": "Whickham",
+      "primarySchools": 7,
+      "primaryKm": 2,
+      "secondarySchools": 3,
+      "secondaryKm": 3,
+      "reportCards": 2,
+      "score": 3.55
+    },
+    {
+      "area": "Dunston",
+      "primarySchools": 9,
+      "primaryKm": 2,
+      "secondarySchools": 4,
+      "secondaryKm": 3,
+      "reportCards": 2,
+      "score": 3.47
+    },
+    {
+      "area": "Blaydon",
+      "primarySchools": 8,
+      "primaryKm": 2,
+      "secondarySchools": 3,
+      "secondaryKm": 3,
+      "reportCards": 3,
+      "score": 3.08
+    },
+    {
+      "area": "Ryton",
+      "primarySchools": 5,
+      "primaryKm": 2,
+      "secondarySchools": 3,
+      "secondaryKm": 3,
+      "reportCards": 0,
+      "score": 3.38
+    },
+    {
+      "area": "Birtley",
+      "primarySchools": 6,
+      "primaryKm": 2,
+      "secondarySchools": 2,
+      "secondaryKm": 3,
+      "reportCards": 2,
+      "score": 3.27
+    },
+    {
+      "area": "South Shields",
+      "primarySchools": 9,
+      "primaryKm": 2,
+      "secondarySchools": 6,
+      "secondaryKm": 3,
+      "reportCards": 3,
+      "score": 3.05
+    },
+    {
+      "area": "Westoe",
+      "primarySchools": 12,
+      "primaryKm": 2,
+      "secondarySchools": 3,
+      "secondaryKm": 3,
+      "reportCards": 1,
+      "score": 2.89
+    },
+    {
+      "area": "Cleadon",
+      "primarySchools": 3,
+      "primaryKm": 2,
+      "secondarySchools": 3,
+      "secondaryKm": 3,
+      "reportCards": 1,
+      "score": 3.11
+    },
+    {
+      "area": "Whitburn",
+      "primarySchools": 6,
+      "primaryKm": 3,
+      "secondarySchools": 2,
+      "secondaryKm": 3,
+      "reportCards": 1,
+      "score": 3.34
+    },
+    {
+      "area": "East Boldon",
+      "primarySchools": 6,
+      "primaryKm": 2,
+      "secondarySchools": 2,
+      "secondaryKm": 3,
+      "reportCards": 3,
+      "score": 2.86
+    },
+    {
+      "area": "Jarrow",
+      "primarySchools": 8,
+      "primaryKm": 2,
+      "secondarySchools": 6,
+      "secondaryKm": 3,
+      "reportCards": 2,
+      "score": 3.19
+    },
+    {
+      "area": "Hebburn",
+      "primarySchools": 8,
+      "primaryKm": 2,
+      "secondarySchools": 5,
+      "secondaryKm": 3,
+      "reportCards": 3,
+      "score": 3.18
+    },
+    {
+      "area": "Sunderland City Centre",
+      "primarySchools": 11,
+      "primaryKm": 2,
+      "secondarySchools": 4,
+      "secondaryKm": 3,
+      "reportCards": 1,
+      "score": 3.39
+    },
+    {
+      "area": "Ashbrooke",
+      "primarySchools": 9,
+      "primaryKm": 2,
+      "secondarySchools": 6,
+      "secondaryKm": 3,
+      "reportCards": 3,
+      "score": 3.21
+    },
+    {
+      "area": "Roker",
+      "primarySchools": 8,
+      "primaryKm": 2,
+      "secondarySchools": 2,
+      "secondaryKm": 3,
+      "reportCards": 1,
+      "score": 3.32
+    },
+    {
+      "area": "Seaburn",
+      "primarySchools": 6,
+      "primaryKm": 2,
+      "secondarySchools": 2,
+      "secondaryKm": 3,
+      "reportCards": 1,
+      "score": 3.34
+    },
+    {
+      "area": "Fulwell",
+      "primarySchools": 8,
+      "primaryKm": 2,
+      "secondarySchools": 3,
+      "secondaryKm": 3,
+      "reportCards": 1,
+      "score": 3.32
+    },
+    {
+      "area": "High Barnes",
+      "primarySchools": 10,
+      "primaryKm": 2,
+      "secondarySchools": 9,
+      "secondaryKm": 3,
+      "reportCards": 4,
+      "score": 3.15
+    },
+    {
+      "area": "Southwick",
+      "primarySchools": 10,
+      "primaryKm": 2,
+      "secondarySchools": 5,
+      "secondaryKm": 3,
+      "reportCards": 1,
+      "score": 3.26
+    },
+    {
+      "area": "Doxford Park",
+      "primarySchools": 4,
+      "primaryKm": 2,
+      "secondarySchools": 2,
+      "secondaryKm": 3,
+      "reportCards": 3,
+      "score": 3.34
+    },
+    {
+      "area": "Washington",
+      "primarySchools": 11,
+      "primaryKm": 2,
+      "secondarySchools": 5,
+      "secondaryKm": 3,
+      "reportCards": 6,
+      "score": 3.23
+    },
+    {
+      "area": "Houghton-le-Spring",
+      "primarySchools": 5,
+      "primaryKm": 2,
+      "secondarySchools": 2,
+      "secondaryKm": 3,
+      "reportCards": 3,
+      "score": 3.55
+    },
+    {
+      "area": "Hetton-le-Hole",
+      "primarySchools": 6,
+      "primaryKm": 2,
+      "secondarySchools": 2,
+      "secondaryKm": 3,
+      "reportCards": 3,
+      "score": 3.24
+    },
+    {
+      "area": "Ponteland",
+      "primarySchools": 4,
+      "primaryKm": 2,
+      "secondarySchools": 1,
+      "secondaryKm": 3,
+      "reportCards": 0,
+      "score": 3.44
+    },
+    {
+      "area": "Morpeth",
+      "primarySchools": 4,
+      "primaryKm": 2,
+      "secondarySchools": 3,
+      "secondaryKm": 3,
+      "reportCards": 3,
+      "score": 3.22
+    },
+    {
+      "area": "Cramlington",
+      "primarySchools": 8,
+      "primaryKm": 2,
+      "secondarySchools": 1,
+      "secondaryKm": 3,
+      "reportCards": 4,
+      "score": 3.48
+    },
+    {
+      "area": "Blyth",
+      "primarySchools": 5,
+      "primaryKm": 2,
+      "secondarySchools": 2,
+      "secondaryKm": 3,
+      "reportCards": 2,
+      "score": 3.57
+    },
+    {
+      "area": "Hexham",
+      "primarySchools": 3,
+      "primaryKm": 2,
+      "secondarySchools": 3,
+      "secondaryKm": 3,
+      "reportCards": 1,
+      "score": 3.21
+    },
+    {
+      "area": "Prudhoe",
+      "primarySchools": 5,
+      "primaryKm": 2,
+      "secondarySchools": 3,
+      "secondaryKm": 3,
+      "reportCards": 1,
+      "score": 3.38
+    },
+    {
+      "area": "Durham City Centre",
+      "primarySchools": 5,
+      "primaryKm": 2,
+      "secondarySchools": 3,
+      "secondaryKm": 3,
+      "reportCards": 1,
+      "score": 3.25
+    },
+    {
+      "area": "Chester-le-Street",
+      "primarySchools": 6,
+      "primaryKm": 2,
+      "secondarySchools": 2,
+      "secondaryKm": 3,
+      "reportCards": 1,
+      "score": 3.22
+    },
+    {
+      "area": "Consett",
+      "primarySchools": 8,
+      "primaryKm": 2,
+      "secondarySchools": 1,
+      "secondaryKm": 3,
+      "reportCards": 1,
+      "score": 3.16
+    }
+  ]
+}

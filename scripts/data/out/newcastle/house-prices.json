@@ -1,0 +1,1227 @@
+{
+  "period": "2025-09 to 2026-08",
+  "boroughTypeMedian": {
+    "Newcastle upon Tyne": {
+      "D": 360000,
+      "S": 215000,
+      "T": 185000,
+      "F": 157000
+    },
+    "North Tyneside": {
+      "D": 343000,
+      "S": 231000,
+      "T": 205000,
+      "F": 131000
+    },
+    "Gateshead": {
+      "D": 310000,
+      "S": 177000,
+      "T": 147000,
+      "F": 105000
+    },
+    "South Tyneside": {
+      "D": 345000,
+      "S": 188000,
+      "T": 148000,
+      "F": 90000
+    },
+    "Sunderland": {
+      "D": 286000,
+      "S": 165000,
+      "T": 125000,
+      "F": 70000
+    },
+    "Northumberland": {
+      "D": 355000,
+      "S": 185000,
+      "T": 155000,
+      "F": 105000
+    },
+    "County Durham": {
+      "D": 270000,
+      "S": 150000,
+      "T": 102000,
+      "F": 88000
+    }
+  },
+  "results": [
+    {
+      "area": "Newcastle City Centre",
+      "medianPrice": 175000,
+      "sales": 160,
+      "radiusKm": 1.5,
+      "flatShare": 88,
+      "typeShare": {
+        "detached": 1,
+        "semi": 1,
+        "terraced": 11,
+        "flat": 88
+      },
+      "typeMedian": {
+        "D": null,
+        "S": null,
+        "T": 285000,
+        "F": 170000
+      }
+    },
+    {
+      "area": "Ouseburn",
+      "medianPrice": 168000,
+      "sales": 217,
+      "radiusKm": 1.5,
+      "flatShare": 65,
+      "typeShare": {
+        "detached": 1,
+        "semi": 7,
+        "terraced": 27,
+        "flat": 65
+      },
+      "typeMedian": {
+        "D": null,
+        "S": 214000,
+        "T": 229000,
+        "F": 160000
+      }
+    },
+    {
+      "area": "Jesmond",
+      "medianPrice": 294000,
+      "sales": 251,
+      "radiusKm": 1.5,
+      "flatShare": 45,
+      "typeShare": {
+        "detached": 4,
+        "semi": 18,
+        "terraced": 32,
+        "flat": 45
+      },
+      "typeMedian": {
+        "D": 935000,
+        "S": 465000,
+        "T": 386000,
+        "F": 201000
+      }
+    },
+    {
+      "area": "Sandyford",
+      "medianPrice": 201000,
+      "sales": 284,
+      "radiusKm": 1.5,
+      "flatShare": 60,
+      "typeShare": {
+        "detached": 2,
+        "semi": 8,
+        "terraced": 30,
+        "flat": 60
+      },
+      "typeMedian": {
+        "D": 821000,
+        "S": 432000,
+        "T": 353000,
+        "F": 173000
+      }
+    },
+    {
+      "area": "Heaton",
+      "medianPrice": 205000,
+      "sales": 373,
+      "radiusKm": 1.5,
+      "flatShare": 43,
+      "typeShare": {
+        "detached": 2,
+        "semi": 18,
+        "terraced": 37,
+        "flat": 43
+      },
+      "typeMedian": {
+        "D": 510000,
+        "S": 262000,
+        "T": 283000,
+        "F": 175000
+      }
+    },
+    {
+      "area": "Byker",
+      "medianPrice": 165000,
+      "sales": 217,
+      "radiusKm": 1.5,
+      "flatShare": 47,
+      "typeShare": {
+        "detached": 1,
+        "semi": 11,
+        "terraced": 42,
+        "flat": 47
+      },
+      "typeMedian": {
+        "D": null,
+        "S": 224000,
+        "T": 195000,
+        "F": 151000
+      }
+    },
+    {
+      "area": "Walker",
+      "medianPrice": 146000,
+      "sales": 195,
+      "radiusKm": 1.5,
+      "flatShare": 15,
+      "typeShare": {
+        "detached": 6,
+        "semi": 34,
+        "terraced": 45,
+        "flat": 15
+      },
+      "typeMedian": {
+        "D": 238000,
+        "S": 180000,
+        "T": 138000,
+        "F": 77000
+      }
+    },
+    {
+      "area": "Gosforth",
+      "medianPrice": 313000,
+      "sales": 378,
+      "radiusKm": 1.5,
+      "flatShare": 24,
+      "typeShare": {
+        "detached": 9,
+        "semi": 28,
+        "terraced": 39,
+        "flat": 24
+      },
+      "typeMedian": {
+        "D": 540000,
+        "S": 320000,
+        "T": 375000,
+        "F": 189000
+      }
+    },
+    {
+      "area": "South Gosforth",
+      "medianPrice": 321000,
+      "sales": 351,
+      "radiusKm": 1.5,
+      "flatShare": 25,
+      "typeShare": {
+        "detached": 10,
+        "semi": 25,
+        "terraced": 41,
+        "flat": 25
+      },
+      "typeMedian": {
+        "D": 496000,
+        "S": 340000,
+        "T": 376000,
+        "F": 186000
+      }
+    },
+    {
+      "area": "Fenham",
+      "medianPrice": 161000,
+      "sales": 258,
+      "radiusKm": 1.5,
+      "flatShare": 13,
+      "typeShare": {
+        "detached": 6,
+        "semi": 47,
+        "terraced": 34,
+        "flat": 13
+      },
+      "typeMedian": {
+        "D": 365000,
+        "S": 167000,
+        "T": 170000,
+        "F": 89000
+      }
+    },
+    {
+      "area": "Benwell",
+      "medianPrice": 165000,
+      "sales": 233,
+      "radiusKm": 1.5,
+      "flatShare": 11,
+      "typeShare": {
+        "detached": 6,
+        "semi": 54,
+        "terraced": 29,
+        "flat": 11
+      },
+      "typeMedian": {
+        "D": 277000,
+        "S": 170000,
+        "T": 165000,
+        "F": 93000
+      }
+    },
+    {
+      "area": "Elswick",
+      "medianPrice": 139000,
+      "sales": 138,
+      "radiusKm": 1.5,
+      "flatShare": 29,
+      "typeShare": {
+        "detached": 3,
+        "semi": 21,
+        "terraced": 47,
+        "flat": 29
+      },
+      "typeMedian": {
+        "D": null,
+        "S": 145000,
+        "T": 171000,
+        "F": 107000
+      }
+    },
+    {
+      "area": "Kenton",
+      "medianPrice": 180000,
+      "sales": 305,
+      "radiusKm": 1.5,
+      "flatShare": 15,
+      "typeShare": {
+        "detached": 8,
+        "semi": 38,
+        "terraced": 39,
+        "flat": 15
+      },
+      "typeMedian": {
+        "D": 500000,
+        "S": 192000,
+        "T": 165000,
+        "F": 99000
+      }
+    },
+    {
+      "area": "Westerhope",
+      "medianPrice": 171000,
+      "sales": 339,
+      "radiusKm": 1.5,
+      "flatShare": 6,
+      "typeShare": {
+        "detached": 13,
+        "semi": 37,
+        "terraced": 44,
+        "flat": 6
+      },
+      "typeMedian": {
+        "D": 278000,
+        "S": 190000,
+        "T": 143000,
+        "F": 80000
+      }
+    },
+    {
+      "area": "Newburn",
+      "medianPrice": 151000,
+      "sales": 118,
+      "radiusKm": 1.5,
+      "flatShare": 16,
+      "typeShare": {
+        "detached": 18,
+        "semi": 26,
+        "terraced": 40,
+        "flat": 16
+      },
+      "typeMedian": {
+        "D": 263000,
+        "S": 180000,
+        "T": 142000,
+        "F": 102000
+      }
+    },
+    {
+      "area": "Kingston Park",
+      "medianPrice": 215000,
+      "sales": 159,
+      "radiusKm": 1.5,
+      "flatShare": 8,
+      "typeShare": {
+        "detached": 22,
+        "semi": 41,
+        "terraced": 30,
+        "flat": 8
+      },
+      "typeMedian": {
+        "D": 397000,
+        "S": 230000,
+        "T": 153000,
+        "F": 56000
+      }
+    },
+    {
+      "area": "Newcastle Great Park",
+      "medianPrice": 220000,
+      "sales": 219,
+      "radiusKm": 1.5,
+      "flatShare": 9,
+      "typeShare": {
+        "detached": 25,
+        "semi": 38,
+        "terraced": 28,
+        "flat": 9
+      },
+      "typeMedian": {
+        "D": 373000,
+        "S": 240000,
+        "T": 180000,
+        "F": 94000
+      }
+    },
+    {
+      "area": "Tynemouth",
+      "medianPrice": 279000,
+      "sales": 193,
+      "radiusKm": 1.5,
+      "flatShare": 49,
+      "typeShare": {
+        "detached": 5,
+        "semi": 12,
+        "terraced": 34,
+        "flat": 49
+      },
+      "typeMedian": {
+        "D": 538000,
+        "S": 414000,
+        "T": 328000,
+        "F": 173000
+      }
+    },
+    {
+      "area": "North Shields",
+      "medianPrice": 180000,
+      "sales": 369,
+      "radiusKm": 1.5,
+      "flatShare": 50,
+      "typeShare": {
+        "detached": 4,
+        "semi": 12,
+        "terraced": 35,
+        "flat": 50
+      },
+      "typeMedian": {
+        "D": 342000,
+        "S": 280000,
+        "T": 258000,
+        "F": 155000
+      }
+    },
+    {
+      "area": "Cullercoats",
+      "medianPrice": 350000,
+      "sales": 209,
+      "radiusKm": 1.5,
+      "flatShare": 22,
+      "typeShare": {
+        "detached": 8,
+        "semi": 31,
+        "terraced": 39,
+        "flat": 22
+      },
+      "typeMedian": {
+        "D": 548000,
+        "S": 379000,
+        "T": 372000,
+        "F": 180000
+      }
+    },
+    {
+      "area": "Whitley Bay",
+      "medianPrice": 346000,
+      "sales": 320,
+      "radiusKm": 1.5,
+      "flatShare": 25,
+      "typeShare": {
+        "detached": 3,
+        "semi": 31,
+        "terraced": 41,
+        "flat": 25
+      },
+      "typeMedian": {
+        "D": 493000,
+        "S": 395000,
+        "T": 355000,
+        "F": 158000
+      }
+    },
+    {
+      "area": "Monkseaton",
+      "medianPrice": 341000,
+      "sales": 399,
+      "radiusKm": 1.5,
+      "flatShare": 17,
+      "typeShare": {
+        "detached": 13,
+        "semi": 34,
+        "terraced": 37,
+        "flat": 17
+      },
+      "typeMedian": {
+        "D": 536000,
+        "S": 350000,
+        "T": 342000,
+        "F": 160000
+      }
+    },
+    {
+      "area": "Wallsend",
+      "medianPrice": 155000,
+      "sales": 218,
+      "radiusKm": 1.5,
+      "flatShare": 22,
+      "typeShare": {
+        "detached": 7,
+        "semi": 33,
+        "terraced": 38,
+        "flat": 22
+      },
+      "typeMedian": {
+        "D": 259000,
+        "S": 188000,
+        "T": 149000,
+        "F": 90000
+      }
+    },
+    {
+      "area": "Killingworth",
+      "medianPrice": 180000,
+      "sales": 216,
+      "radiusKm": 1.5,
+      "flatShare": 11,
+      "typeShare": {
+        "detached": 26,
+        "semi": 25,
+        "terraced": 38,
+        "flat": 11
+      },
+      "typeMedian": {
+        "D": 325000,
+        "S": 189000,
+        "T": 156000,
+        "F": 87000
+      }
+    },
+    {
+      "area": "Longbenton",
+      "medianPrice": 210000,
+      "sales": 262,
+      "radiusKm": 1.5,
+      "flatShare": 10,
+      "typeShare": {
+        "detached": 19,
+        "semi": 42,
+        "terraced": 29,
+        "flat": 10
+      },
+      "typeMedian": {
+        "D": 350000,
+        "S": 210000,
+        "T": 178000,
+        "F": 120000
+      }
+    },
+    {
+      "area": "Forest Hall",
+      "medianPrice": 205000,
+      "sales": 257,
+      "radiusKm": 1.5,
+      "flatShare": 10,
+      "typeShare": {
+        "detached": 19,
+        "semi": 39,
+        "terraced": 33,
+        "flat": 10
+      },
+      "typeMedian": {
+        "D": 328000,
+        "S": 206000,
+        "T": 173000,
+        "F": 103000
+      }
+    },
+    {
+      "area": "Gateshead Town Centre",
+      "medianPrice": 140000,
+      "sales": 278,
+      "radiusKm": 1.5,
+      "flatShare": 59,
+      "typeShare": {
+        "detached": 4,
+        "semi": 15,
+        "terraced": 23,
+        "flat": 59
+      },
+      "typeMedian": {
+        "D": 249000,
+        "S": 177000,
+        "T": 170000,
+        "F": 115000
+      }
+    },
+    {
+      "area": "Low Fell",
+      "medianPrice": 220000,
+      "sales": 279,
+      "radiusKm": 1.5,
+      "flatShare": 22,
+      "typeShare": {
+        "detached": 10,
+        "semi": 41,
+        "terraced": 28,
+        "flat": 22
+      },
+      "typeMedian": {
+        "D": 350000,
+        "S": 235000,
+        "T": 230000,
+        "F": 124000
+      }
+    },
+    {
+      "area": "Saltwell",
+      "medianPrice": 165000,
+      "sales": 307,
+      "radiusKm": 1.5,
+      "flatShare": 35,
+      "typeShare": {
+        "detached": 6,
+        "semi": 25,
+        "terraced": 34,
+        "flat": 35
+      },
+      "typeMedian": {
+        "D": 320000,
+        "S": 250000,
+        "T": 200000,
+        "F": 100000
+      }
+    },
+    {
+      "area": "Felling",
+      "medianPrice": 144000,
+      "sales": 182,
+      "radiusKm": 1.5,
+      "flatShare": 19,
+      "typeShare": {
+        "detached": 6,
+        "semi": 46,
+        "terraced": 30,
+        "flat": 19
+      },
+      "typeMedian": {
+        "D": 258000,
+        "S": 160000,
+        "T": 131000,
+        "F": 94000
+      }
+    },
+    {
+      "area": "Whickham",
+      "medianPrice": 190000,
+      "sales": 158,
+      "radiusKm": 1.5,
+      "flatShare": 15,
+      "typeShare": {
+        "detached": 18,
+        "semi": 38,
+        "terraced": 29,
+        "flat": 15
+      },
+      "typeMedian": {
+        "D": 382000,
+        "S": 218000,
+        "T": 163000,
+        "F": 109000
+      }
+    },
+    {
+      "area": "Dunston",
+      "medianPrice": 163000,
+      "sales": 187,
+      "radiusKm": 1.5,
+      "flatShare": 21,
+      "typeShare": {
+        "detached": 8,
+        "semi": 30,
+        "terraced": 41,
+        "flat": 21
+      },
+      "typeMedian": {
+        "D": 326000,
+        "S": 164000,
+        "T": 175000,
+        "F": 120000
+      }
+    },
+    {
+      "area": "Blaydon",
+      "medianPrice": 150000,
+      "sales": 170,
+      "radiusKm": 1.5,
+      "flatShare": 9,
+      "typeShare": {
+        "detached": 14,
+        "semi": 27,
+        "terraced": 49,
+        "flat": 9
+      },
+      "typeMedian": {
+        "D": 296000,
+        "S": 180000,
+        "T": 140000,
+        "F": 89000
+      }
+    },
+    {
+      "area": "Ryton",
+      "medianPrice": 205000,
+      "sales": 138,
+      "radiusKm": 1.5,
+      "flatShare": 6,
+      "typeShare": {
+        "detached": 22,
+        "semi": 35,
+        "terraced": 38,
+        "flat": 6
+      },
+      "typeMedian": {
+        "D": 320000,
+        "S": 225000,
+        "T": 168000,
+        "F": 94000
+      }
+    },
+    {
+      "area": "Birtley",
+      "medianPrice": 170000,
+      "sales": 139,
+      "radiusKm": 1.5,
+      "flatShare": 5,
+      "typeShare": {
+        "detached": 23,
+        "semi": 35,
+        "terraced": 37,
+        "flat": 5
+      },
+      "typeMedian": {
+        "D": 305000,
+        "S": 200000,
+        "T": 135000,
+        "F": 57000
+      }
+    },
+    {
+      "area": "South Shields",
+      "medianPrice": 145000,
+      "sales": 275,
+      "radiusKm": 1.5,
+      "flatShare": 44,
+      "typeShare": {
+        "detached": 2,
+        "semi": 9,
+        "terraced": 45,
+        "flat": 44
+      },
+      "typeMedian": {
+        "D": 275000,
+        "S": 211000,
+        "T": 169000,
+        "F": 114000
+      }
+    },
+    {
+      "area": "Westoe",
+      "medianPrice": 161000,
+      "sales": 308,
+      "radiusKm": 1.5,
+      "flatShare": 26,
+      "typeShare": {
+        "detached": 2,
+        "semi": 30,
+        "terraced": 42,
+        "flat": 26
+      },
+      "typeMedian": {
+        "D": 350000,
+        "S": 228000,
+        "T": 165000,
+        "F": 92000
+      }
+    },
+    {
+      "area": "Cleadon",
+      "medianPrice": 275000,
+      "sales": 75,
+      "radiusKm": 1.5,
+      "flatShare": 19,
+      "typeShare": {
+        "detached": 23,
+        "semi": 47,
+        "terraced": 12,
+        "flat": 19
+      },
+      "typeMedian": {
+        "D": 550000,
+        "S": 275000,
+        "T": 270000,
+        "F": 81000
+      }
+    },
+    {
+      "area": "Whitburn",
+      "medianPrice": 251000,
+      "sales": 64,
+      "radiusKm": 1.5,
+      "flatShare": 8,
+      "typeShare": {
+        "detached": 23,
+        "semi": 42,
+        "terraced": 27,
+        "flat": 8
+      },
+      "typeMedian": {
+        "D": 550000,
+        "S": 220000,
+        "T": 194000,
+        "F": 285000
+      }
+    },
+    {
+      "area": "East Boldon",
+      "medianPrice": 220000,
+      "sales": 117,
+      "radiusKm": 1.5,
+      "flatShare": 9,
+      "typeShare": {
+        "detached": 14,
+        "semi": 52,
+        "terraced": 26,
+        "flat": 9
+      },
+      "typeMedian": {
+        "D": 428000,
+        "S": 240000,
+        "T": 197000,
+        "F": 144000
+      }
+    },
+    {
+      "area": "Jarrow",
+      "medianPrice": 151000,
+      "sales": 157,
+      "radiusKm": 1.5,
+      "flatShare": 17,
+      "typeShare": {
+        "detached": 10,
+        "semi": 32,
+        "terraced": 41,
+        "flat": 17
+      },
+      "typeMedian": {
+        "D": 255000,
+        "S": 185000,
+        "T": 138000,
+        "F": 74000
+      }
+    },
+    {
+      "area": "Hebburn",
+      "medianPrice": 162000,
+      "sales": 242,
+      "radiusKm": 1.5,
+      "flatShare": 15,
+      "typeShare": {
+        "detached": 13,
+        "semi": 37,
+        "terraced": 35,
+        "flat": 15
+      },
+      "typeMedian": {
+        "D": 285000,
+        "S": 177000,
+        "T": 150000,
+        "F": 91000
+      }
+    },
+    {
+      "area": "Sunderland City Centre",
+      "medianPrice": 120000,
+      "sales": 249,
+      "radiusKm": 1.5,
+      "flatShare": 24,
+      "typeShare": {
+        "detached": 3,
+        "semi": 13,
+        "terraced": 59,
+        "flat": 24
+      },
+      "typeMedian": {
+        "D": 240000,
+        "S": 162000,
+        "T": 126000,
+        "F": 68000
+      }
+    },
+    {
+      "area": "Ashbrooke",
+      "medianPrice": 142000,
+      "sales": 322,
+      "radiusKm": 1.5,
+      "flatShare": 18,
+      "typeShare": {
+        "detached": 5,
+        "semi": 31,
+        "terraced": 45,
+        "flat": 18
+      },
+      "typeMedian": {
+        "D": 335000,
+        "S": 210000,
+        "T": 131000,
+        "F": 78000
+      }
+    },
+    {
+      "area": "Roker",
+      "medianPrice": 178000,
+      "sales": 252,
+      "radiusKm": 1.5,
+      "flatShare": 8,
+      "typeShare": {
+        "detached": 4,
+        "semi": 31,
+        "terraced": 57,
+        "flat": 8
+      },
+      "typeMedian": {
+        "D": 416000,
+        "S": 250000,
+        "T": 160000,
+        "F": 135000
+      }
+    },
+    {
+      "area": "Seaburn",
+      "medianPrice": 220000,
+      "sales": 174,
+      "radiusKm": 1.5,
+      "flatShare": 5,
+      "typeShare": {
+        "detached": 6,
+        "semi": 39,
+        "terraced": 51,
+        "flat": 5
+      },
+      "typeMedian": {
+        "D": 480000,
+        "S": 267000,
+        "T": 170000,
+        "F": 170000
+      }
+    },
+    {
+      "area": "Fulwell",
+      "medianPrice": 194000,
+      "sales": 229,
+      "radiusKm": 1.5,
+      "flatShare": 6,
+      "typeShare": {
+        "detached": 5,
+        "semi": 40,
+        "terraced": 50,
+        "flat": 6
+      },
+      "typeMedian": {
+        "D": 430000,
+        "S": 250000,
+        "T": 168000,
+        "F": 125000
+      }
+    },
+    {
+      "area": "High Barnes",
+      "medianPrice": 138000,
+      "sales": 349,
+      "radiusKm": 1.5,
+      "flatShare": 3,
+      "typeShare": {
+        "detached": 6,
+        "semi": 43,
+        "terraced": 48,
+        "flat": 3
+      },
+      "typeMedian": {
+        "D": 265000,
+        "S": 156000,
+        "T": 121000,
+        "F": 65000
+      }
+    },
+    {
+      "area": "Southwick",
+      "medianPrice": 146000,
+      "sales": 169,
+      "radiusKm": 1.5,
+      "flatShare": 4,
+      "typeShare": {
+        "detached": 8,
+        "semi": 33,
+        "terraced": 55,
+        "flat": 4
+      },
+      "typeMedian": {
+        "D": 259000,
+        "S": 186000,
+        "T": 112000,
+        "F": 80000
+      }
+    },
+    {
+      "area": "Doxford Park",
+      "medianPrice": 200000,
+      "sales": 116,
+      "radiusKm": 1.5,
+      "flatShare": 11,
+      "typeShare": {
+        "detached": 25,
+        "semi": 57,
+        "terraced": 7,
+        "flat": 11
+      },
+      "typeMedian": {
+        "D": 318000,
+        "S": 197000,
+        "T": 113000,
+        "F": 64000
+      }
+    },
+    {
+      "area": "Washington",
+      "medianPrice": 140000,
+      "sales": 202,
+      "radiusKm": 1.5,
+      "flatShare": 12,
+      "typeShare": {
+        "detached": 9,
+        "semi": 35,
+        "terraced": 44,
+        "flat": 12
+      },
+      "typeMedian": {
+        "D": 247000,
+        "S": 165000,
+        "T": 130000,
+        "F": 75000
+      }
+    },
+    {
+      "area": "Houghton-le-Spring",
+      "medianPrice": 147000,
+      "sales": 158,
+      "radiusKm": 1.5,
+      "flatShare": 2,
+      "typeShare": {
+        "detached": 18,
+        "semi": 45,
+        "terraced": 35,
+        "flat": 2
+      },
+      "typeMedian": {
+        "D": 235000,
+        "S": 150000,
+        "T": 105000,
+        "F": null
+      }
+    },
+    {
+      "area": "Hetton-le-Hole",
+      "medianPrice": 135000,
+      "sales": 144,
+      "radiusKm": 1.5,
+      "flatShare": 1,
+      "typeShare": {
+        "detached": 22,
+        "semi": 31,
+        "terraced": 47,
+        "flat": 1
+      },
+      "typeMedian": {
+        "D": 231000,
+        "S": 163000,
+        "T": 95000,
+        "F": null
+      }
+    },
+    {
+      "area": "Ponteland",
+      "medianPrice": 303000,
+      "sales": 86,
+      "radiusKm": 1.5,
+      "flatShare": 34,
+      "typeShare": {
+        "detached": 33,
+        "semi": 23,
+        "terraced": 10,
+        "flat": 34
+      },
+      "typeMedian": {
+        "D": 500000,
+        "S": 318000,
+        "T": 269000,
+        "F": 176000
+      }
+    },
+    {
+      "area": "Morpeth",
+      "medianPrice": 255000,
+      "sales": 239,
+      "radiusKm": 1.5,
+      "flatShare": 17,
+      "typeShare": {
+        "detached": 26,
+        "semi": 32,
+        "terraced": 26,
+        "flat": 17
+      },
+      "typeMedian": {
+        "D": 440000,
+        "S": 250000,
+        "T": 195000,
+        "F": 152000
+      }
+    },
+    {
+      "area": "Cramlington",
+      "medianPrice": 179000,
+      "sales": 274,
+      "radiusKm": 1.5,
+      "flatShare": 7,
+      "typeShare": {
+        "detached": 21,
+        "semi": 35,
+        "terraced": 37,
+        "flat": 7
+      },
+      "typeMedian": {
+        "D": 314000,
+        "S": 180000,
+        "T": 160000,
+        "F": 86000
+      }
+    },
+    {
+      "area": "Blyth",
+      "medianPrice": 123000,
+      "sales": 205,
+      "radiusKm": 1.5,
+      "flatShare": 14,
+      "typeShare": {
+        "detached": 8,
+        "semi": 32,
+        "terraced": 46,
+        "flat": 14
+      },
+      "typeMedian": {
+        "D": 216000,
+        "S": 144000,
+        "T": 109000,
+        "F": 66000
+      }
+    },
+    {
+      "area": "Hexham",
+      "medianPrice": 285000,
+      "sales": 143,
+      "radiusKm": 1.5,
+      "flatShare": 18,
+      "typeShare": {
+        "detached": 30,
+        "semi": 22,
+        "terraced": 30,
+        "flat": 18
+      },
+      "typeMedian": {
+        "D": 450000,
+        "S": 275000,
+        "T": 240000,
+        "F": 156000
+      }
+    },
+    {
+      "area": "Prudhoe",
+      "medianPrice": 176000,
+      "sales": 143,
+      "radiusKm": 1.5,
+      "flatShare": 8,
+      "typeShare": {
+        "detached": 28,
+        "semi": 38,
+        "terraced": 27,
+        "flat": 8
+      },
+      "typeMedian": {
+        "D": 305000,
+        "S": 166000,
+        "T": 149000,
+        "F": 90000
+      }
+    },
+    {
+      "area": "Durham City Centre",
+      "medianPrice": 319000,
+      "sales": 104,
+      "radiusKm": 1.5,
+      "flatShare": 22,
+      "typeShare": {
+        "detached": 21,
+        "semi": 22,
+        "terraced": 35,
+        "flat": 22
+      },
+      "typeMedian": {
+        "D": 440000,
+        "S": 325000,
+        "T": 336000,
+        "F": 220000
+      }
+    },
+    {
+      "area": "Chester-le-Street",
+      "medianPrice": 140000,
+      "sales": 193,
+      "radiusKm": 1.5,
+      "flatShare": 14,
+      "typeShare": {
+        "detached": 9,
+        "semi": 37,
+        "terraced": 40,
+        "flat": 14
+      },
+      "typeMedian": {
+        "D": 405000,
+        "S": 180000,
+        "T": 122000,
+        "F": 90000
+      }
+    },
+    {
+      "area": "Consett",
+      "medianPrice": 140000,
+      "sales": 243,
+      "radiusKm": 1.5,
+      "flatShare": 1,
+      "typeShare": {
+        "detached": 19,
+        "semi": 29,
+        "terraced": 50,
+        "flat": 1
+      },
+      "typeMedian": {
+        "D": 280000,
+        "S": 155000,
+        "T": 111000,
+        "F": null
+      }
+    }
+  ]
+}

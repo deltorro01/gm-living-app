@@ -1,0 +1,622 @@
+{
+  "Newcastle City Centre": {
+    "src": "/images/areas/newcastle/newcastle-city-centre.jpg",
+    "width": 960,
+    "height": 717,
+    "author": "Harry Mitchell",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Emerson_Chambers,_Blackett_Street,_Newcastle_(08).JPG",
+    "alt": "Newcastle City Centre: Emerson Chambers, an art nouveau shop building on Blackett Street, Newcastle upon Tyne, and ho…"
+  },
+  "Ouseburn": {
+    "src": "/images/areas/newcastle/ouseburn.jpg",
+    "width": 960,
+    "height": 720,
+    "author": "Andrew Curtis",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Lime_Street_slipway,_Ouseburn_-_geograph.org.uk_-_1777677.jpg",
+    "alt": "Lime Street slipway, Ouseburn In the late C19th, this was one of the busiest sites of lower Ouseburn"
+  },
+  "Jesmond": {
+    "src": "/images/areas/newcastle/jesmond.jpg",
+    "width": 960,
+    "height": 720,
+    "author": "Paul Gillett",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Osborne_Road,_Jesmond_-_geograph.org.uk_-_4482896.jpg",
+    "alt": "Osborne Road, Jesmond"
+  },
+  "Sandyford": {
+    "src": "/images/areas/newcastle/sandyford.jpg",
+    "width": 960,
+    "height": 641,
+    "author": "David Martin",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Houses_in_Starbeck_Avenue_-_geograph.org.uk_-_8106989.jpg",
+    "alt": "Sandyford: Houses in Starbeck Avenue"
+  },
+  "Heaton": {
+    "src": "/images/areas/newcastle/heaton.jpg",
+    "width": 960,
+    "height": 702,
+    "author": "habiloid",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Heaton_Road,_Heaton,_Newcastle_-_geograph.org.uk_-_7602891.jpg",
+    "alt": "Heaton Road, Heaton, Newcastle"
+  },
+  "Byker": {
+    "src": "/images/areas/newcastle/byker.jpg",
+    "width": 960,
+    "height": 640,
+    "author": "Eddytommy",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Raby_Street_85-105_1.jpg",
+    "alt": "Byker: Nos"
+  },
+  "Walker": {
+    "src": "/images/areas/newcastle/walker.jpg",
+    "width": 960,
+    "height": 726,
+    "author": "JThomas",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Scrogg_Road,_Walker_-_geograph.org.uk_-_7708558.jpg",
+    "alt": "Scrogg Road, Walker"
+  },
+  "Gosforth": {
+    "src": "/images/areas/newcastle/gosforth.jpg",
+    "width": 960,
+    "height": 720,
+    "author": "Graham Robson",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Site_of_former_council_offices,_Gosforth_-_geograph.org.uk_-_4797220.jpg",
+    "alt": "Site of former council offices, Gosforth"
+  },
+  "South Gosforth": {
+    "src": "/images/areas/newcastle/south-gosforth.jpg",
+    "width": 960,
+    "height": 720,
+    "author": "Graham Robson",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Church_Avenue,_Gosforth,_Newcastle_upon_Tyne_-_geograph.org.uk_-_6474338.jpg",
+    "alt": "South Gosforth: Church Avenue, Gosforth, Newcastle upon Tyne"
+  },
+  "Fenham": {
+    "src": "/images/areas/newcastle/fenham.jpg",
+    "width": 960,
+    "height": 703,
+    "author": "Barbara Carr",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Palm_Avenue_-_geograph.org.uk_-_3640537.jpg",
+    "alt": "Fenham: Palm Avenue"
+  },
+  "Benwell": {
+    "src": "/images/areas/newcastle/benwell.jpg",
+    "width": 960,
+    "height": 601,
+    "author": "Andrew Curtis",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:John_Marley_Centre,_Whickham_View,_Benwell_-_geograph.org.uk_-_2864842.jpg",
+    "alt": "John Marley Centre, Whickham View, Benwell"
+  },
+  "Elswick": {
+    "src": "/images/areas/newcastle/elswick.jpg",
+    "width": 960,
+    "height": 721,
+    "author": "Andrew Curtis",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:West_View,_Elswick_-_geograph.org.uk_-_2862769.jpg",
+    "alt": "West View, Elswick"
+  },
+  "Kenton": {
+    "src": "/images/areas/newcastle/kenton.jpg",
+    "width": 960,
+    "height": 720,
+    "author": "Graham Robson",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bideford_Road,_Kenton_-_geograph.org.uk_-_5683819.jpg",
+    "alt": "Bideford Road, Kenton"
+  },
+  "Westerhope": {
+    "src": "/images/areas/newcastle/westerhope.jpg",
+    "width": 960,
+    "height": 720,
+    "author": "Anthony Foster",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Westerhope_Village_Nursery_-_geograph.org.uk_-_2546862.jpg",
+    "alt": "Westerhope Village Nursery"
+  },
+  "Newburn": {
+    "src": "/images/areas/newcastle/newburn.jpg",
+    "width": 960,
+    "height": 720,
+    "author": "Andrew Curtis",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Warkworth_Crescent,_Newburn_-_geograph.org.uk_-_1976296.jpg",
+    "alt": "Warkworth Crescent, Newburn, near to Newburn, Newcastle Upon Tyne, Great Britain"
+  },
+  "Kingston Park": {
+    "src": "/images/areas/newcastle/kingston-park.jpg",
+    "width": 960,
+    "height": 720,
+    "author": "Phil Thirkell",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Woolsington_Grange_-_geograph.org.uk_-_7653702.jpg",
+    "alt": "Kingston Park: Woolsington Grange"
+  },
+  "Newcastle Great Park": {
+    "src": "/images/areas/newcastle/newcastle-great-park.jpg",
+    "width": 960,
+    "height": 720,
+    "author": "Graham Robson",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Elford_Avenue,_Newcastle_Great_Park_-_geograph.org.uk_-_5034981.jpg",
+    "alt": "Elford Avenue, Newcastle Great Park"
+  },
+  "Tynemouth": {
+    "src": "/images/areas/newcastle/tynemouth.jpg",
+    "width": 960,
+    "height": 640,
+    "author": "Michael Garlick",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tynemouth,_Front_Street_-_geograph.org.uk_-_7573184.jpg",
+    "alt": "Tynemouth: Front Street"
+  },
+  "North Shields": {
+    "src": "/images/areas/newcastle/north-shields.jpg",
+    "width": 960,
+    "height": 720,
+    "author": "Andrew Curtis",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Saville_Street,_North_Shields_-_geograph.org.uk_-_3592444.jpg",
+    "alt": "Saville Street, North Shields"
+  },
+  "Cullercoats": {
+    "src": "/images/areas/newcastle/cullercoats.jpg",
+    "width": 960,
+    "height": 720,
+    "author": "Anthony Foster",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Long_Sands,_Tynemouth_-_geograph.org.uk_-_2029072.jpg",
+    "alt": "Cullercoats: Long Sands, Tynemouth"
+  },
+  "Whitley Bay": {
+    "src": "/images/areas/newcastle/whitley-bay.jpg",
+    "width": 960,
+    "height": 623,
+    "author": "Gordon Hatton",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Along_the_sea_front_at_Whitley_Bay_(geograph_5956423).jpg",
+    "alt": "Whitley Bay: A few people braving the elements on an October day of high temperatures but also rain"
+  },
+  "Monkseaton": {
+    "src": "/images/areas/newcastle/monkseaton.jpg",
+    "width": 960,
+    "height": 720,
+    "author": "Bill Henderson",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Black_Horse_Public_House,_Monkseaton_-_geograph.org.uk_-_2989068.jpg",
+    "alt": "The Black Horse Public House, Monkseaton"
+  },
+  "Wallsend": {
+    "src": "/images/areas/newcastle/wallsend.jpg",
+    "width": 960,
+    "height": 720,
+    "author": "Gerald England",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Market_Woman_(geograph_7349752).jpg",
+    "alt": "Wallsend: Market Woman"
+  },
+  "Killingworth": {
+    "src": "/images/areas/newcastle/killingworth.jpg",
+    "width": 960,
+    "height": 720,
+    "author": "Darren Haddock",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pillars_and_entrance_to_Killingworth_Shopping_Centre_-_geograph.org.uk_-_8355056.jpg",
+    "alt": "Pillars and entrance to Killingworth Shopping Centre"
+  },
+  "Longbenton": {
+    "src": "/images/areas/newcastle/longbenton.jpg",
+    "width": 960,
+    "height": 720,
+    "author": "Graham Robson",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Shops,_Station_Road_North,_Forest_Hall_-_geograph.org.uk_-_5114833.jpg",
+    "alt": "Longbenton: Shops, Station Road North, Forest Hall"
+  },
+  "Forest Hall": {
+    "src": "/images/areas/newcastle/forest-hall.jpg",
+    "width": 960,
+    "height": 720,
+    "author": "Andrew Tryon",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Station_Road_in_Forest_Hall,_late_on_a_summer_evening_-_geograph.org.uk_-_3664074.jpg",
+    "alt": "Station Road in Forest Hall, late on a summer evening"
+  },
+  "Gateshead Town Centre": {
+    "src": "/images/areas/newcastle/gateshead-town-centre.jpg",
+    "width": 960,
+    "height": 636,
+    "author": "Pauline E",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Regent_Terrace,_Gateshead_-_geograph.org.uk_-_3709877.jpg",
+    "alt": "Gateshead Town Centre: Regent Terrace, Gateshead"
+  },
+  "Low Fell": {
+    "src": "/images/areas/newcastle/low-fell.jpg",
+    "width": 960,
+    "height": 720,
+    "author": "Roger Cornfoot",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Shops_on_Old_Durham_Road_-_geograph.org.uk_-_6989364.jpg",
+    "alt": "Low Fell: Shops on Old Durham Road"
+  },
+  "Saltwell": {
+    "src": "/images/areas/newcastle/saltwell.jpg",
+    "width": 960,
+    "height": 720,
+    "author": "Robert Graham",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:View_across_the_lake_at_Saltwell_Park_-_geograph.org.uk_-_6334659.jpg",
+    "alt": "View across the lake at Saltwell Park"
+  },
+  "Felling": {
+    "src": "/images/areas/newcastle/felling.jpg",
+    "width": 960,
+    "height": 720,
+    "author": "Andrew Curtis",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Split_Crow_Road,_Felling,_Tyne_and_Wear_(geograph_1965896).jpg",
+    "alt": "View into Felling high street from Split Crow Road"
+  },
+  "Whickham": {
+    "src": "/images/areas/newcastle/whickham.jpg",
+    "width": 960,
+    "height": 720,
+    "author": "Dave Kelly",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Whickham,_St_Mary_-_geograph.org.uk_-_5505912.jpg",
+    "alt": "Whickham, St Mary"
+  },
+  "Dunston": {
+    "src": "/images/areas/newcastle/dunston.jpg",
+    "width": 960,
+    "height": 600,
+    "author": "Andrew Curtis",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Apartment_block,_Tynemouth_Pass_-_geograph.org.uk_-_3397076.jpg",
+    "alt": "Dunston: Apartment block, Tynemouth Pass"
+  },
+  "Blaydon": {
+    "src": "/images/areas/newcastle/blaydon.jpg",
+    "width": 960,
+    "height": 720,
+    "author": "Robert Graham",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:St_Cuthbert%27s_Church,_Blaydon_-_geograph.org.uk_-_3262853.jpg",
+    "alt": "St Cuthbert's Church, Blaydon"
+  },
+  "Ryton": {
+    "src": "/images/areas/newcastle/ryton.jpg",
+    "width": 960,
+    "height": 720,
+    "author": "Bill Henderson",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Ryton_Hotel_-_geograph.org.uk_-_1720302.jpg",
+    "alt": "The Ryton Hotel"
+  },
+  "Birtley": {
+    "src": "/images/areas/newcastle/birtley.jpg",
+    "width": 960,
+    "height": 576,
+    "author": "Roger Templeman",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Hanlon,_hotel_on_east_side_of_Durham_Road_-_geograph.org.uk_-_7288801.jpg",
+    "alt": "Birtley: The Hanlon, hotel on east side of Durham Road"
+  },
+  "South Shields": {
+    "src": "/images/areas/newcastle/south-shields.jpg",
+    "width": 960,
+    "height": 720,
+    "author": "Nick-D",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pedestrianised_section_of_Mile_End_Road_in_South_Shields_September_2022.jpg",
+    "alt": "A pedestrianised section of Mile End Road in South Shields"
+  },
+  "Westoe": {
+    "src": "/images/areas/newcastle/westoe.jpg",
+    "width": 960,
+    "height": 720,
+    "author": "Nigel Thompson",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Leafy_suburb,_Westoe_Village_-_geograph.org.uk_-_8100138.jpg",
+    "alt": "Leafy suburb, Westoe Village"
+  },
+  "Cleadon": {
+    "src": "/images/areas/newcastle/cleadon.jpg",
+    "width": 960,
+    "height": 720,
+    "author": "Christine Johnstone",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Front_Street,_Cleadon_-_geograph.org.uk_-_5301600.jpg",
+    "alt": "Front Street, Cleadon"
+  },
+  "Whitburn": {
+    "src": "/images/areas/newcastle/whitburn.jpg",
+    "width": 960,
+    "height": 789,
+    "author": "JThomas",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Post_office_and_shops_on_East_Street,_Whitburn_-_geograph.org.uk_-_5887409.jpg",
+    "alt": "Post office and shops on East Street, Whitburn"
+  },
+  "East Boldon": {
+    "src": "/images/areas/newcastle/east-boldon.jpg",
+    "width": 960,
+    "height": 720,
+    "author": "Christine Johnstone",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Trees_along_the_east_side_of_Gordon_Drive_-_geograph.org.uk_-_5303176.jpg",
+    "alt": "East Boldon: Trees along the east side of Gordon Drive"
+  },
+  "Jarrow": {
+    "src": "/images/areas/newcastle/jarrow.jpg",
+    "width": 960,
+    "height": 720,
+    "author": "Andrew Curtis",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Grange_Road,_Jarrow_-_geograph.org.uk_-_1967899.jpg",
+    "alt": "Grange Road, Jarrow"
+  },
+  "Hebburn": {
+    "src": "/images/areas/newcastle/hebburn.jpg",
+    "width": 960,
+    "height": 720,
+    "author": "Ian S",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Roadhouse_on_Victoria_Road_West,_Hebburn_-_geograph.org.uk_-_3323776.jpg",
+    "alt": "The Roadhouse on Victoria Road West, Hebburn"
+  },
+  "Sunderland City Centre": {
+    "src": "/images/areas/newcastle/sunderland-city-centre.jpg",
+    "width": 960,
+    "height": 720,
+    "author": "Reading Tom",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Planet_House._Solar_House_and_Astral_House.jpg",
+    "alt": "Sunderland City Centre: City centre high rises completed in 1969 for Sunderland City Council"
+  },
+  "Ashbrooke": {
+    "src": "/images/areas/newcastle/ashbrooke.jpg",
+    "width": 960,
+    "height": 720,
+    "author": "Malc McDonald",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Spring_colour_on_Tunstall_Road,_Sunderland_-_geograph.org.uk_-_6133452.jpg",
+    "alt": "Ashbrooke: Spring colour on Tunstall Road, Sunderland"
+  },
+  "Roker": {
+    "src": "/images/areas/newcastle/roker.jpg",
+    "width": 960,
+    "height": 720,
+    "author": "Sunderland Renaissance",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:RokerBeach2020.jpg",
+    "alt": "Roker beach, July 2020"
+  },
+  "Seaburn": {
+    "src": "/images/areas/newcastle/seaburn.jpg",
+    "width": 960,
+    "height": 640,
+    "author": "Steve Daniels",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Whitburn_Road_in_Seaburn_-_geograph.org.uk_-_2856861.jpg",
+    "alt": "Whitburn Road in Seaburn"
+  },
+  "Fulwell": {
+    "src": "/images/areas/newcastle/fulwell.jpg",
+    "width": 960,
+    "height": 670,
+    "author": "Mel Towler",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:17_Dovedale_Road,_Seaburn_-_geograph.org.uk_-_7513317.jpg",
+    "alt": "Fulwell: 17 Dovedale Road, Seaburn"
+  },
+  "High Barnes": {
+    "src": "/images/areas/newcastle/high-barnes.jpg",
+    "width": 960,
+    "height": 720,
+    "author": "Robert Graham",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Heavy_traffic_on_Chester_Road_-_geograph.org.uk_-_5228846.jpg",
+    "alt": "High Barnes: Heavy traffic on Chester Road"
+  },
+  "Southwick": {
+    "src": "/images/areas/newcastle/southwick.jpg",
+    "width": 960,
+    "height": 720,
+    "author": "Stanley John James",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Holy_Trinity_easternmost_side.jpg",
+    "alt": "Southwick: Church of Holy Trinity .mw-parser-output .messagebox{margin:4px 0;width:auto;border-collapse:collapse;bord…"
+  },
+  "Doxford Park": {
+    "src": "/images/areas/newcastle/doxford-park.jpg",
+    "width": 960,
+    "height": 720,
+    "author": "Clive Nicholson",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bridleway_at_Doxford_International_Business_Park_-_geograph.org.uk_-_3878871.jpg",
+    "alt": "Doxford Park: Bridleway at Doxford International Business Park"
+  },
+  "Washington": {
+    "src": "/images/areas/newcastle/washington.jpg",
+    "width": 960,
+    "height": 720,
+    "author": "PJMarriott",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Washington_Hall_-_panoramio_(1).jpg",
+    "alt": "Washington Hall"
+  },
+  "Houghton-le-Spring": {
+    "src": "/images/areas/newcastle/houghton-le-spring.jpg",
+    "width": 960,
+    "height": 720,
+    "author": "Richard Vince",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Newbottle_Street,_Houghton_le_Spring_-_geograph.org.uk_-_8395131.jpg",
+    "alt": "Houghton-le-Spring: Newbottle Street, Houghton le Spring"
+  },
+  "Hetton-le-Hole": {
+    "src": "/images/areas/newcastle/hetton-le-hole.jpg",
+    "width": 960,
+    "height": 585,
+    "author": "Trevor Littlewood",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Garden_with_memorials_in_Hetton-Le-Hole_-_geograph.org.uk_-_6869782.jpg",
+    "alt": "Garden with memorials in Hetton-Le-Hole"
+  },
+  "Ponteland": {
+    "src": "/images/areas/newcastle/ponteland.jpg",
+    "width": 960,
+    "height": 521,
+    "author": "Paypwip",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ponteland.jpg",
+    "alt": "Centre of Ponteland"
+  },
+  "Morpeth": {
+    "src": "/images/areas/newcastle/morpeth.jpg",
+    "width": 960,
+    "height": 720,
+    "author": "Robert Graham",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:New_Market_Street,_Morpeth_-_geograph.org.uk_-_7582764.jpg",
+    "alt": "New Market Street, Morpeth"
+  },
+  "Cramlington": {
+    "src": "/images/areas/newcastle/cramlington.jpg",
+    "width": 960,
+    "height": 720,
+    "author": "Graham Robson",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Wetherspoon%27s,_Cramlington_-_geograph.org.uk_-_4954662.jpg",
+    "alt": "Wetherspoon's, Cramlington"
+  },
+  "Blyth": {
+    "src": "/images/areas/newcastle/blyth.jpg",
+    "width": 960,
+    "height": 720,
+    "author": "Graham Robson",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pavement_beside_Union_Street,_Blyth_-_geograph.org.uk_-_7511925.jpg",
+    "alt": "Pavement beside Union Street, Blyth"
+  },
+  "Hexham": {
+    "src": "/images/areas/newcastle/hexham.jpg",
+    "width": 960,
+    "height": 720,
+    "author": "Robert Graham",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Looking_down_Hallstile_Bank_-_geograph.org.uk_-_7275413.jpg",
+    "alt": "Hexham: Looking down Hallstile Bank"
+  },
+  "Prudhoe": {
+    "src": "/images/areas/newcastle/prudhoe.jpg",
+    "width": 960,
+    "height": 720,
+    "author": "Andrew Curtis",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Post_Office,_Front_Street,_Prudhoe_-_geograph.org.uk_-_2925161.jpg",
+    "alt": "Post Office, Front Street, Prudhoe"
+  },
+  "Durham City Centre": {
+    "src": "/images/areas/newcastle/durham-city-centre.jpg",
+    "width": 960,
+    "height": 659,
+    "author": "Robert Graham",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Quiet_morning_in_Durham_Market_Place_-_geograph.org.uk_-_7754201.jpg",
+    "alt": "Durham City Centre: Quiet morning in Durham Market Place"
+  },
+  "Chester-le-Street": {
+    "src": "/images/areas/newcastle/chester-le-street.jpg",
+    "width": 960,
+    "height": 716,
+    "author": "Stuart.renneberg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Chester_Burn_Railway_Viaduct,_Chester-le-Street.jpg",
+    "alt": "Chester-le-Street: Railway Viaduct Over Chester Burn .mw-parser-output .messagebox{margin:4px 0;width:auto;border-col…"
+  },
+  "Consett": {
+    "src": "/images/areas/newcastle/consett.jpg",
+    "width": 960,
+    "height": 720,
+    "author": "Robert Graham",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:A_snowbound_town_centre_in_Consett_-_geograph.org.uk_-_5698877.jpg",
+    "alt": "A snowbound town centre in Consett"
+  }
+}

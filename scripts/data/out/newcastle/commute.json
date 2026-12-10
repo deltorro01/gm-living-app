@@ -1,0 +1,1258 @@
+{
+  "source": "TravelWhiz GB Bus/Metro GTFS for the North East (from Bus Open Data and Traveline TNDS, including the Tyne and Wear Metro and Shields Ferry; CC BY 4.0) and the national rail timetable (Rail Delivery Group)",
+  "travelDate": "20261215",
+  "departTimes": [
+    "07:30",
+    "07:45",
+    "08:00",
+    "08:15",
+    "08:30"
+  ],
+  "cityCentre": {
+    "lat": 54.97421,
+    "lng": -1.61338,
+    "name": "Grey's Monument"
+  },
+  "results": [
+    {
+      "area": "Newcastle City Centre",
+      "doorToDoorMinutes": 0,
+      "onBoardMinutes": 0,
+      "accessStops": 198,
+      "byWorkLocation": {
+        "newcastle": {
+          "doorToDoorMinutes": 0,
+          "onBoardMinutes": 0
+        },
+        "sunderland": {
+          "doorToDoorMinutes": 37,
+          "onBoardMinutes": 31
+        },
+        "durham": {
+          "doorToDoorMinutes": 35,
+          "onBoardMinutes": 28
+        }
+      }
+    },
+    {
+      "area": "Ouseburn",
+      "doorToDoorMinutes": 14,
+      "onBoardMinutes": 4,
+      "accessStops": 120,
+      "byWorkLocation": {
+        "newcastle": {
+          "doorToDoorMinutes": 14,
+          "onBoardMinutes": 4
+        },
+        "sunderland": {
+          "doorToDoorMinutes": 53,
+          "onBoardMinutes": 40
+        },
+        "durham": {
+          "doorToDoorMinutes": 51,
+          "onBoardMinutes": 36
+        }
+      }
+    },
+    {
+      "area": "Jesmond",
+      "doorToDoorMinutes": 17,
+      "onBoardMinutes": 7,
+      "accessStops": 58,
+      "byWorkLocation": {
+        "newcastle": {
+          "doorToDoorMinutes": 17,
+          "onBoardMinutes": 7
+        },
+        "sunderland": {
+          "doorToDoorMinutes": 53,
+          "onBoardMinutes": 38
+        },
+        "durham": {
+          "doorToDoorMinutes": 52,
+          "onBoardMinutes": 36
+        }
+      }
+    },
+    {
+      "area": "Sandyford",
+      "doorToDoorMinutes": 13,
+      "onBoardMinutes": 5,
+      "accessStops": 109,
+      "byWorkLocation": {
+        "newcastle": {
+          "doorToDoorMinutes": 13,
+          "onBoardMinutes": 5
+        },
+        "sunderland": {
+          "doorToDoorMinutes": 53,
+          "onBoardMinutes": 37
+        },
+        "durham": {
+          "doorToDoorMinutes": 52,
+          "onBoardMinutes": 42
+        }
+      }
+    },
+    {
+      "area": "Heaton",
+      "doorToDoorMinutes": 22,
+      "onBoardMinutes": 12,
+      "accessStops": 110,
+      "byWorkLocation": {
+        "newcastle": {
+          "doorToDoorMinutes": 22,
+          "onBoardMinutes": 12
+        },
+        "sunderland": {
+          "doorToDoorMinutes": 61,
+          "onBoardMinutes": 49
+        },
+        "durham": {
+          "doorToDoorMinutes": 59,
+          "onBoardMinutes": 47
+        }
+      }
+    },
+    {
+      "area": "Byker",
+      "doorToDoorMinutes": 15,
+      "onBoardMinutes": 4,
+      "accessStops": 101,
+      "byWorkLocation": {
+        "newcastle": {
+          "doorToDoorMinutes": 15,
+          "onBoardMinutes": 4
+        },
+        "sunderland": {
+          "doorToDoorMinutes": 55,
+          "onBoardMinutes": 41
+        },
+        "durham": {
+          "doorToDoorMinutes": 52,
+          "onBoardMinutes": 37
+        }
+      }
+    },
+    {
+      "area": "Walker",
+      "doorToDoorMinutes": 21,
+      "onBoardMinutes": 17,
+      "accessStops": 103,
+      "byWorkLocation": {
+        "newcastle": {
+          "doorToDoorMinutes": 21,
+          "onBoardMinutes": 17
+        },
+        "sunderland": {
+          "doorToDoorMinutes": 59,
+          "onBoardMinutes": 52
+        },
+        "durham": {
+          "doorToDoorMinutes": 59,
+          "onBoardMinutes": 49
+        }
+      }
+    },
+    {
+      "area": "Gosforth",
+      "doorToDoorMinutes": 19,
+      "onBoardMinutes": 12,
+      "accessStops": 65,
+      "byWorkLocation": {
+        "newcastle": {
+          "doorToDoorMinutes": 19,
+          "onBoardMinutes": 12
+        },
+        "sunderland": {
+          "doorToDoorMinutes": 59,
+          "onBoardMinutes": 46
+        },
+        "durham": {
+          "doorToDoorMinutes": 57,
+          "onBoardMinutes": 47
+        }
+      }
+    },
+    {
+      "area": "South Gosforth",
+      "doorToDoorMinutes": 17,
+      "onBoardMinutes": 9,
+      "accessStops": 84,
+      "byWorkLocation": {
+        "newcastle": {
+          "doorToDoorMinutes": 17,
+          "onBoardMinutes": 9
+        },
+        "sunderland": {
+          "doorToDoorMinutes": 53,
+          "onBoardMinutes": 40
+        },
+        "durham": {
+          "doorToDoorMinutes": 52,
+          "onBoardMinutes": 39
+        }
+      }
+    },
+    {
+      "area": "Fenham",
+      "doorToDoorMinutes": 22,
+      "onBoardMinutes": 14,
+      "accessStops": 93,
+      "byWorkLocation": {
+        "newcastle": {
+          "doorToDoorMinutes": 22,
+          "onBoardMinutes": 14
+        },
+        "sunderland": {
+          "doorToDoorMinutes": 61,
+          "onBoardMinutes": 49
+        },
+        "durham": {
+          "doorToDoorMinutes": 57,
+          "onBoardMinutes": 43
+        }
+      }
+    },
+    {
+      "area": "Benwell",
+      "doorToDoorMinutes": 27,
+      "onBoardMinutes": 22,
+      "accessStops": 84,
+      "byWorkLocation": {
+        "newcastle": {
+          "doorToDoorMinutes": 27,
+          "onBoardMinutes": 22
+        },
+        "sunderland": {
+          "doorToDoorMinutes": 61,
+          "onBoardMinutes": 54
+        },
+        "durham": {
+          "doorToDoorMinutes": 59,
+          "onBoardMinutes": 49
+        }
+      }
+    },
+    {
+      "area": "Elswick",
+      "doorToDoorMinutes": 18,
+      "onBoardMinutes": 11,
+      "accessStops": 92,
+      "byWorkLocation": {
+        "newcastle": {
+          "doorToDoorMinutes": 18,
+          "onBoardMinutes": 11
+        },
+        "sunderland": {
+          "doorToDoorMinutes": 49,
+          "onBoardMinutes": 40
+        },
+        "durham": {
+          "doorToDoorMinutes": 47,
+          "onBoardMinutes": 36
+        }
+      }
+    },
+    {
+      "area": "Kenton",
+      "doorToDoorMinutes": 30,
+      "onBoardMinutes": 22,
+      "accessStops": 89,
+      "byWorkLocation": {
+        "newcastle": {
+          "doorToDoorMinutes": 30,
+          "onBoardMinutes": 22
+        },
+        "sunderland": {
+          "doorToDoorMinutes": 69,
+          "onBoardMinutes": 54
+        },
+        "durham": {
+          "doorToDoorMinutes": 68,
+          "onBoardMinutes": 55
+        }
+      }
+    },
+    {
+      "area": "Westerhope",
+      "doorToDoorMinutes": 28,
+      "onBoardMinutes": 18,
+      "accessStops": 73,
+      "byWorkLocation": {
+        "newcastle": {
+          "doorToDoorMinutes": 28,
+          "onBoardMinutes": 18
+        },
+        "sunderland": {
+          "doorToDoorMinutes": 67,
+          "onBoardMinutes": 57
+        },
+        "durham": {
+          "doorToDoorMinutes": 67,
+          "onBoardMinutes": 56
+        }
+      }
+    },
+    {
+      "area": "Newburn",
+      "doorToDoorMinutes": 49,
+      "onBoardMinutes": 39,
+      "accessStops": 33,
+      "byWorkLocation": {
+        "newcastle": {
+          "doorToDoorMinutes": 49,
+          "onBoardMinutes": 39
+        },
+        "sunderland": {
+          "doorToDoorMinutes": 85,
+          "onBoardMinutes": 68
+        },
+        "durham": {
+          "doorToDoorMinutes": 79,
+          "onBoardMinutes": 67
+        }
+      }
+    },
+    {
+      "area": "Kingston Park",
+      "doorToDoorMinutes": 34,
+      "onBoardMinutes": 22,
+      "accessStops": 48,
+      "byWorkLocation": {
+        "newcastle": {
+          "doorToDoorMinutes": 34,
+          "onBoardMinutes": 22
+        },
+        "sunderland": {
+          "doorToDoorMinutes": 72,
+          "onBoardMinutes": 56
+        },
+        "durham": {
+          "doorToDoorMinutes": 73,
+          "onBoardMinutes": 58
+        }
+      }
+    },
+    {
+      "area": "Newcastle Great Park",
+      "doorToDoorMinutes": 39,
+      "onBoardMinutes": 21,
+      "accessStops": 39,
+      "byWorkLocation": {
+        "newcastle": {
+          "doorToDoorMinutes": 39,
+          "onBoardMinutes": 21
+        },
+        "sunderland": {
+          "doorToDoorMinutes": 75,
+          "onBoardMinutes": 53
+        },
+        "durham": {
+          "doorToDoorMinutes": 75,
+          "onBoardMinutes": 54
+        }
+      }
+    },
+    {
+      "area": "Tynemouth",
+      "doorToDoorMinutes": 34,
+      "onBoardMinutes": 24,
+      "accessStops": 42,
+      "byWorkLocation": {
+        "newcastle": {
+          "doorToDoorMinutes": 34,
+          "onBoardMinutes": 24
+        },
+        "sunderland": {
+          "doorToDoorMinutes": 76,
+          "onBoardMinutes": 66
+        },
+        "durham": {
+          "doorToDoorMinutes": 73,
+          "onBoardMinutes": 61
+        }
+      }
+    },
+    {
+      "area": "North Shields",
+      "doorToDoorMinutes": 34,
+      "onBoardMinutes": 21,
+      "accessStops": 79,
+      "byWorkLocation": {
+        "newcastle": {
+          "doorToDoorMinutes": 34,
+          "onBoardMinutes": 21
+        },
+        "sunderland": {
+          "doorToDoorMinutes": 72,
+          "onBoardMinutes": 50
+        },
+        "durham": {
+          "doorToDoorMinutes": 73,
+          "onBoardMinutes": 56
+        }
+      }
+    },
+    {
+      "area": "Cullercoats",
+      "doorToDoorMinutes": 40,
+      "onBoardMinutes": 27,
+      "accessStops": 39,
+      "byWorkLocation": {
+        "newcastle": {
+          "doorToDoorMinutes": 40,
+          "onBoardMinutes": 27
+        },
+        "sunderland": {
+          "doorToDoorMinutes": 83,
+          "onBoardMinutes": 65
+        },
+        "durham": {
+          "doorToDoorMinutes": 80,
+          "onBoardMinutes": 63
+        }
+      }
+    },
+    {
+      "area": "Whitley Bay",
+      "doorToDoorMinutes": 43,
+      "onBoardMinutes": 30,
+      "accessStops": 51,
+      "byWorkLocation": {
+        "newcastle": {
+          "doorToDoorMinutes": 43,
+          "onBoardMinutes": 30
+        },
+        "sunderland": {
+          "doorToDoorMinutes": 83,
+          "onBoardMinutes": 66
+        },
+        "durham": {
+          "doorToDoorMinutes": 80,
+          "onBoardMinutes": 63
+        }
+      }
+    },
+    {
+      "area": "Monkseaton",
+      "doorToDoorMinutes": 40,
+      "onBoardMinutes": 29,
+      "accessStops": 77,
+      "byWorkLocation": {
+        "newcastle": {
+          "doorToDoorMinutes": 40,
+          "onBoardMinutes": 29
+        },
+        "sunderland": {
+          "doorToDoorMinutes": 79,
+          "onBoardMinutes": 65
+        },
+        "durham": {
+          "doorToDoorMinutes": 73,
+          "onBoardMinutes": 59
+        }
+      }
+    },
+    {
+      "area": "Wallsend",
+      "doorToDoorMinutes": 19,
+      "onBoardMinutes": 12,
+      "accessStops": 70,
+      "byWorkLocation": {
+        "newcastle": {
+          "doorToDoorMinutes": 19,
+          "onBoardMinutes": 12
+        },
+        "sunderland": {
+          "doorToDoorMinutes": 59,
+          "onBoardMinutes": 49
+        },
+        "durham": {
+          "doorToDoorMinutes": 57,
+          "onBoardMinutes": 45
+        }
+      }
+    },
+    {
+      "area": "Killingworth",
+      "doorToDoorMinutes": 44,
+      "onBoardMinutes": 36,
+      "accessStops": 50,
+      "byWorkLocation": {
+        "newcastle": {
+          "doorToDoorMinutes": 44,
+          "onBoardMinutes": 36
+        },
+        "sunderland": {
+          "doorToDoorMinutes": 83,
+          "onBoardMinutes": 73
+        },
+        "durham": {
+          "doorToDoorMinutes": 80,
+          "onBoardMinutes": 69
+        }
+      }
+    },
+    {
+      "area": "Longbenton",
+      "doorToDoorMinutes": 34,
+      "onBoardMinutes": 24,
+      "accessStops": 55,
+      "byWorkLocation": {
+        "newcastle": {
+          "doorToDoorMinutes": 34,
+          "onBoardMinutes": 24
+        },
+        "sunderland": {
+          "doorToDoorMinutes": 71,
+          "onBoardMinutes": 58
+        },
+        "durham": {
+          "doorToDoorMinutes": 68,
+          "onBoardMinutes": 54
+        }
+      }
+    },
+    {
+      "area": "Forest Hall",
+      "doorToDoorMinutes": 40,
+      "onBoardMinutes": 32,
+      "accessStops": 55,
+      "byWorkLocation": {
+        "newcastle": {
+          "doorToDoorMinutes": 40,
+          "onBoardMinutes": 32
+        },
+        "sunderland": {
+          "doorToDoorMinutes": 79,
+          "onBoardMinutes": 68
+        },
+        "durham": {
+          "doorToDoorMinutes": 73,
+          "onBoardMinutes": 62
+        }
+      }
+    },
+    {
+      "area": "Gateshead Town Centre",
+      "doorToDoorMinutes": 11,
+      "onBoardMinutes": 4,
+      "accessStops": 119,
+      "byWorkLocation": {
+        "newcastle": {
+          "doorToDoorMinutes": 11,
+          "onBoardMinutes": 4
+        },
+        "sunderland": {
+          "doorToDoorMinutes": 37,
+          "onBoardMinutes": 27
+        },
+        "durham": {
+          "doorToDoorMinutes": 47,
+          "onBoardMinutes": 34
+        }
+      }
+    },
+    {
+      "area": "Low Fell",
+      "doorToDoorMinutes": 26,
+      "onBoardMinutes": 18,
+      "accessStops": 87,
+      "byWorkLocation": {
+        "newcastle": {
+          "doorToDoorMinutes": 26,
+          "onBoardMinutes": 18
+        },
+        "sunderland": {
+          "doorToDoorMinutes": 53,
+          "onBoardMinutes": 43
+        },
+        "durham": {
+          "doorToDoorMinutes": 54,
+          "onBoardMinutes": 41
+        }
+      }
+    },
+    {
+      "area": "Saltwell",
+      "doorToDoorMinutes": 28,
+      "onBoardMinutes": 16,
+      "accessStops": 99,
+      "byWorkLocation": {
+        "newcastle": {
+          "doorToDoorMinutes": 28,
+          "onBoardMinutes": 16
+        },
+        "sunderland": {
+          "doorToDoorMinutes": 57,
+          "onBoardMinutes": 42
+        },
+        "durham": {
+          "doorToDoorMinutes": 58,
+          "onBoardMinutes": 42
+        }
+      }
+    },
+    {
+      "area": "Felling",
+      "doorToDoorMinutes": 16,
+      "onBoardMinutes": 8,
+      "accessStops": 97,
+      "byWorkLocation": {
+        "newcastle": {
+          "doorToDoorMinutes": 16,
+          "onBoardMinutes": 8
+        },
+        "sunderland": {
+          "doorToDoorMinutes": 34,
+          "onBoardMinutes": 24
+        },
+        "durham": {
+          "doorToDoorMinutes": 47,
+          "onBoardMinutes": 33
+        }
+      }
+    },
+    {
+      "area": "Whickham",
+      "doorToDoorMinutes": 40,
+      "onBoardMinutes": 32,
+      "accessStops": 76,
+      "byWorkLocation": {
+        "newcastle": {
+          "doorToDoorMinutes": 40,
+          "onBoardMinutes": 32
+        },
+        "sunderland": {
+          "doorToDoorMinutes": 72,
+          "onBoardMinutes": 61
+        },
+        "durham": {
+          "doorToDoorMinutes": 73,
+          "onBoardMinutes": 61
+        }
+      }
+    },
+    {
+      "area": "Dunston",
+      "doorToDoorMinutes": 27,
+      "onBoardMinutes": 15,
+      "accessStops": 73,
+      "byWorkLocation": {
+        "newcastle": {
+          "doorToDoorMinutes": 27,
+          "onBoardMinutes": 15
+        },
+        "sunderland": {
+          "doorToDoorMinutes": 52,
+          "onBoardMinutes": 40
+        },
+        "durham": {
+          "doorToDoorMinutes": 47,
+          "onBoardMinutes": 33
+        }
+      }
+    },
+    {
+      "area": "Blaydon",
+      "doorToDoorMinutes": 34,
+      "onBoardMinutes": 24,
+      "accessStops": 67,
+      "byWorkLocation": {
+        "newcastle": {
+          "doorToDoorMinutes": 34,
+          "onBoardMinutes": 24
+        },
+        "sunderland": {
+          "doorToDoorMinutes": 60,
+          "onBoardMinutes": 46
+        },
+        "durham": {
+          "doorToDoorMinutes": 53,
+          "onBoardMinutes": 37
+        }
+      }
+    },
+    {
+      "area": "Ryton",
+      "doorToDoorMinutes": 50,
+      "onBoardMinutes": 41,
+      "accessStops": 30,
+      "byWorkLocation": {
+        "newcastle": {
+          "doorToDoorMinutes": 50,
+          "onBoardMinutes": 41
+        },
+        "sunderland": {
+          "doorToDoorMinutes": 79,
+          "onBoardMinutes": 70
+        },
+        "durham": {
+          "doorToDoorMinutes": 75,
+          "onBoardMinutes": 64
+        }
+      }
+    },
+    {
+      "area": "Birtley",
+      "doorToDoorMinutes": 41,
+      "onBoardMinutes": 35,
+      "accessStops": 69,
+      "byWorkLocation": {
+        "newcastle": {
+          "doorToDoorMinutes": 41,
+          "onBoardMinutes": 35
+        },
+        "sunderland": {
+          "doorToDoorMinutes": 70,
+          "onBoardMinutes": 57
+        },
+        "durham": {
+          "doorToDoorMinutes": 56,
+          "onBoardMinutes": 43
+        }
+      }
+    },
+    {
+      "area": "South Shields",
+      "doorToDoorMinutes": 39,
+      "onBoardMinutes": 31,
+      "accessStops": 89,
+      "byWorkLocation": {
+        "newcastle": {
+          "doorToDoorMinutes": 39,
+          "onBoardMinutes": 31
+        },
+        "sunderland": {
+          "doorToDoorMinutes": 49,
+          "onBoardMinutes": 33
+        },
+        "durham": {
+          "doorToDoorMinutes": 73,
+          "onBoardMinutes": 62
+        }
+      }
+    },
+    {
+      "area": "Westoe",
+      "doorToDoorMinutes": 47,
+      "onBoardMinutes": 43,
+      "accessStops": 111,
+      "byWorkLocation": {
+        "newcastle": {
+          "doorToDoorMinutes": 47,
+          "onBoardMinutes": 43
+        },
+        "sunderland": {
+          "doorToDoorMinutes": 36,
+          "onBoardMinutes": 25
+        },
+        "durham": {
+          "doorToDoorMinutes": 75,
+          "onBoardMinutes": 67
+        }
+      }
+    },
+    {
+      "area": "Cleadon",
+      "doorToDoorMinutes": 45,
+      "onBoardMinutes": 41,
+      "accessStops": 30,
+      "byWorkLocation": {
+        "newcastle": {
+          "doorToDoorMinutes": 45,
+          "onBoardMinutes": 41
+        },
+        "sunderland": {
+          "doorToDoorMinutes": 20,
+          "onBoardMinutes": 13
+        },
+        "durham": {
+          "doorToDoorMinutes": 72,
+          "onBoardMinutes": 64
+        }
+      }
+    },
+    {
+      "area": "Whitburn",
+      "doorToDoorMinutes": 53,
+      "onBoardMinutes": 48,
+      "accessStops": 29,
+      "byWorkLocation": {
+        "newcastle": {
+          "doorToDoorMinutes": 53,
+          "onBoardMinutes": 48
+        },
+        "sunderland": {
+          "doorToDoorMinutes": 27,
+          "onBoardMinutes": 19
+        },
+        "durham": {
+          "doorToDoorMinutes": 82,
+          "onBoardMinutes": 75
+        }
+      }
+    },
+    {
+      "area": "East Boldon",
+      "doorToDoorMinutes": 41,
+      "onBoardMinutes": 29,
+      "accessStops": 28,
+      "byWorkLocation": {
+        "newcastle": {
+          "doorToDoorMinutes": 41,
+          "onBoardMinutes": 29
+        },
+        "sunderland": {
+          "doorToDoorMinutes": 29,
+          "onBoardMinutes": 16
+        },
+        "durham": {
+          "doorToDoorMinutes": 70,
+          "onBoardMinutes": 53
+        }
+      }
+    },
+    {
+      "area": "Jarrow",
+      "doorToDoorMinutes": 29,
+      "onBoardMinutes": 20,
+      "accessStops": 57,
+      "byWorkLocation": {
+        "newcastle": {
+          "doorToDoorMinutes": 29,
+          "onBoardMinutes": 20
+        },
+        "sunderland": {
+          "doorToDoorMinutes": 50,
+          "onBoardMinutes": 38
+        },
+        "durham": {
+          "doorToDoorMinutes": 59,
+          "onBoardMinutes": 44
+        }
+      }
+    },
+    {
+      "area": "Hebburn",
+      "doorToDoorMinutes": 29,
+      "onBoardMinutes": 17,
+      "accessStops": 61,
+      "byWorkLocation": {
+        "newcastle": {
+          "doorToDoorMinutes": 29,
+          "onBoardMinutes": 17
+        },
+        "sunderland": {
+          "doorToDoorMinutes": 50,
+          "onBoardMinutes": 35
+        },
+        "durham": {
+          "doorToDoorMinutes": 59,
+          "onBoardMinutes": 41
+        }
+      }
+    },
+    {
+      "area": "Sunderland City Centre",
+      "doorToDoorMinutes": 41,
+      "onBoardMinutes": 34,
+      "accessStops": 145,
+      "byWorkLocation": {
+        "newcastle": {
+          "doorToDoorMinutes": 41,
+          "onBoardMinutes": 34
+        },
+        "sunderland": {
+          "doorToDoorMinutes": 0,
+          "onBoardMinutes": 0
+        },
+        "durham": {
+          "doorToDoorMinutes": 63,
+          "onBoardMinutes": 48
+        }
+      }
+    },
+    {
+      "area": "Ashbrooke",
+      "doorToDoorMinutes": 55,
+      "onBoardMinutes": 38,
+      "accessStops": 128,
+      "byWorkLocation": {
+        "newcastle": {
+          "doorToDoorMinutes": 55,
+          "onBoardMinutes": 38
+        },
+        "sunderland": {
+          "doorToDoorMinutes": 18,
+          "onBoardMinutes": 2
+        },
+        "durham": {
+          "doorToDoorMinutes": 69,
+          "onBoardMinutes": 48
+        }
+      }
+    },
+    {
+      "area": "Roker",
+      "doorToDoorMinutes": 51,
+      "onBoardMinutes": 31,
+      "accessStops": 84,
+      "byWorkLocation": {
+        "newcastle": {
+          "doorToDoorMinutes": 51,
+          "onBoardMinutes": 31
+        },
+        "sunderland": {
+          "doorToDoorMinutes": 25,
+          "onBoardMinutes": 9
+        },
+        "durham": {
+          "doorToDoorMinutes": 77,
+          "onBoardMinutes": 55
+        }
+      }
+    },
+    {
+      "area": "Seaburn",
+      "doorToDoorMinutes": 51,
+      "onBoardMinutes": 42,
+      "accessStops": 55,
+      "byWorkLocation": {
+        "newcastle": {
+          "doorToDoorMinutes": 51,
+          "onBoardMinutes": 42
+        },
+        "sunderland": {
+          "doorToDoorMinutes": 27,
+          "onBoardMinutes": 17
+        },
+        "durham": {
+          "doorToDoorMinutes": 80,
+          "onBoardMinutes": 67
+        }
+      }
+    },
+    {
+      "area": "Fulwell",
+      "doorToDoorMinutes": 43,
+      "onBoardMinutes": 34,
+      "accessStops": 80,
+      "byWorkLocation": {
+        "newcastle": {
+          "doorToDoorMinutes": 43,
+          "onBoardMinutes": 34
+        },
+        "sunderland": {
+          "doorToDoorMinutes": 20,
+          "onBoardMinutes": 7
+        },
+        "durham": {
+          "doorToDoorMinutes": 68,
+          "onBoardMinutes": 55
+        }
+      }
+    },
+    {
+      "area": "High Barnes",
+      "doorToDoorMinutes": 51,
+      "onBoardMinutes": 46,
+      "accessStops": 111,
+      "byWorkLocation": {
+        "newcastle": {
+          "doorToDoorMinutes": 51,
+          "onBoardMinutes": 46
+        },
+        "sunderland": {
+          "doorToDoorMinutes": 17,
+          "onBoardMinutes": 9
+        },
+        "durham": {
+          "doorToDoorMinutes": 69,
+          "onBoardMinutes": 63
+        }
+      }
+    },
+    {
+      "area": "Southwick",
+      "doorToDoorMinutes": 49,
+      "onBoardMinutes": 44,
+      "accessStops": 82,
+      "byWorkLocation": {
+        "newcastle": {
+          "doorToDoorMinutes": 49,
+          "onBoardMinutes": 44
+        },
+        "sunderland": {
+          "doorToDoorMinutes": 17,
+          "onBoardMinutes": 9
+        },
+        "durham": {
+          "doorToDoorMinutes": 71,
+          "onBoardMinutes": 65
+        }
+      }
+    },
+    {
+      "area": "Doxford Park",
+      "doorToDoorMinutes": 68,
+      "onBoardMinutes": 58,
+      "accessStops": 51,
+      "byWorkLocation": {
+        "newcastle": {
+          "doorToDoorMinutes": 68,
+          "onBoardMinutes": 58
+        },
+        "sunderland": {
+          "doorToDoorMinutes": 32,
+          "onBoardMinutes": 16
+        },
+        "durham": {
+          "doorToDoorMinutes": 54,
+          "onBoardMinutes": 40
+        }
+      }
+    },
+    {
+      "area": "Washington",
+      "doorToDoorMinutes": 45,
+      "onBoardMinutes": 35,
+      "accessStops": 57,
+      "byWorkLocation": {
+        "newcastle": {
+          "doorToDoorMinutes": 45,
+          "onBoardMinutes": 35
+        },
+        "sunderland": {
+          "doorToDoorMinutes": 51,
+          "onBoardMinutes": 38
+        },
+        "durham": {
+          "doorToDoorMinutes": 58,
+          "onBoardMinutes": 50
+        }
+      }
+    },
+    {
+      "area": "Houghton-le-Spring",
+      "doorToDoorMinutes": 60,
+      "onBoardMinutes": 53,
+      "accessStops": 63,
+      "byWorkLocation": {
+        "newcastle": {
+          "doorToDoorMinutes": 60,
+          "onBoardMinutes": 53
+        },
+        "sunderland": {
+          "doorToDoorMinutes": 34,
+          "onBoardMinutes": 23
+        },
+        "durham": {
+          "doorToDoorMinutes": 41,
+          "onBoardMinutes": 28
+        }
+      }
+    },
+    {
+      "area": "Hetton-le-Hole",
+      "doorToDoorMinutes": 72,
+      "onBoardMinutes": 65,
+      "accessStops": 48,
+      "byWorkLocation": {
+        "newcastle": {
+          "doorToDoorMinutes": 72,
+          "onBoardMinutes": 65
+        },
+        "sunderland": {
+          "doorToDoorMinutes": 55,
+          "onBoardMinutes": 41
+        },
+        "durham": {
+          "doorToDoorMinutes": 50,
+          "onBoardMinutes": 40
+        }
+      }
+    },
+    {
+      "area": "Ponteland",
+      "doorToDoorMinutes": 54,
+      "onBoardMinutes": 46,
+      "accessStops": 29,
+      "byWorkLocation": {
+        "newcastle": {
+          "doorToDoorMinutes": 54,
+          "onBoardMinutes": 46
+        },
+        "sunderland": {
+          "doorToDoorMinutes": 90,
+          "onBoardMinutes": 79
+        },
+        "durham": {
+          "doorToDoorMinutes": 91,
+          "onBoardMinutes": 77
+        }
+      }
+    },
+    {
+      "area": "Morpeth",
+      "doorToDoorMinutes": 54,
+      "onBoardMinutes": 35,
+      "accessStops": 49,
+      "byWorkLocation": {
+        "newcastle": {
+          "doorToDoorMinutes": 54,
+          "onBoardMinutes": 35
+        },
+        "sunderland": {
+          "doorToDoorMinutes": 80,
+          "onBoardMinutes": 56
+        },
+        "durham": {
+          "doorToDoorMinutes": 74,
+          "onBoardMinutes": 48
+        }
+      }
+    },
+    {
+      "area": "Cramlington",
+      "doorToDoorMinutes": 47,
+      "onBoardMinutes": 35,
+      "accessStops": 53,
+      "byWorkLocation": {
+        "newcastle": {
+          "doorToDoorMinutes": 47,
+          "onBoardMinutes": 35
+        },
+        "sunderland": {
+          "doorToDoorMinutes": 83,
+          "onBoardMinutes": 63
+        },
+        "durham": {
+          "doorToDoorMinutes": 73,
+          "onBoardMinutes": 45
+        }
+      }
+    },
+    {
+      "area": "Blyth",
+      "doorToDoorMinutes": 66,
+      "onBoardMinutes": 59,
+      "accessStops": 44,
+      "byWorkLocation": {
+        "newcastle": {
+          "doorToDoorMinutes": 66,
+          "onBoardMinutes": 59
+        },
+        "sunderland": {
+          "doorToDoorMinutes": 106,
+          "onBoardMinutes": 96
+        },
+        "durham": {
+          "doorToDoorMinutes": 105,
+          "onBoardMinutes": 93
+        }
+      }
+    },
+    {
+      "area": "Hexham",
+      "doorToDoorMinutes": 65,
+      "onBoardMinutes": 49,
+      "accessStops": 43,
+      "byWorkLocation": {
+        "newcastle": {
+          "doorToDoorMinutes": 65,
+          "onBoardMinutes": 49
+        },
+        "sunderland": {
+          "doorToDoorMinutes": 88,
+          "onBoardMinutes": 68
+        },
+        "durham": {
+          "doorToDoorMinutes": 83,
+          "onBoardMinutes": 60
+        }
+      }
+    },
+    {
+      "area": "Prudhoe",
+      "doorToDoorMinutes": 60,
+      "onBoardMinutes": 38,
+      "accessStops": 59,
+      "byWorkLocation": {
+        "newcastle": {
+          "doorToDoorMinutes": 60,
+          "onBoardMinutes": 38
+        },
+        "sunderland": {
+          "doorToDoorMinutes": 84,
+          "onBoardMinutes": 61
+        },
+        "durham": {
+          "doorToDoorMinutes": 77,
+          "onBoardMinutes": 51
+        }
+      }
+    },
+    {
+      "area": "Durham City Centre",
+      "doorToDoorMinutes": 39,
+      "onBoardMinutes": 20,
+      "accessStops": 59,
+      "byWorkLocation": {
+        "newcastle": {
+          "doorToDoorMinutes": 39,
+          "onBoardMinutes": 20
+        },
+        "sunderland": {
+          "doorToDoorMinutes": 57,
+          "onBoardMinutes": 43
+        },
+        "durham": {
+          "doorToDoorMinutes": 0,
+          "onBoardMinutes": 0
+        }
+      }
+    },
+    {
+      "area": "Chester-le-Street",
+      "doorToDoorMinutes": 41,
+      "onBoardMinutes": 23,
+      "accessStops": 82,
+      "byWorkLocation": {
+        "newcastle": {
+          "doorToDoorMinutes": 41,
+          "onBoardMinutes": 23
+        },
+        "sunderland": {
+          "doorToDoorMinutes": 60,
+          "onBoardMinutes": 45
+        },
+        "durham": {
+          "doorToDoorMinutes": 37,
+          "onBoardMinutes": 16
+        }
+      }
+    },
+    {
+      "area": "Consett",
+      "doorToDoorMinutes": 81,
+      "onBoardMinutes": 69,
+      "accessStops": 74,
+      "byWorkLocation": {
+        "newcastle": {
+          "doorToDoorMinutes": 81,
+          "onBoardMinutes": 69
+        },
+        "sunderland": {
+          "doorToDoorMinutes": 103,
+          "onBoardMinutes": 91
+        },
+        "durham": {
+          "doorToDoorMinutes": 69,
+          "onBoardMinutes": 45
+        }
+      }
+    }
+  ]
+}

@@ -126,9 +126,54 @@ export const CITIES = {
       page: "https://commons.wikimedia.org/wiki/File:Sheffield,_S3_-_Kelham_Island_-_geograph.org.uk_-_3200990.jpg",
     },
   },
+  newcastle: {
+    id: "newcastle",
+    name: "Newcastle",
+    region: "Tyne and Wear",
+    guideName: "Newcastle & Tyne and Wear", // page titles, e.g. "Best Areas in Newcastle & Tyne and Wear for Families"
+    path: "/newcastle",
+    pageFile: "newcastle.html",
+    centreLabel: "Newcastle city centre",
+    centrePoint: "Grey's Monument",
+    transitOperator: "Bus Open Data, Traveline and Rail Delivery Group",
+    transitModes: "bus, Metro or train",
+    transitModesPlural: "buses, the Metro or trains", // "time spent on buses, the Metro or trains"
+    mapCenter: [54.97, -1.6],
+    hasTram: true, // Tyne and Wear Metro: a station within 1 km of the area
+    tramLabel: "Metro station", // instead of "Tram stop" (see tramTerms)
+    tramPhrase: "Metro station", // "With a Metro station", "has a Metro station"
+    tramWord: "Metro",
+    subreddit: "NewcastleUponTyne", // "See what locals say" links on the area guides
+    // "Where do you work?" (see src/workLocation.js). The first is the default
+    // and matches centreLabel. Journey times are in each area's commuteMinutes.
+    workLocations: [
+      { id: "newcastle", name: "Newcastle city centre" },
+      { id: "sunderland", name: "Sunderland city centre" },
+      { id: "durham", name: "Durham city centre" },
+    ],
+    // The Newcastle City Centre area photo (credited there too).
+    homePhoto: {
+      src: "/images/areas/newcastle/newcastle-city-centre.jpg",
+      width: 960,
+      height: 717,
+      alt: "Emerson Chambers, an art nouveau building on Blackett Street, Newcastle city centre",
+      author: "Harry Mitchell",
+      licence: "CC BY-SA 3.0",
+      licenceUrl: "https://creativecommons.org/licenses/by-sa/3.0",
+      page: "https://commons.wikimedia.org/wiki/File:Emerson_Chambers,_Blackett_Street,_Newcastle_(08).JPG",
+    },
+  },
 };
 
 export const DEFAULT_CITY = "manchester";
+
+// What a city's light rail is called on the pages. Cities set tramLabel,
+// tramPhrase and tramWord only where it isn't a tram (Newcastle: the Tyne and
+// Wear Metro). stop: a label ("Tram stop"); phrase: mid-sentence ("a tram
+// stop"); word: the mode ("tram").
+export function tramTerms(city) {
+  return { stop: city?.tramLabel ?? "Tram stop", phrase: city?.tramPhrase ?? "tram stop", word: city?.tramWord ?? "tram" };
+}
 
 // Which city a page belongs to, from its web address.
 export function cityFromPath(pathname = "/") {

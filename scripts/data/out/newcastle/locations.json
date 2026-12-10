@@ -1,0 +1,443 @@
+[
+  {
+    "area": "Newcastle City Centre",
+    "borough": "Newcastle upon Tyne",
+    "lat": 54.97421,
+    "lng": -1.61338,
+    "matchType": "manual",
+    "note": "Grey's Monument, set from a postcode (NE1 7AL)"
+  },
+  {
+    "area": "Ouseburn",
+    "borough": "Newcastle upon Tyne",
+    "lat": 54.97328,
+    "lng": -1.59169,
+    "matchType": "manual",
+    "note": "Lime Street in the Ouseburn Valley, set from a postcode (no Ordnance Survey settlement point) (NE1 2AJ)"
+  },
+  {
+    "area": "Jesmond",
+    "borough": "Newcastle upon Tyne",
+    "lat": 54.99055,
+    "lng": -1.60441,
+    "matchType": "Suburban Area"
+  },
+  {
+    "area": "Sandyford",
+    "borough": "Newcastle upon Tyne",
+    "lat": 54.98123,
+    "lng": -1.59717,
+    "matchType": "manual",
+    "note": "OpenStreetMap's Sandyford point, set from a postcode (no Ordnance Survey settlement point) (NE2 1RJ)"
+  },
+  {
+    "area": "Heaton",
+    "borough": "Newcastle upon Tyne",
+    "lat": 54.98519,
+    "lng": -1.58219,
+    "matchType": "Suburban Area"
+  },
+  {
+    "area": "Byker",
+    "borough": "Newcastle upon Tyne",
+    "lat": 54.97214,
+    "lng": -1.57847,
+    "matchType": "Suburban Area"
+  },
+  {
+    "area": "Walker",
+    "borough": "Newcastle upon Tyne",
+    "lat": 54.97535,
+    "lng": -1.5543,
+    "matchType": "Suburban Area"
+  },
+  {
+    "area": "Gosforth",
+    "borough": "Newcastle upon Tyne",
+    "lat": 55.00981,
+    "lng": -1.6205,
+    "matchType": "Suburban Area"
+  },
+  {
+    "area": "South Gosforth",
+    "borough": "Newcastle upon Tyne",
+    "lat": 55.00776,
+    "lng": -1.61317,
+    "matchType": "manual",
+    "note": "OpenStreetMap's South Gosforth point, set from a postcode (no Ordnance Survey settlement point) (NE3 1AQ)"
+  },
+  {
+    "area": "Fenham",
+    "borough": "Newcastle upon Tyne",
+    "lat": 54.98156,
+    "lng": -1.6622,
+    "matchType": "Suburban Area"
+  },
+  {
+    "area": "Benwell",
+    "borough": "Newcastle upon Tyne",
+    "lat": 54.97713,
+    "lng": -1.6856,
+    "matchType": "Suburban Area"
+  },
+  {
+    "area": "Elswick",
+    "borough": "Newcastle upon Tyne",
+    "lat": 54.9658,
+    "lng": -1.64787,
+    "matchType": "Suburban Area"
+  },
+  {
+    "area": "Kenton",
+    "borough": "Newcastle upon Tyne",
+    "lat": 55.00439,
+    "lng": -1.65185,
+    "matchType": "Suburban Area"
+  },
+  {
+    "area": "Westerhope",
+    "borough": "Newcastle upon Tyne",
+    "lat": 54.99921,
+    "lng": -1.69249,
+    "matchType": "Suburban Area"
+  },
+  {
+    "area": "Newburn",
+    "borough": "Newcastle upon Tyne",
+    "lat": 54.98274,
+    "lng": -1.74273,
+    "matchType": "Village"
+  },
+  {
+    "area": "Kingston Park",
+    "borough": "Newcastle upon Tyne",
+    "lat": 55.01692,
+    "lng": -1.6732,
+    "matchType": "Suburban Area"
+  },
+  {
+    "area": "Newcastle Great Park",
+    "borough": "Newcastle upon Tyne",
+    "lat": 55.02228,
+    "lng": -1.66017,
+    "matchType": "Suburban Area"
+  },
+  {
+    "area": "Tynemouth",
+    "borough": "North Tyneside",
+    "lat": 55.01784,
+    "lng": -1.42552,
+    "matchType": "Town"
+  },
+  {
+    "area": "North Shields",
+    "borough": "North Tyneside",
+    "lat": 55.00888,
+    "lng": -1.44296,
+    "matchType": "Suburban Area"
+  },
+  {
+    "area": "Cullercoats",
+    "borough": "North Tyneside",
+    "lat": 55.03165,
+    "lng": -1.4309,
+    "matchType": "Suburban Area"
+  },
+  {
+    "area": "Whitley Bay",
+    "borough": "North Tyneside",
+    "lat": 55.04468,
+    "lng": -1.44785,
+    "matchType": "Town"
+  },
+  {
+    "area": "Monkseaton",
+    "borough": "North Tyneside",
+    "lat": 55.04107,
+    "lng": -1.46389,
+    "matchType": "Suburban Area"
+  },
+  {
+    "area": "Wallsend",
+    "borough": "North Tyneside",
+    "lat": 54.99113,
+    "lng": -1.53364,
+    "matchType": "Town"
+  },
+  {
+    "area": "Killingworth",
+    "borough": "North Tyneside",
+    "lat": 55.03761,
+    "lng": -1.56575,
+    "matchType": "Other Settlement"
+  },
+  {
+    "area": "Longbenton",
+    "borough": "North Tyneside",
+    "lat": 55.0214,
+    "lng": -1.5653,
+    "matchType": "Town"
+  },
+  {
+    "area": "Forest Hall",
+    "borough": "North Tyneside",
+    "lat": 55.02387,
+    "lng": -1.5614,
+    "matchType": "Suburban Area"
+  },
+  {
+    "area": "Gateshead Town Centre",
+    "borough": "Gateshead",
+    "lat": 54.95949,
+    "lng": -1.60323,
+    "matchType": "manual",
+    "note": "Trinity Square, set from a postcode (NE8 9SZ)"
+  },
+  {
+    "area": "Low Fell",
+    "borough": "Gateshead",
+    "lat": 54.93486,
+    "lng": -1.59711,
+    "matchType": "Suburban Area"
+  },
+  {
+    "area": "Saltwell",
+    "borough": "Gateshead",
+    "lat": 54.94525,
+    "lng": -1.60749,
+    "matchType": "Suburban Area"
+  },
+  {
+    "area": "Felling",
+    "borough": "Gateshead",
+    "lat": 54.95205,
+    "lng": -1.56864,
+    "matchType": "Suburban Area"
+  },
+  {
+    "area": "Whickham",
+    "borough": "Gateshead",
+    "lat": 54.94571,
+    "lng": -1.67613,
+    "matchType": "Town"
+  },
+  {
+    "area": "Dunston",
+    "borough": "Gateshead",
+    "lat": 54.95436,
+    "lng": -1.6481,
+    "matchType": "Suburban Area"
+  },
+  {
+    "area": "Blaydon",
+    "borough": "Gateshead",
+    "lat": 54.96468,
+    "lng": -1.71395,
+    "matchType": "Town"
+  },
+  {
+    "area": "Ryton",
+    "borough": "Gateshead",
+    "lat": 54.97284,
+    "lng": -1.76319,
+    "matchType": "Town"
+  },
+  {
+    "area": "Birtley",
+    "borough": "Gateshead",
+    "lat": 54.8964,
+    "lng": -1.57769,
+    "matchType": "Other Settlement"
+  },
+  {
+    "area": "South Shields",
+    "borough": "South Tyneside",
+    "lat": 54.99819,
+    "lng": -1.43165,
+    "matchType": "Town"
+  },
+  {
+    "area": "Westoe",
+    "borough": "South Tyneside",
+    "lat": 54.98806,
+    "lng": -1.42115,
+    "matchType": "Suburban Area"
+  },
+  {
+    "area": "Cleadon",
+    "borough": "South Tyneside",
+    "lat": 54.9547,
+    "lng": -1.40105,
+    "matchType": "Village"
+  },
+  {
+    "area": "Whitburn",
+    "borough": "South Tyneside",
+    "lat": 54.95048,
+    "lng": -1.36455,
+    "matchType": "Town"
+  },
+  {
+    "area": "East Boldon",
+    "borough": "South Tyneside",
+    "lat": 54.94421,
+    "lng": -1.43159,
+    "matchType": "Village"
+  },
+  {
+    "area": "Jarrow",
+    "borough": "South Tyneside",
+    "lat": 54.98131,
+    "lng": -1.49094,
+    "matchType": "Town"
+  },
+  {
+    "area": "Hebburn",
+    "borough": "South Tyneside",
+    "lat": 54.9726,
+    "lng": -1.51717,
+    "matchType": "Town"
+  },
+  {
+    "area": "Sunderland City Centre",
+    "borough": "Sunderland",
+    "lat": 54.90605,
+    "lng": -1.38635,
+    "matchType": "manual",
+    "note": "Keel Square, set from a postcode (SR1 3EB)"
+  },
+  {
+    "area": "Ashbrooke",
+    "borough": "Sunderland",
+    "lat": 54.89533,
+    "lng": -1.38899,
+    "matchType": "Suburban Area"
+  },
+  {
+    "area": "Roker",
+    "borough": "Sunderland",
+    "lat": 54.92439,
+    "lng": -1.3712,
+    "matchType": "Suburban Area"
+  },
+  {
+    "area": "Seaburn",
+    "borough": "Sunderland",
+    "lat": 54.93478,
+    "lng": -1.37069,
+    "matchType": "Suburban Area"
+  },
+  {
+    "area": "Fulwell",
+    "borough": "Sunderland",
+    "lat": 54.93226,
+    "lng": -1.38275,
+    "matchType": "Suburban Area"
+  },
+  {
+    "area": "High Barnes",
+    "borough": "Sunderland",
+    "lat": 54.89642,
+    "lng": -1.41643,
+    "matchType": "Suburban Area"
+  },
+  {
+    "area": "Southwick",
+    "borough": "Sunderland",
+    "lat": 54.91988,
+    "lng": -1.40241,
+    "matchType": "Suburban Area"
+  },
+  {
+    "area": "Doxford Park",
+    "borough": "Sunderland",
+    "lat": 54.86501,
+    "lng": -1.43762,
+    "matchType": "Suburban Area"
+  },
+  {
+    "area": "Washington",
+    "borough": "Sunderland",
+    "lat": 54.8989,
+    "lng": -1.53545,
+    "matchType": "Town"
+  },
+  {
+    "area": "Houghton-le-Spring",
+    "borough": "Sunderland",
+    "lat": 54.84405,
+    "lng": -1.4716,
+    "matchType": "Town"
+  },
+  {
+    "area": "Hetton-le-Hole",
+    "borough": "Sunderland",
+    "lat": 54.82074,
+    "lng": -1.45224,
+    "matchType": "Town"
+  },
+  {
+    "area": "Ponteland",
+    "borough": "Northumberland",
+    "lat": 55.04947,
+    "lng": -1.74515,
+    "matchType": "Town"
+  },
+  {
+    "area": "Morpeth",
+    "borough": "Northumberland",
+    "lat": 55.16749,
+    "lng": -1.69074,
+    "matchType": "Town"
+  },
+  {
+    "area": "Cramlington",
+    "borough": "Northumberland",
+    "lat": 55.0871,
+    "lng": -1.58776,
+    "matchType": "Town"
+  },
+  {
+    "area": "Blyth",
+    "borough": "Northumberland",
+    "lat": 55.12721,
+    "lng": -1.50775,
+    "matchType": "Town"
+  },
+  {
+    "area": "Hexham",
+    "borough": "Northumberland",
+    "lat": 54.97178,
+    "lng": -2.10093,
+    "matchType": "Town"
+  },
+  {
+    "area": "Prudhoe",
+    "borough": "Northumberland",
+    "lat": 54.96122,
+    "lng": -1.85317,
+    "matchType": "Town"
+  },
+  {
+    "area": "Durham City Centre",
+    "borough": "County Durham",
+    "lat": 54.77674,
+    "lng": -1.57565,
+    "matchType": "manual",
+    "note": "Market Place, set from a postcode (DH1 3NG)"
+  },
+  {
+    "area": "Chester-le-Street",
+    "borough": "County Durham",
+    "lat": 54.85897,
+    "lng": -1.57417,
+    "matchType": "Town"
+  },
+  {
+    "area": "Consett",
+    "borough": "County Durham",
+    "lat": 54.8532,
+    "lng": -1.8333,
+    "matchType": "Town"
+  }
+]
