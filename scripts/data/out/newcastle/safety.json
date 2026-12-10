@@ -1,0 +1,439 @@
+{
+  "source": "English Indices of Deprivation 2025, Crime domain",
+  "results": [
+    {
+      "area": "Newcastle City Centre",
+      "neighbourhoods": 23,
+      "population": 51630,
+      "crimeDecile": 3.1,
+      "crimeScore": 0.745
+    },
+    {
+      "area": "Ouseburn",
+      "neighbourhoods": 26,
+      "population": 51686,
+      "crimeDecile": 2.7,
+      "crimeScore": 0.93
+    },
+    {
+      "area": "Jesmond",
+      "neighbourhoods": 23,
+      "population": 45070,
+      "crimeDecile": 6.4,
+      "crimeScore": -0.192
+    },
+    {
+      "area": "Sandyford",
+      "neighbourhoods": 31,
+      "population": 62015,
+      "crimeDecile": 4.3,
+      "crimeScore": 0.441
+    },
+    {
+      "area": "Heaton",
+      "neighbourhoods": 33,
+      "population": 57936,
+      "crimeDecile": 4.5,
+      "crimeScore": 0.394
+    },
+    {
+      "area": "Byker",
+      "neighbourhoods": 25,
+      "population": 45343,
+      "crimeDecile": 2.2,
+      "crimeScore": 1.056
+    },
+    {
+      "area": "Walker",
+      "neighbourhoods": 20,
+      "population": 32481,
+      "crimeDecile": 2.1,
+      "crimeScore": 1.05
+    },
+    {
+      "area": "Gosforth",
+      "neighbourhoods": 22,
+      "population": 34281,
+      "crimeDecile": 6.8,
+      "crimeScore": -0.394
+    },
+    {
+      "area": "South Gosforth",
+      "neighbourhoods": 21,
+      "population": 33803,
+      "crimeDecile": 7,
+      "crimeScore": -0.359
+    },
+    {
+      "area": "Fenham",
+      "neighbourhoods": 31,
+      "population": 55419,
+      "crimeDecile": 2.5,
+      "crimeScore": 0.835
+    },
+    {
+      "area": "Benwell",
+      "neighbourhoods": 22,
+      "population": 33820,
+      "crimeDecile": 2.9,
+      "crimeScore": 0.684
+    },
+    {
+      "area": "Elswick",
+      "neighbourhoods": 21,
+      "population": 40375,
+      "crimeDecile": 1.8,
+      "crimeScore": 1.059
+    },
+    {
+      "area": "Kenton",
+      "neighbourhoods": 28,
+      "population": 44031,
+      "crimeDecile": 4.2,
+      "crimeScore": 0.332
+    },
+    {
+      "area": "Westerhope",
+      "neighbourhoods": 26,
+      "population": 40918,
+      "crimeDecile": 3.8,
+      "crimeScore": 0.449
+    },
+    {
+      "area": "Newburn",
+      "neighbourhoods": 10,
+      "population": 16243,
+      "crimeDecile": 4.6,
+      "crimeScore": 0.205
+    },
+    {
+      "area": "Kingston Park",
+      "neighbourhoods": 14,
+      "population": 22759,
+      "crimeDecile": 4.5,
+      "crimeScore": 0.257
+    },
+    {
+      "area": "Newcastle Great Park",
+      "neighbourhoods": 15,
+      "population": 24662,
+      "crimeDecile": 5.9,
+      "crimeScore": -0.151
+    },
+    {
+      "area": "Tynemouth",
+      "neighbourhoods": 12,
+      "population": 18252,
+      "crimeDecile": 4.6,
+      "crimeScore": 0.249
+    },
+    {
+      "area": "North Shields",
+      "neighbourhoods": 23,
+      "population": 34787,
+      "crimeDecile": 3.6,
+      "crimeScore": 0.653
+    },
+    {
+      "area": "Cullercoats",
+      "neighbourhoods": 15,
+      "population": 23068,
+      "crimeDecile": 5.8,
+      "crimeScore": -0.083
+    },
+    {
+      "area": "Whitley Bay",
+      "neighbourhoods": 22,
+      "population": 33750,
+      "crimeDecile": 6.8,
+      "crimeScore": -0.365
+    },
+    {
+      "area": "Monkseaton",
+      "neighbourhoods": 26,
+      "population": 40549,
+      "crimeDecile": 7.4,
+      "crimeScore": -0.515
+    },
+    {
+      "area": "Wallsend",
+      "neighbourhoods": 21,
+      "population": 33555,
+      "crimeDecile": 3.4,
+      "crimeScore": 0.655
+    },
+    {
+      "area": "Killingworth",
+      "neighbourhoods": 13,
+      "population": 22019,
+      "crimeDecile": 5.9,
+      "crimeScore": -0.117
+    },
+    {
+      "area": "Longbenton",
+      "neighbourhoods": 18,
+      "population": 30940,
+      "crimeDecile": 5.6,
+      "crimeScore": -0.049
+    },
+    {
+      "area": "Forest Hall",
+      "neighbourhoods": 19,
+      "population": 31056,
+      "crimeDecile": 5.5,
+      "crimeScore": -0.036
+    },
+    {
+      "area": "Gateshead Town Centre",
+      "neighbourhoods": 26,
+      "population": 47817,
+      "crimeDecile": 2.2,
+      "crimeScore": 1.024
+    },
+    {
+      "area": "Low Fell",
+      "neighbourhoods": 23,
+      "population": 34515,
+      "crimeDecile": 4.1,
+      "crimeScore": 0.447
+    },
+    {
+      "area": "Saltwell",
+      "neighbourhoods": 26,
+      "population": 43759,
+      "crimeDecile": 3.5,
+      "crimeScore": 0.583
+    },
+    {
+      "area": "Felling",
+      "neighbourhoods": 22,
+      "population": 35034,
+      "crimeDecile": 2,
+      "crimeScore": 0.976
+    },
+    {
+      "area": "Whickham",
+      "neighbourhoods": 13,
+      "population": 18269,
+      "crimeDecile": 7.1,
+      "crimeScore": -0.616
+    },
+    {
+      "area": "Dunston",
+      "neighbourhoods": 14,
+      "population": 24121,
+      "crimeDecile": 4.5,
+      "crimeScore": 0.333
+    },
+    {
+      "area": "Blaydon",
+      "neighbourhoods": 12,
+      "population": 18774,
+      "crimeDecile": 4.7,
+      "crimeScore": 0.242
+    },
+    {
+      "area": "Ryton",
+      "neighbourhoods": 9,
+      "population": 14597,
+      "crimeDecile": 5.4,
+      "crimeScore": 0.025
+    },
+    {
+      "area": "Birtley",
+      "neighbourhoods": 10,
+      "population": 17652,
+      "crimeDecile": 4.8,
+      "crimeScore": 0.176
+    },
+    {
+      "area": "South Shields",
+      "neighbourhoods": 20,
+      "population": 29719,
+      "crimeDecile": 2.4,
+      "crimeScore": 1.034
+    },
+    {
+      "area": "Westoe",
+      "neighbourhoods": 27,
+      "population": 37775,
+      "crimeDecile": 3.3,
+      "crimeScore": 0.72
+    },
+    {
+      "area": "Cleadon",
+      "neighbourhoods": 7,
+      "population": 10271,
+      "crimeDecile": 7.4,
+      "crimeScore": -0.673
+    },
+    {
+      "area": "Whitburn",
+      "neighbourhoods": 4,
+      "population": 6781,
+      "crimeDecile": 5,
+      "crimeScore": 0.059
+    },
+    {
+      "area": "East Boldon",
+      "neighbourhoods": 11,
+      "population": 16364,
+      "crimeDecile": 5.8,
+      "crimeScore": -0.151
+    },
+    {
+      "area": "Jarrow",
+      "neighbourhoods": 16,
+      "population": 24691,
+      "crimeDecile": 2.7,
+      "crimeScore": 0.803
+    },
+    {
+      "area": "Hebburn",
+      "neighbourhoods": 15,
+      "population": 24924,
+      "crimeDecile": 4.2,
+      "crimeScore": 0.341
+    },
+    {
+      "area": "Sunderland City Centre",
+      "neighbourhoods": 24,
+      "population": 36578,
+      "crimeDecile": 2.2,
+      "crimeScore": 1.154
+    },
+    {
+      "area": "Ashbrooke",
+      "neighbourhoods": 27,
+      "population": 40966,
+      "crimeDecile": 3.4,
+      "crimeScore": 0.826
+    },
+    {
+      "area": "Roker",
+      "neighbourhoods": 17,
+      "population": 24606,
+      "crimeDecile": 4.7,
+      "crimeScore": 0.24
+    },
+    {
+      "area": "Seaburn",
+      "neighbourhoods": 15,
+      "population": 21144,
+      "crimeDecile": 5.8,
+      "crimeScore": -0.085
+    },
+    {
+      "area": "Fulwell",
+      "neighbourhoods": 19,
+      "population": 28541,
+      "crimeDecile": 4.6,
+      "crimeScore": 0.254
+    },
+    {
+      "area": "High Barnes",
+      "neighbourhoods": 30,
+      "population": 46708,
+      "crimeDecile": 3.1,
+      "crimeScore": 0.691
+    },
+    {
+      "area": "Southwick",
+      "neighbourhoods": 18,
+      "population": 28583,
+      "crimeDecile": 3.1,
+      "crimeScore": 0.719
+    },
+    {
+      "area": "Doxford Park",
+      "neighbourhoods": 9,
+      "population": 12388,
+      "crimeDecile": 5.2,
+      "crimeScore": -0.064
+    },
+    {
+      "area": "Washington",
+      "neighbourhoods": 21,
+      "population": 28257,
+      "crimeDecile": 5.1,
+      "crimeScore": 0.111
+    },
+    {
+      "area": "Houghton-le-Spring",
+      "neighbourhoods": 13,
+      "population": 19887,
+      "crimeDecile": 4.4,
+      "crimeScore": 0.299
+    },
+    {
+      "area": "Hetton-le-Hole",
+      "neighbourhoods": 8,
+      "population": 13559,
+      "crimeDecile": 2.3,
+      "crimeScore": 0.851
+    },
+    {
+      "area": "Ponteland",
+      "neighbourhoods": 5,
+      "population": 8711,
+      "crimeDecile": 8.5,
+      "crimeScore": -0.92
+    },
+    {
+      "area": "Morpeth",
+      "neighbourhoods": 10,
+      "population": 16088,
+      "crimeDecile": 6.4,
+      "crimeScore": -0.338
+    },
+    {
+      "area": "Cramlington",
+      "neighbourhoods": 19,
+      "population": 29265,
+      "crimeDecile": 5.7,
+      "crimeScore": -0.167
+    },
+    {
+      "area": "Blyth",
+      "neighbourhoods": 16,
+      "population": 24920,
+      "crimeDecile": 3,
+      "crimeScore": 0.826
+    },
+    {
+      "area": "Hexham",
+      "neighbourhoods": 7,
+      "population": 12870,
+      "crimeDecile": 7.2,
+      "crimeScore": -0.509
+    },
+    {
+      "area": "Prudhoe",
+      "neighbourhoods": 7,
+      "population": 13275,
+      "crimeDecile": 6.1,
+      "crimeScore": -0.134
+    },
+    {
+      "area": "Durham City Centre",
+      "neighbourhoods": 11,
+      "population": 27609,
+      "crimeDecile": 5.5,
+      "crimeScore": -0.07
+    },
+    {
+      "area": "Chester-le-Street",
+      "neighbourhoods": 12,
+      "population": 18604,
+      "crimeDecile": 4.4,
+      "crimeScore": 0.311
+    },
+    {
+      "area": "Consett",
+      "neighbourhoods": 12,
+      "population": 21708,
+      "crimeDecile": 5.1,
+      "crimeScore": 0.098
+    }
+  ]
+}

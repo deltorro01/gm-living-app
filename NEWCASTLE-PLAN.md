@@ -29,7 +29,7 @@ The list covers every price range and sticks to names locals use. Centres get a 
 - **Northumberland (6):** Ponteland, Morpeth, Cramlington, Blyth, Hexham, Prudhoe
 - **County Durham (3):** Durham City Centre, Chester-le-Street, Consett
 
-Likely to need a postcode for the map point, because Ordnance Survey's point is missing or in an odd spot: Newcastle, Gateshead, Sunderland and Durham centres, Ouseburn, Great Park, Doxford Park, Westoe and Kingston Park. `check-area-list.mjs` will show which ones.
+Likely to need a postcode for the map point, because Ordnance Survey's point is missing or in an odd spot: Newcastle, Gateshead, Sunderland and Durham centres, Ouseburn, Sandyford and South Gosforth (done in step 1).
 
 ## Work locations
 

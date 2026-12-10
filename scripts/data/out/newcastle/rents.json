@@ -1,0 +1,539 @@
+{
+  "source": "ONS Price Index of Private Rents",
+  "method": "modelled",
+  "official": {
+    "County Durham": {
+      "month": "2026-09",
+      "rent": 653,
+      "twoBed": 582
+    },
+    "Northumberland": {
+      "month": "2026-09",
+      "rent": 696,
+      "twoBed": 631
+    },
+    "Newcastle upon Tyne": {
+      "month": "2026-09",
+      "rent": 1220,
+      "twoBed": 1010
+    },
+    "North Tyneside": {
+      "month": "2026-09",
+      "rent": 860,
+      "twoBed": 738
+    },
+    "South Tyneside": {
+      "month": "2026-09",
+      "rent": 746,
+      "twoBed": 648
+    },
+    "Sunderland": {
+      "month": "2026-09",
+      "rent": 710,
+      "twoBed": 650
+    },
+    "Gateshead": {
+      "month": "2026-09",
+      "rent": 808,
+      "twoBed": 727
+    }
+  },
+  "results": [
+    {
+      "area": "Newcastle City Centre",
+      "borough": "Newcastle upon Tyne",
+      "priceLevel": 1.13,
+      "rent": 1260,
+      "boroughOfficial": 1220,
+      "month": "2026-09"
+    },
+    {
+      "area": "Ouseburn",
+      "borough": "Newcastle upon Tyne",
+      "priceLevel": 1.08,
+      "rent": 1230,
+      "boroughOfficial": 1220,
+      "month": "2026-09"
+    },
+    {
+      "area": "Jesmond",
+      "borough": "Newcastle upon Tyne",
+      "priceLevel": 1.75,
+      "rent": 1560,
+      "boroughOfficial": 1220,
+      "month": "2026-09"
+    },
+    {
+      "area": "Sandyford",
+      "borough": "Newcastle upon Tyne",
+      "priceLevel": 1.44,
+      "rent": 1420,
+      "boroughOfficial": 1220,
+      "month": "2026-09"
+    },
+    {
+      "area": "Heaton",
+      "borough": "Newcastle upon Tyne",
+      "priceLevel": 1.29,
+      "rent": 1340,
+      "boroughOfficial": 1220,
+      "month": "2026-09"
+    },
+    {
+      "area": "Byker",
+      "borough": "Newcastle upon Tyne",
+      "priceLevel": 1.01,
+      "rent": 1190,
+      "boroughOfficial": 1220,
+      "month": "2026-09"
+    },
+    {
+      "area": "Walker",
+      "borough": "Newcastle upon Tyne",
+      "priceLevel": 0.73,
+      "rent": 1010,
+      "boroughOfficial": 1220,
+      "month": "2026-09"
+    },
+    {
+      "area": "Gosforth",
+      "borough": "Newcastle upon Tyne",
+      "priceLevel": 1.63,
+      "rent": 1510,
+      "boroughOfficial": 1220,
+      "month": "2026-09"
+    },
+    {
+      "area": "South Gosforth",
+      "borough": "Newcastle upon Tyne",
+      "priceLevel": 1.65,
+      "rent": 1520,
+      "boroughOfficial": 1220,
+      "month": "2026-09"
+    },
+    {
+      "area": "Fenham",
+      "borough": "Newcastle upon Tyne",
+      "priceLevel": 0.81,
+      "rent": 1060,
+      "boroughOfficial": 1220,
+      "month": "2026-09"
+    },
+    {
+      "area": "Benwell",
+      "borough": "Newcastle upon Tyne",
+      "priceLevel": 0.8,
+      "rent": 1050,
+      "boroughOfficial": 1220,
+      "month": "2026-09"
+    },
+    {
+      "area": "Elswick",
+      "borough": "Newcastle upon Tyne",
+      "priceLevel": 0.8,
+      "rent": 1050,
+      "boroughOfficial": 1220,
+      "month": "2026-09"
+    },
+    {
+      "area": "Kenton",
+      "borough": "Newcastle upon Tyne",
+      "priceLevel": 0.89,
+      "rent": 1120,
+      "boroughOfficial": 1220,
+      "month": "2026-09"
+    },
+    {
+      "area": "Westerhope",
+      "borough": "Newcastle upon Tyne",
+      "priceLevel": 0.8,
+      "rent": 1060,
+      "boroughOfficial": 1220,
+      "month": "2026-09"
+    },
+    {
+      "area": "Newburn",
+      "borough": "Newcastle upon Tyne",
+      "priceLevel": 0.76,
+      "rent": 1030,
+      "boroughOfficial": 1220,
+      "month": "2026-09"
+    },
+    {
+      "area": "Kingston Park",
+      "borough": "Newcastle upon Tyne",
+      "priceLevel": 0.95,
+      "rent": 1150,
+      "boroughOfficial": 1220,
+      "month": "2026-09"
+    },
+    {
+      "area": "Newcastle Great Park",
+      "borough": "Newcastle upon Tyne",
+      "priceLevel": 1.01,
+      "rent": 1190,
+      "boroughOfficial": 1220,
+      "month": "2026-09"
+    },
+    {
+      "area": "Tynemouth",
+      "borough": "North Tyneside",
+      "priceLevel": 1.48,
+      "rent": 970,
+      "boroughOfficial": 860,
+      "month": "2026-09"
+    },
+    {
+      "area": "North Shields",
+      "borough": "North Tyneside",
+      "priceLevel": 1.21,
+      "rent": 870,
+      "boroughOfficial": 860,
+      "month": "2026-09"
+    },
+    {
+      "area": "Cullercoats",
+      "borough": "North Tyneside",
+      "priceLevel": 1.65,
+      "rent": 1020,
+      "boroughOfficial": 860,
+      "month": "2026-09"
+    },
+    {
+      "area": "Whitley Bay",
+      "borough": "North Tyneside",
+      "priceLevel": 1.58,
+      "rent": 1000,
+      "boroughOfficial": 860,
+      "month": "2026-09"
+    },
+    {
+      "area": "Monkseaton",
+      "borough": "North Tyneside",
+      "priceLevel": 1.53,
+      "rent": 980,
+      "boroughOfficial": 860,
+      "month": "2026-09"
+    },
+    {
+      "area": "Wallsend",
+      "borough": "North Tyneside",
+      "priceLevel": 0.75,
+      "rent": 690,
+      "boroughOfficial": 860,
+      "month": "2026-09"
+    },
+    {
+      "area": "Killingworth",
+      "borough": "North Tyneside",
+      "priceLevel": 0.81,
+      "rent": 720,
+      "boroughOfficial": 860,
+      "month": "2026-09"
+    },
+    {
+      "area": "Longbenton",
+      "borough": "North Tyneside",
+      "priceLevel": 0.92,
+      "rent": 760,
+      "boroughOfficial": 860,
+      "month": "2026-09"
+    },
+    {
+      "area": "Forest Hall",
+      "borough": "North Tyneside",
+      "priceLevel": 0.88,
+      "rent": 740,
+      "boroughOfficial": 860,
+      "month": "2026-09"
+    },
+    {
+      "area": "Gateshead Town Centre",
+      "borough": "Gateshead",
+      "priceLevel": 1.08,
+      "rent": 800,
+      "boroughOfficial": 808,
+      "month": "2026-09"
+    },
+    {
+      "area": "Low Fell",
+      "borough": "Gateshead",
+      "priceLevel": 1.34,
+      "rent": 890,
+      "boroughOfficial": 808,
+      "month": "2026-09"
+    },
+    {
+      "area": "Saltwell",
+      "borough": "Gateshead",
+      "priceLevel": 1.21,
+      "rent": 850,
+      "boroughOfficial": 808,
+      "month": "2026-09"
+    },
+    {
+      "area": "Felling",
+      "borough": "Gateshead",
+      "priceLevel": 0.89,
+      "rent": 730,
+      "boroughOfficial": 808,
+      "month": "2026-09"
+    },
+    {
+      "area": "Whickham",
+      "borough": "Gateshead",
+      "priceLevel": 1.17,
+      "rent": 830,
+      "boroughOfficial": 808,
+      "month": "2026-09"
+    },
+    {
+      "area": "Dunston",
+      "borough": "Gateshead",
+      "priceLevel": 1.09,
+      "rent": 810,
+      "boroughOfficial": 808,
+      "month": "2026-09"
+    },
+    {
+      "area": "Blaydon",
+      "borough": "Gateshead",
+      "priceLevel": 0.96,
+      "rent": 760,
+      "boroughOfficial": 808,
+      "month": "2026-09"
+    },
+    {
+      "area": "Ryton",
+      "borough": "Gateshead",
+      "priceLevel": 1.15,
+      "rent": 830,
+      "boroughOfficial": 808,
+      "month": "2026-09"
+    },
+    {
+      "area": "Birtley",
+      "borough": "Gateshead",
+      "priceLevel": 0.99,
+      "rent": 770,
+      "boroughOfficial": 808,
+      "month": "2026-09"
+    },
+    {
+      "area": "South Shields",
+      "borough": "South Tyneside",
+      "priceLevel": 1.19,
+      "rent": 750,
+      "boroughOfficial": 746,
+      "month": "2026-09"
+    },
+    {
+      "area": "Westoe",
+      "borough": "South Tyneside",
+      "priceLevel": 1.12,
+      "rent": 720,
+      "boroughOfficial": 746,
+      "month": "2026-09"
+    },
+    {
+      "area": "Cleadon",
+      "borough": "South Tyneside",
+      "priceLevel": 1.43,
+      "rent": 820,
+      "boroughOfficial": 746,
+      "month": "2026-09"
+    },
+    {
+      "area": "Whitburn",
+      "borough": "South Tyneside",
+      "priceLevel": 1.47,
+      "rent": 830,
+      "boroughOfficial": 746,
+      "month": "2026-09"
+    },
+    {
+      "area": "East Boldon",
+      "borough": "South Tyneside",
+      "priceLevel": 1.31,
+      "rent": 780,
+      "boroughOfficial": 746,
+      "month": "2026-09"
+    },
+    {
+      "area": "Jarrow",
+      "borough": "South Tyneside",
+      "priceLevel": 0.91,
+      "rent": 650,
+      "boroughOfficial": 746,
+      "month": "2026-09"
+    },
+    {
+      "area": "Hebburn",
+      "borough": "South Tyneside",
+      "priceLevel": 0.96,
+      "rent": 670,
+      "boroughOfficial": 746,
+      "month": "2026-09"
+    },
+    {
+      "area": "Sunderland City Centre",
+      "borough": "Sunderland",
+      "priceLevel": 0.99,
+      "rent": 670,
+      "boroughOfficial": 710,
+      "month": "2026-09"
+    },
+    {
+      "area": "Ashbrooke",
+      "borough": "Sunderland",
+      "priceLevel": 1.14,
+      "rent": 720,
+      "boroughOfficial": 710,
+      "month": "2026-09"
+    },
+    {
+      "area": "Roker",
+      "borough": "Sunderland",
+      "priceLevel": 1.41,
+      "rent": 800,
+      "boroughOfficial": 710,
+      "month": "2026-09"
+    },
+    {
+      "area": "Seaburn",
+      "borough": "Sunderland",
+      "priceLevel": 1.53,
+      "rent": 840,
+      "boroughOfficial": 710,
+      "month": "2026-09"
+    },
+    {
+      "area": "Fulwell",
+      "borough": "Sunderland",
+      "priceLevel": 1.45,
+      "rent": 810,
+      "boroughOfficial": 710,
+      "month": "2026-09"
+    },
+    {
+      "area": "High Barnes",
+      "borough": "Sunderland",
+      "priceLevel": 0.95,
+      "rent": 660,
+      "boroughOfficial": 710,
+      "month": "2026-09"
+    },
+    {
+      "area": "Southwick",
+      "borough": "Sunderland",
+      "priceLevel": 0.98,
+      "rent": 670,
+      "boroughOfficial": 710,
+      "month": "2026-09"
+    },
+    {
+      "area": "Doxford Park",
+      "borough": "Sunderland",
+      "priceLevel": 1.12,
+      "rent": 710,
+      "boroughOfficial": 710,
+      "month": "2026-09"
+    },
+    {
+      "area": "Washington",
+      "borough": "Sunderland",
+      "priceLevel": 1.01,
+      "rent": 680,
+      "boroughOfficial": 710,
+      "month": "2026-09"
+    },
+    {
+      "area": "Houghton-le-Spring",
+      "borough": "Sunderland",
+      "priceLevel": 0.87,
+      "rent": 630,
+      "boroughOfficial": 710,
+      "month": "2026-09"
+    },
+    {
+      "area": "Hetton-le-Hole",
+      "borough": "Sunderland",
+      "priceLevel": 0.84,
+      "rent": 620,
+      "boroughOfficial": 710,
+      "month": "2026-09"
+    },
+    {
+      "area": "Ponteland",
+      "borough": "Northumberland",
+      "priceLevel": 1.6,
+      "rent": 830,
+      "boroughOfficial": 696,
+      "month": "2026-09"
+    },
+    {
+      "area": "Morpeth",
+      "borough": "Northumberland",
+      "priceLevel": 1.31,
+      "rent": 750,
+      "boroughOfficial": 696,
+      "month": "2026-09"
+    },
+    {
+      "area": "Cramlington",
+      "borough": "Northumberland",
+      "priceLevel": 0.97,
+      "rent": 640,
+      "boroughOfficial": 696,
+      "month": "2026-09"
+    },
+    {
+      "area": "Blyth",
+      "borough": "Northumberland",
+      "priceLevel": 0.71,
+      "rent": 550,
+      "boroughOfficial": 696,
+      "month": "2026-09"
+    },
+    {
+      "area": "Hexham",
+      "borough": "Northumberland",
+      "priceLevel": 1.44,
+      "rent": 780,
+      "boroughOfficial": 696,
+      "month": "2026-09"
+    },
+    {
+      "area": "Prudhoe",
+      "borough": "Northumberland",
+      "priceLevel": 0.9,
+      "rent": 620,
+      "boroughOfficial": 696,
+      "month": "2026-09"
+    },
+    {
+      "area": "Durham City Centre",
+      "borough": "County Durham",
+      "priceLevel": 2.52,
+      "rent": 840,
+      "boroughOfficial": 653,
+      "month": "2026-09"
+    },
+    {
+      "area": "Chester-le-Street",
+      "borough": "County Durham",
+      "priceLevel": 1.2,
+      "rent": 580,
+      "boroughOfficial": 653,
+      "month": "2026-09"
+    },
+    {
+      "area": "Consett",
+      "borough": "County Durham",
+      "priceLevel": 1.06,
+      "rent": 540,
+      "boroughOfficial": 653,
+      "month": "2026-09"
+    }
+  ]
+}
