@@ -50,28 +50,39 @@ export function getAtLeastMatch(areaValue, desiredValue) {
   return clamp(100 - shortfall * 22);
 }
 
-export function getCommuteScore(area, commutePreference) {
-  if (commutePreference === "city-centre") {
-    if (area.commuteCityMinutes <= 10) return 100;
-    if (area.commuteCityMinutes <= 20) return 85;
-    if (area.commuteCityMinutes <= 30) return 65;
-    if (area.commuteCityMinutes <= 40) return 40;
-    return 18;
+// Commute curves: [minutes, score] points joined by straight lines, flat
+// before the first point and after the last. The scores at the old band
+// edges are unchanged (e.g. 30 minutes = 65 for "city-centre"); in between,
+// the score changes gradually instead of jumping. See SCORING.md.
+export const COMMUTE_CURVES = {
+  "city-centre": [[10, 100], [20, 85], [30, 65], [40, 40], [60, 18]],
+  balanced: [[20, 85], [30, 65], [40, 45], [60, 25]],
+  space: [[25, 70], [35, 55], [55, 35]],
+};
+
+export function commuteCurve(minutes, points) {
+  if (minutes <= points[0][0]) return points[0][1];
+  for (let i = 1; i < points.length; i++) {
+    const [x1, y1] = points[i];
+    if (minutes <= x1) {
+      const [x0, y0] = points[i - 1];
+      return y0 + ((minutes - x0) / (x1 - x0)) * (y1 - y0);
+    }
   }
+  return points[points.length - 1][1];
+}
+
+export function getCommuteScore(area, commutePreference) {
+  const time = (pref) => commuteCurve(area.commuteCityMinutes, COMMUTE_CURVES[pref]);
+
+  if (commutePreference === "city-centre") return time("city-centre");
 
   if (commutePreference === "balanced") {
     return clamp(
       to100(area.value) * 0.35 +
         to100(area.greenSpace) * 0.25 +
         to100(area.cycling) * 0.1 +
-        (area.commuteCityMinutes <= 20
-          ? 85
-          : area.commuteCityMinutes <= 30
-            ? 65
-            : area.commuteCityMinutes <= 40
-              ? 45
-              : 25) *
-          0.3
+        time("balanced") * 0.3
     );
   }
 
@@ -79,19 +90,26 @@ export function getCommuteScore(area, commutePreference) {
     return clamp(
       to100(area.greenSpace) * 0.4 +
         to100(area.quietness) * 0.4 +
-        (area.commuteCityMinutes <= 25
-          ? 70
-          : area.commuteCityMinutes <= 35
-            ? 55
-            : 35) *
-          0.2
+        time("space") * 0.2
     );
   }
 
   return 50;
 }
 
-export function getLifeStageScore(area, lifeStage, scores) {
+// The life-stage part rewards how good the area actually is: schools, safety,
+// green space and value use the area's own rating (4/5 = 80), like quietness,
+// cafés and culture. The sliders' "meets or beats" matches are used in the
+// rest of the score (rankAreas), so they still set the visitor's minimum.
+export function getLifeStageScore(area, lifeStage, sliderScores) {
+  const scores = {
+    ...sliderScores,
+    schools: to100(area.schools),
+    safety: to100(area.safety),
+    green: to100(area.greenSpace),
+    value: to100(area.value),
+  };
+
   if (lifeStage === "young-professional") {
     return clamp(
       scores.nightlife * 0.3 +

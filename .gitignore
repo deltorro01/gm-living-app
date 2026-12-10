@@ -8,3 +8,5 @@ dist
 scripts/data/out/postcodes-cache.json
 scripts/data/out/areas.candidate.json
 scripts/data/out/comparison.md
+# scoring comparison reports (npm run scoring:compare)
+scripts/scoring/out/
