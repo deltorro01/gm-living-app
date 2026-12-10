@@ -29,6 +29,7 @@ Open items only. When an item is done, mark it `[x]` and add the commit hash. Do
 - [x] Manchester train station flags: worked out from the national rail timetable (`rail-stations.mjs`); 17 areas changed. (this commit)
 - [ ] Leeds: Haworth is marked as having a train station, but Haworth and Oakworth are on the Keighley & Worth Valley heritage railway. Check Leeds and Liverpool station flags against the timetable the same way (Liverpool needs a rail timetable that includes Merseyrail).
 - [ ] Manchester borough rents: the differences between areas are hand-set (Ancoats £1,930, Northern Quarter £1,870, Didsbury £1,810, Chorlton £1,630). Check them against a source, for example by modelling them from house prices as Liverpool's are. They affect the young professional rankings.
+- [ ] Greater Manchester nightlife, cafés and culture ratings are still hand-set; the other four cities' are calculated from OpenStreetMap (`osm-ratings.mjs`). Recalculate Manchester's the same way. Example: Heaton Moor is rated cafés 4 and nightlife 3, Levenshulme cafés 3, yet both have 14 bars and 8 cafés within 1 km. A data change: measure with `npm run scoring:compare` and ask first.
 - [ ] Refresh figures when new official data is published, using the steps in `README.md`.
 
 ## Later
@@ -49,7 +50,9 @@ Open items only. When an item is done, mark it `[x]` and add the commit hash. Do
   - [x] Student areas (Jesmond, Hyde Park, Headingley, Broomhill) near the top of the family lists: the family score is now cut for areas with over 20% students. (`1f2caf6`)
   - [ ] Possible later: the 1 to 5 ratings from official data are rankings within each city, so tiny differences at the top can become a whole point (Newcastle City Centre 3.68 = 5, Jesmond 3.54 = 4). Fixed score bands instead would change data in every city; ask first.
   - [x] Check the family changes (family homes and student areas) on the Vercel preview (branch `family-homes`), then merge to `main`. (`b3973ff`)
-  - [x] Young professionals: Northern Quarter and Ancoats ranked 75th and 84th. The life-stage part now uses the nightlife rating, and Manchester's list uses £1,600. (this commit)
+  - [x] Young professionals: Northern Quarter and Ancoats ranked 75th and 84th. The life-stage part now uses the nightlife rating, and Manchester's list uses £1,600. (`8252349`)
+  - [x] Young professionals: Stalybridge in Manchester's top 10. For young professionals, the life-stage fit now counts 45% instead of 32%. (this commit)
+  - [ ] Possible later: a 45% life-stage weight for every life stage. Most lists improved when measured, but the fit labels would need re-setting ("Excellent" fell from 59% to 51% of searches).
   - [ ] Check the young professional changes on the Vercel preview (branch `young-professionals`), then merge to `main`.
   - [x] Check the updated lists and finder on the Vercel preview, then merge `scoring-compare-tool` to `main`. (`aebee01`)
   - [ ] Resubmit `sitemap.xml` in Google Search Console, as the list and comparison pages have changed (owner, optional).

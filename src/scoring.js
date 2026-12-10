@@ -187,6 +187,14 @@ export function getLifeStageScore(area, lifeStage, sliderScores) {
   return 50;
 }
 
+// How much of the final score the life-stage part makes up. The shared parts
+// (affordability, commute, sliders) make up the rest, in the same proportions.
+// Young professionals get more, because the shared parts reward suburban
+// qualities (green space, value, schools) that matter less to them; at 32%,
+// cheap commuter suburbs outranked the centres. See SCORING.md.
+export const DEFAULT_LIFE_STAGE_WEIGHT = 0.32;
+export const LIFE_STAGE_WEIGHT = { "young-professional": 0.45 };
+
 // Score every area for one set of finder settings (see DEFAULTS in
 // urlState.js for the fields) and sort best first. Ties go to the shorter
 // commute. Each area comes back with `match` (0-100) and `breakdown`.
@@ -208,17 +216,21 @@ export function rankAreas(areas, city, settings) {
 
     const lifeStageScore = getLifeStageScore(area, lifeStage, scores);
 
-    const finalScore = clamp(
+    // The shared parts, weighted to add up to 68%.
+    const shared =
       scores.affordability * 0.18 +
-        lifeStageScore * 0.32 +
-        scores.commute * 0.11 +
-        scores.nightlife * 0.07 +
-        scores.green * 0.07 +
-        scores.value * 0.07 +
-        scores.schools * 0.06 +
-        scores.cycling * 0.04 +
-        scores.safety * 0.08
-    );
+      scores.commute * 0.11 +
+      scores.nightlife * 0.07 +
+      scores.green * 0.07 +
+      scores.value * 0.07 +
+      scores.schools * 0.06 +
+      scores.cycling * 0.04 +
+      scores.safety * 0.08;
+    const lifeStageWeight = LIFE_STAGE_WEIGHT[lifeStage] ?? DEFAULT_LIFE_STAGE_WEIGHT;
+    const finalScore =
+      lifeStageWeight === DEFAULT_LIFE_STAGE_WEIGHT
+        ? clamp(shared + lifeStageScore * DEFAULT_LIFE_STAGE_WEIGHT)
+        : clamp(lifeStageScore * lifeStageWeight + shared * ((1 - lifeStageWeight) / 0.68));
 
     return {
       ...area,

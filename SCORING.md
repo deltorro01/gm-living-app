@@ -11,7 +11,7 @@ The final score is a weighted total of these parts:
 | Part | Weight |
 |---|---|
 | Affordability | 18% |
-| Life-stage fit | 32% |
+| Life-stage fit | 32% (young professionals: 45%) |
 | Commute | 11% |
 | Safety | 8% |
 | Nightlife | 7% |
@@ -20,7 +20,7 @@ The final score is a weighted total of these parts:
 | Schools | 6% |
 | Cycling | 4% |
 
-The weights add up to 100%.
+The weights add up to 100%. For young professionals, the life-stage fit is 45%, and the other parts are scaled down in the same proportions to make up the other 55% (affordability 14.6%, commute 8.9%, and so on). The shared parts reward suburban qualities such as green space, value and schools, which matter less to young professionals. At 32%, cheap commuter suburbs outranked the city centres. The weights are `DEFAULT_LIFE_STAGE_WEIGHT` and `LIFE_STAGE_WEIGHT` in `src/scoring.js`.
 
 ## Lifestyle sliders: how a rating is matched
 
@@ -139,4 +139,5 @@ Add `-- --base HEAD` to compare with your last commit instead of `main`. The too
   - South Yorkshire: Broomhill and Crookes out; Gleadless and Barnsley Town Centre in.
   - Liverpool City Region: Kensington out, Rainhill in.
   - Greater Manchester: Failsworth out, Swinton in.
-- **December 2026:** young professionals: the life-stage part uses the area's own nightlife rating, not the match against the nightlife slider. With the default slider of 3, lively areas rated 5 were losing points as young professional areas. Northern Quarter was 75th of 86 for young professionals and Ancoats 84th, despite the best young professional fit in Greater Manchester. The other life stages are unchanged. In typical young professional searches the top area stays the same 46% of the time, and 7.9 of the top 10 stay. The centres of Liverpool, Leeds, Sheffield and Newcastle move to 1st. Across all searches the top match is "Excellent" 59% of the time (61% before), so the thresholds were not changed. At the same time, Greater Manchester's young professional list moved from £1,300 to £1,600 a month (a list setting, not a scoring change, in `listSettings` in `src/cities.js`), because Manchester rents are higher. On that list, Northern Quarter is now 8th.
+- **December 2026:** young professionals: the life-stage part uses the area's own nightlife rating, not the match against the nightlife slider. With the default slider of 3, lively areas rated 5 were losing points as young professional areas. Northern Quarter was 75th of 86 for young professionals and Ancoats 84th, despite the best young professional fit in Greater Manchester. The other life stages are unchanged. In typical young professional searches the top area stays the same 46% of the time, and 7.9 of the top 10 stay. The centres of Liverpool, Leeds, Sheffield and Newcastle move to 1st. Across all searches the top match is "Excellent" 59% of the time (61% before), so the thresholds were not changed. At the same time, Greater Manchester's young professional list moved from £1,300 to £1,600 a month (a list setting, not a scoring change, in `listSettings` in `src/cities.js`), because Manchester rents are higher.
+- **December 2026:** for young professionals, the life-stage fit went from 32% to 45% of the score, with the other parts scaled down to fit. At £1,600 Stalybridge, with one of the weakest young professional fits in Greater Manchester (49 against Northern Quarter's 93), was still in the top 10, because it is cheap, well connected and gets full marks on the shared parts. The other life stages are unchanged. Together with the nightlife change above, compared with before both: in typical young professional searches the top area stays the same 32% of the time, and 7.1 of the top 10 stay. The top match is "Excellent" in 60% of all searches (61% before). The Greater Manchester young professional list is now Northern Quarter, Levenshulme, Chorlton, Fallowfield, Heaton Moor, Stockport, Salford Quays, Stretford, Ancoats and Prestwich. Elsewhere, Hillsborough replaces Chapeltown in South Yorkshire and Sunderland City Centre replaces Gateshead Town Centre in Tyne and Wear. A 45% weight for every life stage was also measured: most lists improved, but "Excellent" fell to 51% of searches, so it was left for later.
