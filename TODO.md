@@ -45,4 +45,5 @@ Open items only. When an item is done, mark it `[x]` and add the commit hash. Do
   - [x] A comparison tool to measure any proposal: `npm run scoring:compare` (see "Testing a scoring change" in `SCORING.md`). (`da3d257`)
   - [x] Sign off (or not) `SCORING-PROPOSAL.md`: life-stage part rewards ratings, smooth commute curves, new label thresholds. Fixes families being steered towards the centre. Approved and built. (this commit)
   - [ ] Check the schools rating for city and town centres (Newcastle City Centre is rated 5, so it now makes the family list). Ratings matter more since the change above.
-  - [ ] Check the updated lists and finder on the Vercel preview, then merge `scoring-compare-tool` to `main`.
+  - [x] Check the updated lists and finder on the Vercel preview, then merge `scoring-compare-tool` to `main`. (`aebee01`)
+  - [ ] Resubmit `sitemap.xml` in Google Search Console, as the list and comparison pages have changed (owner, optional).
