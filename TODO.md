@@ -47,6 +47,6 @@ Open items only. When an item is done, mark it `[x]` and add the commit hash. Do
   - [x] Check the schools rating for city and town centres (Newcastle City Centre is rated 5, so it now makes the family list). Checked: centres are rated about average (mostly 3), and Newcastle's 5 is real but stretched by the ranking. The real cause was flats, fixed by the family-homes factor. (`4bd212d`)
   - [x] Student areas (Jesmond, Hyde Park, Headingley, Broomhill) near the top of the family lists: the family score is now cut for areas with over 20% students. (this commit)
   - [ ] Possible later: the 1 to 5 ratings from official data are rankings within each city, so tiny differences at the top can become a whole point (Newcastle City Centre 3.68 = 5, Jesmond 3.54 = 4). Fixed score bands instead would change data in every city; ask first.
-  - [ ] Check the family changes (family homes and student areas) on the Vercel preview (branch `family-homes`), then merge to `main`.
+  - [x] Check the family changes (family homes and student areas) on the Vercel preview (branch `family-homes`), then merge to `main`. (`b3973ff`)
   - [x] Check the updated lists and finder on the Vercel preview, then merge `scoring-compare-tool` to `main`. (`aebee01`)
   - [ ] Resubmit `sitemap.xml` in Google Search Console, as the list and comparison pages have changed (owner, optional).
