@@ -122,12 +122,14 @@ export function getStudentAreaFactor(area) {
 }
 
 // The life-stage part rewards how good the area actually is: schools, safety,
-// green space and value use the area's own rating (4/5 = 80), like quietness,
-// cafés and culture. The sliders' "meets or beats" matches are used in the
-// rest of the score (rankAreas), so they still set the visitor's minimum.
+// green space, value and nightlife use the area's own rating (4/5 = 80), like
+// quietness, cafés and culture. The sliders' matches are used in the rest of
+// the score (rankAreas), so they still count: a low nightlife setting still
+// favours quieter areas there.
 export function getLifeStageScore(area, lifeStage, sliderScores) {
   const scores = {
     ...sliderScores,
+    nightlife: to100(area.nightlife), // only the young professional mix uses it
     schools: to100(area.schools),
     safety: to100(area.safety),
     green: to100(area.greenSpace),

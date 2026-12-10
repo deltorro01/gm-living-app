@@ -25,7 +25,6 @@ export const BEST_LISTS = [
     who: "families",
     whoTitle: "Families",
     settings: { lifeStage: "family", budgetType: "buy", buyBudget: 325000 },
-    budgetText: "buying with a budget of £325,000",
   },
   {
     id: "young-professionals",
@@ -33,7 +32,6 @@ export const BEST_LISTS = [
     who: "young professionals",
     whoTitle: "Young Professionals",
     settings: { lifeStage: "young-professional", budgetType: "rent", monthlyBudget: 1300 },
-    budgetText: "renting with a budget of £1,300 a month",
   },
   {
     id: "first-time-buyers",
@@ -41,7 +39,6 @@ export const BEST_LISTS = [
     who: "first-time buyers",
     whoTitle: "First-Time Buyers",
     settings: { lifeStage: "first-time-buyer", budgetType: "buy", buyBudget: 250000 },
-    budgetText: "buying with a budget of £250,000",
   },
   {
     id: "downsizers",
@@ -49,7 +46,6 @@ export const BEST_LISTS = [
     who: "downsizers",
     whoTitle: "Downsizers",
     settings: { lifeStage: "downsizer", budgetType: "buy", buyBudget: 325000 },
-    budgetText: "buying with a budget of £325,000",
   },
 ];
 
@@ -70,14 +66,28 @@ export function listHeading(list, city) {
     : `Best areas to live in ${city.region} for ${list.who}`;
 }
 
-// Finder settings for a list (DEFAULTS plus the list's own).
-export const listSettings = (list) => ({ ...DEFAULTS, ...list.settings });
+// A list's own settings in one city: the list's settings plus any the city
+// changes (`listSettings` in src/cities.js, e.g. a higher rent budget where
+// rents are higher).
+const ownSettings = (list, city) => ({ ...list.settings, ...city?.listSettings?.[list.id] });
+
+// Finder settings for a list (DEFAULTS plus the list's own, for this city).
+export const listSettings = (list, city) => ({ ...DEFAULTS, ...ownSettings(list, city) });
+
+// How the page describes a list's budget, e.g. "renting with a budget of £1,300 a month".
+export function listBudgetText(list, city) {
+  const s = listSettings(list, city);
+  const money = (n) => `£${n.toLocaleString("en-GB")}`;
+  return s.budgetType === "rent"
+    ? `renting with a budget of ${money(s.monthlyBudget)} a month`
+    : `buying with a budget of ${money(s.buyBudget)}`;
+}
 
 // The finder with a list's settings, e.g. /manchester?life=family&budget=buy
 export function finderLinkFor(list, city) {
   const keys = { lifeStage: "life", budgetType: "budget", monthlyBudget: "rent", buyBudget: "price" };
   const params = new URLSearchParams();
-  for (const [name, value] of Object.entries(list.settings)) {
+  for (const [name, value] of Object.entries(ownSettings(list, city))) {
     if (value !== DEFAULTS[name]) params.set(keys[name], String(value));
   }
   const query = params.toString();
@@ -86,7 +96,7 @@ export function finderLinkFor(list, city) {
 
 // Top areas for a life-stage list, best first, with the finder's `match`.
 export function bestAreas(list, city, areas) {
-  return rankAreas(areas, city, listSettings(list)).slice(0, LIST_SIZE);
+  return rankAreas(areas, city, listSettings(list, city)).slice(0, LIST_SIZE);
 }
 
 // Areas with a commute of 30 minutes or less, cheapest rent first.
@@ -112,7 +122,7 @@ export function listPlaces(area, city, areas) {
 // Where each area ranks for every life-stage list (all areas, not just the top 10).
 export function lifeStageRanks(city, areas) {
   return BEST_LISTS.map((list) => {
-    const ranked = rankAreas(areas, city, listSettings(list));
+    const ranked = rankAreas(areas, city, listSettings(list, city));
     return { list, rank: new Map(ranked.map((a, i) => [a.area, i + 1])) };
   });
 }

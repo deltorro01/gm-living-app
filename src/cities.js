@@ -17,6 +17,11 @@ export const CITIES = {
     mapCenter: [53.48, -2.24],
     hasTram: true,
     subreddit: "manchester", // "See what locals say" links on the area guides
+    // Settings a "best areas" list uses here instead of its usual ones (see
+    // BEST_LISTS in src/guides.js). Manchester rents are higher (the borough
+    // average is £1,386 a month, ONS October 2026), so its young professional
+    // list assumes £1,600 rather than £1,300.
+    listSettings: { "young-professionals": { monthlyBudget: 1600 } },
     // Photo on the home page's city card (credited there).
     homePhoto: {
       src: "/images/areas/salford-quays.jpg",

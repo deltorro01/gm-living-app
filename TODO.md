@@ -28,6 +28,7 @@ Open items only. When an item is done, mark it `[x]` and add the commit hash. Do
 - [ ] Review Wythenshawe (now 1) and Heaton Moor (now 1) green space: possibly harsh, because grass verges and nearby parks fall outside what is mapped or measured.
 - [x] Manchester train station flags: worked out from the national rail timetable (`rail-stations.mjs`); 17 areas changed. (this commit)
 - [ ] Leeds: Haworth is marked as having a train station, but Haworth and Oakworth are on the Keighley & Worth Valley heritage railway. Check Leeds and Liverpool station flags against the timetable the same way (Liverpool needs a rail timetable that includes Merseyrail).
+- [ ] Manchester borough rents: the differences between areas are hand-set (Ancoats £1,930, Northern Quarter £1,870, Didsbury £1,810, Chorlton £1,630). Check them against a source, for example by modelling them from house prices as Liverpool's are. They affect the young professional rankings.
 - [ ] Refresh figures when new official data is published, using the steps in `README.md`.
 
 ## Later
@@ -43,10 +44,12 @@ Open items only. When an item is done, mark it `[x]` and add the commit hash. Do
 - [ ] Page titles: "Living in Heaton" (Leeds and Newcastle), Bramley and Whiston are shared by two cities. Consider adding the city to a guide title when its area name exists in another city (changes existing titles, so ask first).
 - [ ] Improve the scoring approach, with a plan and sign-off first (see `SCORING.md`).
   - [x] A comparison tool to measure any proposal: `npm run scoring:compare` (see "Testing a scoring change" in `SCORING.md`). (`da3d257`)
-  - [x] Sign off (or not) `SCORING-PROPOSAL.md`: life-stage part rewards ratings, smooth commute curves, new label thresholds. Fixes families being steered towards the centre. Approved and built. (this commit)
+  - [x] Sign off (or not) `SCORING-PROPOSAL.md`: life-stage part rewards ratings, smooth commute curves, new label thresholds. Fixes families being steered towards the centre. Approved and built. (`7c762e0`)
   - [x] Check the schools rating for city and town centres (Newcastle City Centre is rated 5, so it now makes the family list). Checked: centres are rated about average (mostly 3), and Newcastle's 5 is real but stretched by the ranking. The real cause was flats, fixed by the family-homes factor. (`4bd212d`)
-  - [x] Student areas (Jesmond, Hyde Park, Headingley, Broomhill) near the top of the family lists: the family score is now cut for areas with over 20% students. (this commit)
+  - [x] Student areas (Jesmond, Hyde Park, Headingley, Broomhill) near the top of the family lists: the family score is now cut for areas with over 20% students. (`1f2caf6`)
   - [ ] Possible later: the 1 to 5 ratings from official data are rankings within each city, so tiny differences at the top can become a whole point (Newcastle City Centre 3.68 = 5, Jesmond 3.54 = 4). Fixed score bands instead would change data in every city; ask first.
   - [x] Check the family changes (family homes and student areas) on the Vercel preview (branch `family-homes`), then merge to `main`. (`b3973ff`)
+  - [x] Young professionals: Northern Quarter and Ancoats ranked 75th and 84th. The life-stage part now uses the nightlife rating, and Manchester's list uses £1,600. (this commit)
+  - [ ] Check the young professional changes on the Vercel preview (branch `young-professionals`), then merge to `main`.
   - [x] Check the updated lists and finder on the Vercel preview, then merge `scoring-compare-tool` to `main`. (`aebee01`)
   - [ ] Resubmit `sitemap.xml` in Google Search Console, as the list and comparison pages have changed (owner, optional).
