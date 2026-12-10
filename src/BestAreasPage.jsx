@@ -10,6 +10,7 @@ import { commuteShort } from "./commuteText.js";
 import { areaHighlights, areaTags } from "./areaSummary.js";
 import { fitBand } from "./bands.js";
 import { workLocationsFor } from "./workLocation.js";
+import { tramTerms } from "./cities.js";
 import { BEST_LISTS, CHEAPEST_LIST, listPath, listHeading, finderLinkFor, regionText } from "./guides.js";
 
 function money(value) {
@@ -24,7 +25,7 @@ export function listText(list, city, areas) {
     return {
       heading: listHeading(list, city),
       intro: `The ${where} areas with the lowest typical rents that are no more than ${list.minutes} minutes from ${city.centreLabel} by public transport on a weekday morning.`,
-      method: `Areas are included when the typical weekday morning journey to ${city.centreLabel} takes ${list.minutes} minutes or less on board, from the bus, tram and train timetables, and are sorted by typical rent. Rents are estimates for each area, scaled to official borough averages (ONS), so treat small differences with care.`,
+      method: `Areas are included when the typical weekday morning journey to ${city.centreLabel} takes ${list.minutes} minutes or less on board, from the bus, ${tramTerms(city).word} and train timetables, and are sorted by typical rent. Rents are estimates for each area, scaled to official borough averages (ONS), so treat small differences with care.`,
     };
   }
   return {

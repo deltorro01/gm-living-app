@@ -9,6 +9,7 @@ import SiteFooter from "./SiteFooter.jsx";
 import { isInCentre, commuteShort } from "./commuteText.js";
 import { areaHighlights, areaComparisons, areaTags, whoLivesHere } from "./areaSummary.js";
 import { listPlaces, comparisonsFor } from "./guides.js";
+import { tramTerms } from "./cities.js";
 
 const HOME_TYPES = [
   ["flat", "Flats"],
@@ -283,7 +284,7 @@ export default function AreaPage({ area, areas, photo, city }) {
             </div>
             {city.hasTram !== false && (
               <div className="fact">
-                <span className="fact-label">Tram stop</span>
+                <span className="fact-label">{tramTerms(city).stop}</span>
                 <strong>{area.tram ? "Yes" : "No"}</strong>
               </div>
             )}

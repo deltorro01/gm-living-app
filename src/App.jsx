@@ -9,6 +9,7 @@ import SiteFooter from "./SiteFooter.jsx";
 import GuideLinks from "./GuideLinks.jsx";
 import { commuteLabel } from "./commuteText.js";
 import { workLocationsFor, commuteDestination } from "./workLocation.js";
+import { tramTerms } from "./cities.js";
 import { rankAreas, getBudgetValue, getBudgetLimit } from "./scoring.js";
 
 // The map (and the Leaflet library) only downloads when someone opens it.
@@ -350,7 +351,7 @@ export default function App({ city, areas }) {
               <label>Must-haves: only show areas</label>
               <div className="button-row transport-toggle-row">
                 {filterToggle("Within my budget", withinBudget, setWithinBudget)}
-                {city.hasTram !== false && filterToggle("With a tram stop", tramOnly, setTramOnly)}
+                {city.hasTram !== false && filterToggle(`With a ${tramTerms(city).phrase}`, tramOnly, setTramOnly)}
                 {filterToggle("With a train station", trainOnly, setTrainOnly)}
               </div>
             </div>
@@ -411,7 +412,7 @@ export default function App({ city, areas }) {
 
                   <p className="fit-label">{scoreBand(area.match)}</p>
 
-                  <AreaDetails area={area} budgetType={budgetType} commuteWhere={commuteWhere} />
+                  <AreaDetails area={area} budgetType={budgetType} commuteWhere={commuteWhere} city={city} />
 
                   <WhyThisMatch area={area} settings={settings} />
 
@@ -448,7 +449,7 @@ export default function App({ city, areas }) {
                             <span className="tag dark">{scoreBand(area.match)}</span>
                           </div>
 
-                          <AreaDetails area={area} budgetType={budgetType} commuteWhere={commuteWhere} />
+                          <AreaDetails area={area} budgetType={budgetType} commuteWhere={commuteWhere} city={city} />
 
                           <WhyThisMatch area={area} settings={settings} />
 
@@ -539,7 +540,7 @@ const CARD_RATINGS = [
 ];
 
 // Price line, ratings as dots and transport badges for one result card.
-function AreaDetails({ area, budgetType, commuteWhere }) {
+function AreaDetails({ area, budgetType, commuteWhere, city }) {
   const rent = `${money(area.averageRent)} a month`;
   const price = money(area.averageHousePrice);
   return (
@@ -572,7 +573,7 @@ function AreaDetails({ area, budgetType, commuteWhere }) {
 
       {(area.tram || area.train) && (
         <div className="transport-badges">
-          {area.tram && <span className="tag">Tram stop</span>}
+          {area.tram && <span className="tag">{tramTerms(city).stop}</span>}
           {area.train && <span className="tag">Train station</span>}
         </div>
       )}

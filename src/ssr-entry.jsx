@@ -8,6 +8,8 @@ import leedsAreas from "./data/leeds/areas.json";
 import leedsPhotos from "./data/leeds/areaPhotos.json";
 import sheffieldAreas from "./data/sheffield/areas.json";
 import sheffieldPhotos from "./data/sheffield/areaPhotos.json";
+import newcastleAreas from "./data/newcastle/areas.json";
+import newcastlePhotos from "./data/newcastle/areaPhotos.json";
 
 export { default as App } from "./App.jsx";
 export { default as AreaPage, areaDescription } from "./AreaPage.jsx";
@@ -29,4 +31,5 @@ export const cityData = {
   liverpool: { areas: liverpoolAreas, photos: liverpoolPhotos },
   leeds: { areas: leedsAreas, photos: leedsPhotos },
   sheffield: { areas: sheffieldAreas, photos: sheffieldPhotos },
+  newcastle: { areas: newcastleAreas, photos: newcastlePhotos },
 };

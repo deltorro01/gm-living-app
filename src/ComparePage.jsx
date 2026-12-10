@@ -9,6 +9,7 @@ import { PhotoCredit, RATINGS, LEVEL } from "./AreaPage.jsx";
 import { areaPath } from "./slug.js";
 import { commuteShort, isInCentre } from "./commuteText.js";
 import { workLocationsFor } from "./workLocation.js";
+import { tramTerms } from "./cities.js";
 import { distanceKm, comparisonsFor, regionText } from "./guides.js";
 
 function money(value) {
@@ -76,7 +77,7 @@ export function keyDifferences(a, b, city) {
   }
 
   if (a.train !== b.train) out.push(`${(a.train ? a : b).area} has a train station; ${(a.train ? b : a).area} doesn't.`);
-  if (city.hasTram !== false && a.tram !== b.tram) out.push(`${(a.tram ? a : b).area} has a tram stop; ${(a.tram ? b : a).area} doesn't.`);
+  if (city.hasTram !== false && a.tram !== b.tram) out.push(`${(a.tram ? a : b).area} has a ${tramTerms(city).phrase}; ${(a.tram ? b : a).area} doesn't.`);
   return out;
 }
 
@@ -227,7 +228,7 @@ export default function ComparePage({ a, b, city, areas, photos, ranks, pairs })
               {row("Typical rent", `${money(a.averageRent)} pcm`, `${money(b.averageRent)} pcm`)}
               {row("Typical sale price", money(a.averageHousePrice), money(b.averageHousePrice))}
               {row(toLabel, commuteShort(a.commuteCityMinutes), commuteShort(b.commuteCityMinutes))}
-              {city.hasTram !== false && row("Tram stop", a.tram ? "Yes" : "No", b.tram ? "Yes" : "No")}
+              {city.hasTram !== false && row(tramTerms(city).stop, a.tram ? "Yes" : "No", b.tram ? "Yes" : "No")}
               {row("Train station", a.train ? "Yes" : "No", b.train ? "Yes" : "No")}
               {RATINGS.map(([field, label]) =>
                 row(label, `${a[field]}/5 · ${LEVEL[a[field]]}`, `${b[field]}/5 · ${LEVEL[b[field]]}`)
