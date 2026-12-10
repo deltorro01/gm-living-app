@@ -11,7 +11,7 @@ import { areaHighlights, areaTags } from "./areaSummary.js";
 import { fitBand } from "./bands.js";
 import { workLocationsFor } from "./workLocation.js";
 import { tramTerms } from "./cities.js";
-import { BEST_LISTS, CHEAPEST_LIST, listPath, listHeading, finderLinkFor, regionText } from "./guides.js";
+import { BEST_LISTS, CHEAPEST_LIST, listPath, listHeading, finderLinkFor, listBudgetText, regionText } from "./guides.js";
 
 function money(value) {
   return new Intl.NumberFormat("en-GB", { style: "currency", currency: "GBP", maximumFractionDigits: 0 }).format(value);
@@ -30,7 +30,7 @@ export function listText(list, city, areas) {
   }
   return {
     heading: listHeading(list, city),
-    intro: `The top 10 of the ${areas.length} areas in ${where}, ranked by our finder for ${list.who} ${list.budgetText}, with a daily commute to ${to}.`,
+    intro: `The top 10 of the ${areas.length} areas in ${where}, ranked by our finder for ${list.who} ${listBudgetText(list, city)}, with a daily commute to ${to}.`,
     method: `This list uses exactly the same scoring as the finder: it weighs affordability, commute, safety, schools, green space and the other ratings in the mix that suits ${list.who}. Your own budget and priorities will change the order, so use the finder to rank every area for you. ${
       areas.every((a) => a.dataSources?.lifestyle)
         ? "The ratings are worked out from official and OpenStreetMap data and compare areas within this city region."

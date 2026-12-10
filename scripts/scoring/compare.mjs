@@ -298,7 +298,7 @@ say(
 for (const { city, areas } of cityRuns) {
   lines.push(`### ${city.region}`, "");
   for (const list of BEST_LISTS) {
-    const settings = listSettings(list);
+    const settings = listSettings(list, city);
     const a = before.scoring.rankAreas(areas, city, settings).slice(0, TOP);
     const b = after.scoring.rankAreas(areas, city, settings).slice(0, TOP);
     const inA = new Set(a.map((x) => x.area));
