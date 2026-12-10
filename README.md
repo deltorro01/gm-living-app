@@ -53,6 +53,7 @@ To look at the finished build, including the area guide pages, run `npm run prev
 - `src/slug.js`: turns area names into page addresses (`Hale Barns` becomes `/manchester/hale-barns`).
 - `scripts/prerender.mjs`: runs after `vite build`. It writes the app's HTML into the home and city pages so search engines can read it, links the area names on each city page, writes the area guide pages to `dist/<city>/<area>/index.html`, the "best areas" lists to `dist/<city>/best-areas-for-<who>/` and the comparisons to `dist/<city>/compare/<a>-vs-<b>/`, and writes `dist/sitemap.xml`. The sitemap is generated, so there is no `public/sitemap.xml` to edit.
 - `scripts/data/`: scripts that calculate figures from official data (see "Data sources" below).
+- `scripts/scoring/compare.mjs` (`npm run scoring:compare`): shows how a scoring change would move the rankings, by comparing the scoring on `main` with your working copy. See "Testing a scoring change" in `SCORING.md`.
 
 ## Data sources
 

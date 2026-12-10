@@ -100,6 +100,16 @@ Each score gets a label, used on the result cards and as the map colour (`src/ba
 
 Any change to these rules will change existing rankings, so it should be agreed and tested before it is made.
 
+## Testing a scoring change
+
+Before proposing a change, measure it with the comparison tool. It runs every city through 4,032 typical settings (life stages, budgets, commute options, slider sets and work locations), once with the scoring on `main` and once with the scoring in your working copy, and reports what moves. Both runs use the same area data.
+
+1. Work on a branch, and edit `src/scoring.js` (and `src/bands.js` if the fit labels change).
+2. In the project folder, run `npm run scoring:compare`. It takes a few seconds and prints one line per city.
+3. Read `scripts/scoring/out/report.md`. It shows how many rankings change, the areas that rise and fall most for each life stage, whether results move towards or away from the centre, how often the top match is "Excellent", and the published "best areas" lists before and after.
+
+Add `-- --base HEAD` to compare with your last commit instead of `main`. The tool only reads files, and the report is not committed. With no change, it should say every ranking is unchanged.
+
 ## Change history
 
 - **November 2026:** green space, value for money, schools, safety and cycling changed from "closest match" to "meets or beats". Affordability changed so that any area within budget scores 100; previously areas at 75% of budget or less scored 78 and those at 75% to 90% scored 90. The weights did not change.
