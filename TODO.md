@@ -51,8 +51,8 @@ Open items only. When an item is done, mark it `[x]` and add the commit hash. Do
   - [ ] Possible later: the 1 to 5 ratings from official data are rankings within each city, so tiny differences at the top can become a whole point (Newcastle City Centre 3.68 = 5, Jesmond 3.54 = 4). Fixed score bands instead would change data in every city; ask first.
   - [x] Check the family changes (family homes and student areas) on the Vercel preview (branch `family-homes`), then merge to `main`. (`b3973ff`)
   - [x] Young professionals: Northern Quarter and Ancoats ranked 75th and 84th. The life-stage part now uses the nightlife rating, and Manchester's list uses £1,600. (`8252349`)
-  - [x] Young professionals: Stalybridge in Manchester's top 10. For young professionals, the life-stage fit now counts 45% instead of 32%. (this commit)
+  - [x] Young professionals: Stalybridge in Manchester's top 10. For young professionals, the life-stage fit now counts 45% instead of 32%. (`7fdf8db`)
   - [ ] Possible later: a 45% life-stage weight for every life stage. Most lists improved when measured, but the fit labels would need re-setting ("Excellent" fell from 59% to 51% of searches).
-  - [ ] Check the young professional changes on the Vercel preview (branch `young-professionals`), then merge to `main`.
+  - [x] Check the young professional changes on the Vercel preview (branch `young-professionals`), then merge to `main`. (`20a3525`)
   - [x] Check the updated lists and finder on the Vercel preview, then merge `scoring-compare-tool` to `main`. (`aebee01`)
   - [ ] Resubmit `sitemap.xml` in Google Search Console, as the list and comparison pages have changed (owner, optional).
