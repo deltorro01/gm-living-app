@@ -1,8 +1,6 @@
 # Scoring proposal: stop steering families towards the centre
 
-**Status:** waiting for sign-off. Nothing here is live. The scoring on the site is unchanged until this is approved (rule 1 in `CLAUDE.md`).
-
-**Decision needed:** approve all three changes below, some of them, or none.
+**Status:** all three changes approved on 10 December 2026 and built. The rules are now in `SCORING.md`. One addition: the "Strong fit for …" / "Weaker fit" explanation cut-offs moved from 85 / 65 to 80 / 60 to go with change 1. This document is kept as the record of the reasoning and the measured figures.
 
 ## The problem
 

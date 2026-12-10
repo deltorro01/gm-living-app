@@ -42,11 +42,14 @@ export function explainMatch(area, settings) {
     }
   }
 
-  // Life stage
+  // Life stage. Cut-offs re-set in December 2026 (from 85 / 65) when the
+  // life-stage part began using the area's own ratings: young professionals
+  // see these lines as often as before; for families and downsizers "Strong
+  // fit" now marks the better part of the top 10 instead of nearly all of it.
   const fit = area.breakdown.lifestyle;
   const who = LIFE_STAGE_NAMES[settings.lifeStage] ?? "you";
-  if (fit >= 85) good.push(`Strong fit for ${who}`);
-  else if (fit < 65) watch.push(`Weaker fit for ${who}`);
+  if (fit >= 80) good.push(`Strong fit for ${who}`);
+  else if (fit < 60) watch.push(`Weaker fit for ${who}`);
 
   // Commute
   // `commuteWhere` is set where a city has work locations (see workLocation.js).

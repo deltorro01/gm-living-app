@@ -55,9 +55,13 @@ If the budget is zero or missing, the score is 50.
 
 The score depends on the commute preference the user chooses:
 
-- **City centre** (shown as the city centre's name, or "Every day" where a city has work locations): 10 minutes or less = 100, up to 20 minutes = 85, up to 30 minutes = 65, up to 40 minutes = 40, over 40 minutes = 18.
-- **Hybrid:** a blend of value (35%), green space (25%), cycling (10%) and commute time (30%). Unlike the sliders, these use the area's raw rating, not a match against a slider setting. The commute part gives 85 up to 20 minutes, 65 up to 30 minutes, 45 up to 40 minutes, and 25 beyond that.
-- **Work from home:** a blend of green space (40%), quietness (40%) and commute time (20%). The commute part gives 70 up to 25 minutes, 55 up to 35 minutes, and 35 beyond that.
+Journey time is scored on a smooth curve: the score is fixed at a few points, and changes gradually in a straight line between them. Before the first point and after the last, it stays the same. So one extra minute never causes a sudden jump.
+
+- **City centre** (shown as the city centre's name, or "Every day" where a city has work locations): 10 minutes or less = 100, 20 minutes = 85, 30 minutes = 65, 40 minutes = 40, 60 minutes or more = 18. For example, 25 minutes scores 75 and 50 minutes scores 29.
+- **Hybrid:** a blend of value (35%), green space (25%), cycling (10%) and commute time (30%). Unlike the sliders, these use the area's raw rating, not a match against a slider setting. The commute part gives 85 at 20 minutes or less, 65 at 30, 45 at 40, and 25 at 60 minutes or more.
+- **Work from home:** a blend of green space (40%), quietness (40%) and commute time (20%). The commute part gives 70 at 25 minutes or less, 55 at 35, and 35 at 55 minutes or more.
+
+The points are in `COMMUTE_CURVES` in `src/scoring.js`.
 
 ### Work locations ("Where do you work?")
 
@@ -65,7 +69,7 @@ Some city regions have several big centres. A city can list work locations in `s
 
 ## Life-stage fit
 
-The life-stage score combines the other parts using different weights for each stage:
+The life-stage score combines the other parts using different weights for each stage. Here, schools, safety, green space and value use the **area's own rating** (1 to 5, counted as 20 to 100), as quietness, cafés and culture always have, rather than the match against the slider. So an area rated 5 for schools does better for families than one rated 3, even when both meet the slider. The slider matches still count in the rest of the score, so the sliders still set your minimum. Nightlife, affordability and commute use the same scores as elsewhere.
 
 - **Young professional:** nightlife 30%, cafés 20%, culture 18%, commute 15%, safety 10%, value 7%.
 - **Family:** schools 26%, safety 24%, green space 18%, quietness 18%, commute 8%, affordability 6%.
@@ -88,15 +92,18 @@ Each score gets a label, used on the result cards and as the map colour (`src/ba
 
 | Score | Label |
 |---|---|
-| 92 to 100 | Excellent fit |
-| 82 to 92 | Strong fit |
-| 65 to 81 | Good fit |
-| Below 65 | Worth a look |
+| 89 to 100 | Excellent fit |
+| 79 to 88 | Strong fit |
+| 63 to 78 | Good fit |
+| Below 63 | Worth a look |
+
+The explanations under each result also use the life-stage score: "Strong fit for families" (or another life stage) at 80 or more, and "Weaker fit" below 60 (`src/explain.js`).
 
 ## Known limitations
 
-- The weights, life-stage mixes and commute bands are fixed in the code and have not been validated against real data.
+- The weights, life-stage mixes and commute curves are fixed in the code and have not been validated against real data.
 - The Hybrid and Work from home commute options use raw ratings rather than the sliders.
+- Because the life-stage part uses the areas' own ratings, a rating that is off shows up in the rankings. For example, Newcastle City Centre is rated 5 for schools, so it makes the Tyne and Wear family list.
 
 Any change to these rules will change existing rankings, so it should be agreed and tested before it is made.
 
@@ -115,3 +122,9 @@ Add `-- --base HEAD` to compare with your last commit instead of `main`. The too
 - **November 2026:** green space, value for money, schools, safety and cycling changed from "closest match" to "meets or beats". Affordability changed so that any area within budget scores 100; previously areas at 75% of budget or less scored 78 and those at 75% to 90% scored 90. The weights did not change.
 - **November 2026:** the tram and train "must-have" buttons, which added 5 points to areas with access and took 10 from those without, were merged into the tram and train filters, which hide areas without access. Among the areas shown, the order is the same as before, except where the old bonus pushed several areas to 100 and they tied. The fit-label thresholds were raised from 85 / 72 / 58 to 92 / 82 / 65, so the labels appear about as often as before the scoring change: across a range of typical settings the best match is "Excellent" about 60% of the time (66% before), and about half of all results are "Strong" or better (52% before).
 - **November 2026:** added the "Where do you work?" choice for cities with several work locations (first used for West Yorkshire: Leeds, Bradford, Wakefield, Huddersfield, Halifax). It changes which journey time feeds the existing commute bands; the bands and weights did not change. Manchester and Liverpool results were checked and are identical before and after.
+- **December 2026:** families were being steered towards inner areas. Commute was the biggest swing, and at the default sliders almost every area got full marks for schools (97%) and safety (93%), so outer areas got little credit for their better ratings. Three changes, measured with `npm run scoring:compare` (see `SCORING-PROPOSAL.md`):
+  - The life-stage part now uses the area's own ratings for schools, safety, green space and value.
+  - Commute bands became smooth curves, with the same scores at the old band edges.
+  - The fit-label thresholds moved from 92 / 82 / 65 to 89 / 79 / 63, and the "Strong fit for …" / "Weaker fit" explanation cut-offs from 85 / 65 to 80 / 60, so they appear about as often as before.
+
+  Across typical searches, the average commute of the family top 10 rose from 33 to 37 minutes (downsizers 34 to 37), and the top match is "Excellent" in 59% of searches (58% before). The main weights and life-stage mixes did not change.
