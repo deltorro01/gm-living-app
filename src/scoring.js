@@ -97,6 +97,17 @@ export function getCommuteScore(area, commutePreference) {
   return 50;
 }
 
+// Family homes: are there houses here, or mostly flats? From the share of
+// Land Registry sales that are houses (`homeTypes` in areas.json). Full marks
+// at 70% houses or more, so only flat-heavy areas such as city centres are
+// marked down (35% houses = 50, 7% = 10). Used for families only.
+export const FAMILY_HOMES_FULL_MARKS = 70;
+
+export function getFamilyHomesScore(area) {
+  const houses = 100 - (area.homeTypes?.flat?.share ?? 0);
+  return clamp((houses / FAMILY_HOMES_FULL_MARKS) * 100);
+}
+
 // The life-stage part rewards how good the area actually is: schools, safety,
 // green space and value use the area's own rating (4/5 = 80), like quietness,
 // cafés and culture. The sliders' "meets or beats" matches are used in the
@@ -122,13 +133,16 @@ export function getLifeStageScore(area, lifeStage, sliderScores) {
   }
 
   if (lifeStage === "family") {
+    // The original family mix makes up 88%, and family homes the other 12%.
     return clamp(
-      scores.schools * 0.26 +
+      (scores.schools * 0.26 +
         scores.green * 0.18 +
         scores.safety * 0.24 +
         to100(area.quietness) * 0.18 +
         scores.affordability * 0.06 +
-        scores.commute * 0.08
+        scores.commute * 0.08) *
+        0.88 +
+        getFamilyHomesScore(area) * 0.12
     );
   }
 
