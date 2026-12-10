@@ -151,7 +151,17 @@ export const CITIES = {
       { id: "sunderland", name: "Sunderland city centre" },
       { id: "durham", name: "Durham city centre" },
     ],
-    // homePhoto: added once the area photos are chosen.
+    // The Newcastle City Centre area photo (credited there too).
+    homePhoto: {
+      src: "/images/areas/newcastle/newcastle-city-centre.jpg",
+      width: 960,
+      height: 717,
+      alt: "Emerson Chambers, an art nouveau building on Blackett Street, Newcastle city centre",
+      author: "Harry Mitchell",
+      licence: "CC BY-SA 3.0",
+      licenceUrl: "https://creativecommons.org/licenses/by-sa/3.0",
+      page: "https://commons.wikimedia.org/wiki/File:Emerson_Chambers,_Blackett_Street,_Newcastle_(08).JPG",
+    },
   },
 };
 
