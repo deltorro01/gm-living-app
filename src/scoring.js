@@ -97,6 +97,30 @@ export function getCommuteScore(area, commutePreference) {
   return 50;
 }
 
+// Family homes: are there houses here, or mostly flats? From the share of
+// Land Registry sales that are houses (`homeTypes` in areas.json). Full marks
+// at 70% houses or more, so only flat-heavy areas such as city centres are
+// marked down (35% houses = 50, 7% = 10). Used for families only.
+export const FAMILY_HOMES_FULL_MARKS = 70;
+
+export function getFamilyHomesScore(area) {
+  const houses = 100 - (area.homeTypes?.flat?.share ?? 0);
+  return clamp((houses / FAMILY_HOMES_FULL_MARKS) * 100);
+}
+
+// Student areas: the family score is cut where many residents are students
+// (2021 Census, full-time students of residents aged 16+, within 1.5 km:
+// `census.students` in areas.json). No change at 20% or less; above that the
+// cut grows steadily to 30% at 50% students or more. Families only. It starts
+// at 20% because the Census figure includes sixth-formers and nearby streets.
+export const STUDENT_AREA = { from: 20, to: 50, maxCut: 0.3 };
+
+export function getStudentAreaFactor(area) {
+  const share = area.census?.students ?? 0;
+  const { from, to, maxCut } = STUDENT_AREA;
+  return 1 - maxCut * Math.min(1, Math.max(0, (share - from) / (to - from)));
+}
+
 // The life-stage part rewards how good the area actually is: schools, safety,
 // green space and value use the area's own rating (4/5 = 80), like quietness,
 // cafés and culture. The sliders' "meets or beats" matches are used in the
@@ -122,14 +146,18 @@ export function getLifeStageScore(area, lifeStage, sliderScores) {
   }
 
   if (lifeStage === "family") {
-    return clamp(
-      scores.schools * 0.26 +
+    // The original family mix makes up 88%, and family homes the other 12%.
+    const familyScore = clamp(
+      (scores.schools * 0.26 +
         scores.green * 0.18 +
         scores.safety * 0.24 +
         to100(area.quietness) * 0.18 +
         scores.affordability * 0.06 +
-        scores.commute * 0.08
+        scores.commute * 0.08) *
+        0.88 +
+        getFamilyHomesScore(area) * 0.12
     );
+    return clamp(familyScore * getStudentAreaFactor(area));
   }
 
   if (lifeStage === "first-time-buyer") {

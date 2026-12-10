@@ -72,7 +72,11 @@ Some city regions have several big centres. A city can list work locations in `s
 The life-stage score combines the other parts using different weights for each stage. Here, schools, safety, green space and value use the **area's own rating** (1 to 5, counted as 20 to 100), as quietness, cafés and culture always have, rather than the match against the slider. So an area rated 5 for schools does better for families than one rated 3, even when both meet the slider. The slider matches still count in the rest of the score, so the sliders still set your minimum. Nightlife, affordability and commute use the same scores as elsewhere.
 
 - **Young professional:** nightlife 30%, cafés 20%, culture 18%, commute 15%, safety 10%, value 7%.
-- **Family:** schools 26%, safety 24%, green space 18%, quietness 18%, commute 8%, affordability 6%.
+- **Family:** schools 26%, safety 24%, green space 18%, quietness 18%, commute 8%, affordability 6%. Together these make up 88%, and **family homes** the other 12% (so schools count 22.9%, safety 21.1%, and so on).
+
+**Family homes** asks whether an area has houses or is mostly flats. It uses the share of Land Registry sales that are houses (`homeTypes` in `areas.json`). An area where at least 70% of sales are houses gets full marks; below that the score falls in proportion (35% houses scores 50, 7% scores 10). So it only marks down flat-heavy areas, such as city centres, Salford Quays or Sandyford. It applies to families only, because many downsizers choose flats.
+
+**Student areas** are then marked down for families. The figure used is the 2021 Census share of residents aged 16 and over who are full-time students, across neighbourhoods within 1.5 km (`census.students` in `areas.json`). Up to 20% students, nothing changes. Above that, the family score is cut steadily, up to 30% off at 50% students or more. For example, Jesmond (47%) loses 27%, Heaton (33%) 13%, and Crosspool (27%) 7%. The cut starts at 20% because the Census figure includes sixth-formers and nearby student streets. The settings are in `STUDENT_AREA` in `src/scoring.js`.
 - **First-time buyer:** affordability 28%, value 24%, safety 20%, commute 14%, cafés 7%, green space 7%.
 - **Downsizer:** quietness 28%, safety 24%, green space 20%, affordability 12%, commute 8%, schools 8%.
 
@@ -103,7 +107,7 @@ The explanations under each result also use the life-stage score: "Strong fit fo
 
 - The weights, life-stage mixes and commute curves are fixed in the code and have not been validated against real data.
 - The Hybrid and Work from home commute options use raw ratings rather than the sliders.
-- Because the life-stage part uses the areas' own ratings, a rating that is off shows up in the rankings. For example, Newcastle City Centre is rated 5 for schools, so it makes the Tyne and Wear family list.
+- Because the life-stage part uses the areas' own ratings, a rating that is off shows up in the rankings. For example, Newcastle City Centre is rated 5 for schools. Its average Ofsted score (3.68) is barely above Jesmond's (3.54, rated 4), because the 1 to 5 rating is a ranking within the city, so small differences at the top can become a whole point.
 
 Any change to these rules will change existing rankings, so it should be agreed and tested before it is made.
 
@@ -128,3 +132,10 @@ Add `-- --base HEAD` to compare with your last commit instead of `main`. The too
   - The fit-label thresholds moved from 92 / 82 / 65 to 89 / 79 / 63, and the "Strong fit for …" / "Weaker fit" explanation cut-offs from 85 / 65 to 80 / 60, so they appear about as often as before.
 
   Across typical searches, the average commute of the family top 10 rose from 33 to 37 minutes (downsizers 34 to 37), and the top match is "Excellent" in 59% of searches (58% before). The main weights and life-stage mixes did not change.
+- **December 2026:** added **family homes** to the family score (12%, with the rest of the family mix scaled to 88%). Newcastle City Centre was on the Tyne and Wear family list because it was scored at its typical price, which is mostly flats (88% of sales), even though a terraced house there costs about £285,000. Only the 27 areas where under 70% of sales are houses are marked down. The other life stages are unchanged. In typical family searches the top area stays the same 80% of the time, and 9.4 of the top 10 stay. On the published family lists, Tyne and Wear loses Newcastle City Centre and Forest Hall (now 11th) and gains Heaton and Gosforth, and Greater Manchester swaps Failsworth for Swinton. The top match is "Excellent" in 62% of searches (59% before), so the label thresholds were not changed.
+- **December 2026:** student areas marked down for families (see "Life-stage fit"). Student areas such as Jesmond (1st in Tyne and Wear), Hyde Park, Headingley and Broomhill were near the top of the family lists: their ratings look good on paper, but the scoring never looked at who lives there. Areas with 20% students or fewer are not changed, and the other life stages are unchanged. Together with family homes, compared with before both changes: in typical family searches the top area stays the same 77% of the time, and 9.2 of the top 10 stay. The top match is "Excellent" in 61% of all searches (59% before). Family lists:
+  - Tyne and Wear: Jesmond, Sandyford, Newcastle City Centre and Durham City Centre out; Gosforth, Low Fell, Jarrow and Newcastle Great Park in.
+  - West Yorkshire: Hyde Park and Headingley out; Kirkstall and Castleford in.
+  - South Yorkshire: Broomhill and Crookes out; Gleadless and Barnsley Town Centre in.
+  - Liverpool City Region: Kensington out, Rainhill in.
+  - Greater Manchester: Failsworth out, Swinton in.
