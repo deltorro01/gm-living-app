@@ -27,6 +27,11 @@ if (!cifDir || !outDir) throw new Error("Usage: cif-to-gtfs.mjs <timetable folde
 
 const DATE = SETTINGS_FOR_CITY.travelDate ?? "20261201"; // yyyymmdd
 const D6 = DATE.slice(2); // yymmdd, as in the timetable
+// Operators to leave out (ATOC codes), set per city in city.mjs. Newcastle
+// leaves out "TW", the Tyne and Wear Metro, which is in the national timetable
+// too: its trains come from the bus GTFS instead, and its stops must not count
+// as train stations (rail-stations.mjs).
+const EXCLUDE_OPERATORS = new Set(SETTINGS_FOR_CITY.excludeRailOperators ?? []);
 const weekday = (new Date(`${DATE.slice(0, 4)}-${DATE.slice(4, 6)}-${DATE.slice(6)}T12:00:00Z`).getUTCDay() + 6) % 7; // Mon = 0
 const file = (suffix) => join(cifDir, readdirSync(cifDir).find((f) => f.toUpperCase().endsWith(suffix)));
 
@@ -87,6 +92,10 @@ for await (const line of lines) {
     continue;
   }
   if (!current) continue;
+  if (type === "BX") {
+    if (EXCLUDE_OPERATORS.has(line.slice(11, 13))) current.bus = true; // dropped, like rail replacement buses
+    continue;
+  }
   if (type === "LO") {
     const pub = line.slice(15, 19);
     if (pub !== "0000" || current.stops.length === 0) {

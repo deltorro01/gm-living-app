@@ -1,0 +1,390 @@
+{
+  "source": "Bus GTFS timetable (metro and tram routes)",
+  "radiusKm": 1,
+  "results": [
+    {
+      "area": "Newcastle City Centre",
+      "tram": true,
+      "tramStopNames": [
+        "Monument",
+        "Haymarket",
+        "St James",
+        "Manors",
+        "Central Station"
+      ]
+    },
+    {
+      "area": "Ouseburn",
+      "tram": true,
+      "tramStopNames": [
+        "Byker",
+        "Manors"
+      ]
+    },
+    {
+      "area": "Jesmond",
+      "tram": true,
+      "tramStopNames": [
+        "West Jesmond",
+        "Jesmond"
+      ]
+    },
+    {
+      "area": "Sandyford",
+      "tram": true,
+      "tramStopNames": [
+        "Jesmond",
+        "Manors"
+      ]
+    },
+    {
+      "area": "Heaton",
+      "tram": true,
+      "tramStopNames": [
+        "Chillingham Road"
+      ]
+    },
+    {
+      "area": "Byker",
+      "tram": true,
+      "tramStopNames": [
+        "Byker"
+      ]
+    },
+    {
+      "area": "Walker",
+      "tram": false,
+      "tramStopNames": []
+    },
+    {
+      "area": "Gosforth",
+      "tram": true,
+      "tramStopNames": [
+        "Regent Centre",
+        "South Gosforth"
+      ]
+    },
+    {
+      "area": "South Gosforth",
+      "tram": true,
+      "tramStopNames": [
+        "South Gosforth",
+        "Regent Centre",
+        "Ilford Road"
+      ]
+    },
+    {
+      "area": "Fenham",
+      "tram": false,
+      "tramStopNames": []
+    },
+    {
+      "area": "Benwell",
+      "tram": false,
+      "tramStopNames": []
+    },
+    {
+      "area": "Elswick",
+      "tram": false,
+      "tramStopNames": []
+    },
+    {
+      "area": "Kenton",
+      "tram": false,
+      "tramStopNames": []
+    },
+    {
+      "area": "Westerhope",
+      "tram": false,
+      "tramStopNames": []
+    },
+    {
+      "area": "Newburn",
+      "tram": false,
+      "tramStopNames": []
+    },
+    {
+      "area": "Kingston Park",
+      "tram": true,
+      "tramStopNames": [
+        "Bank Foot",
+        "Kingston Park"
+      ]
+    },
+    {
+      "area": "Newcastle Great Park",
+      "tram": true,
+      "tramStopNames": [
+        "Kingston Park"
+      ]
+    },
+    {
+      "area": "Tynemouth",
+      "tram": true,
+      "tramStopNames": [
+        "Tynemouth"
+      ]
+    },
+    {
+      "area": "North Shields",
+      "tram": true,
+      "tramStopNames": [
+        "North Shields"
+      ]
+    },
+    {
+      "area": "Cullercoats",
+      "tram": true,
+      "tramStopNames": [
+        "Cullercoats"
+      ]
+    },
+    {
+      "area": "Whitley Bay",
+      "tram": true,
+      "tramStopNames": [
+        "Whitley Bay",
+        "Monkseaton"
+      ]
+    },
+    {
+      "area": "Monkseaton",
+      "tram": true,
+      "tramStopNames": [
+        "Monkseaton",
+        "West Monkseaton"
+      ]
+    },
+    {
+      "area": "Wallsend",
+      "tram": true,
+      "tramStopNames": [
+        "Wallsend"
+      ]
+    },
+    {
+      "area": "Killingworth",
+      "tram": false,
+      "tramStopNames": []
+    },
+    {
+      "area": "Longbenton",
+      "tram": true,
+      "tramStopNames": [
+        "Benton"
+      ]
+    },
+    {
+      "area": "Forest Hall",
+      "tram": false,
+      "tramStopNames": []
+    },
+    {
+      "area": "Gateshead Town Centre",
+      "tram": true,
+      "tramStopNames": [
+        "Gateshead",
+        "Gateshead Stadium"
+      ]
+    },
+    {
+      "area": "Low Fell",
+      "tram": false,
+      "tramStopNames": []
+    },
+    {
+      "area": "Saltwell",
+      "tram": false,
+      "tramStopNames": []
+    },
+    {
+      "area": "Felling",
+      "tram": true,
+      "tramStopNames": [
+        "Felling",
+        "Heworth"
+      ]
+    },
+    {
+      "area": "Whickham",
+      "tram": false,
+      "tramStopNames": []
+    },
+    {
+      "area": "Dunston",
+      "tram": false,
+      "tramStopNames": []
+    },
+    {
+      "area": "Blaydon",
+      "tram": false,
+      "tramStopNames": []
+    },
+    {
+      "area": "Ryton",
+      "tram": false,
+      "tramStopNames": []
+    },
+    {
+      "area": "Birtley",
+      "tram": false,
+      "tramStopNames": []
+    },
+    {
+      "area": "South Shields",
+      "tram": true,
+      "tramStopNames": [
+        "South Shields"
+      ]
+    },
+    {
+      "area": "Westoe",
+      "tram": true,
+      "tramStopNames": [
+        "Chichester"
+      ]
+    },
+    {
+      "area": "Cleadon",
+      "tram": false,
+      "tramStopNames": []
+    },
+    {
+      "area": "Whitburn",
+      "tram": false,
+      "tramStopNames": []
+    },
+    {
+      "area": "East Boldon",
+      "tram": true,
+      "tramStopNames": [
+        "East Boldon"
+      ]
+    },
+    {
+      "area": "Jarrow",
+      "tram": true,
+      "tramStopNames": [
+        "Jarrow"
+      ]
+    },
+    {
+      "area": "Hebburn",
+      "tram": true,
+      "tramStopNames": [
+        "Hebburn"
+      ]
+    },
+    {
+      "area": "Sunderland City Centre",
+      "tram": true,
+      "tramStopNames": [
+        "Sunderland",
+        "Park Lane",
+        "University",
+        "St Peter's",
+        "Millfield"
+      ]
+    },
+    {
+      "area": "Ashbrooke",
+      "tram": true,
+      "tramStopNames": [
+        "Park Lane",
+        "University"
+      ]
+    },
+    {
+      "area": "Roker",
+      "tram": false,
+      "tramStopNames": []
+    },
+    {
+      "area": "Seaburn",
+      "tram": false,
+      "tramStopNames": []
+    },
+    {
+      "area": "Fulwell",
+      "tram": true,
+      "tramStopNames": [
+        "Seaburn"
+      ]
+    },
+    {
+      "area": "High Barnes",
+      "tram": false,
+      "tramStopNames": []
+    },
+    {
+      "area": "Southwick",
+      "tram": false,
+      "tramStopNames": []
+    },
+    {
+      "area": "Doxford Park",
+      "tram": false,
+      "tramStopNames": []
+    },
+    {
+      "area": "Washington",
+      "tram": false,
+      "tramStopNames": []
+    },
+    {
+      "area": "Houghton-le-Spring",
+      "tram": false,
+      "tramStopNames": []
+    },
+    {
+      "area": "Hetton-le-Hole",
+      "tram": false,
+      "tramStopNames": []
+    },
+    {
+      "area": "Ponteland",
+      "tram": false,
+      "tramStopNames": []
+    },
+    {
+      "area": "Morpeth",
+      "tram": false,
+      "tramStopNames": []
+    },
+    {
+      "area": "Cramlington",
+      "tram": false,
+      "tramStopNames": []
+    },
+    {
+      "area": "Blyth",
+      "tram": false,
+      "tramStopNames": []
+    },
+    {
+      "area": "Hexham",
+      "tram": false,
+      "tramStopNames": []
+    },
+    {
+      "area": "Prudhoe",
+      "tram": false,
+      "tramStopNames": []
+    },
+    {
+      "area": "Durham City Centre",
+      "tram": false,
+      "tramStopNames": []
+    },
+    {
+      "area": "Chester-le-Street",
+      "tram": false,
+      "tramStopNames": []
+    },
+    {
+      "area": "Consett",
+      "tram": false,
+      "tramStopNames": []
+    }
+  ]
+}

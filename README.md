@@ -124,6 +124,21 @@ Built the same way as Leeds, with `--city=sheffield`. Every figure is calculated
 
 To refresh: as for Leeds with `--city=sheffield`; `cif-to-gtfs.mjs` and `commute.mjs` use the same Yorkshire bus folder; `osm-ratings.mjs` and `green-space-osm.mjs` take the South Yorkshire, Derbyshire and West Yorkshire extract folders.
 
+### Tyne and Wear (Newcastle)
+
+Built the same way as Sheffield, with `--city=newcastle`. Every figure is calculated. The area list is `scripts/data/newcastle/area-list.json`: the five Tyne and Wear councils plus commuter towns in Northumberland and County Durham. The differences from Sheffield:
+
+- **Work locations:** Newcastle (Grey's Monument), Sunderland (Keel Square) and Durham (Market Place). `commuteCityMinutes` is the Newcastle time.
+- **Commute data:** the TravelWhiz North East GTFS (`uk-busmetro-NE.gtfs.zip`, same source and licence as Yorkshire), which includes the Tyne and Wear Metro and the Shields Ferry, plus the national rail timetable. The national rail timetable also lists Metro trains (operator code `TW`), so `excludeRailOperators: ["TW"]` in `city.mjs` makes `cif-to-gtfs.mjs` leave them out.
+- **Train stations:** from the national rail timetable (`rail-stations.mjs`), as for Manchester, because OpenStreetMap tags Metro stations as railway stations. `build-city.mjs` uses `stations.json` for `train` when it exists.
+- **Metro:** `tram` means a Metro station within 1 km, worked out by `metro-stops.mjs` from the Metro routes in the bus GTFS (written to `metro.json`, which `build-city.mjs` uses when it exists).
+- **Coast:** `openCountryside: false`, as for Liverpool.
+- **Schools:** Ofsted region "North East". **House prices:** Tyne and Wear, Northumberland and County Durham.
+- **OpenStreetMap:** the Geofabrik extracts for Tyne and Wear, Northumberland and Durham (now at `download.geofabrik.de/europe/united-kingdom/england/<county>/<county>-latest-free.shp.zip`).
+- **Map points:** the four centres, Ouseburn, Sandyford and South Gosforth are set from a postcode.
+
+To refresh: `house-prices.mjs`, `safety.mjs`, `rents.mjs` and `schools.mjs` with `--city=newcastle`; `cif-to-gtfs.mjs <unzipped rail timetable> <rail output folder> --city=newcastle`; `rail-stations.mjs <rail output folder> --city=newcastle`; `commute.mjs <North East bus GTFS folder> <rail output folder> --city=newcastle`; `metro-stops.mjs <North East bus GTFS folder> --city=newcastle`; `osm-ratings.mjs` and `green-space-osm.mjs` with the three extract folders; then `build-city.mjs --city=newcastle` and `add-guide-extras.mjs --city=newcastle`.
+
 ## Adding a city
 
 These are the steps that worked for Liverpool, Leeds and Sheffield. Each city takes a few sessions, mostly waiting for downloads and reviewing lists. Work on a branch, and commit after each step.

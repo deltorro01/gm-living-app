@@ -121,10 +121,19 @@ const SETTINGS = {
       { id: "sunderland", name: "Sunderland city centre", lat: 54.90605, lng: -1.38635, spot: "Keel Square", postcode: "SR1 3EB" },
       { id: "durham", name: "Durham city centre", lat: 54.77674, lng: -1.57565, spot: "Market Place", postcode: "DH1 3NG" },
     ],
-    // travelDate: set at step 4, a normal weekday inside the North East bus
-    // file's 90-day window. commuteSource, commuteSourceShort and
-    // commuteModes also wait for step 4, once it's known whether the Metro
-    // is in that file.
+    // Tuesday 15 Dec 2026, as for the other cities. Checked: the North East
+    // file has a normal number of trips that day (about 20,300, of which 433
+    // are Metro), the same as later weekdays in January.
+    travelDate: "20261215",
+    // The TravelWhiz North East file includes the Tyne and Wear Metro (Nexus,
+    // route type 1) and the Shields Ferry, so no separate Nexus data is needed.
+    commuteSource:
+      "TravelWhiz GB Bus/Metro GTFS for the North East (from Bus Open Data and Traveline TNDS, including the Tyne and Wear Metro and Shields Ferry; CC BY 4.0) and the national rail timetable (Rail Delivery Group)",
+    commuteSourceShort: "Bus Open Data and Traveline timetables (via TravelWhiz) and national rail timetables",
+    commuteModes: "bus, Metro or train",
+    // The national rail timetable also lists Metro trains (operator "TW"). Leave
+    // them out so Metro stops don't count as train stations (cif-to-gtfs.mjs).
+    excludeRailOperators: ["TW"],
     hasTram: true, // Tyne and Wear Metro: shown as "Metro station" (see NEWCASTLE-PLAN.md)
     // The North Sea and the Tyne are blank in the map data, as at Liverpool.
     openCountryside: false,

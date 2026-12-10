@@ -1,0 +1,414 @@
+{
+  "source": "National rail timetable (Rail Delivery Group), via cif-to-gtfs.mjs",
+  "radiusKm": 1.6,
+  "results": [
+    {
+      "area": "Newcastle City Centre",
+      "station": true,
+      "stationNames": [
+        "Manors",
+        "Newcastle"
+      ],
+      "nearestKm": 0.5
+    },
+    {
+      "area": "Ouseburn",
+      "station": true,
+      "stationNames": [
+        "Manors"
+      ],
+      "nearestKm": 0.9
+    },
+    {
+      "area": "Jesmond",
+      "station": false,
+      "stationNames": [],
+      "nearestKm": null
+    },
+    {
+      "area": "Sandyford",
+      "station": true,
+      "stationNames": [
+        "Manors"
+      ],
+      "nearestKm": 1.1
+    },
+    {
+      "area": "Heaton",
+      "station": false,
+      "stationNames": [],
+      "nearestKm": null
+    },
+    {
+      "area": "Byker",
+      "station": false,
+      "stationNames": [],
+      "nearestKm": null
+    },
+    {
+      "area": "Walker",
+      "station": false,
+      "stationNames": [],
+      "nearestKm": null
+    },
+    {
+      "area": "Gosforth",
+      "station": false,
+      "stationNames": [],
+      "nearestKm": null
+    },
+    {
+      "area": "South Gosforth",
+      "station": false,
+      "stationNames": [],
+      "nearestKm": null
+    },
+    {
+      "area": "Fenham",
+      "station": false,
+      "stationNames": [],
+      "nearestKm": null
+    },
+    {
+      "area": "Benwell",
+      "station": false,
+      "stationNames": [],
+      "nearestKm": null
+    },
+    {
+      "area": "Elswick",
+      "station": true,
+      "stationNames": [
+        "Metrocentre",
+        "Dunston"
+      ],
+      "nearestKm": 1.2
+    },
+    {
+      "area": "Kenton",
+      "station": false,
+      "stationNames": [],
+      "nearestKm": null
+    },
+    {
+      "area": "Westerhope",
+      "station": false,
+      "stationNames": [],
+      "nearestKm": null
+    },
+    {
+      "area": "Newburn",
+      "station": false,
+      "stationNames": [],
+      "nearestKm": null
+    },
+    {
+      "area": "Kingston Park",
+      "station": false,
+      "stationNames": [],
+      "nearestKm": null
+    },
+    {
+      "area": "Newcastle Great Park",
+      "station": false,
+      "stationNames": [],
+      "nearestKm": null
+    },
+    {
+      "area": "Tynemouth",
+      "station": false,
+      "stationNames": [],
+      "nearestKm": null
+    },
+    {
+      "area": "North Shields",
+      "station": false,
+      "stationNames": [],
+      "nearestKm": null
+    },
+    {
+      "area": "Cullercoats",
+      "station": false,
+      "stationNames": [],
+      "nearestKm": null
+    },
+    {
+      "area": "Whitley Bay",
+      "station": false,
+      "stationNames": [],
+      "nearestKm": null
+    },
+    {
+      "area": "Monkseaton",
+      "station": false,
+      "stationNames": [],
+      "nearestKm": null
+    },
+    {
+      "area": "Wallsend",
+      "station": false,
+      "stationNames": [],
+      "nearestKm": null
+    },
+    {
+      "area": "Killingworth",
+      "station": false,
+      "stationNames": [],
+      "nearestKm": null
+    },
+    {
+      "area": "Longbenton",
+      "station": false,
+      "stationNames": [],
+      "nearestKm": null
+    },
+    {
+      "area": "Forest Hall",
+      "station": false,
+      "stationNames": [],
+      "nearestKm": null
+    },
+    {
+      "area": "Gateshead Town Centre",
+      "station": true,
+      "stationNames": [
+        "Newcastle",
+        "Manors"
+      ],
+      "nearestKm": 1.3
+    },
+    {
+      "area": "Low Fell",
+      "station": false,
+      "stationNames": [],
+      "nearestKm": null
+    },
+    {
+      "area": "Saltwell",
+      "station": false,
+      "stationNames": [],
+      "nearestKm": null
+    },
+    {
+      "area": "Felling",
+      "station": true,
+      "stationNames": [
+        "Heworth"
+      ],
+      "nearestKm": 0.9
+    },
+    {
+      "area": "Whickham",
+      "station": false,
+      "stationNames": [],
+      "nearestKm": null
+    },
+    {
+      "area": "Dunston",
+      "station": true,
+      "stationNames": [
+        "Dunston",
+        "Metrocentre"
+      ],
+      "nearestKm": 0.2
+    },
+    {
+      "area": "Blaydon",
+      "station": true,
+      "stationNames": [
+        "Blaydon"
+      ],
+      "nearestKm": 0.2
+    },
+    {
+      "area": "Ryton",
+      "station": false,
+      "stationNames": [],
+      "nearestKm": null
+    },
+    {
+      "area": "Birtley",
+      "station": false,
+      "stationNames": [],
+      "nearestKm": null
+    },
+    {
+      "area": "South Shields",
+      "station": false,
+      "stationNames": [],
+      "nearestKm": null
+    },
+    {
+      "area": "Westoe",
+      "station": false,
+      "stationNames": [],
+      "nearestKm": null
+    },
+    {
+      "area": "Cleadon",
+      "station": false,
+      "stationNames": [],
+      "nearestKm": null
+    },
+    {
+      "area": "Whitburn",
+      "station": false,
+      "stationNames": [],
+      "nearestKm": null
+    },
+    {
+      "area": "East Boldon",
+      "station": false,
+      "stationNames": [],
+      "nearestKm": null
+    },
+    {
+      "area": "Jarrow",
+      "station": false,
+      "stationNames": [],
+      "nearestKm": null
+    },
+    {
+      "area": "Hebburn",
+      "station": false,
+      "stationNames": [],
+      "nearestKm": null
+    },
+    {
+      "area": "Sunderland City Centre",
+      "station": true,
+      "stationNames": [
+        "Sunderland"
+      ],
+      "nearestKm": 0.3
+    },
+    {
+      "area": "Ashbrooke",
+      "station": true,
+      "stationNames": [
+        "Sunderland"
+      ],
+      "nearestKm": 1.3
+    },
+    {
+      "area": "Roker",
+      "station": false,
+      "stationNames": [],
+      "nearestKm": null
+    },
+    {
+      "area": "Seaburn",
+      "station": false,
+      "stationNames": [],
+      "nearestKm": null
+    },
+    {
+      "area": "Fulwell",
+      "station": false,
+      "stationNames": [],
+      "nearestKm": null
+    },
+    {
+      "area": "High Barnes",
+      "station": false,
+      "stationNames": [],
+      "nearestKm": null
+    },
+    {
+      "area": "Southwick",
+      "station": false,
+      "stationNames": [],
+      "nearestKm": null
+    },
+    {
+      "area": "Doxford Park",
+      "station": false,
+      "stationNames": [],
+      "nearestKm": null
+    },
+    {
+      "area": "Washington",
+      "station": false,
+      "stationNames": [],
+      "nearestKm": null
+    },
+    {
+      "area": "Houghton-le-Spring",
+      "station": false,
+      "stationNames": [],
+      "nearestKm": null
+    },
+    {
+      "area": "Hetton-le-Hole",
+      "station": false,
+      "stationNames": [],
+      "nearestKm": null
+    },
+    {
+      "area": "Ponteland",
+      "station": false,
+      "stationNames": [],
+      "nearestKm": null
+    },
+    {
+      "area": "Morpeth",
+      "station": true,
+      "stationNames": [
+        "Morpeth"
+      ],
+      "nearestKm": 0.7
+    },
+    {
+      "area": "Cramlington",
+      "station": true,
+      "stationNames": [
+        "Cramlington"
+      ],
+      "nearestKm": 0.7
+    },
+    {
+      "area": "Blyth",
+      "station": false,
+      "stationNames": [],
+      "nearestKm": null
+    },
+    {
+      "area": "Hexham",
+      "station": true,
+      "stationNames": [
+        "Hexham"
+      ],
+      "nearestKm": 0.4
+    },
+    {
+      "area": "Prudhoe",
+      "station": true,
+      "stationNames": [
+        "Prudhoe"
+      ],
+      "nearestKm": 0.9
+    },
+    {
+      "area": "Durham City Centre",
+      "station": true,
+      "stationNames": [
+        "Durham"
+      ],
+      "nearestKm": 0.5
+    },
+    {
+      "area": "Chester-le-Street",
+      "station": true,
+      "stationNames": [
+        "Chester-Le-Street"
+      ],
+      "nearestKm": 0.5
+    },
+    {
+      "area": "Consett",
+      "station": false,
+      "stationNames": [],
+      "nearestKm": null
+    }
+  ]
+}
