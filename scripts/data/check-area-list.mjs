@@ -66,9 +66,12 @@ for (const entry of list) {
   const name = entry.search ?? area;
   const { result } = await getJson(`https://api.postcodes.io/places?q=${encodeURIComponent(name)}&limit=100`);
   const matches = (result ?? []).filter((r) => sameName(r.name_1, name));
-  const inBorough = matches.filter((r) => r.district_borough === borough).sort((a, b) => rank(a.local_type) - rank(b.local_type));
+  // Unitary councils (Halton, Northumberland, County Durham) have no
+  // district_borough in Open Names, only county_unitary.
+  const council = (r) => r.district_borough ?? r.county_unitary;
+  const inBorough = matches.filter((r) => council(r) === borough).sort((a, b) => rank(a.local_type) - rank(b.local_type));
   const best = inBorough[0];
-  const elsewhere = [...new Set(matches.filter((r) => r.district_borough !== borough).map((r) => `${r.district_borough ?? r.county_unitary ?? "?"} (${r.local_type})`))];
+  const elsewhere = [...new Set(matches.filter((r) => council(r) !== borough).map((r) => `${council(r) ?? "?"} (${r.local_type})`))];
 
   checks.push({
     area,

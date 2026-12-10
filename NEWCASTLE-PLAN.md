@@ -1,6 +1,6 @@
 # Plan: Newcastle (Tyne and Wear) as the fifth city
 
-Status: **draft, waiting for approval.** Nothing in the app has changed yet. This follows "Adding a city" in `README.md`; this file only covers what is different for Newcastle. Once the city is live, move anything worth keeping into the README and delete this file, as was done for Leeds.
+Status: **approved 10 December 2026**, with the recommended answer to each decision below (commuter towns in, region "Tyne and Wear", Durham as a work location, the draft list as written, and the Metro code change). This follows "Adding a city" in `README.md`; this file only covers what is different for Newcastle. Once the city is live, move anything worth keeping into the README and delete this file, as was done for Leeds.
 
 ## The short version
 
@@ -10,7 +10,7 @@ Status: **draft, waiting for approval.** Nothing in the app has changed yet. Thi
 - The tram filter becomes a **Metro** filter ("With a Metro station"). This is the only real code change, and it is small (see "Changes to the code").
 - About four sessions of work, as for Sheffield. There are no new paid services, outside services or dependencies.
 
-## Decisions needed before starting
+## Decisions (all approved as recommended)
 
 1. **Include the commuter towns outside Tyne and Wear?** Recommended: yes. Morpeth, Ponteland, Hexham, Cramlington and Durham are where many Newcastle commuters look. This is the same idea as Whitworth (Manchester) and Ilkley (Leeds). The finder's borough menu would show "Northumberland" and "County Durham" alongside the five councils.
 2. **Region name.** Recommended: "Tyne and Wear", with page titles using "Newcastle & Tyne and Wear". The alternative is "the North East", but that suggests Teesside is included too, which it isn't.
@@ -21,11 +21,11 @@ Status: **draft, waiting for approval.** Nothing in the app has changed yet. Thi
 
 The list covers every price range and sticks to names locals use. Centres get a postcode at the spot that counts as the centre. Postcodes will be looked up and checked in step 1, not guessed now.
 
-- **Newcastle (17):** Newcastle City Centre, Ouseburn, Jesmond, Sandyford, Heaton, Byker, Walker, Gosforth, South Gosforth, Fenham, Benwell, Elswick, Kenton, Westerhope, Newburn, Kingston Park, Great Park
+- **Newcastle (17):** Newcastle City Centre, Ouseburn, Jesmond, Sandyford, Heaton, Byker, Walker, Gosforth, South Gosforth, Fenham, Benwell, Elswick, Kenton, Westerhope, Newburn, Kingston Park, Newcastle Great Park
 - **North Tyneside (9):** Tynemouth, North Shields, Cullercoats, Whitley Bay, Monkseaton, Wallsend, Killingworth, Longbenton, Forest Hall
 - **Gateshead (9):** Gateshead Town Centre, Low Fell, Saltwell, Felling, Whickham, Dunston, Blaydon, Ryton, Birtley
-- **South Tyneside (7):** South Shields, Westoe, Cleadon, Whitburn, Boldon, Jarrow, Hebburn
-- **Sunderland (11):** Sunderland City Centre, Ashbrooke, Roker, Seaburn, Fulwell, Barnes, Southwick, Doxford Park, Washington, Houghton-le-Spring, Hetton-le-Hole
+- **South Tyneside (7):** South Shields, Westoe, Cleadon, Whitburn, East Boldon, Jarrow, Hebburn
+- **Sunderland (11):** Sunderland City Centre, Ashbrooke, Roker, Seaburn, Fulwell, High Barnes, Southwick, Doxford Park, Washington, Houghton-le-Spring, Hetton-le-Hole
 - **Northumberland (6):** Ponteland, Morpeth, Cramlington, Blyth, Hexham, Prudhoe
 - **County Durham (3):** Durham City Centre, Chester-le-Street, Consett
 

@@ -109,6 +109,30 @@ const SETTINGS = {
     ofstedRegions: ["Yorkshire and the Humber", "East Midlands"],
     rightmoveOutcodes: {},
   },
+  newcastle: {
+    // Tyne and Wear plus the commuter towns in Northumberland and County
+    // Durham (see NEWCASTLE-PLAN.md). Check these names against the Land
+    // Registry file's county column at step 3.
+    priceCounties: ["TYNE AND WEAR", "NORTHUMBERLAND", "COUNTY DURHAM"],
+    priceDistricts: [],
+    cityCentre: { lat: 54.97421, lng: -1.61338, name: "Grey's Monument" },
+    workLocations: [
+      { id: "newcastle", name: "Newcastle city centre", lat: 54.97421, lng: -1.61338, spot: "Grey's Monument", postcode: "NE1 7AL" },
+      { id: "sunderland", name: "Sunderland city centre", lat: 54.90605, lng: -1.38635, spot: "Keel Square", postcode: "SR1 3EB" },
+      { id: "durham", name: "Durham city centre", lat: 54.77674, lng: -1.57565, spot: "Market Place", postcode: "DH1 3NG" },
+    ],
+    // travelDate: set at step 4, a normal weekday inside the North East bus
+    // file's 90-day window. commuteSource, commuteSourceShort and
+    // commuteModes also wait for step 4, once it's known whether the Metro
+    // is in that file.
+    hasTram: true, // Tyne and Wear Metro: shown as "Metro station" (see NEWCASTLE-PLAN.md)
+    // The North Sea and the Tyne are blank in the map data, as at Liverpool.
+    openCountryside: false,
+    wikiCounties: ["Tyne and Wear", "Northumberland", "County Durham"],
+    // Check the exact wording in the Ofsted CSV's region column at step 3.
+    ofstedRegions: ["North East"],
+    rightmoveOutcodes: {},
+  },
 };
 
 export const SETTINGS_FOR_CITY = SETTINGS[CITY];
